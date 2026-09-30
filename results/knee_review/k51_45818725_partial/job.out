@@ -1,0 +1,22 @@
+===== preflight: node test (G1 stock RC anchor)  Sun Sep 13 13:14:45 UTC 2026
+-- pf_rc16_p0 (arm=pf_anchor G1 rc dct=2 dci/ctas=16 thr=256 K=0 burst=0 stride=1 hca=default rep=0 iters=4000) 13:14:45
+   min=257.27 med=257.27 max=257.52 n=2 handler=CPU_with_gdrcopy dci=1dci_shared1_excl0 validate_bad=0 rc=0 5s wire=49.2B/msg err=0
+-- pf_rc16_p1 (arm=pf_anchor G1 rc dct=2 dci/ctas=16 thr=256 K=0 burst=0 stride=1 hca=default rep=1 iters=4000) 13:14:58
+   min=257.17 med=257.17 max=257.51 n=2 handler=CPU_with_gdrcopy dci=1dci_shared1_excl0 validate_bad=0 rc=0 4s wire=49.2B/msg err=0
+   preflight: min over pairs/reps 257.172 (ref 257.4), err_delta_sum=0
+   PREFLIGHT OK
+===== sw pass 1  Sun Sep 13 13:15:10 UTC 2026
+-- sw_dc_dct1_k1_p1 (arm=sw G1 dc dct=1 dci/ctas=16 thr=256 K=1 burst=0 stride=1 hca=default rep=1 iters=2000) 13:15:10
+   min=206.62 med=206.65 max=206.90 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 5s wire=83.2B/msg err=0
+-- sw_dc_dct1_k3_p1 (arm=sw G1 dc dct=1 dci/ctas=16 thr=256 K=3 burst=0 stride=1 hca=default rep=1 iters=2000) 13:15:23
+   min=3.20 med=3.21 max=3.22 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 7s wire=304.3B/msg err=0
+-- sw_dc_dct1_k3_b1_p1 (arm=sw G1 dc dct=1 dci/ctas=16 thr=256 K=3 burst=1 stride=1 hca=default rep=1 iters=2000) 13:15:36
+   min=108.05 med=108.05 max=108.07 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 4s wire=90.7B/msg err=0
+-- sw_dc_dct1_k3_b4_p1 (arm=sw G1 dc dct=1 dci/ctas=16 thr=256 K=3 burst=4 stride=1 hca=default rep=1 iters=2000) 13:15:42
+   min=134.33 med=136.64 max=139.02 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 5s wire=82.2B/msg err=0
+-- sw_dc_dct1_k3_b16_p1 (arm=sw G1 dc dct=1 dci/ctas=16 thr=256 K=3 burst=16 stride=1 hca=default rep=1 iters=2000) 13:15:49
+   min=134.12 med=134.28 max=137.94 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 4s wire=83.2B/msg err=0
+-- sw_dc_dct2_k1_p1 (arm=sw G1 dc dct=2 dci/ctas=16 thr=256 K=1 burst=0 stride=1 hca=default rep=1 iters=2000) 13:15:55
+   min=206.57 med=206.58 max=206.79 n=4 handler=CPU_with_gdrcopy dci=16dci_shared0_excl16 validate_bad=0 rc=0 5s wire=83.2B/msg err=0
+-- sw_dc_dct2_k3_p1 (arm=sw G1 dc dct=2 dci/ctas=16 thr=256 K=3 burst=0 stride=1 hca=default rep=1 iters=2000) 13:16:02
+[2026-09-13T15:16:10.921] error: *** JOB 45818725 ON as01r5b18 CANCELLED AT 2026-09-13T15:16:10 DUE to SIGNAL Terminated ***

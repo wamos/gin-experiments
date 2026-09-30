@@ -1,0 +1,10 @@
+occupancy,host,threads_per_block,plain_blocks,armed_blocks,live_blocks,plain_warp_occ,armed_warp_occ,live_warp_occ
+occupancy,kolyoz59,64,32,32,32,1.000,1.000,1.000
+occupancy,kolyoz59,128,16,16,16,1.000,1.000,1.000
+occupancy,kolyoz59,256,8,8,8,1.000,1.000,1.000
+occupancy,kolyoz59,512,4,4,4,1.000,1.000,1.000
+occupancy,kolyoz59,1024,2,2,2,1.000,1.000,1.000
+variant,host,regs,max_blocks_per_sm,triad_ms,gbps
+plain,kolyoz59,16,8,0.0786,2561.51
+armed,kolyoz59,32,8,0.0785,2565.22
+live,kolyoz59,32,8,0.1307,1540.27

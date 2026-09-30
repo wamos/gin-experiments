@@ -1,0 +1,236 @@
+{
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "audit_valid": true,
+  "campaign_manifest_sha256": "59c8daba35cb421a5411532ae7de69dd4e6b2dfef40b96087c68183c295cd6cd",
+  "cell": "results/gb200/20260913-oneop-default/r01-nv-public-wqecost",
+  "eligible_for_analysis": true,
+  "errors": [],
+  "inputs_sha256": {
+    "after.json": "9a0371a67a44b28030f459f9b0f115a5ba70d0808c39c4cbeafddafb715659cc",
+    "before.json": "0923ffc12a5b76aceb737d0404f63dec9e74bc32ceca415ffa4af0791d16828d",
+    "command.json": "7a2cef12afd84b2c7442f2aa9481b918af52346c36ee127877f374ed9ab77ee3",
+    "raw.log": "76813cd48549620b9ae8af90c8b332460dd7183154e0fd37bfa35b4ee054ab82",
+    "result.json": "cfdb3039a2cc5713d799ee3f23074895f0140a6d9fe049ff464de257c77b7fe1"
+  },
+  "observed": {
+    "expected_binary_sha256": "3cce07d4b802ef6aba9dd784b11c052a91848b53fbecc80592a48e203d5842b6",
+    "gpu_occupancy": {
+      "memory_threshold_mib": 64,
+      "scope": "Before and after snapshots, not continuous monitoring.",
+      "selector": "0",
+      "snapshots": [
+        {
+          "endpoint": "local",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "712",
+            "3996",
+            "201.87",
+            "38"
+          ],
+          "gpu_uuid": "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "before",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789338401598569824
+        },
+        {
+          "endpoint": "peer",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "195",
+            "3996",
+            "175.57",
+            "37"
+          ],
+          "gpu_uuid": "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "before",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789338405324211232
+        },
+        {
+          "endpoint": "local",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "2062",
+            "3996",
+            "231.31",
+            "38"
+          ],
+          "gpu_uuid": "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "after",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789338410698465440
+        },
+        {
+          "endpoint": "peer",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "585",
+            "3996",
+            "215.26",
+            "37"
+          ],
+          "gpu_uuid": "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "after",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789338414438888960
+        }
+      ]
+    },
+    "nvshmem_queues": {
+      "0": {
+        "dci": [
+          1
+        ],
+        "dci_request": 1,
+        "exclusive_dci": 0,
+        "rc": [
+          2
+        ],
+        "rc_request": 2,
+        "shared_dci": 1
+      },
+      "1": {
+        "dci": [
+          1
+        ],
+        "dci_request": 1,
+        "exclusive_dci": 0,
+        "rc": [
+          2
+        ],
+        "rc_request": 2,
+        "shared_dci": 1
+      }
+    },
+    "ranks": [
+      {
+        "binary": "/tmp/dissecting-gin-gb200/bin/ibgda_bench",
+        "cpu_mask": "0-31",
+        "env": {
+          "CUDA_HOME": "/usr/local/cuda-13.0",
+          "CUDA_VISIBLE_DEVICES": "0",
+          "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib",
+          "NCCL_DEBUG": "INFO",
+          "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN",
+          "NCCL_GIN_ENABLE": "1",
+          "NCCL_GIN_PROXY_NTHREADS": "1",
+          "NCCL_GIN_TYPE": "3",
+          "NCCL_IB_HCA": "=ibp3s0:1",
+          "NCCL_MNNVL_ENABLE": "0",
+          "NCCL_NET": "IB",
+          "NCCL_P2P_DISABLE": "1",
+          "NCCL_SHM_DISABLE": "1",
+          "NCCL_SOCKET_IFNAME": "bond1",
+          "NVSHMEM_BOOTSTRAP": "MPI",
+          "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3",
+          "NVSHMEM_DEBUG": "INFO",
+          "NVSHMEM_DISABLE_DATA_DIRECT": "1",
+          "NVSHMEM_DISABLE_MNNVL": "1",
+          "NVSHMEM_DISABLE_NVLS": "1",
+          "NVSHMEM_DISABLE_P2P": "1",
+          "NVSHMEM_HCA_LIST": "ibp3s0:1",
+          "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem",
+          "NVSHMEM_IBGDA_NIC_HANDLER": "gpu",
+          "NVSHMEM_IBGDA_NUM_DCI": "1",
+          "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2",
+          "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1",
+          "NVSHMEM_IB_ENABLE_IBGDA": "1",
+          "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1",
+          "NVSHMEM_REMOTE_TRANSPORT": "ibgda",
+          "NVSHMEM_SYMMETRIC_SIZE": "1g",
+          "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"
+        },
+        "host": "cmp-gpu-001b",
+        "line": 1,
+        "mpi_tag": 1,
+        "rank": "1",
+        "sha256": "3cce07d4b802ef6aba9dd784b11c052a91848b53fbecc80592a48e203d5842b6"
+      },
+      {
+        "binary": "/tmp/dissecting-gin-gb200/bin/ibgda_bench",
+        "cpu_mask": "0-31",
+        "env": {
+          "CUDA_HOME": "/usr/local/cuda-13.0",
+          "CUDA_VISIBLE_DEVICES": "0",
+          "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib",
+          "NCCL_DEBUG": "INFO",
+          "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN",
+          "NCCL_GIN_ENABLE": "1",
+          "NCCL_GIN_PROXY_NTHREADS": "1",
+          "NCCL_GIN_TYPE": "3",
+          "NCCL_IB_HCA": "=ibp3s0:1",
+          "NCCL_MNNVL_ENABLE": "0",
+          "NCCL_NET": "IB",
+          "NCCL_P2P_DISABLE": "1",
+          "NCCL_SHM_DISABLE": "1",
+          "NCCL_SOCKET_IFNAME": "bond1",
+          "NVSHMEM_BOOTSTRAP": "MPI",
+          "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3",
+          "NVSHMEM_DEBUG": "INFO",
+          "NVSHMEM_DISABLE_DATA_DIRECT": "1",
+          "NVSHMEM_DISABLE_MNNVL": "1",
+          "NVSHMEM_DISABLE_NVLS": "1",
+          "NVSHMEM_DISABLE_P2P": "1",
+          "NVSHMEM_HCA_LIST": "ibp3s0:1",
+          "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem",
+          "NVSHMEM_IBGDA_NIC_HANDLER": "gpu",
+          "NVSHMEM_IBGDA_NUM_DCI": "1",
+          "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2",
+          "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1",
+          "NVSHMEM_IB_ENABLE_IBGDA": "1",
+          "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1",
+          "NVSHMEM_REMOTE_TRANSPORT": "ibgda",
+          "NVSHMEM_SYMMETRIC_SIZE": "1g",
+          "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"
+        },
+        "host": "cmp-gpu-001a",
+        "line": 2,
+        "mpi_tag": 0,
+        "rank": "0",
+        "sha256": "3cce07d4b802ef6aba9dd784b11c052a91848b53fbecc80592a48e203d5842b6"
+      }
+    ]
+  },
+  "original_valid": true,
+  "schema_version": 1,
+  "scope": "Supplemental identity, GPU occupancy, geometry, backend and finite-rate packet audit; original parser, exit and payload decisions retained.",
+  "stage_manifest_source": {
+    "kind": "explicit_fallback",
+    "path": "results/gb200/20260913-build-final/stage-manifest.json",
+    "sha256": "15c3ad1ca2b4770c8bd7b5e6f0db5703ba18516fb15af1143fc33dfd73786e97"
+  },
+  "warnings": []
+}

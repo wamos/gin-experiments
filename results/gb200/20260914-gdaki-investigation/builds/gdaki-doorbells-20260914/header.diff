@@ -1,0 +1,17 @@
+--- /tmp/erinyes-profiles/nccl-2.31.2/nvidia/nccl/include/nccl_device/gin/gdaki/doca_gpunetio/device/doca_gpunetio_dev_verbs_qp.cuh	2026-09-04 04:03:45.514709664 +0000
++++ /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-doorbells-20260914/headers/nccl_device/gin/gdaki/doca_gpunetio/device/doca_gpunetio_dev_verbs_qp.cuh	2026-09-14 00:35:50.393355680 +0000
+@@ -525,12 +525,14 @@
+     struct doca_gpu_dev_verbs_qp *qp, uint64_t prod_index,
+     uint32_t code_opt = DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_DEFAULT) {
+     if (!(code_opt & DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_SKIP_DB_RINGING)) {
++        ++gb200_db_attempt[blockIdx.x*blockDim.x+threadIdx.x];
+         doca_gpu_dev_verbs_lock<resource_sharing_mode>(&qp->sq_lock);
+ 
+         uint64_t old_prod_index =
+             doca_gpu_dev_verbs_atomic_max<uint64_t, resource_sharing_mode, true>(&qp->sq_wqe_pi,
+                                                                                  prod_index);
+         if (old_prod_index < prod_index) {
++            ++gb200_db_actual[blockIdx.x*blockDim.x+threadIdx.x];
+             // Early rining of the DB to push WQEs to the NIC ASAP.
+             doca_gpu_dev_verbs_ring_db<sync_scope>(qp, prod_index, code_opt);
+ 

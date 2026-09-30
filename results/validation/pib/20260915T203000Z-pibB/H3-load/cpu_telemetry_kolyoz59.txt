@@ -1,0 +1,471 @@
+PERF 1789512618.005942903 host=kolyoz59 pid=408519 comm=gin_bench_231s_
+gin_bench_231s_-408519,420517612,,cycles:u,372869482,100.00,1.128,GHz
+cuda-EvtHandlr-408558,197061,,cycles:u,818636,100.00,0.241,GHz
+gin_bench_231s_-408560,18558,,cycles:u,146884,100.00,0.126,GHz
+gin_bench_231s_-408561,4067,,cycles:u,87145,100.00,0.047,GHz
+gin_bench_231s_-408562,3835,,cycles:u,82210,100.00,0.047,GHz
+gin_bench_231s_-408563,736458897,,cycles:u,1024218761,100.00,0.719,GHz
+gin_bench_231s_-408519,1498677579,,instructions:u,372908940,100.00,3.56,insn per cycle
+cuda-EvtHandlr-408558,54527,,instructions:u,818636,100.00,0.28,insn per cycle
+gin_bench_231s_-408560,4536,,instructions:u,146884,100.00,0.24,insn per cycle
+gin_bench_231s_-408561,164,,instructions:u,87145,100.00,0.04,insn per cycle
+gin_bench_231s_-408562,144,,instructions:u,82210,100.00,0.04,insn per cycle
+gin_bench_231s_-408563,652469164,,instructions:u,1024188410,100.00,0.89,insn per cycle
+gin_bench_231s_-408519,372.66,msec,task-clock:u,372660269,100.00,0.364,CPUs utilized
+cuda-EvtHandlr-408558,0.82,msec,task-clock:u,818636,100.00,0.001,CPUs utilized
+gin_bench_231s_-408560,0.15,msec,task-clock:u,146884,100.00,0.000,CPUs utilized
+gin_bench_231s_-408561,0.09,msec,task-clock:u,87145,100.00,0.000,CPUs utilized
+gin_bench_231s_-408562,0.08,msec,task-clock:u,82210,100.00,0.000,CPUs utilized
+gin_bench_231s_-408563,1024.09,msec,task-clock:u,1024087587,100.00,1.000,CPUs utilized
+PERF 1789512634.326972145 host=kolyoz59 pid=408692 comm=gin_bench_231s_
+gin_bench_231s_-408692,349668844,,cycles:u,782707439,100.00,0.447,GHz
+gin_bench_231s_-408698,811167,,cycles:u,2546420,100.00,0.319,GHz
+async-408703,3276027,,cycles:u,17753364,100.00,0.185,GHz
+gin_bench_231s_-408692,342138640,,instructions:u,782795165,100.00,0.98,insn per cycle
+gin_bench_231s_-408698,519288,,instructions:u,2546420,100.00,0.64,insn per cycle
+async-408703,2947396,,instructions:u,17753364,100.00,0.90,insn per cycle
+gin_bench_231s_-408692,782.88,msec,task-clock:u,782879835,100.00,0.764,CPUs utilized
+gin_bench_231s_-408698,2.55,msec,task-clock:u,2546420,100.00,0.002,CPUs utilized
+async-408703,17.75,msec,task-clock:u,17753364,100.00,0.017,CPUs utilized
+PERF 1789512665.738249794 host=kolyoz59 pid=408906 comm=gin_bench_231s_
+gin_bench_231s_-408906,361477361,,cycles:u,433012800,100.00,0.833,GHz
+cuda-EvtHandlr-408938,258898,,cycles:u,1082816,100.00,0.239,GHz
+gin_bench_231s_-408941,18346,,cycles:u,147320,100.00,0.125,GHz
+gin_bench_231s_-408942,4096,,cycles:u,89157,100.00,0.046,GHz
+gin_bench_231s_-408943,4720,,cycles:u,132676,100.00,0.036,GHz
+gin_bench_231s_-408944,806561806,,cycles:u,1026454078,100.00,0.786,GHz
+gin_bench_231s_-408906,1632754829,,instructions:u,433239476,100.00,4.52,insn per cycle
+cuda-EvtHandlr-408938,54373,,instructions:u,1082816,100.00,0.21,insn per cycle
+gin_bench_231s_-408941,4536,,instructions:u,147320,100.00,0.25,insn per cycle
+gin_bench_231s_-408942,164,,instructions:u,89157,100.00,0.04,insn per cycle
+gin_bench_231s_-408943,146,,instructions:u,132676,100.00,0.03,insn per cycle
+gin_bench_231s_-408944,622123795,,instructions:u,1026455880,100.00,0.77,insn per cycle
+gin_bench_231s_-408906,433.83,msec,task-clock:u,433829085,100.00,0.423,CPUs utilized
+cuda-EvtHandlr-408938,1.08,msec,task-clock:u,1082816,100.00,0.001,CPUs utilized
+gin_bench_231s_-408941,0.15,msec,task-clock:u,147320,100.00,0.000,CPUs utilized
+gin_bench_231s_-408942,0.09,msec,task-clock:u,89157,100.00,0.000,CPUs utilized
+gin_bench_231s_-408943,0.13,msec,task-clock:u,132676,100.00,0.000,CPUs utilized
+gin_bench_231s_-408944,1026.46,msec,task-clock:u,1026457365,100.00,1.000,CPUs utilized
+PERF 1789512682.079143318 host=kolyoz59 pid=409066 comm=gin_bench_231s_
+gin_bench_231s_-409066,472528253,,cycles:u,825914743,100.00,0.572,GHz
+gin_bench_231s_-409072,812077,,cycles:u,2552803,100.00,0.318,GHz
+async-409077,3689567,,cycles:u,21175408,100.00,0.174,GHz
+gin_bench_231s_-409066,707670470,,instructions:u,826268558,100.00,1.50,insn per cycle
+gin_bench_231s_-409072,542486,,instructions:u,2552803,100.00,0.67,insn per cycle
+async-409077,2745479,,instructions:u,21175408,100.00,0.74,insn per cycle
+gin_bench_231s_-409066,826.62,msec,task-clock:u,826619323,100.00,0.806,CPUs utilized
+gin_bench_231s_-409072,2.55,msec,task-clock:u,2552803,100.00,0.002,CPUs utilized
+async-409077,21.18,msec,task-clock:u,21175408,100.00,0.021,CPUs utilized
+PERF 1789512803.963165384 host=kolyoz59 pid=410105 comm=mproxy_bench_h3
+mproxy_bench_h3-410105,26351348,,cycles:u,283989293,100.00,0.093,GHz
+mproxy_bench_h3-410111,97413,,cycles:u,492753,100.00,0.198,GHz
+async-410116,13970257,,cycles:u,43227296,100.00,0.323,GHz
+cuda-EvtHandlr-410122,99533,,cycles:u,670401,100.00,0.148,GHz
+mproxy_bench_h3-410105,19799217,,instructions:u,283909296,100.00,0.75,insn per cycle
+mproxy_bench_h3-410111,18656,,instructions:u,492753,100.00,0.19,insn per cycle
+async-410116,18197946,,instructions:u,43227296,100.00,1.30,insn per cycle
+cuda-EvtHandlr-410122,13453,,instructions:u,670401,100.00,0.14,insn per cycle
+mproxy_bench_h3-410105,283.77,msec,task-clock:u,283769939,100.00,0.277,CPUs utilized
+mproxy_bench_h3-410111,0.49,msec,task-clock:u,492753,100.00,0.000,CPUs utilized
+cuda00005c00018-410115,0.08,msec,task-clock:u,78359,100.00,0.000,CPUs utilized
+async-410116,43.23,msec,task-clock:u,43227296,100.00,0.042,CPUs utilized
+cuda-EvtHandlr-410122,0.67,msec,task-clock:u,670401,100.00,0.001,CPUs utilized
+PERF 1789512820.291608340 host=kolyoz59 pid=410245 comm=gin_bench_231s_
+gin_bench_231s_-410245,86237600,,cycles:u,251550699,100.00,0.343,GHz
+cuda-EvtHandlr-410259,266684,,cycles:u,1159823,100.00,0.230,GHz
+gin_bench_231s_-410261,34149,,cycles:u,205018,100.00,0.167,GHz
+gin_bench_231s_-410262,4048,,cycles:u,89397,100.00,0.045,GHz
+gin_bench_231s_-410263,4081,,cycles:u,80269,100.00,0.051,GHz
+gin_bench_231s_-410264,756448986,,cycles:u,1026586609,100.00,0.737,GHz
+gin_bench_231s_-410245,123463862,,instructions:u,251536416,100.00,1.43,insn per cycle
+cuda-EvtHandlr-410259,54372,,instructions:u,1159823,100.00,0.20,insn per cycle
+gin_bench_231s_-410261,6410,,instructions:u,205018,100.00,0.19,insn per cycle
+gin_bench_231s_-410262,164,,instructions:u,89397,100.00,0.04,insn per cycle
+gin_bench_231s_-410263,144,,instructions:u,80269,100.00,0.04,insn per cycle
+gin_bench_231s_-410264,649424006,,instructions:u,1026597306,100.00,0.86,insn per cycle
+gin_bench_231s_-410245,251.56,msec,task-clock:u,251559602,100.00,0.245,CPUs utilized
+cuda-EvtHandlr-410259,1.16,msec,task-clock:u,1159823,100.00,0.001,CPUs utilized
+gin_bench_231s_-410261,0.21,msec,task-clock:u,205018,100.00,0.000,CPUs utilized
+gin_bench_231s_-410262,0.09,msec,task-clock:u,89397,100.00,0.000,CPUs utilized
+gin_bench_231s_-410263,0.08,msec,task-clock:u,80269,100.00,0.000,CPUs utilized
+gin_bench_231s_-410264,1026.61,msec,task-clock:u,1026611140,100.00,1.000,CPUs utilized
+PERF 1789512836.616581654 host=kolyoz59 pid=410386 comm=gin_bench_231s_
+gin_bench_231s_-410386,204534170,,cycles:u,681492079,100.00,0.300,GHz
+gin_bench_231s_-410392,1272791,,cycles:u,3519605,100.00,0.362,GHz
+gin_bench_231s_-410386,271376724,,instructions:u,681682700,100.00,1.33,insn per cycle
+gin_bench_231s_-410392,1044640,,instructions:u,3519605,100.00,0.82,insn per cycle
+gin_bench_231s_-410386,681.98,msec,task-clock:u,681977757,100.00,0.665,CPUs utilized
+gin_bench_231s_-410392,3.52,msec,task-clock:u,3519605,100.00,0.003,CPUs utilized
+PERF 1789512868.019575564 host=kolyoz59 pid=410620 comm=gin_bench_231s_
+gin_bench_231s_-410620,72824007,,cycles:u,190851737,100.00,0.381,GHz
+cuda-EvtHandlr-410634,283138,,cycles:u,1046193,100.00,0.271,GHz
+gin_bench_231s_-410636,33853,,cycles:u,214027,100.00,0.158,GHz
+gin_bench_231s_-410637,4078,,cycles:u,91123,100.00,0.045,GHz
+gin_bench_231s_-410638,3970,,cycles:u,81108,100.00,0.049,GHz
+gin_bench_231s_-410642,810234717,,cycles:u,1026274105,100.00,0.789,GHz
+gin_bench_231s_-410620,103750282,,instructions:u,190856430,100.00,1.42,insn per cycle
+cuda-EvtHandlr-410634,59757,,instructions:u,1046193,100.00,0.21,insn per cycle
+gin_bench_231s_-410636,6410,,instructions:u,214027,100.00,0.19,insn per cycle
+gin_bench_231s_-410637,164,,instructions:u,91123,100.00,0.04,insn per cycle
+gin_bench_231s_-410638,144,,instructions:u,81108,100.00,0.04,insn per cycle
+gin_bench_231s_-410642,625616437,,instructions:u,1026379031,100.00,0.77,insn per cycle
+gin_bench_231s_-410620,190.93,msec,task-clock:u,190928933,100.00,0.186,CPUs utilized
+cuda-EvtHandlr-410634,1.05,msec,task-clock:u,1046193,100.00,0.001,CPUs utilized
+gin_bench_231s_-410636,0.21,msec,task-clock:u,214027,100.00,0.000,CPUs utilized
+gin_bench_231s_-410637,0.09,msec,task-clock:u,91123,100.00,0.000,CPUs utilized
+gin_bench_231s_-410638,0.08,msec,task-clock:u,81108,100.00,0.000,CPUs utilized
+gin_bench_231s_-410642,1026.66,msec,task-clock:u,1026657464,100.00,1.000,CPUs utilized
+PERF 1789512884.354215463 host=kolyoz59 pid=410761 comm=gin_bench_231s_
+gin_bench_231s_-410761,192043638,,cycles:u,679543099,100.00,0.282,GHz
+gin_bench_231s_-410767,1303056,,cycles:u,3647128,100.00,0.357,GHz
+gin_bench_231s_-410761,261995153,,instructions:u,679724005,100.00,1.36,insn per cycle
+gin_bench_231s_-410767,1070869,,instructions:u,3647128,100.00,0.82,insn per cycle
+gin_bench_231s_-410761,680.05,msec,task-clock:u,680049774,100.00,0.664,CPUs utilized
+gin_bench_231s_-410767,3.65,msec,task-clock:u,3647128,100.00,0.004,CPUs utilized
+PERF 1789513006.242623708 host=kolyoz59 pid=412478 comm=gin_bench_231s_
+gin_bench_231s_-412478,79745927,,cycles:u,386795128,100.00,0.206,GHz
+gin_bench_231s_-412484,719346,,cycles:u,1790852,100.00,0.402,GHz
+async-412489,11697945,,cycles:u,36627483,100.00,0.319,GHz
+cuda-EvtHandlr-412497,150367,,cycles:u,645006,100.00,0.233,GHz
+gin_bench_231s_-412499,77334,,cycles:u,541953,100.00,0.143,GHz
+gin_bench_231s_-412500,49270,,cycles:u,302297,100.00,0.163,GHz
+gin_bench_231s_-412501,25497,,cycles:u,124557,100.00,0.205,GHz
+gin_bench_231s_-412502,369249867,,cycles:u,496578145,100.00,0.746,GHz
+gin_bench_231s_-412478,305389485,,instructions:u,386717868,100.00,3.83,insn per cycle
+gin_bench_231s_-412484,328529,,instructions:u,1790852,100.00,0.46,insn per cycle
+async-412489,14960869,,instructions:u,36627483,100.00,1.28,insn per cycle
+cuda-EvtHandlr-412497,38831,,instructions:u,645006,100.00,0.26,insn per cycle
+gin_bench_231s_-412499,15209,,instructions:u,541953,100.00,0.20,insn per cycle
+gin_bench_231s_-412500,7202,,instructions:u,302297,100.00,0.15,insn per cycle
+gin_bench_231s_-412501,4025,,instructions:u,124557,100.00,0.16,insn per cycle
+gin_bench_231s_-412502,313013617,,instructions:u,495880671,100.00,0.85,insn per cycle
+gin_bench_231s_-412478,386.62,msec,task-clock:u,386616272,100.00,0.378,CPUs utilized
+gin_bench_231s_-412484,1.79,msec,task-clock:u,1790852,100.00,0.002,CPUs utilized
+cuda00005c00018-412488,0.04,msec,task-clock:u,41128,100.00,0.000,CPUs utilized
+async-412489,36.63,msec,task-clock:u,36627483,100.00,0.036,CPUs utilized
+cuda-EvtHandlr-412497,0.65,msec,task-clock:u,645006,100.00,0.001,CPUs utilized
+gin_bench_231s_-412498,0.18,msec,task-clock:u,176718,100.00,0.000,CPUs utilized
+gin_bench_231s_-412499,0.54,msec,task-clock:u,541953,100.00,0.001,CPUs utilized
+gin_bench_231s_-412500,0.30,msec,task-clock:u,302297,100.00,0.000,CPUs utilized
+gin_bench_231s_-412501,0.12,msec,task-clock:u,124557,100.00,0.000,CPUs utilized
+gin_bench_231s_-412502,495.14,msec,task-clock:u,495136943,100.00,0.484,CPUs utilized
+PERF 1789513022.571773988 host=kolyoz59 pid=412620 comm=gin_bench_231s_
+gin_bench_231s_-412620,824278525,,cycles:u,1018959883,100.00,0.808,GHz
+gin_bench_231s_-412662,239456,,cycles:u,1200688,100.00,0.199,GHz
+gin_bench_231s_-412620,1339681452,,instructions:u,1019344297,100.00,1.63,insn per cycle
+gin_bench_231s_-412662,60799,,instructions:u,1200688,100.00,0.25,insn per cycle
+gin_bench_231s_-412620,1019.82,msec,task-clock:u,1019822305,100.00,0.994,CPUs utilized
+gin_bench_231s_-412662,1.20,msec,task-clock:u,1200688,100.00,0.001,CPUs utilized
+PERF 1789513053.980817201 host=kolyoz59 pid=412854 comm=gin_bench_231s_
+gin_bench_231s_-412854,341377063,,cycles:u,338419898,100.00,1.013,GHz
+gin_bench_231s_-412860,776312,,cycles:u,1797247,100.00,0.432,GHz
+async-412865,11246493,,cycles:u,36725833,100.00,0.306,GHz
+cuda-EvtHandlr-412868,207660,,cycles:u,1017912,100.00,0.204,GHz
+gin_bench_231s_-412870,75916,,cycles:u,541662,100.00,0.140,GHz
+gin_bench_231s_-412871,44326,,cycles:u,499224,100.00,0.089,GHz
+gin_bench_231s_-412872,27385,,cycles:u,198606,100.00,0.138,GHz
+gin_bench_231s_-412873,573384937,,cycles:u,780760348,100.00,0.736,GHz
+gin_bench_231s_-412854,1241729326,,instructions:u,337759241,100.00,3.64,insn per cycle
+gin_bench_231s_-412860,328047,,instructions:u,1797247,100.00,0.42,insn per cycle
+async-412865,14518945,,instructions:u,36725833,100.00,1.29,insn per cycle
+cuda-EvtHandlr-412868,55237,,instructions:u,1017912,100.00,0.27,insn per cycle
+gin_bench_231s_-412870,15207,,instructions:u,541662,100.00,0.20,insn per cycle
+gin_bench_231s_-412871,7279,,instructions:u,499224,100.00,0.16,insn per cycle
+gin_bench_231s_-412872,4099,,instructions:u,198606,100.00,0.15,insn per cycle
+gin_bench_231s_-412873,510780640,,instructions:u,780097896,100.00,0.89,insn per cycle
+gin_bench_231s_-412854,337.12,msec,task-clock:u,337121729,100.00,0.329,CPUs utilized
+gin_bench_231s_-412860,1.80,msec,task-clock:u,1797247,100.00,0.002,CPUs utilized
+cuda00005c00018-412864,0.04,msec,task-clock:u,42307,100.00,0.000,CPUs utilized
+async-412865,36.73,msec,task-clock:u,36725833,100.00,0.036,CPUs utilized
+cuda-EvtHandlr-412868,1.02,msec,task-clock:u,1017912,100.00,0.001,CPUs utilized
+gin_bench_231s_-412869,0.04,msec,task-clock:u,35384,100.00,0.000,CPUs utilized
+gin_bench_231s_-412870,0.54,msec,task-clock:u,541662,100.00,0.001,CPUs utilized
+gin_bench_231s_-412871,0.50,msec,task-clock:u,499224,100.00,0.000,CPUs utilized
+gin_bench_231s_-412872,0.20,msec,task-clock:u,198606,100.00,0.000,CPUs utilized
+gin_bench_231s_-412873,779.42,msec,task-clock:u,779415280,100.00,0.761,CPUs utilized
+PERF 1789513070.304215049 host=kolyoz59 pid=412997 comm=gin_bench_231s_
+gin_bench_231s_-412997,738261991,,cycles:u,959282639,100.00,0.769,GHz
+gin_bench_231s_-413021,312971,,cycles:u,1539964,100.00,0.203,GHz
+gin_bench_231s_-412997,1193987378,,instructions:u,959765204,100.00,1.62,insn per cycle
+gin_bench_231s_-413021,68301,,instructions:u,1539964,100.00,0.22,insn per cycle
+gin_bench_231s_-412997,960.65,msec,task-clock:u,960645378,100.00,0.936,CPUs utilized
+gin_bench_231s_-413021,1.54,msec,task-clock:u,1539964,100.00,0.002,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.7868 ON kolyoz59 CANCELLED AT 2026-09-16T01:59:54 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513225.031900960 host=kolyoz59 pid=414548 comm=gin_bench_231s_
+PERF 1789513240.311825950 host=kolyoz59 pid=414690 comm=gin_bench_231s_
+gin_bench_231s_-414690,379957153,,cycles:u,368809523,100.00,1.030,GHz
+cuda-EvtHandlr-414704,213724,,cycles:u,814067,100.00,0.263,GHz
+gin_bench_231s_-414706,18342,,cycles:u,144189,100.00,0.127,GHz
+gin_bench_231s_-414707,4861,,cycles:u,107577,100.00,0.045,GHz
+gin_bench_231s_-414708,3654,,cycles:u,95657,100.00,0.038,GHz
+gin_bench_231s_-414709,731731541,,cycles:u,1023237191,100.00,0.715,GHz
+gin_bench_231s_-414690,1319518622,,instructions:u,368769679,100.00,3.47,insn per cycle
+cuda-EvtHandlr-414704,54644,,instructions:u,814067,100.00,0.26,insn per cycle
+gin_bench_231s_-414706,4536,,instructions:u,144189,100.00,0.25,insn per cycle
+gin_bench_231s_-414707,165,,instructions:u,107577,100.00,0.03,insn per cycle
+gin_bench_231s_-414708,144,,instructions:u,95657,100.00,0.04,insn per cycle
+gin_bench_231s_-414709,649547199,,instructions:u,1023310917,100.00,0.89,insn per cycle
+gin_bench_231s_-414690,368.83,msec,task-clock:u,368833091,100.00,0.360,CPUs utilized
+cuda-EvtHandlr-414704,0.81,msec,task-clock:u,814067,100.00,0.001,CPUs utilized
+gin_bench_231s_-414706,0.14,msec,task-clock:u,144189,100.00,0.000,CPUs utilized
+gin_bench_231s_-414707,0.11,msec,task-clock:u,107577,100.00,0.000,CPUs utilized
+gin_bench_231s_-414708,0.10,msec,task-clock:u,95657,100.00,0.000,CPUs utilized
+gin_bench_231s_-414709,1023.29,msec,task-clock:u,1023285074,100.00,1.000,CPUs utilized
+PERF 1789513256.623336598 host=kolyoz59 pid=414831 comm=gin_bench_231s_
+gin_bench_231s_-414831,75355802,,cycles:u,219514871,100.00,0.343,GHz
+cuda-EvtHandlr-414845,264665,,cycles:u,1076477,100.00,0.246,GHz
+gin_bench_231s_-414847,33006,,cycles:u,279569,100.00,0.174,GHz
+gin_bench_231s_-414848,7646,,cycles:u,185506,100.00,0.041,GHz
+gin_bench_231s_-414849,5889,,cycles:u,117553,100.00,0.050,GHz
+gin_bench_231s_-414850,826467499,,cycles:u,1026338349,100.00,0.805,GHz
+gin_bench_231s_-414831,190372168,,instructions:u,219413475,100.00,2.53,insn per cycle
+cuda-EvtHandlr-414845,54370,,instructions:u,1076477,100.00,0.21,insn per cycle
+gin_bench_231s_-414847,4536,,instructions:u,190078,100.00,0.14,insn per cycle
+gin_bench_231s_-414848,248,,instructions:u,185506,100.00,0.03,insn per cycle
+gin_bench_231s_-414849,216,,instructions:u,117553,100.00,0.04,insn per cycle
+gin_bench_231s_-414850,638588988,,instructions:u,1026431594,100.00,0.77,insn per cycle
+gin_bench_231s_-414831,219.52,msec,task-clock:u,219524285,100.00,0.214,CPUs utilized
+cuda-EvtHandlr-414845,1.08,msec,task-clock:u,1076477,100.00,0.001,CPUs utilized
+gin_bench_231s_-414847,0.19,msec,task-clock:u,190078,100.00,0.000,CPUs utilized
+gin_bench_231s_-414848,0.19,msec,task-clock:u,185506,100.00,0.000,CPUs utilized
+gin_bench_231s_-414849,0.12,msec,task-clock:u,117553,100.00,0.000,CPUs utilized
+gin_bench_231s_-414850,1026.55,msec,task-clock:u,1026547695,100.00,1.000,CPUs utilized
+PERF 1789513272.941104505 host=kolyoz59 pid=415005 comm=gin_bench_231s_
+gin_bench_231s_-415005,92035120,,cycles:u,251884705,100.00,0.367,GHz
+cuda-EvtHandlr-415019,212798,,cycles:u,837119,100.00,0.254,GHz
+gin_bench_231s_-415034,33703,,cycles:u,207371,100.00,0.163,GHz
+gin_bench_231s_-415039,3673,,cycles:u,87416,100.00,0.042,GHz
+gin_bench_231s_-415040,4118,,cycles:u,81571,100.00,0.050,GHz
+gin_bench_231s_-415005,121095887,,instructions:u,251723989,100.00,1.32,insn per cycle
+cuda-EvtHandlr-415019,54290,,instructions:u,837119,100.00,0.26,insn per cycle
+gin_bench_231s_-415034,6410,,instructions:u,207371,100.00,0.19,insn per cycle
+gin_bench_231s_-415039,164,,instructions:u,87416,100.00,0.04,insn per cycle
+gin_bench_231s_-415040,144,,instructions:u,81571,100.00,0.03,insn per cycle
+gin_bench_231s_-415005,251.11,msec,task-clock:u,251108491,100.00,0.245,CPUs utilized
+cuda-EvtHandlr-415019,0.84,msec,task-clock:u,837119,100.00,0.001,CPUs utilized
+gin_bench_231s_-415034,0.21,msec,task-clock:u,207371,100.00,0.000,CPUs utilized
+gin_bench_231s_-415039,0.09,msec,task-clock:u,87416,100.00,0.000,CPUs utilized
+gin_bench_231s_-415040,0.08,msec,task-clock:u,81571,100.00,0.000,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8079 ON kolyoz59 CANCELLED AT 2026-09-16T02:01:26 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513351.830816383 host=kolyoz59 pid=415333 comm=mproxy_bench_h3
+mproxy_bench_h3-415333,379805339,,cycles:u,719427199,100.00,0.528,GHz
+mproxy_bench_h3-415339,1004175,,cycles:u,3364465,100.00,0.298,GHz
+async-415344,2547286,,cycles:u,15388251,100.00,0.166,GHz
+mproxy_bench_h3-415333,342903985,,instructions:u,719672817,100.00,0.90,insn per cycle
+mproxy_bench_h3-415339,528907,,instructions:u,3364465,100.00,0.53,insn per cycle
+async-415344,1543647,,instructions:u,15388251,100.00,0.61,insn per cycle
+mproxy_bench_h3-415333,719.93,msec,task-clock:u,719926707,100.00,0.702,CPUs utilized
+mproxy_bench_h3-415339,3.36,msec,task-clock:u,3364465,100.00,0.003,CPUs utilized
+async-415344,15.39,msec,task-clock:u,15388251,100.00,0.015,CPUs utilized
+PERF 1789513368.163363243 host=kolyoz59 pid=415473 comm=mproxy_bench_h3
+mproxy_bench_h3-415473,336232123,,cycles:u,676201401,100.00,0.497,GHz
+mproxy_bench_h3-415479,168092,,cycles:u,406594,100.00,0.413,GHz
+async-415484,5363622,,cycles:u,30245344,100.00,0.177,GHz
+mproxy_bench_h3-415473,369980241,,instructions:u,676359336,100.00,1.10,insn per cycle
+mproxy_bench_h3-415479,220530,,instructions:u,406594,100.00,1.31,insn per cycle
+async-415484,4708098,,instructions:u,30245344,100.00,0.88,insn per cycle
+mproxy_bench_h3-415473,676.31,msec,task-clock:u,676311621,100.00,0.660,CPUs utilized
+mproxy_bench_h3-415479,0.41,msec,task-clock:u,406594,100.00,0.000,CPUs utilized
+async-415484,30.25,msec,task-clock:u,30245344,100.00,0.030,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8113 ON kolyoz59 CANCELLED AT 2026-09-16T02:02:52 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513403.262826014 host=kolyoz59 pid=415787 comm=gin_bench_231s_
+gin_bench_231s_-415787,431749487,,cycles:u,423173463,100.00,1.020,GHz
+cuda-EvtHandlr-415801,204817,,cycles:u,813012,100.00,0.252,GHz
+gin_bench_231s_-415803,29159,,cycles:u,247950,100.00,0.118,GHz
+gin_bench_231s_-415804,4209,,cycles:u,89851,100.00,0.047,GHz
+gin_bench_231s_-415805,3758,,cycles:u,87303,100.00,0.043,GHz
+gin_bench_231s_-415806,850154649,,cycles:u,1026321235,100.00,0.828,GHz
+gin_bench_231s_-415787,1655543435,,instructions:u,423146261,100.00,3.83,insn per cycle
+cuda-EvtHandlr-415801,54408,,instructions:u,813012,100.00,0.27,insn per cycle
+gin_bench_231s_-415803,5318,,instructions:u,247950,100.00,0.18,insn per cycle
+gin_bench_231s_-415804,164,,instructions:u,89851,100.00,0.04,insn per cycle
+gin_bench_231s_-415805,144,,instructions:u,87303,100.00,0.04,insn per cycle
+gin_bench_231s_-415806,614581834,,instructions:u,1026352814,100.00,0.72,insn per cycle
+gin_bench_231s_-415787,423.17,msec,task-clock:u,423173515,100.00,0.412,CPUs utilized
+cuda-EvtHandlr-415801,0.81,msec,task-clock:u,813012,100.00,0.001,CPUs utilized
+gin_bench_231s_-415803,0.25,msec,task-clock:u,247950,100.00,0.000,CPUs utilized
+gin_bench_231s_-415804,0.09,msec,task-clock:u,89851,100.00,0.000,CPUs utilized
+gin_bench_231s_-415805,0.09,msec,task-clock:u,87303,100.00,0.000,CPUs utilized
+gin_bench_231s_-415806,1026.33,msec,task-clock:u,1026325786,100.00,1.000,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8129 ON kolyoz59 CANCELLED AT 2026-09-16T02:03:36 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513489.616436631 host=kolyoz59 pid=416184 comm=gin_bench_231s_
+gin_bench_231s_-416184,406281044,,cycles:u,383695404,100.00,1.060,GHz
+cuda-EvtHandlr-416198,279212,,cycles:u,1194244,100.00,0.234,GHz
+gin_bench_231s_-416200,18051,,cycles:u,146349,100.00,0.123,GHz
+gin_bench_231s_-416201,4541,,cycles:u,106921,100.00,0.042,GHz
+gin_bench_231s_-416202,5023,,cycles:u,139244,100.00,0.036,GHz
+gin_bench_231s_-416203,766270525,,cycles:u,1026935333,100.00,0.746,GHz
+gin_bench_231s_-416184,1502942158,,instructions:u,383534184,100.00,3.70,insn per cycle
+cuda-EvtHandlr-416198,60315,,instructions:u,1194244,100.00,0.22,insn per cycle
+gin_bench_231s_-416200,4536,,instructions:u,146349,100.00,0.25,insn per cycle
+gin_bench_231s_-416201,164,,instructions:u,106921,100.00,0.04,insn per cycle
+gin_bench_231s_-416202,146,,instructions:u,139244,100.00,0.03,insn per cycle
+gin_bench_231s_-416203,650695674,,instructions:u,1027000850,100.00,0.85,insn per cycle
+gin_bench_231s_-416184,383.36,msec,task-clock:u,383362506,100.00,0.373,CPUs utilized
+cuda-EvtHandlr-416198,1.19,msec,task-clock:u,1194244,100.00,0.001,CPUs utilized
+gin_bench_231s_-416200,0.15,msec,task-clock:u,146349,100.00,0.000,CPUs utilized
+gin_bench_231s_-416201,0.11,msec,task-clock:u,106921,100.00,0.000,CPUs utilized
+gin_bench_231s_-416202,0.14,msec,task-clock:u,139244,100.00,0.000,CPUs utilized
+gin_bench_231s_-416203,1027.01,msec,task-clock:u,1027011878,100.00,1.000,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8144 ON kolyoz59 CANCELLED AT 2026-09-16T02:05:03 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513559.673215528 host=kolyoz59 pid=416597 comm=gin_bench_231s_
+gin_bench_231s_-416597,578931795,,cycles:u,522562494,100.00,1.111,GHz
+cuda-EvtHandlr-416611,217329,,cycles:u,852115,100.00,0.255,GHz
+gin_bench_231s_-416613,18739,,cycles:u,168663,100.00,0.111,GHz
+gin_bench_231s_-416614,4781,,cycles:u,145848,100.00,0.033,GHz
+gin_bench_231s_-416615,3708,,cycles:u,130360,100.00,0.028,GHz
+gin_bench_231s_-416616,693184540,,cycles:u,1026254901,100.00,0.675,GHz
+gin_bench_231s_-416597,2457234990,,instructions:u,521903788,100.00,4.24,insn per cycle
+cuda-EvtHandlr-416611,54409,,instructions:u,852115,100.00,0.25,insn per cycle
+gin_bench_231s_-416613,5318,,instructions:u,168663,100.00,0.28,insn per cycle
+gin_bench_231s_-416614,165,,instructions:u,145848,100.00,0.03,insn per cycle
+gin_bench_231s_-416615,144,,instructions:u,130360,100.00,0.04,insn per cycle
+gin_bench_231s_-416616,670389265,,instructions:u,1026247953,100.00,0.97,insn per cycle
+gin_bench_231s_-416597,521.25,msec,task-clock:u,521248105,100.00,0.508,CPUs utilized
+cuda-EvtHandlr-416611,0.85,msec,task-clock:u,852115,100.00,0.001,CPUs utilized
+gin_bench_231s_-416613,0.17,msec,task-clock:u,168663,100.00,0.000,CPUs utilized
+gin_bench_231s_-416614,0.15,msec,task-clock:u,145848,100.00,0.000,CPUs utilized
+gin_bench_231s_-416615,0.13,msec,task-clock:u,130360,100.00,0.000,CPUs utilized
+gin_bench_231s_-416616,1026.31,msec,task-clock:u,1026313225,100.00,1.000,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8161 ON kolyoz59 CANCELLED AT 2026-09-16T02:06:13 ***
+srun: error: kolyoz59: task 0: Killed
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8176 ON kolyoz59 CANCELLED AT 2026-09-16T02:07:21 ***
+srun: error: kolyoz59: task 0: Killed
+PERF 1789513672.572863795 host=kolyoz59 pid=417225 comm=gin_bench_231s_
+PERF 1789513687.870656925 host=kolyoz59 pid=417387 comm=gin_bench_231s_
+gin_bench_231s_-417387,378495909,,cycles:u,344404056,100.00,1.099,GHz
+cuda-EvtHandlr-417401,198393,,cycles:u,829365,100.00,0.239,GHz
+gin_bench_231s_-417403,17955,,cycles:u,144443,100.00,0.124,GHz
+gin_bench_231s_-417404,4421,,cycles:u,103244,100.00,0.043,GHz
+gin_bench_231s_-417405,3811,,cycles:u,97215,100.00,0.039,GHz
+gin_bench_231s_-417406,883561452,,cycles:u,1026634657,100.00,0.861,GHz
+gin_bench_231s_-417387,1393665861,,instructions:u,344374390,100.00,3.68,insn per cycle
+cuda-EvtHandlr-417401,54920,,instructions:u,829365,100.00,0.28,insn per cycle
+gin_bench_231s_-417403,4425,,instructions:u,144443,100.00,0.25,insn per cycle
+gin_bench_231s_-417404,165,,instructions:u,103244,100.00,0.04,insn per cycle
+gin_bench_231s_-417405,144,,instructions:u,97215,100.00,0.04,insn per cycle
+gin_bench_231s_-417406,611203919,,instructions:u,1026568142,100.00,0.69,insn per cycle
+gin_bench_231s_-417387,344.27,msec,task-clock:u,344266885,100.00,0.335,CPUs utilized
+cuda-EvtHandlr-417401,0.83,msec,task-clock:u,829365,100.00,0.001,CPUs utilized
+gin_bench_231s_-417403,0.14,msec,task-clock:u,144443,100.00,0.000,CPUs utilized
+gin_bench_231s_-417404,0.10,msec,task-clock:u,103244,100.00,0.000,CPUs utilized
+gin_bench_231s_-417405,0.10,msec,task-clock:u,97215,100.00,0.000,CPUs utilized
+gin_bench_231s_-417406,1026.55,msec,task-clock:u,1026548958,100.00,1.000,CPUs utilized
+PERF 1789513704.203562008 host=kolyoz59 pid=417529 comm=gin_bench_231s_
+gin_bench_231s_-417529,110555365,,cycles:u,248283956,100.00,0.445,GHz
+cuda-EvtHandlr-417543,230514,,cycles:u,897506,100.00,0.257,GHz
+gin_bench_231s_-417550,23339,,cycles:u,202912,100.00,0.115,GHz
+gin_bench_231s_-417551,5177,,cycles:u,148264,100.00,0.035,GHz
+gin_bench_231s_-417552,4657,,cycles:u,86983,100.00,0.054,GHz
+gin_bench_231s_-417553,730442817,,cycles:u,1026406722,100.00,0.712,GHz
+gin_bench_231s_-417529,441748660,,instructions:u,248376437,100.00,4.00,insn per cycle
+cuda-EvtHandlr-417543,54311,,instructions:u,897506,100.00,0.24,insn per cycle
+gin_bench_231s_-417550,5318,,instructions:u,202912,100.00,0.23,insn per cycle
+gin_bench_231s_-417551,166,,instructions:u,148264,100.00,0.03,insn per cycle
+gin_bench_231s_-417552,145,,instructions:u,86983,100.00,0.03,insn per cycle
+gin_bench_231s_-417553,647373043,,instructions:u,1026417749,100.00,0.89,insn per cycle
+gin_bench_231s_-417529,248.18,msec,task-clock:u,248180363,100.00,0.242,CPUs utilized
+cuda-EvtHandlr-417543,0.90,msec,task-clock:u,897506,100.00,0.001,CPUs utilized
+gin_bench_231s_-417550,0.20,msec,task-clock:u,202912,100.00,0.000,CPUs utilized
+gin_bench_231s_-417551,0.15,msec,task-clock:u,148264,100.00,0.000,CPUs utilized
+gin_bench_231s_-417552,0.09,msec,task-clock:u,86983,100.00,0.000,CPUs utilized
+gin_bench_231s_-417553,1026.49,msec,task-clock:u,1026492493,100.00,1.000,CPUs utilized
+PERF 1789513720.533816081 host=kolyoz59 pid=417671 comm=gin_bench_231s_
+gin_bench_231s_-417671,69197958,,cycles:u,180814705,100.00,0.382,GHz
+cuda-EvtHandlr-417686,258162,,cycles:u,950185,100.00,0.272,GHz
+gin_bench_231s_-417688,34286,,cycles:u,214936,100.00,0.160,GHz
+gin_bench_231s_-417689,4359,,cycles:u,82257,100.00,0.053,GHz
+gin_bench_231s_-417690,4036,,cycles:u,83943,100.00,0.048,GHz
+gin_bench_231s_-417697,730517430,,cycles:u,1023918222,100.00,0.714,GHz
+gin_bench_231s_-417671,100126470,,instructions:u,180812360,100.00,1.45,insn per cycle
+cuda-EvtHandlr-417686,59720,,instructions:u,950185,100.00,0.23,insn per cycle
+gin_bench_231s_-417688,6410,,instructions:u,214936,100.00,0.19,insn per cycle
+gin_bench_231s_-417689,164,,instructions:u,82257,100.00,0.04,insn per cycle
+gin_bench_231s_-417690,144,,instructions:u,83943,100.00,0.04,insn per cycle
+gin_bench_231s_-417697,651559099,,instructions:u,1023849772,100.00,0.89,insn per cycle
+gin_bench_231s_-417671,180.96,msec,task-clock:u,180962812,100.00,0.177,CPUs utilized
+cuda-EvtHandlr-417686,0.95,msec,task-clock:u,950185,100.00,0.001,CPUs utilized
+gin_bench_231s_-417688,0.21,msec,task-clock:u,214936,100.00,0.000,CPUs utilized
+gin_bench_231s_-417689,0.08,msec,task-clock:u,82257,100.00,0.000,CPUs utilized
+gin_bench_231s_-417690,0.08,msec,task-clock:u,83943,100.00,0.000,CPUs utilized
+gin_bench_231s_-417697,1023.80,msec,task-clock:u,1023800049,100.00,1.000,CPUs utilized
+PERF 1789513736.845819469 host=kolyoz59 pid=417811 comm=gin_bench_231s_
+gin_bench_231s_-417811,803911077,,cycles:u,982901637,100.00,0.817,GHz
+gin_bench_231s_-417828,216003,,cycles:u,873344,100.00,0.247,GHz
+gin_bench_231s_-417811,1180148089,,instructions:u,983528858,100.00,1.47,insn per cycle
+gin_bench_231s_-417828,53337,,instructions:u,873344,100.00,0.25,insn per cycle
+gin_bench_231s_-417811,984.15,msec,task-clock:u,984148868,100.00,0.959,CPUs utilized
+gin_bench_231s_-417828,0.87,msec,task-clock:u,873344,100.00,0.001,CPUs utilized
+PERF 1789513753.170831300 host=kolyoz59 pid=417968 comm=gin_bench_231s_
+gin_bench_231s_-417968,624986518,,cycles:u,859629368,100.00,0.727,GHz
+gin_bench_231s_-417976,808582,,cycles:u,2515751,100.00,0.321,GHz
+async-417981,2547728,,cycles:u,15333182,100.00,0.166,GHz
+gin_bench_231s_-417968,1127078337,,instructions:u,859983167,100.00,1.80,insn per cycle
+gin_bench_231s_-417976,528639,,instructions:u,2515751,100.00,0.65,insn per cycle
+async-417981,1526559,,instructions:u,15333182,100.00,0.60,insn per cycle
+gin_bench_231s_-417968,860.21,msec,task-clock:u,860213073,100.00,0.839,CPUs utilized
+gin_bench_231s_-417976,2.52,msec,task-clock:u,2515751,100.00,0.002,CPUs utilized
+async-417981,15.33,msec,task-clock:u,15333182,100.00,0.015,CPUs utilized
+PERF 1789513769.487646694 host=kolyoz59 pid=418109 comm=gin_bench_231s_
+gin_bench_231s_-418109,247918359,,cycles:u,649437521,100.00,0.382,GHz
+gin_bench_231s_-418115,1276290,,cycles:u,3579679,100.00,0.357,GHz
+cuda00005c00018-418129,8181,,cycles:u,54804,100.00,0.149,GHz
+gin_bench_231s_-418109,297975808,,instructions:u,649534466,100.00,1.20,insn per cycle
+gin_bench_231s_-418115,1046880,,instructions:u,3579679,100.00,0.82,insn per cycle
+cuda00005c00018-418129,1120,,instructions:u,54804,100.00,0.14,insn per cycle
+gin_bench_231s_-418109,649.63,msec,task-clock:u,649628355,100.00,0.634,CPUs utilized
+gin_bench_231s_-418115,3.58,msec,task-clock:u,3579679,100.00,0.003,CPUs utilized
+cuda00005c00018-418129,0.05,msec,task-clock:u,54804,100.00,0.000,CPUs utilized
+PERF 1789513815.978960189 host=kolyoz59 pid=418496 comm=mproxy_bench_h3
+mproxy_bench_h3-418496,1888861697,,cycles:u,1599553616,100.00,1.181,GHz
+mproxy_bench_h3-418502,690415,,cycles:u,1608686,100.00,0.429,GHz
+async-418507,27064872,,cycles:u,96324546,100.00,0.281,GHz
+mproxy_bench_h3-418496,7380319221,,instructions:u,1599403692,100.00,3.91,insn per cycle
+mproxy_bench_h3-418502,327757,,instructions:u,1608686,100.00,0.47,insn per cycle
+async-418507,33569952,,instructions:u,96324546,100.00,1.24,insn per cycle
+mproxy_bench_h3-418496,1599.32,msec,task-clock:u,1599315904,100.00,1.561,CPUs utilized
+mproxy_bench_h3-418502,1.61,msec,task-clock:u,1608686,100.00,0.002,CPUs utilized
+async-418507,96.32,msec,task-clock:u,96324546,100.00,0.094,CPUs utilized
+PERF 1789513832.290851716 host=kolyoz59 pid=418638 comm=mproxy_bench_h3
+mproxy_bench_h3-418638,321519228,,cycles:u,676749001,100.00,0.475,GHz
+mproxy_bench_h3-418644,179498,,cycles:u,430329,100.00,0.417,GHz
+async-418649,281548,,cycles:u,2993290,100.00,0.083,GHz
+mproxy_bench_h3-418638,327622298,,instructions:u,676674380,100.00,1.02,insn per cycle
+mproxy_bench_h3-418644,178178,,instructions:u,430329,100.00,0.99,insn per cycle
+async-418649,50852,,instructions:u,3195911,100.00,0.18,insn per cycle
+mproxy_bench_h3-418638,676.59,msec,task-clock:u,676592908,100.00,0.660,CPUs utilized
+mproxy_bench_h3-418644,0.43,msec,task-clock:u,430329,100.00,0.000,CPUs utilized
+async-418649,3.39,msec,task-clock:u,3389365,100.00,0.003,CPUs utilized
+PERF 1789513848.621320862 host=kolyoz59 pid=418780 comm=mproxy_bench_h3
+mproxy_bench_h3-418780,289279990,,cycles:u,660585502,100.00,0.438,GHz
+mproxy_bench_h3-418786,618138,,cycles:u,2100242,100.00,0.294,GHz
+async-418791,2534075,,cycles:u,15294643,100.00,0.166,GHz
+mproxy_bench_h3-418780,285687206,,instructions:u,660332701,100.00,0.99,insn per cycle
+mproxy_bench_h3-418786,287365,,instructions:u,2100242,100.00,0.46,insn per cycle
+async-418791,1601341,,instructions:u,15294643,100.00,0.63,insn per cycle
+mproxy_bench_h3-418780,660.06,msec,task-clock:u,660063921,100.00,0.644,CPUs utilized
+mproxy_bench_h3-418786,2.10,msec,task-clock:u,2100242,100.00,0.002,CPUs utilized
+async-418791,15.29,msec,task-clock:u,15294643,100.00,0.015,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8187 ON kolyoz59 CANCELLED AT 2026-09-16T02:10:53 ***
+srun: error: kolyoz59: task 0: Killed

@@ -1,0 +1,23 @@
+{
+  "audit_passed": 1,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-ucclep-smoke",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-ucclep-smoke/r01-ucclep-T1-hostatomics-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 1,
+  "eligible_for_analysis": 1,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-ucclep-smoke/manifest.json",
+    "sha256": "1be676b67677d0cbe03f9197b007a846bb3326311acf4937a54aac14e167b7c8"
+  }
+}

@@ -1,0 +1,23 @@
+§6.2 per pair -- the table is quoted from kolyoz59-kolyoz60; the other pairs are
+the same stacks on a different node pair. issue | put+compl | rtt, us p50.
+
+row                                              kolyoz59-kolyoz60         kolyoz41-kolyoz58
+--------------------------------------------------------------------------------------------
+mini-gda, DOCA idiom (o5p2), inline        1.06     4.58     7.10   1.06     6.50     9.02
+mini-gda, v2 anchor (o2p1), inline         1.63     6.24     8.35   1.66     8.19    10.37
+mini-gda, DeepEP idiom (o4p3), inline      0.93     4.45       --   0.93     6.34       --
+mini-gda, no ordering (o0p0), inline       0.42     3.65       --   0.42     5.54       --
+mini-gda, DOCA idiom (o5p2), pointer       0.93     5.06       --   0.93     6.94       --
+GDAKI (NCCL 2.31.2), putValue              1.60     6.02    10.50   1.57     7.87    12.35
+GDAKI (NCCL 2.31.2), pointer put           1.82     6.85       --   1.79     8.70       --
+GDAKI (NCCL 2.31.2), counter completion    1.82     7.20       --   1.79     9.02       --
+NVSHMEM 3.7.2 internal (2 RC/PE)           4.26     9.12       --   4.35    11.01       --
+NVSHMEM 3.7.2 public (2 RC/PE)             5.31    11.01    21.25   5.44    12.99    23.33
+IBRC (same library, IBGDA off)             0.99     7.33    11.36   0.99     8.54    13.25
+GIN proxy (NCCL 2.31.2)                    2.40     8.35    16.10   2.43    10.53    18.14
+GIN proxy, counter completion              2.40     8.64       --   2.43     9.50       --
+mini-proxy, 1 thread / 1 ring              2.14     8.13    14.75   2.34     9.50    16.80
+mini-proxy, 4 threads / 32 rings           2.24     8.22    15.20   2.18     9.57    17.09
+
+Read the issue column across pairs: it does not move. The offset
+between node pairs is entirely in the wait (NIC -> wire -> CQE).

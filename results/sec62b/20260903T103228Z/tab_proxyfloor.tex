@@ -1,0 +1,18 @@
+% sec62b -- mini-proxy: as shipped and at its floor.
+% p50 us, pair B (kolyoz59<->60), median over 3 repeats.
+% wait = same-repeat p50(put+completion) - p50(issue).
+\begin{tabular}{lrrrr}
+\toprule
+mini-proxy variant & issue & put+compl. & wait & round trip \\
+\midrule
+as shipped (pre-SEC62B binary) & 2.14 & 7.58 & 5.47 & 15.01 \\
+as shipped & 2.24 & 8.26 & 5.98 & 14.88 \\
+\quad + plain descriptor store & 1.82 & 7.23 & 5.57 & 13.89 \\
+\quad + inline descriptor & 2.24 & 7.78 & 5.50 & 10.34 \\
+\quad + cached \texttt{consumed} & 0.99 & 6.37 & 5.38 & 12.51 \\
+\quad + GDRCopy completion & 2.27 & 7.46 & 5.18 & 15.20 \\
+\quad + single-producer counter & 2.14 & 7.62 & 5.63 & 14.59 \\
+all four & 0.45 & 4.99 & 4.54 & 6.94 \\
+floor (all five) & 0.13 & 4.67 & 4.54 & 6.34 \\
+\bottomrule
+\end{tabular}

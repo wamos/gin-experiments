@@ -1,0 +1,20 @@
+== sec43 pair=kolyoz58,kolyoz59 reps=5 legs=g_ibrc g_gdaki -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/first_20260914T202456Z
+===== REP 1/5 20:25:02 =====
+== c1 r1 ibrc ibrc numa0_c16 msgrate b=8 bg=0 20:25:02
+== c2 r1 ibrc ibrc numa0 put_lat b=8 bg=0 20:25:14
+== c3 r1 ibrc ibrc numa0_c16 msgrate b=64 bg=0 20:25:21
+== c4 r1 ibrc ibrc numa0 put_lat b=64 bg=0 20:25:30
+== c5 r1 ibrc ibrc numa0_c16 msgrate b=512 bg=0 20:25:37
+== c6 r1 ibrc ibrc numa0 put_lat b=512 bg=0 20:27:20
+== c7 r1 ibrc ibrc numa0_c16 msgrate b=2048 bg=0 20:27:27
+== c8 r1 ibrc ibrc numa0 put_lat b=2048 bg=0 20:27:36
+== c9 r1 ibrc ibrc numa0_c4 msgrate b=7168 bg=0 20:30:43
+== c10 r1 ibrc ibrc numa0 put_lat b=7168 bg=0 20:30:50
+== c11 r1 ibrc ibrc numa0_c4 msgrate b=8192 bg=0 20:30:57
+== c12 r1 ibrc ibrc numa0 put_lat b=8192 bg=0 20:31:04
+== c13 r1 ibrc ibrc numa0_c4 msgrate b=32768 bg=0 20:31:11
+== c14 r1 ibrc ibrc numa0 put_lat b=32768 bg=0 20:31:20
+== c15 r1 ibrc ibrc numa0_c1 msgrate b=131072 bg=0 20:31:27
+== c16 r1 ibrc ibrc numa0 put_lat b=131072 bg=0 20:31:36
+== c17 r1 ibrc ibrc numa0_c1 msgrate b=524288 bg=0 20:31:43
+== c18 r1 ibrc ibrc numa0 put_lat b=524288 bg=0 20:31:54

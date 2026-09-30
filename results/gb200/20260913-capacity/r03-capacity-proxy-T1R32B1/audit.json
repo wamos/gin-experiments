@@ -1,0 +1,218 @@
+{
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "audit_valid": true,
+  "campaign_manifest_sha256": "2183677bd2677d4139f5b2ed75b6a7b5124fdf8ea6910b71823ed28cf1b3d68e",
+  "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T1R32B1",
+  "eligible_for_analysis": true,
+  "errors": [],
+  "inputs_sha256": {
+    "after.json": "01e2774aec4cde3614505609b059e1cffefcc04608f7c0dd1f09f12fc64bf1de",
+    "before.json": "26a6c00f8e3a778b90d9f96aea81d2db44b4d6c152f58eec597be8997f7cad65",
+    "command.json": "c1af222043b42452d6a216171976d29a55f79744e2ea251bc822d8df02435c0c",
+    "raw.log": "152ae999f197a42bdf99c11b3cb3bc8f8b25593fd58798cfda1cf0998d39bbcd",
+    "result.json": "67339432b74e1efd811ffeb375b5856efb6296d8f3ea8b95d3581895a67a2bf5"
+  },
+  "observed": {
+    "expected_binary_sha256": "7c24ff941fe4d21b991c39972fd511513f8dfbf47566a34ff2a4c294cec323c4",
+    "gpu_occupancy": {
+      "memory_threshold_mib": 64,
+      "scope": "Before and after snapshots, not continuous monitoring.",
+      "selector": "0",
+      "snapshots": [
+        {
+          "endpoint": "local",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "2062",
+            "3996",
+            "237.40",
+            "40"
+          ],
+          "gpu_uuid": "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "before",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789339178762932416
+        },
+        {
+          "endpoint": "peer",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "2062",
+            "3996",
+            "225.73",
+            "39"
+          ],
+          "gpu_uuid": "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "before",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789339181056228416
+        },
+        {
+          "endpoint": "local",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "2062",
+            "3996",
+            "237.38",
+            "41"
+          ],
+          "gpu_uuid": "GPU-9eb90b78-1c47-f099-113e-580103c423b4",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "after",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789339185069478752
+        },
+        {
+          "endpoint": "peer",
+          "gpu_index": 0,
+          "gpu_row": [
+            "0",
+            "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+            "00000008:01:00.0",
+            "0",
+            "0",
+            "2062",
+            "3996",
+            "225.79",
+            "40"
+          ],
+          "gpu_uuid": "GPU-f826fe68-0679-f8c7-65c9-4bc402137c41",
+          "gpus_query_valid": true,
+          "memory_used_mib": 0.0,
+          "phase": "after",
+          "processes_query_valid": true,
+          "selected_processes": [],
+          "time_ns": 1789339187363674048
+        }
+      ]
+    },
+    "ranks": [
+      {
+        "binary": "/tmp/dissecting-gin-gb200/bin/mproxy_bench",
+        "cpu_mask": "0-31",
+        "env": {
+          "CUDA_HOME": "/usr/local/cuda-13.0",
+          "CUDA_VISIBLE_DEVICES": "0",
+          "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib",
+          "NCCL_DEBUG": "INFO",
+          "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN",
+          "NCCL_GIN_ENABLE": "1",
+          "NCCL_GIN_PROXY_NTHREADS": "1",
+          "NCCL_GIN_TYPE": "3",
+          "NCCL_IB_HCA": "=ibp3s0:1",
+          "NCCL_MNNVL_ENABLE": "0",
+          "NCCL_NET": "IB",
+          "NCCL_P2P_DISABLE": "1",
+          "NCCL_SHM_DISABLE": "1",
+          "NCCL_SOCKET_IFNAME": "bond1",
+          "NVSHMEM_BOOTSTRAP": "MPI",
+          "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3",
+          "NVSHMEM_DEBUG": "INFO",
+          "NVSHMEM_DISABLE_DATA_DIRECT": "1",
+          "NVSHMEM_DISABLE_MNNVL": "1",
+          "NVSHMEM_DISABLE_NVLS": "1",
+          "NVSHMEM_DISABLE_P2P": "1",
+          "NVSHMEM_HCA_LIST": "ibp3s0:1",
+          "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem",
+          "NVSHMEM_IBGDA_NIC_HANDLER": "gpu",
+          "NVSHMEM_IBGDA_NUM_DCI": "1",
+          "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2",
+          "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1",
+          "NVSHMEM_IB_ENABLE_IBGDA": "1",
+          "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1",
+          "NVSHMEM_REMOTE_TRANSPORT": "ibgda",
+          "NVSHMEM_SYMMETRIC_SIZE": "1g",
+          "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"
+        },
+        "host": "cmp-gpu-001a",
+        "line": 1,
+        "mpi_tag": 0,
+        "rank": "0",
+        "sha256": "7c24ff941fe4d21b991c39972fd511513f8dfbf47566a34ff2a4c294cec323c4"
+      },
+      {
+        "binary": "/tmp/dissecting-gin-gb200/bin/mproxy_bench",
+        "cpu_mask": "0-31",
+        "env": {
+          "CUDA_HOME": "/usr/local/cuda-13.0",
+          "CUDA_VISIBLE_DEVICES": "0",
+          "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib",
+          "NCCL_DEBUG": "INFO",
+          "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN",
+          "NCCL_GIN_ENABLE": "1",
+          "NCCL_GIN_PROXY_NTHREADS": "1",
+          "NCCL_GIN_TYPE": "3",
+          "NCCL_IB_HCA": "=ibp3s0:1",
+          "NCCL_MNNVL_ENABLE": "0",
+          "NCCL_NET": "IB",
+          "NCCL_P2P_DISABLE": "1",
+          "NCCL_SHM_DISABLE": "1",
+          "NCCL_SOCKET_IFNAME": "bond1",
+          "NVSHMEM_BOOTSTRAP": "MPI",
+          "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3",
+          "NVSHMEM_DEBUG": "INFO",
+          "NVSHMEM_DISABLE_DATA_DIRECT": "1",
+          "NVSHMEM_DISABLE_MNNVL": "1",
+          "NVSHMEM_DISABLE_NVLS": "1",
+          "NVSHMEM_DISABLE_P2P": "1",
+          "NVSHMEM_HCA_LIST": "ibp3s0:1",
+          "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem",
+          "NVSHMEM_IBGDA_NIC_HANDLER": "gpu",
+          "NVSHMEM_IBGDA_NUM_DCI": "1",
+          "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2",
+          "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1",
+          "NVSHMEM_IB_ENABLE_IBGDA": "1",
+          "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1",
+          "NVSHMEM_REMOTE_TRANSPORT": "ibgda",
+          "NVSHMEM_SYMMETRIC_SIZE": "1g",
+          "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"
+        },
+        "host": "cmp-gpu-001b",
+        "line": 2,
+        "mpi_tag": 1,
+        "rank": "1",
+        "sha256": "7c24ff941fe4d21b991c39972fd511513f8dfbf47566a34ff2a4c294cec323c4"
+      }
+    ],
+    "rate_packet_bound": {
+      "measured_messages": 4096000,
+      "packets": {
+        "local": 4513792,
+        "peer": 4513792
+      },
+      "scope": "Snapshot interval includes setup, warmup and teardown; necessary bound only."
+    }
+  },
+  "original_valid": true,
+  "schema_version": 1,
+  "scope": "Supplemental identity, GPU occupancy, geometry, backend and finite-rate packet audit; original parser, exit and payload decisions retained.",
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "results/gb200/20260913-capacity/manifest.json",
+    "sha256": "2183677bd2677d4139f5b2ed75b6a7b5124fdf8ea6910b71823ed28cf1b3d68e"
+  },
+  "warnings": []
+}

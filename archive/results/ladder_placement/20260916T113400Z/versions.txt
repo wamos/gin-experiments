@@ -1,0 +1,5 @@
+stamp=20260916T113400Z pair=kolyoz59-kolyoz58 jobid=1561452 reps=3 nic=mlx5_0 seed0=1
+mgda: 094e46663ca0c8bb53d8164c6741f67b  /home/user/ladderbin4/mgda_bench_o5p2d
+probe: 40c459914390f417b6f529f0da89f4e7  /home/user/r5bin/smid_probe
+git: 6ece2987 dirty=1090
+clocks: nvidia-smi -lgc denied for unprivileged users on kolyoz; sm_mhz recorded per cell

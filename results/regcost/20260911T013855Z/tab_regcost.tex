@@ -1,0 +1,7 @@
+% cols: mgda | dep345 | 372r | 372i | 372p | gin231
+% cell: delta regs vs empty-kernel base (stack bytes)
+put (nbi) & +13 & +22 (24\,B) & +22 (184\,B) & +54 (16\,B) & +22 & +43 (72\,B) \\
+put + signal & --- & +20 & +22 (336\,B) & +58 (48\,B) & +22 & +30 (72\,B) \\
+signal wait & --- & --- & -2 & -2 & -2 & +4 \\
+QP-local completion & +13 & +6 & +22 (184\,B) & +46 (8\,B) & --- & +20 \\
+PE-wide quiet & --- & --- & +22 (184\,B) & +48 (8\,B) & -4 & --- \\

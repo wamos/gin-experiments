@@ -1,0 +1,282 @@
+### cell=1 rep=1 diag/ibrc/prod_c1_t1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 2000000 --warmup 200000 --ctas 1 --threads 1 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### cell=2 rep=1 diag/ibrc/prod_c1_t16/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 125000 --warmup 12500 --ctas 1 --threads 16 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=128 mismatched=0
+### cell=3 rep=1 diag/ibrc/prod_c1_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 8000 --warmup 800 --ctas 1 --threads 256 --boost-ms 200
+--- attempt 1 rc=137 rows=0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.523 ON kolyoz58 CANCELLED AT 2026-09-14T23:37:27 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt (no output at all, timeout 600s), retrying
+--- attempt 2 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### cell=4 rep=1 diag/ibrc/prod_c16_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=5 rep=1 diag/ibrc/prod_c64_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 250 --warmup 25 --ctas 64 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### cell=6 rep=1 diag/ibrc/pin_unpinned/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=7 rep=1 diag/ibrc/pin_numa0all/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 0-31,64-95 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=8 rep=1 diag/ibrc/pin_numa1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 40-47 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=9 rep=1 diag/ibrc/pin_core8/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=10 rep=1 diag/ibrc/win_i10000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 10000 --warmup 1000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=11 rep=1 diag/ibrc/knob_batch256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_PROXY_REQUEST_BATCH_MAX=256 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=12 rep=1 diag/ibrc/knob_qpdepth4096/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_QP_DEPTH=4096 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=13 rep=1 diag/ibrc/debug_info/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_DEBUG=INFO NVSHMEM_DEBUG_SUBSYS=INIT,PROXY,TRANSPORT taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 50 GDRCopy library version: (2, 5)
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 80 GDRCopy v2 symbols found (gdr_pin_buffer_v2, gdr_map_v2, gdr_get_attribute).
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 94 GDR driver version: (2, 5)
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 73 Begin - Parsed HCA list provided by user - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 75 Parsed HCA list provided by user - i=0 (of 1), name=mlx5_0, port=1, count=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 79 End - Parsed HCA list provided by user
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1189 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 50 GDRCopy library version: (2, 5)
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 80 GDRCopy v2 symbols found (gdr_pin_buffer_v2, gdr_map_v2, gdr_get_attribute).
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_gdr_common.cpp 94 GDR driver version: (2, 5)
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 73 Begin - Parsed HCA list provided by user - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 75 Parsed HCA list provided by user - i=0 (of 1), name=mlx5_0, port=1, count=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_common.cpp 79 End - Parsed HCA list provided by user
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1189 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1314 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1090 Begin - Ordered list of devices for assignment (after processing user provided env vars (if any))  - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1094 Ordered list of devices for assignment - idx=0 (of 1), device id=0, port_num=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1098 End - Ordered list of devices for assignment (after processing user provided env vars (if any))
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 230 /home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp:1783 Ib Alloc Size 2097152 pointer 0x14b754f9a000
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1218 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1314 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1090 Begin - Ordered list of devices for assignment (after processing user provided env vars (if any))  - 
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1094 Ordered list of devices for assignment - idx=0 (of 1), device id=0, port_num=1
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 1098 End - Ordered list of devices for assignment (after processing user provided env vars (if any))
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 230 /home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp:1783 Ib Alloc Size 2097152 pointer 0x1451dc554000
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 620 [0] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 620 [1] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 458 ibv_reg_dmabuf_mr handle 0x7fffcab6caf0 mr 0x5b435a0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 458 ibv_reg_dmabuf_mr handle 0x7fff722befd0 mr 0x637fe40
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 230 /home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp:724 Ib Alloc Size 8 pointer 0x5b46000
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 230 /home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp:724 Ib Alloc Size 8 pointer 0x6382000
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 620 [0] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/ibrc/ibrc.cpp 620 [1] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 458 ibv_reg_dmabuf_mr handle 0x7fffcab6cb20 mr 0x5b559f0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 458 ibv_reg_dmabuf_mr handle 0x7fff722bf000 mr 0x63920d0
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 497 ibv_dereg_mr handle 0x5b45830 handle->mr 0x5b435a0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 497 ibv_dereg_mr handle 0x6383660 handle->mr 0x637fe40
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 497 ibv_dereg_mr handle 0x5b55c70 handle->mr 0x5b559f0
+/home/user/Code/nvshmem-3.7.2/src/modules/transport/common/transport_ib_common.cpp 497 ibv_dereg_mr handle 0x6392750 handle->mr 0x63920d0
+### cell=14 rep=1 diag/ibrc/threads_sampled_i20000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 20000 --warmup 2000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=15 rep=1 diag/hostverbs/pl1_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=2 rows=0
+unknown arg --threads
+unknown arg --threads
+srun: error: kolyoz58: task 1: Exited with exit code 2
+srun: error: kolyoz59: task 0: Exited with exit code 2
+### cell=16 rep=1 diag/hostverbs/pl1_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=2 rows=0
+unknown arg --threads
+unknown arg --threads
+srun: error: kolyoz59: task 0: Exited with exit code 2
+srun: error: kolyoz58: task 1: Exited with exit code 2
+### cell=17 rep=1 diag/hostverbs/pl16_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=2 rows=0
+unknown arg --threads
+unknown arg --threads
+srun: error: kolyoz59: task 0: Exited with exit code 2
+srun: error: kolyoz58: task 1: Exited with exit code 2
+### cell=18 rep=1 diag/hostverbs/pl16_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=2 rows=0
+unknown arg --threads
+unknown arg --threads
+srun: error: kolyoz58: task 1: Exited with exit code 2
+srun: error: kolyoz59: task 0: Exited with exit code 2
+### cell=19 rep=2 diag/ibrc/prod_c1_t1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 2000000 --warmup 200000 --ctas 1 --threads 1 --boost-ms 200
+--- attempt 1 rc=137 rows=0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.574 ON kolyoz58 CANCELLED AT 2026-09-14T23:41:56 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt (no output at all, timeout 600s), retrying
+--- attempt 2 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### cell=20 rep=2 diag/ibrc/prod_c1_t16/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 125000 --warmup 12500 --ctas 1 --threads 16 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=128 mismatched=0
+### cell=21 rep=2 diag/ibrc/prod_c1_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 8000 --warmup 800 --ctas 1 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### cell=22 rep=2 diag/ibrc/prod_c16_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=137 rows=0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.586 ON kolyoz58 CANCELLED AT 2026-09-14T23:43:58 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt (no output at all, timeout 600s), retrying
+--- attempt 2 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=23 rep=2 diag/ibrc/prod_c64_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 250 --warmup 25 --ctas 64 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### cell=24 rep=2 diag/ibrc/pin_unpinned/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=25 rep=2 diag/ibrc/pin_numa0all/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 0-31,64-95 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=26 rep=2 diag/ibrc/pin_numa1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 40-47 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=27 rep=2 diag/ibrc/pin_core8/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=28 rep=2 diag/ibrc/win_i10000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 10000 --warmup 1000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=29 rep=2 diag/ibrc/knob_batch256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_PROXY_REQUEST_BATCH_MAX=256 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=30 rep=2 diag/ibrc/knob_qpdepth4096/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_QP_DEPTH=4096 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=31 rep=2 diag/ibrc/threads_sampled_i20000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 20000 --warmup 2000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=32 rep=2 diag/hostverbs/pl1_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=33 rep=2 diag/hostverbs/pl1_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=34 rep=2 diag/hostverbs/pl16_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=35 rep=2 diag/hostverbs/pl16_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=36 rep=3 diag/ibrc/prod_c1_t1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 2000000 --warmup 200000 --ctas 1 --threads 1 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### cell=37 rep=3 diag/ibrc/prod_c1_t16/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 125000 --warmup 12500 --ctas 1 --threads 16 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=128 mismatched=0
+### cell=38 rep=3 diag/ibrc/prod_c1_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 8000 --warmup 800 --ctas 1 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### cell=39 rep=3 diag/ibrc/prod_c16_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=40 rep=3 diag/ibrc/prod_c64_t256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 250 --warmup 25 --ctas 64 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### cell=41 rep=3 diag/ibrc/pin_unpinned/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=42 rep=3 diag/ibrc/pin_numa0all/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 0-31,64-95 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=43 rep=3 diag/ibrc/pin_numa1/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 40-47 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=44 rep=3 diag/ibrc/pin_core8/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=45 rep=3 diag/ibrc/win_i10000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 10000 --warmup 1000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=46 rep=3 diag/ibrc/knob_batch256/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_PROXY_REQUEST_BATCH_MAX=256 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=47 rep=3 diag/ibrc/knob_qpdepth4096/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_QP_DEPTH=4096 taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=48 rep=3 diag/ibrc/threads_sampled_i20000/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc  taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 20000 --warmup 2000 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=49 rep=3 diag/hostverbs/pl1_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=50 rep=3 diag/hostverbs/pl1_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 1 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=51 rep=3 diag/hostverbs/pl16_if1/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 1 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0
+### cell=52 rep=3 diag/hostverbs/pl16_if64/rate b=8 bg=0 | POSTENV= /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench --dev mlx5_0 --qps 1 --post-list 16 --inflight 64 --bytes 8 --threads 1 --cpu 8 --warmup-s 1 --measure-s 3
+--- attempt 1 rc=0 rows=1
+[hostknee] VALIDATE pe=1 checked=1 mismatched=0

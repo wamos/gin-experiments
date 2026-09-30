@@ -1,0 +1,59 @@
+{
+  "utc": "2026-09-14T00:12:50.039128+00:00",
+  "endpoints": {
+    "local": {
+      "gpu_state": {
+        "returncode": 0,
+        "stdout": "index, uuid, memory.used [MiB], utilization.gpu [%]\n0, GPU-9eb90b78-1c47-f099-113e-580103c423b4, 0 MiB, 0 %\n1, GPU-cf7c75e3-0bb8-877d-2ff1-33609183ee76, 0 MiB, 0 %\n2, GPU-e29fefb5-0266-c07a-a041-68aeb72ac29a, 0 MiB, 0 %\n3, GPU-e9379a2b-7e4a-fd0f-d268-370ae9c7369d, 0 MiB, 0 %\n",
+        "stderr": ""
+      },
+      "gpu_processes": {
+        "returncode": 0,
+        "stdout": "gpu_uuid, pid, process_name, used_gpu_memory [MiB]\n",
+        "stderr": ""
+      },
+      "gdrcopy_service": {
+        "returncode": 0,
+        "stdout": "active\n",
+        "stderr": ""
+      },
+      "gdrcopy_module": {
+        "returncode": 0,
+        "stdout": "2.5\n",
+        "stderr": ""
+      },
+      "kernel": {
+        "returncode": 0,
+        "stdout": "6.17.0-1026-nvidia-64k\n",
+        "stderr": ""
+      }
+    },
+    "peer": {
+      "gpu_state": {
+        "returncode": 0,
+        "stdout": "index, uuid, memory.used [MiB], utilization.gpu [%]\n0, GPU-f826fe68-0679-f8c7-65c9-4bc402137c41, 0 MiB, 0 %\n1, GPU-23c6a10e-b538-8541-f68b-cddcd793e646, 0 MiB, 0 %\n2, GPU-b31350c1-b04c-68f1-aa9d-2b4ac2aba2d5, 0 MiB, 0 %\n3, GPU-cdf6a45a-d5b2-404c-41de-1e2bf74012a0, 0 MiB, 0 %\n",
+        "stderr": ""
+      },
+      "gpu_processes": {
+        "returncode": 0,
+        "stdout": "gpu_uuid, pid, process_name, used_gpu_memory [MiB]\n",
+        "stderr": ""
+      },
+      "gdrcopy_service": {
+        "returncode": 0,
+        "stdout": "active\n",
+        "stderr": ""
+      },
+      "gdrcopy_module": {
+        "returncode": 0,
+        "stdout": "2.5\n",
+        "stderr": ""
+      },
+      "kernel": {
+        "returncode": 0,
+        "stdout": "6.17.0-1026-nvidia-64k\n",
+        "stderr": ""
+      }
+    }
+  }
+}

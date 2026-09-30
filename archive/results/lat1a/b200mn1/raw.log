@@ -1,0 +1,132 @@
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibgda_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibgda_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibgda_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibrc_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibrc_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200 --dump /home/user/Code/Dissecting-IBGDA-Experiments/results/lat1a/b200mn1/dump_ibrc_put_lat_8.txt
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode put_lat --bytes 65536 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=65536 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode p_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=8
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibgda NVSHMEM_IB_ENABLE_IBGDA=1 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 0 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 1 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 8 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode wqecost --bytes 8 --iters 2000 --inflight 64 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0

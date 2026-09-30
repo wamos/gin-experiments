@@ -1,0 +1,17 @@
+binary,kernel,addr,opcode,operands,region,loop_start
+seam2_mgda_inst_O3,k_pc<8>,0x0080,STL.64,"[R1+0x30], R18",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x00a0,STL.64,"[R1+0x8], R14",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x00c0,STL.64,"[R1+0x38], R20",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x00e0,STL.64,"[R1+0x48], R24",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0100,STL.64,"[R1], R2",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0350,STL.64,"[R1+0x50], R8",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0390,STL.64,"[R1+0x58], R10",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x03d0,STL.64,"[R1+0x28], R6",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x03f0,STL.64,"[R1+0x18], R4",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0430,STL.64,"[R1+0x60], R16",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0450,STL,"[R1+0x40], R22",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0480,STL.64,"[R1+0x10], R12",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x04b0,STL.64,"[R1+0x20], R14",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x0690,LDL.64,"R30, [R16+0x48]",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x06a0,LDL.64,"R28, [R16+0x58]",straight,
+seam2_mgda_inst_O3,k_pc<8>,0x1490,LDL.64,"R16, [R9+0x58]",mixed,0x0d40

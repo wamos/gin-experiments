@@ -1,0 +1,1986 @@
+PERF 1789513864.308712110 host=kolyoz58 pid=411834 comm=ibgda_bench_int
+ibgda_bench_int-411834,233060480,,cycles:u,615167879,100.00,0.379,GHz
+ibgda_bench_int-411860,1341869,,cycles:u,3753815,100.00,0.357,GHz
+ibgda_bench_int-411834,280997008,,instructions:u,615327165,100.00,1.21,insn per cycle
+ibgda_bench_int-411860,1040478,,instructions:u,3753815,100.00,0.78,insn per cycle
+ibgda_bench_int-411834,615.59,msec,task-clock:u,615589146,100.00,0.601,CPUs utilized
+ibgda_bench_int-411860,3.75,msec,task-clock:u,3753815,100.00,0.004,CPUs utilized
+PERF 1789513867.645803979 host=kolyoz58 pid=411834 comm=ibgda_bench_int
+ibgda_bench_int-411834,61768326,,cycles:u,270258899,100.00,0.229,GHz
+cuda-EvtHandlr-411886,200710,,cycles:u,865681,100.00,0.232,GHz
+ibgda_bench_int-411834,64739210,,instructions:u,269935740,100.00,1.05,insn per cycle
+cuda-EvtHandlr-411886,54027,,instructions:u,865681,100.00,0.27,insn per cycle
+ibgda_bench_int-411834,269.65,msec,task-clock:u,269651373,100.00,0.263,CPUs utilized
+async-411881,0.03,msec,task-clock:u,29720,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-411886,0.87,msec,task-clock:u,865681,100.00,0.001,CPUs utilized
+PERF 1789513875.130678478 host=kolyoz58 pid=411963 comm=ibgda_bench_int
+ibgda_bench_int-411963,241644867,,cycles:u,633050412,100.00,0.382,GHz
+ibgda_bench_int-411969,248046,,cycles:u,959756,100.00,0.258,GHz
+async-411975,2897311,,cycles:u,16426839,100.00,0.176,GHz
+ibgda_bench_int-411963,242504112,,instructions:u,633045601,100.00,1.00,insn per cycle
+ibgda_bench_int-411969,118452,,instructions:u,959756,100.00,0.48,insn per cycle
+async-411975,1915909,,instructions:u,16426839,100.00,0.66,insn per cycle
+ibgda_bench_int-411963,632.93,msec,task-clock:u,632926980,100.00,0.617,CPUs utilized
+ibgda_bench_int-411969,0.96,msec,task-clock:u,959756,100.00,0.001,CPUs utilized
+async-411975,16.43,msec,task-clock:u,16426839,100.00,0.016,CPUs utilized
+PERF 1789513882.617906558 host=kolyoz58 pid=412036 comm=ibgda_bench_int
+ibgda_bench_int-412036,189560507,,cycles:u,604705235,100.00,0.313,GHz
+ibgda_bench_int-412042,567529,,cycles:u,1980460,100.00,0.287,GHz
+async-412047,2666854,,cycles:u,15891235,100.00,0.168,GHz
+ibgda_bench_int-412036,212297850,,instructions:u,604888408,100.00,1.12,insn per cycle
+ibgda_bench_int-412042,276027,,instructions:u,1980460,100.00,0.49,insn per cycle
+async-412047,1693818,,instructions:u,15891235,100.00,0.64,insn per cycle
+ibgda_bench_int-412036,604.91,msec,task-clock:u,604912438,100.00,0.590,CPUs utilized
+ibgda_bench_int-412042,1.98,msec,task-clock:u,1980460,100.00,0.002,CPUs utilized
+async-412047,15.89,msec,task-clock:u,15891235,100.00,0.016,CPUs utilized
+PERF 1789513890.105214818 host=kolyoz58 pid=412108 comm=ibgda_bench_int
+ibgda_bench_int-412108,175826468,,cycles:u,575584991,100.00,0.305,GHz
+ibgda_bench_int-412114,596262,,cycles:u,2113967,100.00,0.282,GHz
+async-412119,2424273,,cycles:u,14785427,100.00,0.164,GHz
+ibgda_bench_int-412108,195530166,,instructions:u,575808255,100.00,1.11,insn per cycle
+ibgda_bench_int-412114,276992,,instructions:u,2113967,100.00,0.46,insn per cycle
+async-412119,1500818,,instructions:u,14785427,100.00,0.62,insn per cycle
+ibgda_bench_int-412108,576.03,msec,task-clock:u,576034003,100.00,0.562,CPUs utilized
+ibgda_bench_int-412114,2.11,msec,task-clock:u,2113967,100.00,0.002,CPUs utilized
+async-412119,14.79,msec,task-clock:u,14785427,100.00,0.014,CPUs utilized
+PERF 1789513893.433624129 host=kolyoz58 pid=412108 comm=ibgda_bench_int
+ibgda_bench_int-412108,56910423,,cycles:u,337724273,100.00,0.169,GHz
+ibgda_bench_int-412114,544453,,cycles:u,1471628,100.00,0.370,GHz
+async-412119,33199944,,cycles:u,79869291,100.00,0.416,GHz
+cuda-EvtHandlr-412132,78626,,cycles:u,494646,100.00,0.159,GHz
+ibgda_bench_int-412108,202558350,,instructions:u,337724273,100.00,3.56,insn per cycle
+ibgda_bench_int-412114,327737,,instructions:u,1471628,100.00,0.60,insn per cycle
+async-412119,41037955,,instructions:u,79869291,100.00,1.24,insn per cycle
+cuda-EvtHandlr-412132,21773,,instructions:u,494646,100.00,0.28,insn per cycle
+ibgda_bench_int-412108,337.67,msec,task-clock:u,337666098,100.00,0.330,CPUs utilized
+ibgda_bench_int-412114,1.47,msec,task-clock:u,1471628,100.00,0.001,CPUs utilized
+cuda00005800017-412118,0.04,msec,task-clock:u,43000,100.00,0.000,CPUs utilized
+async-412119,79.87,msec,task-clock:u,79869291,100.00,0.078,CPUs utilized
+cuda-EvtHandlr-412132,0.49,msec,task-clock:u,494646,100.00,0.000,CPUs utilized
+PERF 1789513898.845022316 host=kolyoz58 pid=412186 comm=ibgda_bench_int
+ibgda_bench_int-412186,245798237,,cycles:u,658184968,100.00,0.373,GHz
+ibgda_bench_int-412192,587261,,cycles:u,2050865,100.00,0.286,GHz
+async-412197,2428425,,cycles:u,14919140,100.00,0.162,GHz
+ibgda_bench_int-412186,251945747,,instructions:u,658246167,100.00,1.03,insn per cycle
+ibgda_bench_int-412192,275060,,instructions:u,2050865,100.00,0.47,insn per cycle
+async-412197,1474609,,instructions:u,14919140,100.00,0.61,insn per cycle
+ibgda_bench_int-412186,658.24,msec,task-clock:u,658238152,100.00,0.642,CPUs utilized
+ibgda_bench_int-412192,2.05,msec,task-clock:u,2050865,100.00,0.002,CPUs utilized
+async-412197,14.96,msec,task-clock:u,14958163,100.00,0.015,CPUs utilized
+PERF 1789513906.325561769 host=kolyoz58 pid=412259 comm=ibgda_bench_int
+ibgda_bench_int-412259,190756108,,cycles:u,598921646,100.00,0.319,GHz
+ibgda_bench_int-412265,567892,,cycles:u,1935651,100.00,0.293,GHz
+async-412270,2515317,,cycles:u,15250721,100.00,0.165,GHz
+ibgda_bench_int-412259,217178834,,instructions:u,598844068,100.00,1.14,insn per cycle
+ibgda_bench_int-412265,276514,,instructions:u,1935651,100.00,0.49,insn per cycle
+async-412270,1622716,,instructions:u,15250721,100.00,0.65,insn per cycle
+ibgda_bench_int-412259,598.75,msec,task-clock:u,598750855,100.00,0.584,CPUs utilized
+ibgda_bench_int-412265,1.94,msec,task-clock:u,1935651,100.00,0.002,CPUs utilized
+async-412270,15.25,msec,task-clock:u,15250721,100.00,0.015,CPUs utilized
+PERF 1789513913.800781701 host=kolyoz58 pid=412327 comm=ibgda_bench_int
+ibgda_bench_int-412327,265331376,,cycles:u,648702037,100.00,0.409,GHz
+ibgda_bench_int-412333,515316,,cycles:u,1913731,100.00,0.269,GHz
+async-412343,2424704,,cycles:u,14825453,100.00,0.164,GHz
+ibgda_bench_int-412327,270670058,,instructions:u,648447115,100.00,1.02,insn per cycle
+ibgda_bench_int-412333,276942,,instructions:u,1913731,100.00,0.54,insn per cycle
+async-412343,1530768,,instructions:u,14825453,100.00,0.63,insn per cycle
+ibgda_bench_int-412327,648.13,msec,task-clock:u,648133086,100.00,0.632,CPUs utilized
+ibgda_bench_int-412333,1.91,msec,task-clock:u,1913731,100.00,0.002,CPUs utilized
+async-412343,14.83,msec,task-clock:u,14825453,100.00,0.014,CPUs utilized
+PERF 1789513917.113123564 host=kolyoz58 pid=412327 comm=ibgda_bench_int
+ibgda_bench_int-412327,693142997,,cycles:u,568726798,100.00,1.220,GHz
+ibgda_bench_int-412333,258238,,cycles:u,1107082,100.00,0.233,GHz
+async-412343,23186438,,cycles:u,75211844,100.00,0.308,GHz
+cuda-EvtHandlr-412356,206794,,cycles:u,950661,100.00,0.218,GHz
+ibgda_bench_int-412357,793468200,,cycles:u,319564668,100.00,2.488,GHz
+ibgda_bench_int-412327,2715095798,,instructions:u,568348805,100.00,3.92,insn per cycle
+ibgda_bench_int-412333,46334,,instructions:u,1107082,100.00,0.18,insn per cycle
+async-412343,30590730,,instructions:u,75211844,100.00,1.32,insn per cycle
+cuda-EvtHandlr-412356,54430,,instructions:u,950661,100.00,0.26,insn per cycle
+ibgda_bench_int-412357,4441802643,,instructions:u,319219265,100.00,5.60,insn per cycle
+ibgda_bench_int-412327,568.03,msec,task-clock:u,568031288,100.00,0.555,CPUs utilized
+ibgda_bench_int-412333,1.11,msec,task-clock:u,1107082,100.00,0.001,CPUs utilized
+cuda00005800017-412337,0.04,msec,task-clock:u,43472,100.00,0.000,CPUs utilized
+async-412343,75.21,msec,task-clock:u,75211844,100.00,0.073,CPUs utilized
+cuda-EvtHandlr-412356,0.95,msec,task-clock:u,950661,100.00,0.001,CPUs utilized
+ibgda_bench_int-412357,318.91,msec,task-clock:u,318914784,100.00,0.311,CPUs utilized
+PERF 1789513922.507079201 host=kolyoz58 pid=412406 comm=ibgda_bench_int
+ibgda_bench_int-412406,359887327,,cycles:u,662631160,100.00,0.543,GHz
+ibgda_bench_int-412427,700669,,cycles:u,2353281,100.00,0.298,GHz
+async-412440,2505024,,cycles:u,15298255,100.00,0.164,GHz
+ibgda_bench_int-412406,322567465,,instructions:u,662444509,100.00,0.90,insn per cycle
+ibgda_bench_int-412427,349555,,instructions:u,2353281,100.00,0.50,insn per cycle
+async-412440,1519464,,instructions:u,15298255,100.00,0.61,insn per cycle
+ibgda_bench_int-412406,662.30,msec,task-clock:u,662301764,100.00,0.646,CPUs utilized
+ibgda_bench_int-412427,2.35,msec,task-clock:u,2353281,100.00,0.002,CPUs utilized
+async-412440,15.30,msec,task-clock:u,15298255,100.00,0.015,CPUs utilized
+PERF 1789513925.831371155 host=kolyoz58 pid=412406 comm=ibgda_bench_int
+ibgda_bench_int-412406,927092168,,cycles:u,669929718,100.00,1.385,GHz
+ibgda_bench_int-412427,266514,,cycles:u,1181468,100.00,0.226,GHz
+async-412440,25596645,,cycles:u,80415781,100.00,0.318,GHz
+cuda-EvtHandlr-412458,130786,,cycles:u,594482,100.00,0.220,GHz
+ibgda_bench_int-412459,861633570,,cycles:u,346019967,100.00,2.495,GHz
+ibgda_bench_int-412406,3583533991,,instructions:u,669615643,100.00,3.87,insn per cycle
+ibgda_bench_int-412427,46207,,instructions:u,1181468,100.00,0.17,insn per cycle
+async-412440,33132310,,instructions:u,80415781,100.00,1.29,insn per cycle
+cuda-EvtHandlr-412458,37919,,instructions:u,594482,100.00,0.29,insn per cycle
+ibgda_bench_int-412459,4852627232,,instructions:u,345704204,100.00,5.63,insn per cycle
+ibgda_bench_int-412406,669.30,msec,task-clock:u,669303046,100.00,0.654,CPUs utilized
+ibgda_bench_int-412427,1.18,msec,task-clock:u,1181468,100.00,0.001,CPUs utilized
+cuda00005800017-412439,0.16,msec,task-clock:u,157173,100.00,0.000,CPUs utilized
+async-412440,80.42,msec,task-clock:u,80415781,100.00,0.079,CPUs utilized
+cuda-EvtHandlr-412458,0.59,msec,task-clock:u,594482,100.00,0.001,CPUs utilized
+ibgda_bench_int-412459,345.40,msec,task-clock:u,345402504,100.00,0.337,CPUs utilized
+PERF 1789513931.259133162 host=kolyoz58 pid=412510 comm=ibgda_bench_int
+ibgda_bench_int-412510,249009887,,cycles:u,618707210,100.00,0.403,GHz
+ibgda_bench_int-412516,633389,,cycles:u,2309896,100.00,0.274,GHz
+async-412521,2559215,,cycles:u,15703494,100.00,0.163,GHz
+ibgda_bench_int-412510,249391621,,instructions:u,618696888,100.00,1.00,insn per cycle
+ibgda_bench_int-412516,285985,,instructions:u,2309896,100.00,0.45,insn per cycle
+async-412521,1759542,,instructions:u,15703494,100.00,0.69,insn per cycle
+ibgda_bench_int-412510,618.50,msec,task-clock:u,618502413,100.00,0.603,CPUs utilized
+ibgda_bench_int-412516,2.31,msec,task-clock:u,2309896,100.00,0.002,CPUs utilized
+async-412521,15.70,msec,task-clock:u,15703494,100.00,0.015,CPUs utilized
+PERF 1789513938.780973098 host=kolyoz58 pid=412584 comm=ibgda_bench_int
+ibgda_bench_int-412584,319692722,,cycles:u,670362676,100.00,0.477,GHz
+ibgda_bench_int-412590,608374,,cycles:u,2064122,100.00,0.295,GHz
+async-412595,2534681,,cycles:u,15401332,100.00,0.165,GHz
+ibgda_bench_int-412584,301765511,,instructions:u,670342522,100.00,0.94,insn per cycle
+ibgda_bench_int-412590,342980,,instructions:u,2064122,100.00,0.56,insn per cycle
+async-412595,1598859,,instructions:u,15401332,100.00,0.63,insn per cycle
+ibgda_bench_int-412584,670.35,msec,task-clock:u,670353258,100.00,0.654,CPUs utilized
+ibgda_bench_int-412590,2.06,msec,task-clock:u,2064122,100.00,0.002,CPUs utilized
+async-412595,15.40,msec,task-clock:u,15401332,100.00,0.015,CPUs utilized
+PERF 1789513942.106711003 host=kolyoz58 pid=412584 comm=ibgda_bench_int
+ibgda_bench_int-412584,898948856,,cycles:u,743130271,100.00,1.207,GHz
+cuda-EvtHandlr-412610,200188,,cycles:u,799060,100.00,0.251,GHz
+ibgda_bench_int-412584,4289509112,,instructions:u,743978362,100.00,4.77,insn per cycle
+cuda-EvtHandlr-412610,52587,,instructions:u,799060,100.00,0.26,insn per cycle
+ibgda_bench_int-412584,744.54,msec,task-clock:u,744543675,100.00,0.726,CPUs utilized
+async-412595,0.03,msec,task-clock:u,29898,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-412610,0.80,msec,task-clock:u,799060,100.00,0.001,CPUs utilized
+PERF 1789513949.611688641 host=kolyoz58 pid=412669 comm=ibgda_bench_int
+ibgda_bench_int-412669,218507978,,cycles:u,633322478,100.00,0.345,GHz
+ibgda_bench_int-412675,555621,,cycles:u,1915760,100.00,0.290,GHz
+async-412680,2610024,,cycles:u,15528409,100.00,0.168,GHz
+ibgda_bench_int-412669,230382388,,instructions:u,633493900,100.00,1.05,insn per cycle
+ibgda_bench_int-412675,277506,,instructions:u,1915760,100.00,0.50,insn per cycle
+async-412680,1595241,,instructions:u,15528409,100.00,0.61,insn per cycle
+ibgda_bench_int-412669,633.76,msec,task-clock:u,633758842,100.00,0.618,CPUs utilized
+ibgda_bench_int-412675,1.92,msec,task-clock:u,1915760,100.00,0.002,CPUs utilized
+async-412680,15.53,msec,task-clock:u,15528409,100.00,0.015,CPUs utilized
+PERF 1789513952.938216745 host=kolyoz58 pid=412669 comm=ibgda_bench_int
+ibgda_bench_int-412669,70.34,msec,task-clock:u,70338974,100.00,0.069,CPUs utilized
+PERF 1789513956.278525853 host=kolyoz58 pid=412745 comm=ibgda_bench_int
+ibgda_bench_int-412745,182807353,,cycles:u,732935266,100.00,0.249,GHz
+ibgda_bench_int-412758,1381471,,cycles:u,3676836,100.00,0.376,GHz
+ibgda_bench_int-412745,256893710,,instructions:u,733069500,100.00,1.41,insn per cycle
+ibgda_bench_int-412758,982063,,instructions:u,3676836,100.00,0.71,insn per cycle
+ibgda_bench_int-412745,733.03,msec,task-clock:u,733026770,100.00,0.715,CPUs utilized
+ibgda_bench_int-412758,3.68,msec,task-clock:u,3676836,100.00,0.004,CPUs utilized
+PERF 1789513959.599592322 host=kolyoz58 pid=412745 comm=ibgda_bench_int
+ibgda_bench_int-412745,2960670932,,cycles:u,1506646433,100.00,1.966,GHz
+ibgda_bench_int-412758,237275,,cycles:u,1126218,100.00,0.211,GHz
+async-412767,18697814,,cycles:u,61601381,100.00,0.302,GHz
+cuda-EvtHandlr-412772,209377,,cycles:u,926954,100.00,0.226,GHz
+ibgda_bench_int-412745,14550603369,,instructions:u,1506433088,100.00,4.91,insn per cycle
+ibgda_bench_int-412758,46305,,instructions:u,1126218,100.00,0.20,insn per cycle
+async-412767,24551302,,instructions:u,61832735,100.00,1.31,insn per cycle
+cuda-EvtHandlr-412772,55131,,instructions:u,926954,100.00,0.26,insn per cycle
+ibgda_bench_int-412745,1506.11,msec,task-clock:u,1506109153,100.00,1.470,CPUs utilized
+ibgda_bench_int-412758,1.13,msec,task-clock:u,1126218,100.00,0.001,CPUs utilized
+async-412767,61.96,msec,task-clock:u,61955848,100.00,0.060,CPUs utilized
+cuda-EvtHandlr-412772,0.93,msec,task-clock:u,926954,100.00,0.001,CPUs utilized
+PERF 1789513964.995242128 host=kolyoz58 pid=412823 comm=ibgda_bench_int
+ibgda_bench_int-412823,379990949,,cycles:u,730204909,100.00,0.520,GHz
+ibgda_bench_int-412829,1017842,,cycles:u,3358631,100.00,0.303,GHz
+async-412834,2674985,,cycles:u,15947180,100.00,0.168,GHz
+ibgda_bench_int-412823,345005302,,instructions:u,730167823,100.00,0.91,insn per cycle
+ibgda_bench_int-412829,519282,,instructions:u,3358631,100.00,0.51,insn per cycle
+async-412834,1601128,,instructions:u,15947180,100.00,0.60,insn per cycle
+ibgda_bench_int-412823,730.14,msec,task-clock:u,730136188,100.00,0.712,CPUs utilized
+ibgda_bench_int-412829,3.36,msec,task-clock:u,3358631,100.00,0.003,CPUs utilized
+async-412834,15.95,msec,task-clock:u,15947180,100.00,0.016,CPUs utilized
+PERF 1789513968.323700295 host=kolyoz58 pid=412823 comm=ibgda_bench_int
+ibgda_bench_int-412823,384263349,,cycles:u,580621078,100.00,0.661,GHz
+cuda-EvtHandlr-412849,219284,,cycles:u,918666,100.00,0.239,GHz
+ibgda_bench_int-412823,1453553568,,instructions:u,580879528,100.00,3.78,insn per cycle
+cuda-EvtHandlr-412849,57725,,instructions:u,918666,100.00,0.26,insn per cycle
+ibgda_bench_int-412823,580.95,msec,task-clock:u,580952854,100.00,0.567,CPUs utilized
+async-412834,0.03,msec,task-clock:u,30634,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-412849,0.92,msec,task-clock:u,918666,100.00,0.001,CPUs utilized
+PERF 1789513975.802008340 host=kolyoz58 pid=412907 comm=ibgda_bench_int
+ibgda_bench_int-412907,312960845,,cycles:u,693400646,100.00,0.451,GHz
+ibgda_bench_int-412913,554044,,cycles:u,1931100,100.00,0.287,GHz
+async-412918,2570055,,cycles:u,15298877,100.00,0.168,GHz
+ibgda_bench_int-412907,302637923,,instructions:u,693397318,100.00,0.97,insn per cycle
+ibgda_bench_int-412913,274894,,instructions:u,1931100,100.00,0.50,insn per cycle
+async-412918,1585794,,instructions:u,15298877,100.00,0.62,insn per cycle
+ibgda_bench_int-412907,693.42,msec,task-clock:u,693419883,100.00,0.677,CPUs utilized
+ibgda_bench_int-412913,1.93,msec,task-clock:u,1931100,100.00,0.002,CPUs utilized
+async-412918,15.30,msec,task-clock:u,15298877,100.00,0.015,CPUs utilized
+PERF 1789513979.131543773 host=kolyoz58 pid=412907 comm=ibgda_bench_int
+ibgda_bench_int-412907,17774732,,cycles:u,284286758,100.00,0.063,GHz
+ibgda_bench_int-412913,103596,,cycles:u,461881,100.00,0.224,GHz
+async-412918,13960368,,cycles:u,42778318,100.00,0.326,GHz
+cuda-EvtHandlr-412933,37851,,cycles:u,213871,100.00,0.177,GHz
+ibgda_bench_int-412907,20045147,,instructions:u,284140072,100.00,1.13,insn per cycle
+ibgda_bench_int-412913,19888,,instructions:u,461881,100.00,0.19,insn per cycle
+async-412918,17937722,,instructions:u,42778318,100.00,1.28,insn per cycle
+cuda-EvtHandlr-412933,10834,,instructions:u,213871,100.00,0.29,insn per cycle
+ibgda_bench_int-412907,283.97,msec,task-clock:u,283974242,100.00,0.277,CPUs utilized
+ibgda_bench_int-412913,0.46,msec,task-clock:u,461881,100.00,0.000,CPUs utilized
+cuda00005800017-412917,0.15,msec,task-clock:u,147880,100.00,0.000,CPUs utilized
+async-412918,42.78,msec,task-clock:u,42778318,100.00,0.042,CPUs utilized
+cuda-EvtHandlr-412933,0.21,msec,task-clock:u,213871,100.00,0.000,CPUs utilized
+PERF 1789513984.529662084 host=kolyoz58 pid=413007 comm=ibgda_bench_int
+ibgda_bench_int-413007,166938766,,cycles:u,544888846,100.00,0.306,GHz
+ibgda_bench_int-413013,343942,,cycles:u,1203987,100.00,0.286,GHz
+async-413022,2654333,,cycles:u,15181405,100.00,0.175,GHz
+ibgda_bench_int-413007,181294472,,instructions:u,545174131,100.00,1.09,insn per cycle
+ibgda_bench_int-413013,151334,,instructions:u,1203987,100.00,0.44,insn per cycle
+async-413022,1639612,,instructions:u,15181405,100.00,0.62,insn per cycle
+ibgda_bench_int-413007,545.44,msec,task-clock:u,545437633,100.00,0.532,CPUs utilized
+ibgda_bench_int-413013,1.20,msec,task-clock:u,1203987,100.00,0.001,CPUs utilized
+async-413022,15.18,msec,task-clock:u,15181405,100.00,0.015,CPUs utilized
+PERF 1789513992.031639808 host=kolyoz58 pid=413080 comm=ibgda_bench_int
+ibgda_bench_int-413080,310571798,,cycles:u,656783547,100.00,0.473,GHz
+ibgda_bench_int-413086,605151,,cycles:u,2067973,100.00,0.293,GHz
+async-413091,2511638,,cycles:u,15145441,100.00,0.166,GHz
+ibgda_bench_int-413080,292224103,,instructions:u,657155846,100.00,0.94,insn per cycle
+ibgda_bench_int-413086,342956,,instructions:u,2067973,100.00,0.57,insn per cycle
+async-413091,1537256,,instructions:u,15145441,100.00,0.61,insn per cycle
+ibgda_bench_int-413080,657.25,msec,task-clock:u,657245053,100.00,0.641,CPUs utilized
+ibgda_bench_int-413086,2.07,msec,task-clock:u,2067973,100.00,0.002,CPUs utilized
+async-413091,15.15,msec,task-clock:u,15145441,100.00,0.015,CPUs utilized
+PERF 1789513995.348248911 host=kolyoz58 pid=413080 comm=ibgda_bench_int
+ibgda_bench_int-413080,83191924,,cycles:u,369693908,100.00,0.225,GHz
+cuda-EvtHandlr-413111,197711,,cycles:u,824567,100.00,0.240,GHz
+ibgda_bench_int-413080,38005887,,instructions:u,369514098,100.00,0.46,insn per cycle
+cuda-EvtHandlr-413111,52421,,instructions:u,824567,100.00,0.27,insn per cycle
+ibgda_bench_int-413080,369.54,msec,task-clock:u,369541505,100.00,0.360,CPUs utilized
+async-413091,0.03,msec,task-clock:u,31037,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-413111,0.82,msec,task-clock:u,824567,100.00,0.001,CPUs utilized
+PERF 1789514002.831624703 host=kolyoz58 pid=413166 comm=ibgda_bench_int
+ibgda_bench_int-413166,312415351,,cycles:u,670765314,100.00,0.466,GHz
+ibgda_bench_int-413172,607654,,cycles:u,2146022,100.00,0.283,GHz
+async-413177,2555031,,cycles:u,15156762,100.00,0.169,GHz
+ibgda_bench_int-413166,298580606,,instructions:u,670826697,100.00,0.96,insn per cycle
+ibgda_bench_int-413172,281073,,instructions:u,2146022,100.00,0.46,insn per cycle
+async-413177,1569299,,instructions:u,15156762,100.00,0.61,insn per cycle
+ibgda_bench_int-413166,670.80,msec,task-clock:u,670797953,100.00,0.654,CPUs utilized
+ibgda_bench_int-413172,2.15,msec,task-clock:u,2146022,100.00,0.002,CPUs utilized
+async-413177,15.16,msec,task-clock:u,15156762,100.00,0.015,CPUs utilized
+PERF 1789514006.144462207 host=kolyoz58 pid=413166 comm=ibgda_bench_int
+ibgda_bench_int-413166,22008679,,cycles:u,288736416,100.00,0.076,GHz
+ibgda_bench_int-413172,579342,,cycles:u,1090567,100.00,0.531,GHz
+async-413177,19333783,,cycles:u,59845263,100.00,0.326,GHz
+cuda-EvtHandlr-413193,53480,,cycles:u,241888,100.00,0.221,GHz
+ibgda_bench_int-413166,24888359,,instructions:u,288576035,100.00,1.13,insn per cycle
+ibgda_bench_int-413172,300446,,instructions:u,1090567,100.00,0.52,insn per cycle
+async-413177,25185433,,instructions:u,59602953,100.00,1.30,insn per cycle
+cuda-EvtHandlr-413193,16251,,instructions:u,241888,100.00,0.30,insn per cycle
+ibgda_bench_int-413166,288.54,msec,task-clock:u,288535177,100.00,0.282,CPUs utilized
+ibgda_bench_int-413172,1.09,msec,task-clock:u,1090567,100.00,0.001,CPUs utilized
+cuda00005800017-413176,0.13,msec,task-clock:u,134848,100.00,0.000,CPUs utilized
+async-413177,59.38,msec,task-clock:u,59381156,100.00,0.058,CPUs utilized
+cuda-EvtHandlr-413193,0.24,msec,task-clock:u,241888,100.00,0.000,CPUs utilized
+PERF 1789514011.542274146 host=kolyoz58 pid=413245 comm=ibgda_bench_int
+ibgda_bench_int-413245,186639618,,cycles:u,583115084,100.00,0.320,GHz
+ibgda_bench_int-413251,337281,,cycles:u,1201617,100.00,0.281,GHz
+async-413256,2400670,,cycles:u,14590501,100.00,0.165,GHz
+ibgda_bench_int-413245,205902335,,instructions:u,583301645,100.00,1.10,insn per cycle
+ibgda_bench_int-413251,151479,,instructions:u,1201617,100.00,0.45,insn per cycle
+async-413256,1551770,,instructions:u,14590501,100.00,0.65,insn per cycle
+ibgda_bench_int-413245,583.52,msec,task-clock:u,583524126,100.00,0.570,CPUs utilized
+ibgda_bench_int-413251,1.20,msec,task-clock:u,1201617,100.00,0.001,CPUs utilized
+async-413256,14.59,msec,task-clock:u,14590501,100.00,0.014,CPUs utilized
+PERF 1789514019.044400177 host=kolyoz58 pid=413318 comm=ibgda_bench_int
+ibgda_bench_int-413318,314978634,,cycles:u,685190376,100.00,0.460,GHz
+ibgda_bench_int-413324,637465,,cycles:u,2179797,100.00,0.292,GHz
+async-413329,2459282,,cycles:u,15057383,100.00,0.163,GHz
+ibgda_bench_int-413318,298212769,,instructions:u,684919642,100.00,0.95,insn per cycle
+ibgda_bench_int-413324,339970,,instructions:u,2179797,100.00,0.53,insn per cycle
+async-413329,1510079,,instructions:u,15057383,100.00,0.61,insn per cycle
+ibgda_bench_int-413318,684.67,msec,task-clock:u,684669829,100.00,0.668,CPUs utilized
+ibgda_bench_int-413324,2.18,msec,task-clock:u,2179797,100.00,0.002,CPUs utilized
+async-413329,15.06,msec,task-clock:u,15057383,100.00,0.015,CPUs utilized
+PERF 1789514022.374100692 host=kolyoz58 pid=413318 comm=ibgda_bench_int
+ibgda_bench_int-413318,698108266,,cycles:u,551410297,100.00,1.268,GHz
+ibgda_bench_int-413324,565982,,cycles:u,1541161,100.00,0.367,GHz
+async-413329,26026141,,cycles:u,83083958,100.00,0.313,GHz
+cuda-EvtHandlr-413342,199473,,cycles:u,910274,100.00,0.219,GHz
+ibgda_bench_int-413349,641264606,,cycles:u,258421220,100.00,2.488,GHz
+ibgda_bench_int-413318,2741117807,,instructions:u,551095552,100.00,3.93,insn per cycle
+ibgda_bench_int-413324,328253,,instructions:u,1541161,100.00,0.58,insn per cycle
+async-413329,33965246,,instructions:u,83083958,100.00,1.31,insn per cycle
+cuda-EvtHandlr-413342,49004,,instructions:u,910274,100.00,0.25,insn per cycle
+ibgda_bench_int-413349,94614845,,instructions:u,258052891,100.00,0.15,insn per cycle
+ibgda_bench_int-413318,550.74,msec,task-clock:u,550743698,100.00,0.538,CPUs utilized
+ibgda_bench_int-413324,1.54,msec,task-clock:u,1541161,100.00,0.002,CPUs utilized
+cuda00005800017-413328,0.04,msec,task-clock:u,42861,100.00,0.000,CPUs utilized
+async-413329,83.08,msec,task-clock:u,83083958,100.00,0.081,CPUs utilized
+cuda-EvtHandlr-413342,0.91,msec,task-clock:u,910274,100.00,0.001,CPUs utilized
+ibgda_bench_int-413349,257.77,msec,task-clock:u,257770096,100.00,0.252,CPUs utilized
+PERF 1789514027.768537003 host=kolyoz58 pid=413395 comm=ibgda_bench_int
+ibgda_bench_int-413395,315533125,,cycles:u,695546176,100.00,0.453,GHz
+ibgda_bench_int-413401,666385,,cycles:u,2260164,100.00,0.295,GHz
+async-413406,2580193,,cycles:u,15526421,100.00,0.166,GHz
+ibgda_bench_int-413395,302377323,,instructions:u,695830137,100.00,0.96,insn per cycle
+ibgda_bench_int-413401,343418,,instructions:u,2260164,100.00,0.52,insn per cycle
+async-413406,1607001,,instructions:u,15526421,100.00,0.62,insn per cycle
+ibgda_bench_int-413395,696.10,msec,task-clock:u,696104654,100.00,0.679,CPUs utilized
+ibgda_bench_int-413401,2.26,msec,task-clock:u,2260164,100.00,0.002,CPUs utilized
+async-413406,15.53,msec,task-clock:u,15526421,100.00,0.015,CPUs utilized
+PERF 1789514031.090683133 host=kolyoz58 pid=413395 comm=ibgda_bench_int
+ibgda_bench_int-413395,109.96,msec,task-clock:u,109959410,100.00,0.108,CPUs utilized
+PERF 1789514034.411523257 host=kolyoz58 pid=413473 comm=ibgda_bench_int
+ibgda_bench_int-413473,184754119,,cycles:u,749864109,100.00,0.246,GHz
+ibgda_bench_int-413489,1315627,,cycles:u,3598648,100.00,0.366,GHz
+ibgda_bench_int-413473,259786703,,instructions:u,749999971,100.00,1.41,insn per cycle
+ibgda_bench_int-413489,983326,,instructions:u,3598648,100.00,0.75,insn per cycle
+ibgda_bench_int-413473,749.98,msec,task-clock:u,749976191,100.00,0.732,CPUs utilized
+ibgda_bench_int-413489,3.60,msec,task-clock:u,3598648,100.00,0.004,CPUs utilized
+PERF 1789514037.740313752 host=kolyoz58 pid=413473 comm=ibgda_bench_int
+ibgda_bench_int-413473,1501559222,,cycles:u,1113328609,100.00,1.350,GHz
+ibgda_bench_int-413489,749848,,cycles:u,1728999,100.00,0.434,GHz
+async-413495,23769751,,cycles:u,75537845,100.00,0.315,GHz
+cuda-EvtHandlr-413500,181239,,cycles:u,820556,100.00,0.221,GHz
+ibgda_bench_int-413473,3339161494,,instructions:u,1112951502,100.00,2.22,insn per cycle
+ibgda_bench_int-413489,327734,,instructions:u,1728999,100.00,0.44,insn per cycle
+async-413495,31037185,,instructions:u,75537845,100.00,1.31,insn per cycle
+cuda-EvtHandlr-413500,44658,,instructions:u,820556,100.00,0.25,insn per cycle
+ibgda_bench_int-413473,1112.53,msec,task-clock:u,1112527320,100.00,1.087,CPUs utilized
+ibgda_bench_int-413489,1.73,msec,task-clock:u,1728999,100.00,0.002,CPUs utilized
+cuda00005800017-413494,0.14,msec,task-clock:u,135538,100.00,0.000,CPUs utilized
+async-413495,75.54,msec,task-clock:u,75537845,100.00,0.074,CPUs utilized
+cuda-EvtHandlr-413500,0.82,msec,task-clock:u,820556,100.00,0.001,CPUs utilized
+PERF 1789514043.141283286 host=kolyoz58 pid=413570 comm=ibgda_bench_int
+ibgda_bench_int-413570,316096666,,cycles:u,702993174,100.00,0.450,GHz
+ibgda_bench_int-413576,716845,,cycles:u,2367525,100.00,0.303,GHz
+async-413581,2496247,,cycles:u,15431359,100.00,0.162,GHz
+ibgda_bench_int-413570,303393903,,instructions:u,703083722,100.00,0.96,insn per cycle
+ibgda_bench_int-413576,350138,,instructions:u,2367525,100.00,0.49,insn per cycle
+async-413581,1564433,,instructions:u,15431359,100.00,0.63,insn per cycle
+ibgda_bench_int-413570,702.83,msec,task-clock:u,702834332,100.00,0.686,CPUs utilized
+ibgda_bench_int-413576,2.37,msec,task-clock:u,2367525,100.00,0.002,CPUs utilized
+async-413581,15.43,msec,task-clock:u,15431359,100.00,0.015,CPUs utilized
+PERF 1789514046.458314744 host=kolyoz58 pid=413570 comm=ibgda_bench_int
+ibgda_bench_int-413570,1047530251,,cycles:u,595230798,100.00,1.762,GHz
+ibgda_bench_int-413576,539947,,cycles:u,1628567,100.00,0.332,GHz
+async-413581,26108103,,cycles:u,82586630,100.00,0.316,GHz
+cuda-EvtHandlr-413601,198940,,cycles:u,933060,100.00,0.213,GHz
+ibgda_bench_int-413603,985080503,,cycles:u,395979294,100.00,2.492,GHz
+ibgda_bench_int-413570,4022354429,,instructions:u,594949392,100.00,3.84,insn per cycle
+ibgda_bench_int-413576,328159,,instructions:u,1628567,100.00,0.61,insn per cycle
+async-413581,34013119,,instructions:u,82586630,100.00,1.30,insn per cycle
+cuda-EvtHandlr-413601,54430,,instructions:u,933060,100.00,0.27,insn per cycle
+ibgda_bench_int-413603,5511594574,,instructions:u,395653259,100.00,5.60,insn per cycle
+ibgda_bench_int-413570,594.64,msec,task-clock:u,594640722,100.00,0.581,CPUs utilized
+ibgda_bench_int-413576,1.63,msec,task-clock:u,1628567,100.00,0.002,CPUs utilized
+cuda00005800017-413580,0.04,msec,task-clock:u,43682,100.00,0.000,CPUs utilized
+async-413581,82.59,msec,task-clock:u,82586630,100.00,0.081,CPUs utilized
+cuda-EvtHandlr-413601,0.93,msec,task-clock:u,933060,100.00,0.001,CPUs utilized
+ibgda_bench_int-413603,395.32,msec,task-clock:u,395318212,100.00,0.386,CPUs utilized
+PERF 1789514051.853606633 host=kolyoz58 pid=413651 comm=ibgda_bench_int
+ibgda_bench_int-413651,369437481,,cycles:u,712344166,100.00,0.519,GHz
+ibgda_bench_int-413657,691122,,cycles:u,2410367,100.00,0.287,GHz
+async-413662,2661600,,cycles:u,15760963,100.00,0.169,GHz
+ibgda_bench_int-413651,336055781,,instructions:u,712022094,100.00,0.91,insn per cycle
+ibgda_bench_int-413657,342934,,instructions:u,2410367,100.00,0.50,insn per cycle
+async-413662,1557903,,instructions:u,15760963,100.00,0.59,insn per cycle
+ibgda_bench_int-413651,711.67,msec,task-clock:u,711667401,100.00,0.695,CPUs utilized
+ibgda_bench_int-413657,2.41,msec,task-clock:u,2410367,100.00,0.002,CPUs utilized
+async-413662,15.76,msec,task-clock:u,15760963,100.00,0.015,CPUs utilized
+PERF 1789514055.174851848 host=kolyoz58 pid=413651 comm=ibgda_bench_int
+ibgda_bench_int-413651,1191828614,,cycles:u,783972305,100.00,1.522,GHz
+ibgda_bench_int-413657,740570,,cycles:u,1782796,100.00,0.415,GHz
+async-413662,25287175,,cycles:u,78676079,100.00,0.321,GHz
+cuda-EvtHandlr-413681,145418,,cycles:u,706538,100.00,0.206,GHz
+ibgda_bench_int-413682,1119804194,,cycles:u,449834714,100.00,2.494,GHz
+ibgda_bench_int-413651,5108273897,,instructions:u,783575151,100.00,4.29,insn per cycle
+ibgda_bench_int-413657,327698,,instructions:u,1782796,100.00,0.44,insn per cycle
+async-413662,32897270,,instructions:u,78676079,100.00,1.30,insn per cycle
+cuda-EvtHandlr-413681,43338,,instructions:u,706538,100.00,0.30,insn per cycle
+ibgda_bench_int-413682,6304550650,,instructions:u,449426060,100.00,5.63,insn per cycle
+ibgda_bench_int-413651,783.17,msec,task-clock:u,783173445,100.00,0.765,CPUs utilized
+ibgda_bench_int-413657,1.78,msec,task-clock:u,1782796,100.00,0.002,CPUs utilized
+cuda00005800017-413661,0.13,msec,task-clock:u,131341,100.00,0.000,CPUs utilized
+async-413662,78.68,msec,task-clock:u,78676079,100.00,0.077,CPUs utilized
+cuda-EvtHandlr-413681,0.71,msec,task-clock:u,706538,100.00,0.001,CPUs utilized
+ibgda_bench_int-413682,449.05,msec,task-clock:u,449050329,100.00,0.439,CPUs utilized
+PERF 1789514060.582363816 host=kolyoz58 pid=413731 comm=ibgda_bench_int
+ibgda_bench_int-413731,310287457,,cycles:u,633761996,100.00,0.490,GHz
+ibgda_bench_int-413737,586085,,cycles:u,2116715,100.00,0.277,GHz
+async-413742,2485981,,cycles:u,14682038,100.00,0.169,GHz
+ibgda_bench_int-413731,289025052,,instructions:u,633507699,100.00,0.93,insn per cycle
+ibgda_bench_int-413737,276420,,instructions:u,2116715,100.00,0.47,insn per cycle
+async-413742,1466432,,instructions:u,14682038,100.00,0.59,insn per cycle
+ibgda_bench_int-413731,633.20,msec,task-clock:u,633203343,100.00,0.618,CPUs utilized
+ibgda_bench_int-413737,2.12,msec,task-clock:u,2116715,100.00,0.002,CPUs utilized
+async-413742,14.68,msec,task-clock:u,14682038,100.00,0.014,CPUs utilized
+PERF 1789514063.916045466 host=kolyoz58 pid=413731 comm=ibgda_bench_int
+ibgda_bench_int-413731,4.47,msec,task-clock:u,4473927,100.00,0.004,CPUs utilized
+PERF 1789514067.259892901 host=kolyoz58 pid=413804 comm=ibgda_bench_int
+ibgda_bench_int-413804,182096021,,cycles:u,674293426,100.00,0.270,GHz
+ibgda_bench_int-413810,1173910,,cycles:u,3285873,100.00,0.357,GHz
+ibgda_bench_int-413804,251725182,,instructions:u,674249116,100.00,1.38,insn per cycle
+ibgda_bench_int-413810,978449,,instructions:u,3285873,100.00,0.83,insn per cycle
+ibgda_bench_int-413804,674.27,msec,task-clock:u,674265993,100.00,0.658,CPUs utilized
+ibgda_bench_int-413810,3.29,msec,task-clock:u,3285873,100.00,0.003,CPUs utilized
+PERF 1789514070.581596373 host=kolyoz58 pid=413804 comm=ibgda_bench_int
+ibgda_bench_int-413804,504862258,,cycles:u,574056887,100.00,0.879,GHz
+cuda-EvtHandlr-413828,187994,,cycles:u,810851,100.00,0.232,GHz
+ibgda_bench_int-413804,2311921976,,instructions:u,574256479,100.00,4.58,insn per cycle
+cuda-EvtHandlr-413828,52661,,instructions:u,810851,100.00,0.28,insn per cycle
+ibgda_bench_int-413804,574.60,msec,task-clock:u,574599188,100.00,0.560,CPUs utilized
+async-413826,0.03,msec,task-clock:u,28856,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-413828,0.81,msec,task-clock:u,810851,100.00,0.001,CPUs utilized
+PERF 1789514076.009563645 host=kolyoz58 pid=413883 comm=ibgda_bench_int
+ibgda_bench_int-413883,182120577,,cycles:u,731539886,100.00,0.249,GHz
+ibgda_bench_int-413899,1166784,,cycles:u,3231776,100.00,0.361,GHz
+ibgda_bench_int-413883,250507208,,instructions:u,731460189,100.00,1.38,insn per cycle
+ibgda_bench_int-413899,973948,,instructions:u,3231776,100.00,0.83,insn per cycle
+ibgda_bench_int-413883,731.47,msec,task-clock:u,731467853,100.00,0.713,CPUs utilized
+ibgda_bench_int-413899,3.23,msec,task-clock:u,3231776,100.00,0.003,CPUs utilized
+PERF 1789514079.349404455 host=kolyoz58 pid=413883 comm=ibgda_bench_int
+ibgda_bench_int-413883,1812241350,,cycles:u,1123520171,100.00,1.614,GHz
+ibgda_bench_int-413899,688230,,cycles:u,1628480,100.00,0.423,GHz
+async-413905,23920599,,cycles:u,76143922,100.00,0.314,GHz
+ibgda_bench_int-413913,261742,,cycles:u,1314910,100.00,0.199,GHz
+ibgda_bench_int-413883,8551556803,,instructions:u,1123167178,100.00,4.72,insn per cycle
+ibgda_bench_int-413899,327790,,instructions:u,1628480,100.00,0.48,insn per cycle
+async-413905,31188904,,instructions:u,76143922,100.00,1.30,insn per cycle
+ibgda_bench_int-413913,62809,,instructions:u,1314910,100.00,0.24,insn per cycle
+ibgda_bench_int-413883,1122.78,msec,task-clock:u,1122784428,100.00,1.095,CPUs utilized
+ibgda_bench_int-413899,1.63,msec,task-clock:u,1628480,100.00,0.002,CPUs utilized
+async-413905,76.14,msec,task-clock:u,76143922,100.00,0.074,CPUs utilized
+ibgda_bench_int-413913,1.31,msec,task-clock:u,1314910,100.00,0.001,CPUs utilized
+PERF 1789514084.751883236 host=kolyoz58 pid=413960 comm=ibgda_bench_int
+ibgda_bench_int-413960,373208160,,cycles:u,700629276,100.00,0.533,GHz
+ibgda_bench_int-413966,656558,,cycles:u,2291879,100.00,0.286,GHz
+async-413971,2482548,,cycles:u,14993192,100.00,0.166,GHz
+ibgda_bench_int-413960,337072991,,instructions:u,700638172,100.00,0.90,insn per cycle
+ibgda_bench_int-413966,343498,,instructions:u,2291879,100.00,0.52,insn per cycle
+async-413971,1463933,,instructions:u,14993192,100.00,0.59,insn per cycle
+ibgda_bench_int-413960,700.59,msec,task-clock:u,700588776,100.00,0.683,CPUs utilized
+ibgda_bench_int-413966,2.29,msec,task-clock:u,2291879,100.00,0.002,CPUs utilized
+async-413971,14.99,msec,task-clock:u,14993192,100.00,0.015,CPUs utilized
+PERF 1789514088.068767203 host=kolyoz58 pid=413960 comm=ibgda_bench_int
+ibgda_bench_int-413960,151.05,msec,task-clock:u,151053831,100.00,0.147,CPUs utilized
+PERF 1789514093.482158712 host=kolyoz58 pid=414030 comm=ibgda_bench_int
+ibgda_bench_int-414030,325744723,,cycles:u,681240445,100.00,0.478,GHz
+ibgda_bench_int-414040,169251,,cycles:u,406712,100.00,0.416,GHz
+async-414045,2805469,,cycles:u,13620628,100.00,0.206,GHz
+ibgda_bench_int-414030,329900717,,instructions:u,681269076,100.00,1.01,insn per cycle
+ibgda_bench_int-414040,182250,,instructions:u,406712,100.00,1.08,insn per cycle
+async-414045,3296044,,instructions:u,13620628,100.00,1.17,insn per cycle
+ibgda_bench_int-414030,681.29,msec,task-clock:u,681292902,100.00,0.665,CPUs utilized
+ibgda_bench_int-414040,0.41,msec,task-clock:u,406712,100.00,0.000,CPUs utilized
+async-414045,13.62,msec,task-clock:u,13620628,100.00,0.013,CPUs utilized
+PERF 1789514096.806730504 host=kolyoz58 pid=414030 comm=ibgda_bench_int
+ibgda_bench_int-414030,1688024384,,cycles:u,816599695,100.00,2.068,GHz
+cuda-EvtHandlr-414063,227425,,cycles:u,981924,100.00,0.232,GHz
+ibgda_bench_int-414075,1707104028,,cycles:u,743880173,100.00,2.296,GHz
+ibgda_bench_int-414030,6790325773,,instructions:u,816554353,100.00,4.02,insn per cycle
+cuda-EvtHandlr-414063,59405,,instructions:u,981924,100.00,0.26,insn per cycle
+ibgda_bench_int-414075,44774506,,instructions:u,743641000,100.00,0.03,insn per cycle
+ibgda_bench_int-414030,816.45,msec,task-clock:u,816449738,100.00,0.796,CPUs utilized
+cuda-EvtHandlr-414063,0.98,msec,task-clock:u,981924,100.00,0.001,CPUs utilized
+ibgda_bench_int-414075,743.40,msec,task-clock:u,743397542,100.00,0.725,CPUs utilized
+PERF 1789514102.215761587 host=kolyoz58 pid=414123 comm=ibgda_bench_int
+ibgda_bench_int-414123,185372274,,cycles:u,671218925,100.00,0.276,GHz
+ibgda_bench_int-414138,1245562,,cycles:u,3312896,100.00,0.376,GHz
+ibgda_bench_int-414123,256563296,,instructions:u,671155619,100.00,1.38,insn per cycle
+ibgda_bench_int-414138,1050651,,instructions:u,3312896,100.00,0.84,insn per cycle
+ibgda_bench_int-414123,671.22,msec,task-clock:u,671221775,100.00,0.655,CPUs utilized
+ibgda_bench_int-414138,3.31,msec,task-clock:u,3312896,100.00,0.003,CPUs utilized
+PERF 1789514105.533599956 host=kolyoz58 pid=414123 comm=ibgda_bench_int
+ibgda_bench_int-414123,3139727431,,cycles:u,1554093190,100.00,2.021,GHz
+ibgda_bench_int-414138,541321,,cycles:u,1496642,100.00,0.296,GHz
+async-414161,9947460,,cycles:u,32844907,100.00,0.303,GHz
+cuda-EvtHandlr-414168,227308,,cycles:u,870192,100.00,0.261,GHz
+ibgda_bench_int-414123,6256547689,,instructions:u,1553744915,100.00,1.99,insn per cycle
+ibgda_bench_int-414138,327962,,instructions:u,1795620,100.00,0.61,insn per cycle
+async-414161,13042566,,instructions:u,32844907,100.00,1.31,insn per cycle
+cuda-EvtHandlr-414168,53526,,instructions:u,870192,100.00,0.24,insn per cycle
+ibgda_bench_int-414123,1553.81,msec,task-clock:u,1553810201,100.00,1.516,CPUs utilized
+ibgda_bench_int-414138,1.83,msec,task-clock:u,1830642,100.00,0.002,CPUs utilized
+async-414161,32.84,msec,task-clock:u,32844907,100.00,0.032,CPUs utilized
+cuda-EvtHandlr-414168,0.87,msec,task-clock:u,870192,100.00,0.001,CPUs utilized
+PERF 1789514110.934331996 host=kolyoz58 pid=414218 comm=ibgda_bench_int
+ibgda_bench_int-414218,374144363,,cycles:u,704623470,100.00,0.531,GHz
+ibgda_bench_int-414224,747406,,cycles:u,2385932,100.00,0.313,GHz
+async-414229,155117,,cycles:u,1851850,100.00,0.084,GHz
+ibgda_bench_int-414218,339691798,,instructions:u,704383853,100.00,0.91,insn per cycle
+ibgda_bench_int-414224,395658,,instructions:u,2385932,100.00,0.53,insn per cycle
+async-414229,13375,,instructions:u,1851850,100.00,0.09,insn per cycle
+ibgda_bench_int-414218,704.12,msec,task-clock:u,704120025,100.00,0.687,CPUs utilized
+ibgda_bench_int-414224,2.39,msec,task-clock:u,2385932,100.00,0.002,CPUs utilized
+async-414229,1.85,msec,task-clock:u,1851850,100.00,0.002,CPUs utilized
+PERF 1789514114.255489090 host=kolyoz58 pid=414218 comm=ibgda_bench_int
+ibgda_bench_int-414218,453444862,,cycles:u,501802575,100.00,0.905,GHz
+ibgda_bench_int-414224,740271,,cycles:u,1808656,100.00,0.409,GHz
+async-414229,24352522,,cycles:u,78189570,100.00,0.311,GHz
+cuda-EvtHandlr-414270,102142,,cycles:u,577823,100.00,0.177,GHz
+ibgda_bench_int-414271,369981141,,cycles:u,148823466,100.00,2.499,GHz
+ibgda_bench_int-414218,1832100366,,instructions:u,501363889,100.00,4.04,insn per cycle
+ibgda_bench_int-414224,328080,,instructions:u,1808656,100.00,0.44,insn per cycle
+async-414229,31936714,,instructions:u,78189570,100.00,1.31,insn per cycle
+cuda-EvtHandlr-414270,27086,,instructions:u,577823,100.00,0.27,insn per cycle
+ibgda_bench_int-414271,16542642,,instructions:u,148407416,100.00,0.04,insn per cycle
+ibgda_bench_int-414218,500.95,msec,task-clock:u,500952573,100.00,0.489,CPUs utilized
+ibgda_bench_int-414224,1.81,msec,task-clock:u,1808656,100.00,0.002,CPUs utilized
+cuda00005800017-414228,0.04,msec,task-clock:u,41888,100.00,0.000,CPUs utilized
+async-414229,78.19,msec,task-clock:u,78189570,100.00,0.076,CPUs utilized
+cuda-EvtHandlr-414270,0.58,msec,task-clock:u,577823,100.00,0.001,CPUs utilized
+ibgda_bench_int-414271,148.03,msec,task-clock:u,148030698,100.00,0.145,CPUs utilized
+PERF 1789514119.658069903 host=kolyoz58 pid=414320 comm=ibgda_bench_int
+ibgda_bench_int-414320,181463551,,cycles:u,587195172,100.00,0.309,GHz
+ibgda_bench_int-414326,544695,,cycles:u,1859846,100.00,0.293,GHz
+async-414331,2438477,,cycles:u,14882239,100.00,0.164,GHz
+ibgda_bench_int-414320,204656158,,instructions:u,587206330,100.00,1.13,insn per cycle
+ibgda_bench_int-414326,275383,,instructions:u,1859846,100.00,0.51,insn per cycle
+async-414331,1533897,,instructions:u,14882239,100.00,0.63,insn per cycle
+ibgda_bench_int-414320,587.20,msec,task-clock:u,587199052,100.00,0.573,CPUs utilized
+ibgda_bench_int-414326,1.86,msec,task-clock:u,1859846,100.00,0.002,CPUs utilized
+async-414331,14.88,msec,task-clock:u,14882239,100.00,0.015,CPUs utilized
+PERF 1789514122.976292438 host=kolyoz58 pid=414320 comm=ibgda_bench_int
+ibgda_bench_int-414320,2491939212,,cycles:u,1290042319,100.00,1.930,GHz
+cuda-EvtHandlr-414344,244163,,cycles:u,1159952,100.00,0.210,GHz
+ibgda_bench_int-414320,8077952068,,instructions:u,1290754518,100.00,3.24,insn per cycle
+cuda-EvtHandlr-414344,53205,,instructions:u,1159952,100.00,0.22,insn per cycle
+ibgda_bench_int-414320,1291.14,msec,task-clock:u,1291135554,100.00,1.260,CPUs utilized
+async-414331,0.06,msec,task-clock:u,58342,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-414344,1.16,msec,task-clock:u,1159952,100.00,0.001,CPUs utilized
+PERF 1789514130.462943280 host=kolyoz58 pid=414406 comm=ibgda_bench_int
+ibgda_bench_int-414406,215620935,,cycles:u,618872689,100.00,0.348,GHz
+ibgda_bench_int-414412,337011,,cycles:u,1217327,100.00,0.277,GHz
+async-414417,2528275,,cycles:u,14996559,100.00,0.169,GHz
+ibgda_bench_int-414406,225483638,,instructions:u,619054942,100.00,1.05,insn per cycle
+ibgda_bench_int-414412,151509,,instructions:u,1217327,100.00,0.45,insn per cycle
+async-414417,1601800,,instructions:u,14996559,100.00,0.63,insn per cycle
+ibgda_bench_int-414406,619.09,msec,task-clock:u,619091166,100.00,0.604,CPUs utilized
+ibgda_bench_int-414412,1.22,msec,task-clock:u,1217327,100.00,0.001,CPUs utilized
+async-414417,15.00,msec,task-clock:u,14996559,100.00,0.015,CPUs utilized
+PERF 1789514133.784683609 host=kolyoz58 pid=414406 comm=ibgda_bench_int
+ibgda_bench_int-414406,37.64,msec,task-clock:u,37641171,100.00,0.037,CPUs utilized
+PERF 1789514137.105303506 host=kolyoz58 pid=414479 comm=ibgda_bench_int
+ibgda_bench_int-414479,179114012,,cycles:u,722920490,100.00,0.248,GHz
+ibgda_bench_int-414492,1181717,,cycles:u,3216662,100.00,0.367,GHz
+ibgda_bench_int-414479,245495220,,instructions:u,722814157,100.00,1.37,insn per cycle
+ibgda_bench_int-414492,978661,,instructions:u,3216662,100.00,0.83,insn per cycle
+ibgda_bench_int-414479,722.80,msec,task-clock:u,722796907,100.00,0.705,CPUs utilized
+ibgda_bench_int-414492,3.22,msec,task-clock:u,3216662,100.00,0.003,CPUs utilized
+PERF 1789514140.435698680 host=kolyoz58 pid=414479 comm=ibgda_bench_int
+ibgda_bench_int-414479,3033634885,,cycles:u,1516230349,100.00,2.002,GHz
+ibgda_bench_int-414492,162102,,cycles:u,667270,100.00,0.243,GHz
+async-414501,11485414,,cycles:u,36002730,100.00,0.319,GHz
+cuda-EvtHandlr-414506,210282,,cycles:u,886185,100.00,0.237,GHz
+ibgda_bench_int-414479,12632564892,,instructions:u,1515977648,100.00,4.16,insn per cycle
+ibgda_bench_int-414492,27569,,instructions:u,667270,100.00,0.17,insn per cycle
+async-414501,14923647,,instructions:u,36002730,100.00,1.30,insn per cycle
+cuda-EvtHandlr-414506,54957,,instructions:u,886185,100.00,0.26,insn per cycle
+ibgda_bench_int-414479,1515.67,msec,task-clock:u,1515667684,100.00,1.479,CPUs utilized
+ibgda_bench_int-414492,0.67,msec,task-clock:u,667270,100.00,0.001,CPUs utilized
+async-414501,36.00,msec,task-clock:u,36002730,100.00,0.035,CPUs utilized
+cuda-EvtHandlr-414506,0.89,msec,task-clock:u,886185,100.00,0.001,CPUs utilized
+PERF 1789514145.835956734 host=kolyoz58 pid=414560 comm=ibgda_bench_int
+ibgda_bench_int-414560,369308290,,cycles:u,687893410,100.00,0.536,GHz
+ibgda_bench_int-414566,733134,,cycles:u,2359426,100.00,0.311,GHz
+async-414571,154765,,cycles:u,1868584,100.00,0.083,GHz
+ibgda_bench_int-414560,337416576,,instructions:u,688153175,100.00,0.91,insn per cycle
+ibgda_bench_int-414566,400531,,instructions:u,2359426,100.00,0.55,insn per cycle
+async-414571,13659,,instructions:u,1868584,100.00,0.09,insn per cycle
+ibgda_bench_int-414560,688.42,msec,task-clock:u,688416215,100.00,0.671,CPUs utilized
+ibgda_bench_int-414566,2.36,msec,task-clock:u,2359426,100.00,0.002,CPUs utilized
+async-414571,1.87,msec,task-clock:u,1868584,100.00,0.002,CPUs utilized
+PERF 1789514149.163871535 host=kolyoz58 pid=414560 comm=ibgda_bench_int
+ibgda_bench_int-414560,114416734,,cycles:u,414907647,100.00,0.276,GHz
+cuda-EvtHandlr-414586,201582,,cycles:u,811772,100.00,0.248,GHz
+ibgda_bench_int-414560,54586342,,instructions:u,415005973,100.00,0.48,insn per cycle
+cuda-EvtHandlr-414586,52420,,instructions:u,811772,100.00,0.26,insn per cycle
+ibgda_bench_int-414560,414.93,msec,task-clock:u,414925696,100.00,0.404,CPUs utilized
+cuda-EvtHandlr-414586,0.81,msec,task-clock:u,811772,100.00,0.001,CPUs utilized
+PERF 1789514152.500015136 host=kolyoz58 pid=414560 comm=ibgda_bench_int
+PERF 1789514156.872009504 host=kolyoz58 pid=414652 comm=ibgda_bench_int
+ibgda_bench_int-414652,315470347,,cycles:u,698863438,100.00,0.452,GHz
+ibgda_bench_int-414658,668864,,cycles:u,2288304,100.00,0.292,GHz
+async-414663,2488049,,cycles:u,15169835,100.00,0.164,GHz
+ibgda_bench_int-414652,301030437,,instructions:u,698843816,100.00,0.95,insn per cycle
+ibgda_bench_int-414658,360330,,instructions:u,2288304,100.00,0.54,insn per cycle
+async-414663,1543263,,instructions:u,15169835,100.00,0.62,insn per cycle
+ibgda_bench_int-414652,698.60,msec,task-clock:u,698596364,100.00,0.682,CPUs utilized
+ibgda_bench_int-414658,2.29,msec,task-clock:u,2288304,100.00,0.002,CPUs utilized
+async-414663,15.17,msec,task-clock:u,15169835,100.00,0.015,CPUs utilized
+PERF 1789514160.202832606 host=kolyoz58 pid=414652 comm=ibgda_bench_int
+ibgda_bench_int-414652,37251525,,cycles:u,325802584,100.00,0.115,GHz
+ibgda_bench_int-414658,593530,,cycles:u,1178692,100.00,0.504,GHz
+async-414663,22366293,,cycles:u,73220917,100.00,0.305,GHz
+cuda-EvtHandlr-414678,57695,,cycles:u,336369,100.00,0.172,GHz
+ibgda_bench_int-414652,98131548,,instructions:u,325431701,100.00,2.63,insn per cycle
+ibgda_bench_int-414658,303801,,instructions:u,1178692,100.00,0.51,insn per cycle
+async-414663,29382516,,instructions:u,73220917,100.00,1.31,insn per cycle
+cuda-EvtHandlr-414678,16255,,instructions:u,336369,100.00,0.28,insn per cycle
+ibgda_bench_int-414652,325.13,msec,task-clock:u,325130781,100.00,0.317,CPUs utilized
+ibgda_bench_int-414658,1.18,msec,task-clock:u,1178692,100.00,0.001,CPUs utilized
+cuda00005800017-414662,0.18,msec,task-clock:u,179641,100.00,0.000,CPUs utilized
+async-414663,73.22,msec,task-clock:u,73220917,100.00,0.071,CPUs utilized
+cuda-EvtHandlr-414678,0.34,msec,task-clock:u,336369,100.00,0.000,CPUs utilized
+PERF 1789514165.604910156 host=kolyoz58 pid=414755 comm=ibgda_bench_int
+ibgda_bench_int-414755,177251352,,cycles:u,567378308,100.00,0.312,GHz
+ibgda_bench_int-414761,573956,,cycles:u,1997703,100.00,0.287,GHz
+async-414766,2552856,,cycles:u,15298601,100.00,0.167,GHz
+ibgda_bench_int-414755,193060216,,instructions:u,567489683,100.00,1.09,insn per cycle
+ibgda_bench_int-414761,281375,,instructions:u,1997703,100.00,0.49,insn per cycle
+async-414766,1608873,,instructions:u,15298601,100.00,0.63,insn per cycle
+ibgda_bench_int-414755,567.66,msec,task-clock:u,567658404,100.00,0.554,CPUs utilized
+ibgda_bench_int-414761,2.00,msec,task-clock:u,1997703,100.00,0.002,CPUs utilized
+async-414766,15.30,msec,task-clock:u,15298601,100.00,0.015,CPUs utilized
+PERF 1789514173.097511914 host=kolyoz58 pid=414821 comm=ibgda_bench_int
+ibgda_bench_int-414821,313228601,,cycles:u,687237693,100.00,0.456,GHz
+ibgda_bench_int-414828,660484,,cycles:u,2318208,100.00,0.285,GHz
+async-414833,2450132,,cycles:u,14995166,100.00,0.163,GHz
+ibgda_bench_int-414821,300680353,,instructions:u,687181620,100.00,0.96,insn per cycle
+ibgda_bench_int-414828,339974,,instructions:u,2318208,100.00,0.51,insn per cycle
+async-414833,1481942,,instructions:u,14995166,100.00,0.60,insn per cycle
+ibgda_bench_int-414821,687.15,msec,task-clock:u,687154859,100.00,0.670,CPUs utilized
+ibgda_bench_int-414828,2.32,msec,task-clock:u,2318208,100.00,0.002,CPUs utilized
+async-414833,15.00,msec,task-clock:u,14995166,100.00,0.015,CPUs utilized
+PERF 1789514176.421234528 host=kolyoz58 pid=414821 comm=ibgda_bench_int
+ibgda_bench_int-414821,1210451301,,cycles:u,617133751,100.00,1.963,GHz
+ibgda_bench_int-414828,547643,,cycles:u,1477004,100.00,0.371,GHz
+async-414833,26167138,,cycles:u,82228606,100.00,0.318,GHz
+cuda-EvtHandlr-414853,201883,,cycles:u,857936,100.00,0.235,GHz
+ibgda_bench_int-414857,1156949633,,cycles:u,465354572,100.00,2.490,GHz
+ibgda_bench_int-414821,4853246953,,instructions:u,616765133,100.00,4.01,insn per cycle
+ibgda_bench_int-414828,327876,,instructions:u,1477004,100.00,0.60,insn per cycle
+async-414833,33878812,,instructions:u,82228606,100.00,1.29,insn per cycle
+cuda-EvtHandlr-414853,54440,,instructions:u,857936,100.00,0.27,insn per cycle
+ibgda_bench_int-414857,6478056900,,instructions:u,464969036,100.00,5.60,insn per cycle
+ibgda_bench_int-414821,616.62,msec,task-clock:u,616616032,100.00,0.602,CPUs utilized
+ibgda_bench_int-414828,1.48,msec,task-clock:u,1477004,100.00,0.001,CPUs utilized
+async-414833,82.23,msec,task-clock:u,82228606,100.00,0.080,CPUs utilized
+cuda-EvtHandlr-414853,0.86,msec,task-clock:u,857936,100.00,0.001,CPUs utilized
+ibgda_bench_int-414857,464.59,msec,task-clock:u,464592297,100.00,0.453,CPUs utilized
+PERF 1789514181.835725912 host=kolyoz58 pid=414904 comm=ibgda_bench_int
+ibgda_bench_int-414904,375984950,,cycles:u,707617924,100.00,0.531,GHz
+ibgda_bench_int-414910,978486,,cycles:u,3310166,100.00,0.296,GHz
+async-414915,2580063,,cycles:u,15350612,100.00,0.168,GHz
+ibgda_bench_int-414904,340144766,,instructions:u,707582585,100.00,0.90,insn per cycle
+ibgda_bench_int-414910,513678,,instructions:u,3310166,100.00,0.52,insn per cycle
+async-414915,1514250,,instructions:u,15350612,100.00,0.59,insn per cycle
+ibgda_bench_int-414904,707.50,msec,task-clock:u,707503000,100.00,0.688,CPUs utilized
+ibgda_bench_int-414910,3.31,msec,task-clock:u,3310166,100.00,0.003,CPUs utilized
+async-414915,15.35,msec,task-clock:u,15350612,100.00,0.015,CPUs utilized
+PERF 1789514185.171239824 host=kolyoz58 pid=414904 comm=ibgda_bench_int
+ibgda_bench_int-414904,1590066180,,cycles:u,793559847,100.00,2.005,GHz
+ibgda_bench_int-414910,235344,,cycles:u,1052370,100.00,0.224,GHz
+async-414915,25593031,,cycles:u,80592459,100.00,0.318,GHz
+cuda-EvtHandlr-414935,172879,,cycles:u,752813,100.00,0.230,GHz
+ibgda_bench_int-414936,1528078523,,cycles:u,614294675,100.00,2.489,GHz
+ibgda_bench_int-414904,6438628744,,instructions:u,793356050,100.00,4.05,insn per cycle
+ibgda_bench_int-414910,46210,,instructions:u,1052370,100.00,0.20,insn per cycle
+async-414915,33356429,,instructions:u,80592459,100.00,1.30,insn per cycle
+cuda-EvtHandlr-414935,48753,,instructions:u,752813,100.00,0.28,insn per cycle
+ibgda_bench_int-414936,8628613606,,instructions:u,614081422,100.00,5.65,insn per cycle
+ibgda_bench_int-414904,793.16,msec,task-clock:u,793157929,100.00,0.774,CPUs utilized
+ibgda_bench_int-414910,1.05,msec,task-clock:u,1052370,100.00,0.001,CPUs utilized
+cuda00005800017-414914,0.11,msec,task-clock:u,106840,100.00,0.000,CPUs utilized
+async-414915,80.59,msec,task-clock:u,80592459,100.00,0.079,CPUs utilized
+cuda-EvtHandlr-414935,0.75,msec,task-clock:u,752813,100.00,0.001,CPUs utilized
+ibgda_bench_int-414936,613.88,msec,task-clock:u,613877229,100.00,0.599,CPUs utilized
+PERF 1789514190.590172811 host=kolyoz58 pid=414985 comm=ibgda_bench_int
+ibgda_bench_int-414985,317195412,,cycles:u,663653306,100.00,0.478,GHz
+ibgda_bench_int-414991,667441,,cycles:u,2300379,100.00,0.290,GHz
+async-414996,2581166,,cycles:u,15708839,100.00,0.164,GHz
+ibgda_bench_int-414985,303596261,,instructions:u,663652232,100.00,0.96,insn per cycle
+ibgda_bench_int-414991,404583,,instructions:u,2300379,100.00,0.61,insn per cycle
+async-414996,1603912,,instructions:u,15708839,100.00,0.62,insn per cycle
+ibgda_bench_int-414985,663.65,msec,task-clock:u,663649668,100.00,0.647,CPUs utilized
+ibgda_bench_int-414991,2.30,msec,task-clock:u,2300379,100.00,0.002,CPUs utilized
+async-414996,15.71,msec,task-clock:u,15708839,100.00,0.015,CPUs utilized
+PERF 1789514193.909028081 host=kolyoz58 pid=414985 comm=ibgda_bench_int
+ibgda_bench_int-414985,97.36,msec,task-clock:u,97359842,100.00,0.095,CPUs utilized
+PERF 1789514197.248889030 host=kolyoz58 pid=415058 comm=ibgda_bench_int
+ibgda_bench_int-415058,183873773,,cycles:u,725571688,100.00,0.253,GHz
+ibgda_bench_int-415074,1236383,,cycles:u,3343668,100.00,0.370,GHz
+ibgda_bench_int-415058,257705214,,instructions:u,725617792,100.00,1.40,insn per cycle
+ibgda_bench_int-415074,976121,,instructions:u,3343668,100.00,0.79,insn per cycle
+ibgda_bench_int-415058,725.59,msec,task-clock:u,725591882,100.00,0.708,CPUs utilized
+ibgda_bench_int-415074,3.34,msec,task-clock:u,3343668,100.00,0.003,CPUs utilized
+PERF 1789514200.570417419 host=kolyoz58 pid=415058 comm=ibgda_bench_int
+ibgda_bench_int-415058,190382805,,cycles:u,404655492,100.00,0.470,GHz
+ibgda_bench_int-415088,233886,,cycles:u,1125252,100.00,0.208,GHz
+ibgda_bench_int-415058,402028034,,instructions:u,404818497,100.00,2.11,insn per cycle
+ibgda_bench_int-415088,61693,,instructions:u,1125252,100.00,0.26,insn per cycle
+ibgda_bench_int-415058,404.70,msec,task-clock:u,404699251,100.00,0.395,CPUs utilized
+async-415080,0.03,msec,task-clock:u,27760,100.00,0.000,CPUs utilized
+ibgda_bench_int-415088,1.13,msec,task-clock:u,1125252,100.00,0.001,CPUs utilized
+PERF 1789514208.066194481 host=kolyoz58 pid=415138 comm=ibgda_bench_int
+ibgda_bench_int-415138,309696898,,cycles:u,645686314,100.00,0.480,GHz
+ibgda_bench_int-415148,131032,,cycles:u,325203,100.00,0.403,GHz
+async-415153,210263,,cycles:u,2041313,100.00,0.101,GHz
+ibgda_bench_int-415138,314571551,,instructions:u,645619505,100.00,1.02,insn per cycle
+ibgda_bench_int-415148,175370,,instructions:u,325203,100.00,1.34,insn per cycle
+async-415153,31367,,instructions:u,2089571,100.00,0.15,insn per cycle
+ibgda_bench_int-415138,645.61,msec,task-clock:u,645610700,100.00,0.630,CPUs utilized
+ibgda_bench_int-415148,0.33,msec,task-clock:u,325203,100.00,0.000,CPUs utilized
+async-415153,2.09,msec,task-clock:u,2089571,100.00,0.002,CPUs utilized
+PERF 1789514215.556354170 host=kolyoz58 pid=415213 comm=ibgda_bench_int
+ibgda_bench_int-415213,212586925,,cycles:u,594959992,100.00,0.357,GHz
+ibgda_bench_int-415219,239701,,cycles:u,926384,100.00,0.259,GHz
+async-415224,2476109,,cycles:u,14820961,100.00,0.167,GHz
+ibgda_bench_int-415213,219821755,,instructions:u,594959138,100.00,1.03,insn per cycle
+ibgda_bench_int-415219,118421,,instructions:u,926384,100.00,0.49,insn per cycle
+async-415224,1607876,,instructions:u,14820961,100.00,0.65,insn per cycle
+ibgda_bench_int-415213,594.95,msec,task-clock:u,594951998,100.00,0.581,CPUs utilized
+ibgda_bench_int-415219,0.93,msec,task-clock:u,926384,100.00,0.001,CPUs utilized
+async-415224,14.82,msec,task-clock:u,14820961,100.00,0.014,CPUs utilized
+PERF 1789514223.048287686 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,93128425,,cycles:u,229005674,100.00,0.407,GHz
+ibgda_bench_int-415287,429428,,cycles:u,1468106,100.00,0.293,GHz
+async-415314,2453521,,cycles:u,14464973,100.00,0.170,GHz
+ibgda_bench_int-415281,92867846,,instructions:u,228818463,100.00,1.00,insn per cycle
+ibgda_bench_int-415287,228251,,instructions:u,1468106,100.00,0.53,insn per cycle
+async-415314,1541920,,instructions:u,14464973,100.00,0.63,insn per cycle
+ibgda_bench_int-415281,228.54,msec,task-clock:u,228536641,100.00,0.223,CPUs utilized
+ibgda_bench_int-415287,1.47,msec,task-clock:u,1468106,100.00,0.001,CPUs utilized
+async-415314,14.46,msec,task-clock:u,14464973,100.00,0.014,CPUs utilized
+PERF 1789514226.370692722 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3185869,,cycles:u,44367572,100.00,0.072,GHz
+ibgda_bench_int-415281,2509498,,instructions:u,44366931,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.36,msec,task-clock:u,44358467,100.00,0.043,CPUs utilized
+PERF 1789514229.684415418 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3184405,,cycles:u,44230045,100.00,0.072,GHz
+ibgda_bench_int-415281,2509780,,instructions:u,44235524,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.23,msec,task-clock:u,44231205,100.00,0.043,CPUs utilized
+PERF 1789514232.999531382 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3180280,,cycles:u,44345434,100.00,0.072,GHz
+ibgda_bench_int-415281,2509118,,instructions:u,44335030,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.34,msec,task-clock:u,44336592,100.00,0.043,CPUs utilized
+PERF 1789514236.322299086 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3250097,,cycles:u,44497652,100.00,0.073,GHz
+ibgda_bench_int-415281,2509780,,instructions:u,44498095,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.49,msec,task-clock:u,44491524,100.00,0.043,CPUs utilized
+PERF 1789514239.640767508 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3201743,,cycles:u,44219194,100.00,0.072,GHz
+ibgda_bench_int-415281,2509807,,instructions:u,44212887,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.21,msec,task-clock:u,44212688,100.00,0.043,CPUs utilized
+PERF 1789514242.962391725 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3120380,,cycles:u,44190354,100.00,0.071,GHz
+ibgda_bench_int-415281,2509427,,instructions:u,44186540,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.18,msec,task-clock:u,44180709,100.00,0.043,CPUs utilized
+PERF 1789514246.279833509 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3175038,,cycles:u,44258750,100.00,0.072,GHz
+ibgda_bench_int-415281,2510567,,instructions:u,44259251,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.25,msec,task-clock:u,44251814,100.00,0.043,CPUs utilized
+PERF 1789514249.600149272 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3240934,,cycles:u,44384524,100.00,0.073,GHz
+ibgda_bench_int-415281,2509427,,instructions:u,44375506,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.36,msec,task-clock:u,44364599,100.00,0.043,CPUs utilized
+PERF 1789514252.924207965 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3207131,,cycles:u,44365148,100.00,0.072,GHz
+ibgda_bench_int-415281,2511327,,instructions:u,44363584,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.37,msec,task-clock:u,44366141,100.00,0.043,CPUs utilized
+PERF 1789514256.241779130 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3131807,,cycles:u,44207642,100.00,0.071,GHz
+ibgda_bench_int-415281,2509851,,instructions:u,44207020,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.20,msec,task-clock:u,44203913,100.00,0.043,CPUs utilized
+PERF 1789514259.565325009 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3257047,,cycles:u,44460113,100.00,0.073,GHz
+ibgda_bench_int-415281,2510188,,instructions:u,44444501,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.44,msec,task-clock:u,44443983,100.00,0.043,CPUs utilized
+PERF 1789514262.879103333 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3156950,,cycles:u,44204348,100.00,0.071,GHz
+ibgda_bench_int-415281,2508711,,instructions:u,44194185,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.20,msec,task-clock:u,44199907,100.00,0.043,CPUs utilized
+PERF 1789514266.191507808 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3191035,,cycles:u,44459321,100.00,0.072,GHz
+ibgda_bench_int-415281,2510947,,instructions:u,44487388,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.48,msec,task-clock:u,44480093,100.00,0.043,CPUs utilized
+PERF 1789514269.505304545 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3145523,,cycles:u,44118747,100.00,0.071,GHz
+ibgda_bench_int-415281,2510187,,instructions:u,44109686,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.10,msec,task-clock:u,44101601,100.00,0.043,CPUs utilized
+PERF 1789514272.825909273 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3198903,,cycles:u,43663280,100.00,0.073,GHz
+ibgda_bench_int-415281,2512874,,instructions:u,43666982,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,43.66,msec,task-clock:u,43664127,100.00,0.043,CPUs utilized
+PERF 1789514276.143078751 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3151995,,cycles:u,44143482,100.00,0.071,GHz
+ibgda_bench_int-415281,2510187,,instructions:u,44148101,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.14,msec,task-clock:u,44144170,100.00,0.043,CPUs utilized
+PERF 1789514279.457990862 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3179648,,cycles:u,44156470,100.00,0.072,GHz
+ibgda_bench_int-415281,2508667,,instructions:u,44155933,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.15,msec,task-clock:u,44151874,100.00,0.043,CPUs utilized
+PERF 1789514282.773328340 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3166932,,cycles:u,44876351,100.00,0.071,GHz
+ibgda_bench_int-415281,2507880,,instructions:u,44873286,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.87,msec,task-clock:u,44873003,100.00,0.044,CPUs utilized
+PERF 1789514286.089751025 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3184364,,cycles:u,44369666,100.00,0.072,GHz
+ibgda_bench_int-415281,2508331,,instructions:u,44391324,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.39,msec,task-clock:u,44394358,100.00,0.043,CPUs utilized
+PERF 1789514289.405910039 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3165384,,cycles:u,44215380,100.00,0.072,GHz
+ibgda_bench_int-415281,2506740,,instructions:u,44205006,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.20,msec,task-clock:u,44198729,100.00,0.043,CPUs utilized
+PERF 1789514292.719570378 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3154207,,cycles:u,44565878,100.00,0.071,GHz
+ibgda_bench_int-415281,2509118,,instructions:u,44565339,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.56,msec,task-clock:u,44555850,100.00,0.043,CPUs utilized
+PERF 1789514296.039139135 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3147635,,cycles:u,44288879,100.00,0.071,GHz
+ibgda_bench_int-415281,2509047,,instructions:u,44321309,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.32,msec,task-clock:u,44316816,100.00,0.043,CPUs utilized
+PERF 1789514299.353489444 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3161081,,cycles:u,44232005,100.00,0.071,GHz
+ibgda_bench_int-415281,2508260,,instructions:u,44216234,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.22,msec,task-clock:u,44217943,100.00,0.043,CPUs utilized
+PERF 1789514302.664743232 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3143528,,cycles:u,44438561,100.00,0.071,GHz
+ibgda_bench_int-415281,2509400,,instructions:u,44438649,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.42,msec,task-clock:u,44419674,100.00,0.043,CPUs utilized
+PERF 1789514305.987700248 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3134077,,cycles:u,44183771,100.00,0.071,GHz
+ibgda_bench_int-415281,2509400,,instructions:u,44176965,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.17,msec,task-clock:u,44169834,100.00,0.043,CPUs utilized
+PERF 1789514309.304278279 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3147090,,cycles:u,44221890,100.00,0.071,GHz
+ibgda_bench_int-415281,2510567,,instructions:u,44221054,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.21,msec,task-clock:u,44212126,100.00,0.043,CPUs utilized
+PERF 1789514312.621637981 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3223166,,cycles:u,45524503,100.00,0.071,GHz
+ibgda_bench_int-415281,2506174,,instructions:u,45524784,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,45.51,msec,task-clock:u,45513318,100.00,0.044,CPUs utilized
+PERF 1789514315.941081211 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3122630,,cycles:u,44098837,100.00,0.071,GHz
+ibgda_bench_int-415281,2510567,,instructions:u,44096626,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.09,msec,task-clock:u,44093125,100.00,0.043,CPUs utilized
+PERF 1789514319.252593362 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3132152,,cycles:u,43157905,100.00,0.073,GHz
+ibgda_bench_int-415281,2515154,,instructions:u,43163550,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,43.15,msec,task-clock:u,43154736,100.00,0.042,CPUs utilized
+PERF 1789514322.582267463 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3236337,,cycles:u,44764941,100.00,0.072,GHz
+ibgda_bench_int-415281,2509498,,instructions:u,44773202,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.77,msec,task-clock:u,44770059,100.00,0.044,CPUs utilized
+PERF 1789514325.899549705 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3215477,,cycles:u,44333825,100.00,0.073,GHz
+ibgda_bench_int-415281,2511707,,instructions:u,44338009,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.33,msec,task-clock:u,44334969,100.00,0.043,CPUs utilized
+PERF 1789514329.212789141 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3207545,,cycles:u,44197687,100.00,0.073,GHz
+ibgda_bench_int-415281,2511707,,instructions:u,44196895,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.18,msec,task-clock:u,44183554,100.00,0.043,CPUs utilized
+PERF 1789514332.541746952 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3228753,,cycles:u,44611494,100.00,0.072,GHz
+ibgda_bench_int-415281,2509400,,instructions:u,44610572,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.61,msec,task-clock:u,44612061,100.00,0.044,CPUs utilized
+PERF 1789514335.865828746 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3168593,,cycles:u,43946569,100.00,0.072,GHz
+ibgda_bench_int-415281,2512114,,instructions:u,43954278,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,43.95,msec,task-clock:u,43951595,100.00,0.043,CPUs utilized
+PERF 1789514339.198481051 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3179368,,cycles:u,44223046,100.00,0.072,GHz
+ibgda_bench_int-415281,2511707,,instructions:u,44251531,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.24,msec,task-clock:u,44242473,100.00,0.043,CPUs utilized
+PERF 1789514342.531421376 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3245845,,cycles:u,45450852,100.00,0.071,GHz
+ibgda_bench_int-415281,2509807,,instructions:u,45449920,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,45.44,msec,task-clock:u,45444316,100.00,0.044,CPUs utilized
+PERF 1789514345.868283038 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3213812,,cycles:u,44351877,100.00,0.072,GHz
+ibgda_bench_int-415281,2510948,,instructions:u,44349590,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.34,msec,task-clock:u,44342863,100.00,0.043,CPUs utilized
+PERF 1789514349.193885647 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3154808,,cycles:u,44154767,100.00,0.071,GHz
+ibgda_bench_int-415281,2510567,,instructions:u,44154245,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.15,msec,task-clock:u,44146997,100.00,0.043,CPUs utilized
+PERF 1789514352.523824178 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3242323,,cycles:u,43999897,100.00,0.074,GHz
+ibgda_bench_int-415281,2512158,,instructions:u,43994326,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,43.98,msec,task-clock:u,43983926,100.00,0.043,CPUs utilized
+PERF 1789514355.851285455 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3260489,,cycles:u,42552405,100.00,0.077,GHz
+ibgda_bench_int-415281,2517108,,instructions:u,42550669,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,42.55,msec,task-clock:u,42545917,100.00,0.041,CPUs utilized
+PERF 1789514359.174204476 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3252341,,cycles:u,44339814,100.00,0.073,GHz
+ibgda_bench_int-415281,2509047,,instructions:u,44339086,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.34,msec,task-clock:u,44336907,100.00,0.043,CPUs utilized
+PERF 1789514362.494351631 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3259055,,cycles:u,44732252,100.00,0.073,GHz
+ibgda_bench_int-415281,2510369,,instructions:u,44741830,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.75,msec,task-clock:u,44747277,100.00,0.044,CPUs utilized
+PERF 1789514365.817927853 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3126013,,cycles:u,44854465,100.00,0.070,GHz
+ibgda_bench_int-415281,2509599,,instructions:u,44853074,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.84,msec,task-clock:u,44843569,100.00,0.044,CPUs utilized
+PERF 1789514369.134862014 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3138580,,cycles:u,44311706,100.00,0.071,GHz
+ibgda_bench_int-415281,2512847,,instructions:u,44310070,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.31,msec,task-clock:u,44306136,100.00,0.043,CPUs utilized
+PERF 1789514372.461448393 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3196560,,cycles:u,44984169,100.00,0.071,GHz
+ibgda_bench_int-415281,2508260,,instructions:u,44976643,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.97,msec,task-clock:u,44969457,100.00,0.044,CPUs utilized
+PERF 1789514375.786078446 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3208583,,cycles:u,44258886,100.00,0.073,GHz
+ibgda_bench_int-415281,2509780,,instructions:u,44257209,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.25,msec,task-clock:u,44254659,100.00,0.043,CPUs utilized
+PERF 1789514379.096969652 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3226813,,cycles:u,44373071,100.00,0.073,GHz
+ibgda_bench_int-415281,2510974,,instructions:u,44371279,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.37,msec,task-clock:u,44369274,100.00,0.043,CPUs utilized
+PERF 1789514382.411070440 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3199793,,cycles:u,44484360,100.00,0.072,GHz
+ibgda_bench_int-415281,2509657,,instructions:u,44483977,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.49,msec,task-clock:u,44486889,100.00,0.043,CPUs utilized
+PERF 1789514385.722088233 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3186572,,cycles:u,43513279,100.00,0.073,GHz
+ibgda_bench_int-415281,2512494,,instructions:u,43517778,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,43.52,msec,task-clock:u,43515550,100.00,0.042,CPUs utilized
+PERF 1789514389.046857640 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3221035,,cycles:u,44303053,100.00,0.073,GHz
+ibgda_bench_int-415281,2509807,,instructions:u,44301790,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.29,msec,task-clock:u,44291521,100.00,0.043,CPUs utilized
+PERF 1789514392.363188805 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3238612,,cycles:u,44717362,100.00,0.072,GHz
+ibgda_bench_int-415281,2509427,,instructions:u,44716570,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.72,msec,task-clock:u,44719787,100.00,0.044,CPUs utilized
+PERF 1789514395.681413922 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3190621,,cycles:u,44277915,100.00,0.072,GHz
+ibgda_bench_int-415281,2508260,,instructions:u,44277094,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.27,msec,task-clock:u,44274889,100.00,0.043,CPUs utilized
+PERF 1789514399.002872419 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3188379,,cycles:u,44235730,100.00,0.072,GHz
+ibgda_bench_int-415281,2509206,,instructions:u,44241302,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.24,msec,task-clock:u,44238511,100.00,0.043,CPUs utilized
+PERF 1789514402.325148749 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3205263,,cycles:u,45372191,100.00,0.071,GHz
+ibgda_bench_int-415281,2505601,,instructions:u,45362845,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,45.36,msec,task-clock:u,45364716,100.00,0.044,CPUs utilized
+PERF 1789514405.641389589 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3131620,,cycles:u,44099229,100.00,0.071,GHz
+ibgda_bench_int-415281,2509807,,instructions:u,44098237,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.09,msec,task-clock:u,44090298,100.00,0.043,CPUs utilized
+PERF 1789514408.946969439 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3135287,,cycles:u,44208476,100.00,0.071,GHz
+ibgda_bench_int-415281,2509400,,instructions:u,44198915,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.19,msec,task-clock:u,44188597,100.00,0.043,CPUs utilized
+PERF 1789514412.267304943 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3215123,,cycles:u,44602825,100.00,0.072,GHz
+ibgda_bench_int-415281,2507164,,instructions:u,44602012,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.59,msec,task-clock:u,44590887,100.00,0.044,CPUs utilized
+PERF 1789514415.580530174 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3143657,,cycles:u,44242231,100.00,0.071,GHz
+ibgda_bench_int-415281,2508667,,instructions:u,44253264,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.24,msec,task-clock:u,44242600,100.00,0.043,CPUs utilized
+PERF 1789514418.894566324 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3145289,,cycles:u,44286847,100.00,0.071,GHz
+ibgda_bench_int-415281,2508331,,instructions:u,44285898,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.29,msec,task-clock:u,44288848,100.00,0.043,CPUs utilized
+PERF 1789514422.218197502 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3212782,,cycles:u,45811977,100.00,0.070,GHz
+ibgda_bench_int-415281,2510568,,instructions:u,45810005,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,45.81,msec,task-clock:u,45806480,100.00,0.045,CPUs utilized
+PERF 1789514425.535073227 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3150042,,cycles:u,44162358,100.00,0.071,GHz
+ibgda_bench_int-415281,2506360,,instructions:u,44160517,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.16,msec,task-clock:u,44163645,100.00,0.043,CPUs utilized
+PERF 1789514428.854472455 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3190999,,cycles:u,44320191,100.00,0.072,GHz
+ibgda_bench_int-415281,2509020,,instructions:u,44319074,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.32,msec,task-clock:u,44315611,100.00,0.043,CPUs utilized
+PERF 1789514432.170702072 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3189488,,cycles:u,45358474,100.00,0.070,GHz
+ibgda_bench_int-415281,2509020,,instructions:u,45365092,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,45.36,msec,task-clock:u,45356695,100.00,0.044,CPUs utilized
+PERF 1789514435.496368758 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3191115,,cycles:u,45245106,100.00,0.071,GHz
+ibgda_bench_int-415281,2507929,,instructions:u,45243424,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,45.25,msec,task-clock:u,45246341,100.00,0.044,CPUs utilized
+PERF 1789514438.826754120 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3205561,,cycles:u,44266808,100.00,0.072,GHz
+ibgda_bench_int-415281,2510187,,instructions:u,44259636,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.26,msec,task-clock:u,44260366,100.00,0.043,CPUs utilized
+PERF 1789514442.150526589 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3197503,,cycles:u,44451061,100.00,0.072,GHz
+ibgda_bench_int-415281,2511805,,instructions:u,44441205,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.44,msec,task-clock:u,44438860,100.00,0.043,CPUs utilized
+PERF 1789514445.479192766 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3203859,,cycles:u,44233459,100.00,0.072,GHz
+ibgda_bench_int-415281,2510947,,instructions:u,44239165,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.23,msec,task-clock:u,44229283,100.00,0.043,CPUs utilized
+PERF 1789514448.806195029 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3193942,,cycles:u,44110292,100.00,0.072,GHz
+ibgda_bench_int-415281,2510258,,instructions:u,44117832,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.12,msec,task-clock:u,44115744,100.00,0.043,CPUs utilized
+PERF 1789514452.136316182 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3233785,,cycles:u,43497480,100.00,0.074,GHz
+ibgda_bench_int-415281,2514801,,instructions:u,43488723,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,43.49,msec,task-clock:u,43486001,100.00,0.042,CPUs utilized
+PERF 1789514455.474469083 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3244353,,cycles:u,44249191,100.00,0.073,GHz
+ibgda_bench_int-415281,2508640,,instructions:u,44247885,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.25,msec,task-clock:u,44251319,100.00,0.043,CPUs utilized
+PERF 1789514458.792306153 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3259790,,cycles:u,44323396,100.00,0.074,GHz
+ibgda_bench_int-415281,2511707,,instructions:u,44322718,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.31,msec,task-clock:u,44312365,100.00,0.043,CPUs utilized
+PERF 1789514462.125009525 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3170236,,cycles:u,45081581,100.00,0.070,GHz
+ibgda_bench_int-415281,2512114,,instructions:u,45080703,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,45.06,msec,task-clock:u,45062327,100.00,0.044,CPUs utilized
+PERF 1789514465.456088415 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3152042,,cycles:u,44205402,100.00,0.071,GHz
+ibgda_bench_int-415281,2517488,,instructions:u,44203882,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.21,msec,task-clock:u,44207213,100.00,0.043,CPUs utilized
+PERF 1789514468.791074909 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3192292,,cycles:u,44314356,100.00,0.072,GHz
+ibgda_bench_int-415281,2513006,,instructions:u,44306360,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.30,msec,task-clock:u,44300466,100.00,0.043,CPUs utilized
+PERF 1789514472.114334718 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3204913,,cycles:u,44571900,100.00,0.072,GHz
+ibgda_bench_int-415281,2512185,,instructions:u,44577869,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.58,msec,task-clock:u,44575492,100.00,0.043,CPUs utilized
+PERF 1789514475.447201626 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3201365,,cycles:u,44447224,100.00,0.072,GHz
+ibgda_bench_int-415281,2510948,,instructions:u,44453506,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.46,msec,task-clock:u,44457336,100.00,0.043,CPUs utilized
+PERF 1789514478.765455465 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3255809,,cycles:u,44367532,100.00,0.073,GHz
+ibgda_bench_int-415281,2512697,,instructions:u,44366223,100.00,0.77,insn per cycle
+ibgda_bench_int-415281,44.36,msec,task-clock:u,44360854,100.00,0.043,CPUs utilized
+PERF 1789514482.088013319 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3236758,,cycles:u,44591426,100.00,0.073,GHz
+ibgda_bench_int-415281,2511486,,instructions:u,44590878,100.00,0.78,insn per cycle
+ibgda_bench_int-415281,44.59,msec,task-clock:u,44587958,100.00,0.043,CPUs utilized
+PERF 1789514485.417745221 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3194202,,cycles:u,44256835,100.00,0.072,GHz
+ibgda_bench_int-415281,2511327,,instructions:u,44256242,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.25,msec,task-clock:u,44247293,100.00,0.043,CPUs utilized
+PERF 1789514488.750335900 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3166017,,cycles:u,44233050,100.00,0.072,GHz
+ibgda_bench_int-415281,2512114,,instructions:u,44222040,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.22,msec,task-clock:u,44218189,100.00,0.043,CPUs utilized
+PERF 1789514492.080186062 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3192471,,cycles:u,44857967,100.00,0.071,GHz
+ibgda_bench_int-415281,2511327,,instructions:u,44856977,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.85,msec,task-clock:u,44847238,100.00,0.044,CPUs utilized
+PERF 1789514495.405336547 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3173084,,cycles:u,44269069,100.00,0.072,GHz
+ibgda_bench_int-415281,2511707,,instructions:u,44267489,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.27,msec,task-clock:u,44270174,100.00,0.043,CPUs utilized
+PERF 1789514498.732916347 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3187858,,cycles:u,44250511,100.00,0.072,GHz
+ibgda_bench_int-415281,2511327,,instructions:u,44250129,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.25,msec,task-clock:u,44248018,100.00,0.043,CPUs utilized
+PERF 1789514502.065014013 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3180638,,cycles:u,43777826,100.00,0.073,GHz
+ibgda_bench_int-415281,2514085,,instructions:u,43777026,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,43.77,msec,task-clock:u,43774572,100.00,0.043,CPUs utilized
+PERF 1789514505.391448116 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3197777,,cycles:u,44314696,100.00,0.072,GHz
+ibgda_bench_int-415281,2512087,,instructions:u,44313856,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.30,msec,task-clock:u,44303057,100.00,0.043,CPUs utilized
+PERF 1789514508.716882726 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3158844,,cycles:u,44225075,100.00,0.071,GHz
+ibgda_bench_int-415281,2512317,,instructions:u,44215858,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.22,msec,task-clock:u,44218123,100.00,0.043,CPUs utilized
+PERF 1789514512.048744834 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3157028,,cycles:u,44531118,100.00,0.071,GHz
+ibgda_bench_int-415281,2512087,,instructions:u,44537516,100.00,0.80,insn per cycle
+ibgda_bench_int-415281,44.54,msec,task-clock:u,44535945,100.00,0.043,CPUs utilized
+PERF 1789514515.374137611 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3190669,,cycles:u,44224530,100.00,0.072,GHz
+ibgda_bench_int-415281,2511327,,instructions:u,44230005,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.22,msec,task-clock:u,44219204,100.00,0.043,CPUs utilized
+PERF 1789514518.700179733 host=kolyoz58 pid=415281 comm=ibgda_bench_int
+ibgda_bench_int-415281,3188918,,cycles:u,44217196,100.00,0.072,GHz
+ibgda_bench_int-415281,2513386,,instructions:u,44216566,100.00,0.79,insn per cycle
+ibgda_bench_int-415281,44.21,msec,task-clock:u,44214345,100.00,0.043,CPUs utilized
+PERF 1789514526.206626109 host=kolyoz58 pid=416729 comm=ibgda_bench_int
+ibgda_bench_int-416729,239412301,,cycles:u,625534674,100.00,0.383,GHz
+ibgda_bench_int-416738,215104,,cycles:u,816528,100.00,0.263,GHz
+async-416743,2655174,,cycles:u,15352780,100.00,0.173,GHz
+ibgda_bench_int-416729,241356971,,instructions:u,625642336,100.00,1.01,insn per cycle
+ibgda_bench_int-416738,118512,,instructions:u,816528,100.00,0.55,insn per cycle
+async-416743,1651584,,instructions:u,15352780,100.00,0.62,insn per cycle
+ibgda_bench_int-416729,625.65,msec,task-clock:u,625654644,100.00,0.610,CPUs utilized
+ibgda_bench_int-416738,0.82,msec,task-clock:u,816528,100.00,0.001,CPUs utilized
+async-416743,15.35,msec,task-clock:u,15352780,100.00,0.015,CPUs utilized
+PERF 1789514533.702305975 host=kolyoz58 pid=416802 comm=ibgda_bench_int
+ibgda_bench_int-416802,190593791,,cycles:u,564832284,100.00,0.337,GHz
+ibgda_bench_int-416808,589994,,cycles:u,2006160,100.00,0.294,GHz
+async-416815,2642796,,cycles:u,15300933,100.00,0.173,GHz
+ibgda_bench_int-416802,211745949,,instructions:u,564842504,100.00,1.11,insn per cycle
+ibgda_bench_int-416808,280465,,instructions:u,2006160,100.00,0.48,insn per cycle
+async-416815,1597453,,instructions:u,15300933,100.00,0.60,insn per cycle
+ibgda_bench_int-416802,564.85,msec,task-clock:u,564846321,100.00,0.550,CPUs utilized
+ibgda_bench_int-416808,2.01,msec,task-clock:u,2006160,100.00,0.002,CPUs utilized
+async-416815,15.30,msec,task-clock:u,15300933,100.00,0.015,CPUs utilized
+PERF 1789514541.202473001 host=kolyoz58 pid=416876 comm=ibgda_bench_int
+ibgda_bench_int-416876,304647173,,cycles:u,647514752,100.00,0.471,GHz
+ibgda_bench_int-416882,594701,,cycles:u,2143229,100.00,0.277,GHz
+async-416887,2508427,,cycles:u,15254122,100.00,0.164,GHz
+ibgda_bench_int-416876,292150349,,instructions:u,647523912,100.00,0.96,insn per cycle
+ibgda_bench_int-416882,280342,,instructions:u,2143229,100.00,0.47,insn per cycle
+async-416887,1624349,,instructions:u,15254122,100.00,0.65,insn per cycle
+ibgda_bench_int-416876,647.49,msec,task-clock:u,647485288,100.00,0.631,CPUs utilized
+ibgda_bench_int-416882,2.14,msec,task-clock:u,2143229,100.00,0.002,CPUs utilized
+async-416887,15.25,msec,task-clock:u,15254122,100.00,0.015,CPUs utilized
+PERF 1789514544.538731447 host=kolyoz58 pid=416876 comm=ibgda_bench_int
+ibgda_bench_int-416876,87852352,,cycles:u,380998827,100.00,0.230,GHz
+cuda-EvtHandlr-416905,213401,,cycles:u,858879,100.00,0.248,GHz
+ibgda_bench_int-416876,50764629,,instructions:u,381261598,100.00,0.58,insn per cycle
+cuda-EvtHandlr-416905,57745,,instructions:u,858879,100.00,0.27,insn per cycle
+ibgda_bench_int-416876,381.39,msec,task-clock:u,381388440,100.00,0.372,CPUs utilized
+async-416887,0.03,msec,task-clock:u,29386,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-416905,0.86,msec,task-clock:u,858879,100.00,0.001,CPUs utilized
+PERF 1789514552.060722877 host=kolyoz58 pid=416961 comm=ibgda_bench_int
+ibgda_bench_int-416961,312756755,,cycles:u,654430493,100.00,0.478,GHz
+ibgda_bench_int-416967,661764,,cycles:u,2283661,100.00,0.290,GHz
+async-416972,2494903,,cycles:u,14948101,100.00,0.167,GHz
+ibgda_bench_int-416961,294592121,,instructions:u,654451650,100.00,0.94,insn per cycle
+ibgda_bench_int-416967,344178,,instructions:u,2283661,100.00,0.52,insn per cycle
+async-416972,1481433,,instructions:u,14948101,100.00,0.59,insn per cycle
+ibgda_bench_int-416961,654.49,msec,task-clock:u,654486096,100.00,0.638,CPUs utilized
+ibgda_bench_int-416967,2.28,msec,task-clock:u,2283661,100.00,0.002,CPUs utilized
+async-416972,14.95,msec,task-clock:u,14948101,100.00,0.015,CPUs utilized
+PERF 1789514555.393293734 host=kolyoz58 pid=416961 comm=ibgda_bench_int
+ibgda_bench_int-416961,57125975,,cycles:u,357664808,100.00,0.160,GHz
+ibgda_bench_int-416967,117666,,cycles:u,554403,100.00,0.212,GHz
+async-416972,23122386,,cycles:u,75271465,100.00,0.307,GHz
+cuda-EvtHandlr-416992,54944,,cycles:u,378903,100.00,0.145,GHz
+ibgda_bench_int-416961,171349314,,instructions:u,357283487,100.00,3.00,insn per cycle
+ibgda_bench_int-416967,22404,,instructions:u,554403,100.00,0.19,insn per cycle
+async-416972,30112727,,instructions:u,75271465,100.00,1.30,insn per cycle
+cuda-EvtHandlr-416992,16251,,instructions:u,378903,100.00,0.30,insn per cycle
+ibgda_bench_int-416961,356.98,msec,task-clock:u,356982955,100.00,0.348,CPUs utilized
+ibgda_bench_int-416967,0.55,msec,task-clock:u,554403,100.00,0.001,CPUs utilized
+cuda00005800017-416971,0.04,msec,task-clock:u,44309,100.00,0.000,CPUs utilized
+async-416972,75.27,msec,task-clock:u,75271465,100.00,0.073,CPUs utilized
+cuda-EvtHandlr-416992,0.38,msec,task-clock:u,378903,100.00,0.000,CPUs utilized
+PERF 1789514560.809876119 host=kolyoz58 pid=417043 comm=ibgda_bench_int
+ibgda_bench_int-417043,317058589,,cycles:u,703435687,100.00,0.450,GHz
+ibgda_bench_int-417049,668976,,cycles:u,2318997,100.00,0.288,GHz
+async-417054,2498935,,cycles:u,15143757,100.00,0.165,GHz
+ibgda_bench_int-417043,303444187,,instructions:u,703719165,100.00,0.96,insn per cycle
+ibgda_bench_int-417049,341161,,instructions:u,2318997,100.00,0.51,insn per cycle
+async-417054,1541328,,instructions:u,15143757,100.00,0.62,insn per cycle
+ibgda_bench_int-417043,704.02,msec,task-clock:u,704015600,100.00,0.686,CPUs utilized
+ibgda_bench_int-417049,2.32,msec,task-clock:u,2318997,100.00,0.002,CPUs utilized
+async-417054,15.14,msec,task-clock:u,15143757,100.00,0.015,CPUs utilized
+PERF 1789514564.138625172 host=kolyoz58 pid=417043 comm=ibgda_bench_int
+ibgda_bench_int-417043,9256639,,cycles:u,233844553,100.00,0.040,GHz
+async-417054,1910117,,cycles:u,4972144,100.00,0.394,GHz
+cuda-EvtHandlr-417069,19160,,cycles:u,265731,100.00,0.072,GHz
+ibgda_bench_int-417043,8863825,,instructions:u,233772406,100.00,0.96,insn per cycle
+async-417054,2373520,,instructions:u,4897336,100.00,1.24,insn per cycle
+cuda-EvtHandlr-417069,5417,,instructions:u,265731,100.00,0.28,insn per cycle
+ibgda_bench_int-417043,233.71,msec,task-clock:u,233713686,100.00,0.228,CPUs utilized
+cuda00005800017-417053,0.05,msec,task-clock:u,47331,100.00,0.000,CPUs utilized
+async-417054,4.85,msec,task-clock:u,4846116,100.00,0.005,CPUs utilized
+cuda-EvtHandlr-417069,0.27,msec,task-clock:u,265731,100.00,0.000,CPUs utilized
+PERF 1789514569.562581758 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3214929,,cycles:u,44442913,100.00,0.072,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44432526,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.43,msec,task-clock:u,44426296,100.00,0.043,CPUs utilized
+PERF 1789514572.886266971 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3203495,,cycles:u,44282903,100.00,0.072,GHz
+ibgda_bench_int-417122,2509878,,instructions:u,44283046,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.30,msec,task-clock:u,44295648,100.00,0.043,CPUs utilized
+PERF 1789514576.210607945 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3162213,,cycles:u,44270199,100.00,0.071,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44261212,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.25,msec,task-clock:u,44254444,100.00,0.043,CPUs utilized
+PERF 1789514579.528020055 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3181937,,cycles:u,44320225,100.00,0.072,GHz
+ibgda_bench_int-417122,2509427,,instructions:u,44318926,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.32,msec,task-clock:u,44316980,100.00,0.043,CPUs utilized
+PERF 1789514582.841795474 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3209747,,cycles:u,45929838,100.00,0.070,GHz
+ibgda_bench_int-417122,2507132,,instructions:u,45920464,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,45.95,msec,task-clock:u,45947464,100.00,0.045,CPUs utilized
+PERF 1789514586.154172488 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3161899,,cycles:u,44200514,100.00,0.072,GHz
+ibgda_bench_int-417122,2511513,,instructions:u,44193711,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.19,msec,task-clock:u,44185887,100.00,0.043,CPUs utilized
+PERF 1789514589.476252341 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3186378,,cycles:u,43402146,100.00,0.073,GHz
+ibgda_bench_int-417122,2512874,,instructions:u,43399580,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,43.38,msec,task-clock:u,43381759,100.00,0.042,CPUs utilized
+PERF 1789514592.797985744 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3167957,,cycles:u,44312159,100.00,0.072,GHz
+ibgda_bench_int-417122,2514014,,instructions:u,44304426,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.30,msec,task-clock:u,44304228,100.00,0.043,CPUs utilized
+PERF 1789514596.136141486 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3229533,,cycles:u,44217094,100.00,0.073,GHz
+ibgda_bench_int-417122,2511018,,instructions:u,44249056,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.25,msec,task-clock:u,44245444,100.00,0.043,CPUs utilized
+PERF 1789514599.461426111 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3178727,,cycles:u,44058462,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44058235,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.06,msec,task-clock:u,44055013,100.00,0.043,CPUs utilized
+PERF 1789514602.776289697 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3163893,,cycles:u,44206974,100.00,0.072,GHz
+ibgda_bench_int-417122,2511177,,instructions:u,44211495,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.21,msec,task-clock:u,44213951,100.00,0.043,CPUs utilized
+PERF 1789514606.090171491 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3218003,,cycles:u,44178944,100.00,0.073,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44177542,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.18,msec,task-clock:u,44180983,100.00,0.043,CPUs utilized
+PERF 1789514609.415933933 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3164550,,cycles:u,44100997,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44100483,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.10,msec,task-clock:u,44103481,100.00,0.043,CPUs utilized
+PERF 1789514612.742244054 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3166330,,cycles:u,44618308,100.00,0.071,GHz
+ibgda_bench_int-417122,2511734,,instructions:u,44623956,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.63,msec,task-clock:u,44632306,100.00,0.043,CPUs utilized
+PERF 1789514616.074989776 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3186553,,cycles:u,44134567,100.00,0.072,GHz
+ibgda_bench_int-417122,2511327,,instructions:u,44134041,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.13,msec,task-clock:u,44131384,100.00,0.043,CPUs utilized
+PERF 1789514619.398112698 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3173325,,cycles:u,44122461,100.00,0.072,GHz
+ibgda_bench_int-417122,2511707,,instructions:u,44121602,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.13,msec,task-clock:u,44125327,100.00,0.043,CPUs utilized
+PERF 1789514622.733700483 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3242812,,cycles:u,45382613,100.00,0.071,GHz
+ibgda_bench_int-417122,2508665,,instructions:u,45387695,100.00,0.77,insn per cycle
+ibgda_bench_int-417122,45.38,msec,task-clock:u,45384301,100.00,0.044,CPUs utilized
+PERF 1789514626.057314355 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3194517,,cycles:u,44336315,100.00,0.072,GHz
+ibgda_bench_int-417122,2512344,,instructions:u,44327958,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.33,msec,task-clock:u,44329167,100.00,0.043,CPUs utilized
+PERF 1789514629.382271461 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3231388,,cycles:u,44504744,100.00,0.073,GHz
+ibgda_bench_int-417122,2516100,,instructions:u,44503959,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.50,msec,task-clock:u,44495044,100.00,0.043,CPUs utilized
+PERF 1789514632.714235931 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3171004,,cycles:u,44523815,100.00,0.071,GHz
+ibgda_bench_int-417122,2511018,,instructions:u,44523059,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.51,msec,task-clock:u,44514616,100.00,0.043,CPUs utilized
+PERF 1789514636.042227224 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3270514,,cycles:u,44766587,100.00,0.073,GHz
+ibgda_bench_int-417122,2509427,,instructions:u,44772536,100.00,0.77,insn per cycle
+ibgda_bench_int-417122,44.77,msec,task-clock:u,44769759,100.00,0.044,CPUs utilized
+PERF 1789514639.366927749 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3164561,,cycles:u,44174827,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44177895,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.17,msec,task-clock:u,44168253,100.00,0.043,CPUs utilized
+PERF 1789514642.687893875 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3233659,,cycles:u,46190545,100.00,0.070,GHz
+ibgda_bench_int-417122,2509043,,instructions:u,46189577,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,46.18,msec,task-clock:u,46176119,100.00,0.045,CPUs utilized
+PERF 1789514645.999871918 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3164766,,cycles:u,44211620,100.00,0.072,GHz
+ibgda_bench_int-417122,2509427,,instructions:u,44201010,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.19,msec,task-clock:u,44194636,100.00,0.043,CPUs utilized
+PERF 1789514649.330786421 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3218894,,cycles:u,44268977,100.00,0.073,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44260049,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.26,msec,task-clock:u,44261535,100.00,0.043,CPUs utilized
+PERF 1789514652.648625268 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3184050,,cycles:u,44334379,100.00,0.072,GHz
+ibgda_bench_int-417122,2509807,,instructions:u,44326509,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.33,msec,task-clock:u,44329888,100.00,0.043,CPUs utilized
+PERF 1789514655.961055475 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3237785,,cycles:u,44363365,100.00,0.073,GHz
+ibgda_bench_int-417122,2510974,,instructions:u,44368590,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.36,msec,task-clock:u,44364433,100.00,0.043,CPUs utilized
+PERF 1789514659.285565124 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3216976,,cycles:u,44247060,100.00,0.073,GHz
+ibgda_bench_int-417122,2512246,,instructions:u,44245995,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.24,msec,task-clock:u,44242298,100.00,0.043,CPUs utilized
+PERF 1789514662.600716000 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3228367,,cycles:u,44498334,100.00,0.073,GHz
+ibgda_bench_int-417122,2510638,,instructions:u,44493106,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.49,msec,task-clock:u,44487549,100.00,0.043,CPUs utilized
+PERF 1789514665.927620077 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3211317,,cycles:u,44285794,100.00,0.073,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44290737,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.28,msec,task-clock:u,44282251,100.00,0.043,CPUs utilized
+PERF 1789514669.246613231 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3256345,,cycles:u,44382429,100.00,0.073,GHz
+ibgda_bench_int-417122,2512087,,instructions:u,44381150,100.00,0.77,insn per cycle
+ibgda_bench_int-417122,44.37,msec,task-clock:u,44369282,100.00,0.043,CPUs utilized
+PERF 1789514672.571030009 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3223432,,cycles:u,45134692,100.00,0.071,GHz
+ibgda_bench_int-417122,2508641,,instructions:u,45125632,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,45.13,msec,task-clock:u,45127390,100.00,0.044,CPUs utilized
+PERF 1789514675.893994328 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3168986,,cycles:u,44190145,100.00,0.072,GHz
+ibgda_bench_int-417122,2509047,,instructions:u,44189654,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.18,msec,task-clock:u,44181820,100.00,0.043,CPUs utilized
+PERF 1789514679.212635545 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3181392,,cycles:u,45165102,100.00,0.070,GHz
+ibgda_bench_int-417122,2508663,,instructions:u,45155392,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,45.15,msec,task-clock:u,45152175,100.00,0.044,CPUs utilized
+PERF 1789514682.540075090 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3197632,,cycles:u,44608424,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44645707,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.64,msec,task-clock:u,44640329,100.00,0.044,CPUs utilized
+PERF 1789514685.865557764 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3192006,,cycles:u,44497134,100.00,0.072,GHz
+ibgda_bench_int-417122,2511734,,instructions:u,44501596,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.49,msec,task-clock:u,44492722,100.00,0.043,CPUs utilized
+PERF 1789514689.184182307 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3174055,,cycles:u,44328175,100.00,0.072,GHz
+ibgda_bench_int-417122,2511707,,instructions:u,44327537,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.32,msec,task-clock:u,44319571,100.00,0.043,CPUs utilized
+PERF 1789514692.507666831 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3154675,,cycles:u,44625422,100.00,0.071,GHz
+ibgda_bench_int-417122,2510258,,instructions:u,44626849,100.00,0.80,insn per cycle
+ibgda_bench_int-417122,44.62,msec,task-clock:u,44618519,100.00,0.044,CPUs utilized
+PERF 1789514695.827321909 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3205592,,cycles:u,44177625,100.00,0.073,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44168104,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.17,msec,task-clock:u,44169884,100.00,0.043,CPUs utilized
+PERF 1789514699.146390486 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3182590,,cycles:u,44154800,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44153898,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.15,msec,task-clock:u,44150065,100.00,0.043,CPUs utilized
+PERF 1789514702.470191665 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3223102,,cycles:u,46745311,100.00,0.069,GHz
+ibgda_bench_int-417122,2508261,,instructions:u,46769899,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,46.74,msec,task-clock:u,46744172,100.00,0.046,CPUs utilized
+PERF 1789514705.798275628 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3163787,,cycles:u,44267955,100.00,0.071,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44265162,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.26,msec,task-clock:u,44255013,100.00,0.043,CPUs utilized
+PERF 1789514709.131266570 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3166598,,cycles:u,44400162,100.00,0.071,GHz
+ibgda_bench_int-417122,2513033,,instructions:u,44384022,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.38,msec,task-clock:u,44383386,100.00,0.043,CPUs utilized
+PERF 1789514712.448418046 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3197399,,cycles:u,44775519,100.00,0.071,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44759450,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.76,msec,task-clock:u,44760919,100.00,0.044,CPUs utilized
+PERF 1789514715.772487316 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3170993,,cycles:u,44258653,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44256012,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.25,msec,task-clock:u,44246754,100.00,0.043,CPUs utilized
+PERF 1789514719.101198609 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3166099,,cycles:u,44269685,100.00,0.072,GHz
+ibgda_bench_int-417122,2509780,,instructions:u,44266829,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.26,msec,task-clock:u,44263760,100.00,0.043,CPUs utilized
+PERF 1789514722.425325955 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3216562,,cycles:u,44739298,100.00,0.072,GHz
+ibgda_bench_int-417122,2509879,,instructions:u,44738526,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.73,msec,task-clock:u,44733211,100.00,0.044,CPUs utilized
+PERF 1789514725.745317800 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3168363,,cycles:u,44258318,100.00,0.072,GHz
+ibgda_bench_int-417122,2512114,,instructions:u,44256451,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.25,msec,task-clock:u,44251191,100.00,0.043,CPUs utilized
+PERF 1789514729.061969776 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3191801,,cycles:u,44195913,100.00,0.072,GHz
+ibgda_bench_int-417122,2511327,,instructions:u,44200436,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.20,msec,task-clock:u,44197074,100.00,0.043,CPUs utilized
+PERF 1789514732.367517647 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3217725,,cycles:u,45569037,100.00,0.071,GHz
+ibgda_bench_int-417122,2507523,,instructions:u,45555073,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,45.55,msec,task-clock:u,45546745,100.00,0.044,CPUs utilized
+PERF 1789514735.689890597 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3170923,,cycles:u,43473084,100.00,0.073,GHz
+ibgda_bench_int-417122,2512494,,instructions:u,43470527,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,43.47,msec,task-clock:u,43473386,100.00,0.042,CPUs utilized
+PERF 1789514739.015104090 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3171483,,cycles:u,42854278,100.00,0.074,GHz
+ibgda_bench_int-417122,2514394,,instructions:u,42846486,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,42.85,msec,task-clock:u,42854451,100.00,0.042,CPUs utilized
+PERF 1789514742.346675428 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3166757,,cycles:u,44599471,100.00,0.071,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44598099,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.60,msec,task-clock:u,44596188,100.00,0.044,CPUs utilized
+PERF 1789514745.679414319 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3196723,,cycles:u,44310730,100.00,0.072,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44302811,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.30,msec,task-clock:u,44295975,100.00,0.043,CPUs utilized
+PERF 1789514748.999378939 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3208907,,cycles:u,44276098,100.00,0.072,GHz
+ibgda_bench_int-417122,2509400,,instructions:u,44274973,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.28,msec,task-clock:u,44277446,100.00,0.043,CPUs utilized
+PERF 1789514752.325734689 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3210380,,cycles:u,44569484,100.00,0.072,GHz
+ibgda_bench_int-417122,2510638,,instructions:u,44560188,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.55,msec,task-clock:u,44549253,100.00,0.043,CPUs utilized
+PERF 1789514755.652125311 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3233874,,cycles:u,44593439,100.00,0.073,GHz
+ibgda_bench_int-417122,2507880,,instructions:u,44598718,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.59,msec,task-clock:u,44594839,100.00,0.044,CPUs utilized
+PERF 1789514758.974429562 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3171086,,cycles:u,44262146,100.00,0.072,GHz
+ibgda_bench_int-417122,2510258,,instructions:u,44259908,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.26,msec,task-clock:u,44255951,100.00,0.043,CPUs utilized
+PERF 1789514762.300728452 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3243711,,cycles:u,45515645,100.00,0.071,GHz
+ibgda_bench_int-417122,2508287,,instructions:u,45508494,100.00,0.77,insn per cycle
+ibgda_bench_int-417122,45.50,msec,task-clock:u,45501101,100.00,0.044,CPUs utilized
+PERF 1789514765.620182987 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3212080,,cycles:u,44289897,100.00,0.073,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44297156,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.29,msec,task-clock:u,44293812,100.00,0.043,CPUs utilized
+PERF 1789514768.944218893 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3182578,,cycles:u,44320353,100.00,0.072,GHz
+ibgda_bench_int-417122,2510346,,instructions:u,44313252,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.31,msec,task-clock:u,44306985,100.00,0.043,CPUs utilized
+PERF 1789514772.262953998 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3201183,,cycles:u,44938881,100.00,0.071,GHz
+ibgda_bench_int-417122,2511106,,instructions:u,44932296,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.92,msec,task-clock:u,44915449,100.00,0.044,CPUs utilized
+PERF 1789514775.597261944 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3145485,,cycles:u,44227026,100.00,0.071,GHz
+ibgda_bench_int-417122,2511354,,instructions:u,44218848,100.00,0.80,insn per cycle
+ibgda_bench_int-417122,44.21,msec,task-clock:u,44214972,100.00,0.043,CPUs utilized
+PERF 1789514778.918666138 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3180090,,cycles:u,44259529,100.00,0.072,GHz
+ibgda_bench_int-417122,2511707,,instructions:u,44257507,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.25,msec,task-clock:u,44253095,100.00,0.043,CPUs utilized
+PERF 1789514782.244488253 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3230382,,cycles:u,44701160,100.00,0.072,GHz
+ibgda_bench_int-417122,2509878,,instructions:u,44700752,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.69,msec,task-clock:u,44686226,100.00,0.044,CPUs utilized
+PERF 1789514785.573066447 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3186025,,cycles:u,44162381,100.00,0.072,GHz
+ibgda_bench_int-417122,2511734,,instructions:u,44160008,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.15,msec,task-clock:u,44154385,100.00,0.043,CPUs utilized
+PERF 1789514788.908469691 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3157435,,cycles:u,44228297,100.00,0.071,GHz
+ibgda_bench_int-417122,2512344,,instructions:u,44228463,100.00,0.80,insn per cycle
+ibgda_bench_int-417122,44.22,msec,task-clock:u,44219579,100.00,0.043,CPUs utilized
+PERF 1789514792.236009550 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3205238,,cycles:u,45524522,100.00,0.070,GHz
+ibgda_bench_int-417122,2509043,,instructions:u,45529669,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,45.53,msec,task-clock:u,45527456,100.00,0.044,CPUs utilized
+PERF 1789514795.562985294 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3174020,,cycles:u,44290273,100.00,0.072,GHz
+ibgda_bench_int-417122,2509807,,instructions:u,44288599,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.29,msec,task-clock:u,44286589,100.00,0.043,CPUs utilized
+PERF 1789514798.893971824 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3176620,,cycles:u,44236181,100.00,0.072,GHz
+ibgda_bench_int-417122,2510188,,instructions:u,44235085,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.22,msec,task-clock:u,44223171,100.00,0.043,CPUs utilized
+PERF 1789514802.208369409 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3131065,,cycles:u,44442447,100.00,0.070,GHz
+ibgda_bench_int-417122,2509807,,instructions:u,44441414,100.00,0.80,insn per cycle
+ibgda_bench_int-417122,44.44,msec,task-clock:u,44435733,100.00,0.043,CPUs utilized
+PERF 1789514805.526551328 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3169634,,cycles:u,43238712,100.00,0.073,GHz
+ibgda_bench_int-417122,2513634,,instructions:u,43231005,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,43.23,msec,task-clock:u,43229090,100.00,0.042,CPUs utilized
+PERF 1789514808.849478643 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3177724,,cycles:u,44281430,100.00,0.072,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44280278,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.28,msec,task-clock:u,44283347,100.00,0.043,CPUs utilized
+PERF 1789514812.160294927 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3183934,,cycles:u,44485942,100.00,0.072,GHz
+ibgda_bench_int-417122,2510638,,instructions:u,44485033,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.48,msec,task-clock:u,44482675,100.00,0.043,CPUs utilized
+PERF 1789514815.474880669 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3191886,,cycles:u,44207052,100.00,0.072,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44198458,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.20,msec,task-clock:u,44201902,100.00,0.043,CPUs utilized
+PERF 1789514818.798497925 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3147460,,cycles:u,44299398,100.00,0.071,GHz
+ibgda_bench_int-417122,2510638,,instructions:u,44298124,100.00,0.80,insn per cycle
+ibgda_bench_int-417122,44.29,msec,task-clock:u,44294042,100.00,0.043,CPUs utilized
+PERF 1789514822.115125374 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3238800,,cycles:u,46718944,100.00,0.069,GHz
+ibgda_bench_int-417122,2506333,,instructions:u,46712187,100.00,0.77,insn per cycle
+ibgda_bench_int-417122,46.71,msec,task-clock:u,46705640,100.00,0.046,CPUs utilized
+PERF 1789514825.430496853 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3183917,,cycles:u,44363044,100.00,0.072,GHz
+ibgda_bench_int-417122,2509807,,instructions:u,44361193,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.36,msec,task-clock:u,44363186,100.00,0.043,CPUs utilized
+PERF 1789514828.758726474 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3214149,,cycles:u,44350140,100.00,0.072,GHz
+ibgda_bench_int-417122,2510567,,instructions:u,44348521,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.35,msec,task-clock:u,44345797,100.00,0.043,CPUs utilized
+PERF 1789514832.070810969 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3220430,,cycles:u,45797499,100.00,0.070,GHz
+ibgda_bench_int-417122,2508260,,instructions:u,45796633,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,45.79,msec,task-clock:u,45794682,100.00,0.045,CPUs utilized
+PERF 1789514835.386831797 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3189667,,cycles:u,44335773,100.00,0.072,GHz
+ibgda_bench_int-417122,2511327,,instructions:u,44339409,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.34,msec,task-clock:u,44336685,100.00,0.043,CPUs utilized
+PERF 1789514838.709091987 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3193272,,cycles:u,44312949,100.00,0.072,GHz
+ibgda_bench_int-417122,2511327,,instructions:u,44311491,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.31,msec,task-clock:u,44307358,100.00,0.043,CPUs utilized
+PERF 1789514842.042272294 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3227294,,cycles:u,43177531,100.00,0.075,GHz
+ibgda_bench_int-417122,2516365,,instructions:u,43176943,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,43.18,msec,task-clock:u,43175324,100.00,0.042,CPUs utilized
+PERF 1789514845.363702122 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3196539,,cycles:u,44257936,100.00,0.072,GHz
+ibgda_bench_int-417122,2510947,,instructions:u,44250433,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.24,msec,task-clock:u,44244868,100.00,0.043,CPUs utilized
+PERF 1789514848.696959911 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3162255,,cycles:u,44173426,100.00,0.072,GHz
+ibgda_bench_int-417122,2511398,,instructions:u,44171955,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.17,msec,task-clock:u,44174508,100.00,0.043,CPUs utilized
+PERF 1789514852.026463691 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3204390,,cycles:u,44790793,100.00,0.072,GHz
+ibgda_bench_int-417122,2509400,,instructions:u,44790138,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.78,msec,task-clock:u,44782498,100.00,0.044,CPUs utilized
+PERF 1789514855.357810833 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3194736,,cycles:u,44336135,100.00,0.072,GHz
+ibgda_bench_int-417122,2510187,,instructions:u,44333768,100.00,0.79,insn per cycle
+ibgda_bench_int-417122,44.34,msec,task-clock:u,44337315,100.00,0.043,CPUs utilized
+PERF 1789514858.694595549 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3202278,,cycles:u,44440523,100.00,0.072,GHz
+ibgda_bench_int-417122,2511866,,instructions:u,44437206,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.43,msec,task-clock:u,44427229,100.00,0.043,CPUs utilized
+PERF 1789514862.024406178 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3205646,,cycles:u,44704318,100.00,0.072,GHz
+ibgda_bench_int-417122,2511866,,instructions:u,44696526,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.68,msec,task-clock:u,44681041,100.00,0.044,CPUs utilized
+PERF 1789514865.354506706 host=kolyoz58 pid=417122 comm=ibgda_bench_int
+ibgda_bench_int-417122,3219437,,cycles:u,44354084,100.00,0.073,GHz
+ibgda_bench_int-417122,2511327,,instructions:u,44351939,100.00,0.78,insn per cycle
+ibgda_bench_int-417122,44.35,msec,task-clock:u,44348986,100.00,0.043,CPUs utilized
+PERF 1789514870.759703874 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,309840324,,cycles:u,669321979,100.00,0.463,GHz
+ibgda_bench_int-419202,465947,,cycles:u,1453618,100.00,0.321,GHz
+async-419217,108742,,cycles:u,1263585,100.00,0.086,GHz
+ibgda_bench_int-419196,284291262,,instructions:u,669292800,100.00,0.92,insn per cycle
+ibgda_bench_int-419202,260203,,instructions:u,1453618,100.00,0.56,insn per cycle
+async-419217,8676,,instructions:u,1263585,100.00,0.08,insn per cycle
+ibgda_bench_int-419196,669.33,msec,task-clock:u,669325080,100.00,0.653,CPUs utilized
+ibgda_bench_int-419202,1.45,msec,task-clock:u,1453618,100.00,0.001,CPUs utilized
+async-419217,1.26,msec,task-clock:u,1263585,100.00,0.001,CPUs utilized
+PERF 1789514874.100431304 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3175767,,cycles:u,44456734,100.00,0.071,GHz
+ibgda_bench_int-419196,2513227,,instructions:u,44455225,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.45,msec,task-clock:u,44450425,100.00,0.043,CPUs utilized
+PERF 1789514877.435168334 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3151346,,cycles:u,44437568,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44441068,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.43,msec,task-clock:u,44427498,100.00,0.043,CPUs utilized
+PERF 1789514880.766411422 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3165135,,cycles:u,44664222,100.00,0.071,GHz
+ibgda_bench_int-419196,2511354,,instructions:u,44656881,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.65,msec,task-clock:u,44649351,100.00,0.044,CPUs utilized
+PERF 1789514884.066303287 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3177030,,cycles:u,44385492,100.00,0.072,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44381330,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.37,msec,task-clock:u,44372596,100.00,0.043,CPUs utilized
+PERF 1789514887.388723327 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3165345,,cycles:u,44284681,100.00,0.071,GHz
+ibgda_bench_int-419196,2512538,,instructions:u,44282930,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.28,msec,task-clock:u,44279321,100.00,0.043,CPUs utilized
+PERF 1789514890.719307657 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3171786,,cycles:u,44348799,100.00,0.072,GHz
+ibgda_bench_int-419196,2512467,,instructions:u,44347832,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44346379,100.00,0.043,CPUs utilized
+PERF 1789514894.046873684 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3097538,,cycles:u,44213740,100.00,0.070,GHz
+ibgda_bench_int-419196,2512494,,instructions:u,44203384,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.20,msec,task-clock:u,44197420,100.00,0.043,CPUs utilized
+PERF 1789514897.369861795 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3170815,,cycles:u,44389490,100.00,0.071,GHz
+ibgda_bench_int-419196,2512087,,instructions:u,44388260,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.38,msec,task-clock:u,44379116,100.00,0.043,CPUs utilized
+PERF 1789514900.694386446 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3148247,,cycles:u,44369321,100.00,0.071,GHz
+ibgda_bench_int-419196,2511734,,instructions:u,44369698,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.37,msec,task-clock:u,44366302,100.00,0.043,CPUs utilized
+PERF 1789514904.024590538 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3188388,,cycles:u,44406915,100.00,0.072,GHz
+ibgda_bench_int-419196,2512114,,instructions:u,44409272,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.40,msec,task-clock:u,44403092,100.00,0.043,CPUs utilized
+PERF 1789514907.347453505 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3169095,,cycles:u,44416717,100.00,0.071,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44408635,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.40,msec,task-clock:u,44396391,100.00,0.043,CPUs utilized
+PERF 1789514910.676853857 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3187718,,cycles:u,44268366,100.00,0.072,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44251796,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.25,msec,task-clock:u,44245828,100.00,0.043,CPUs utilized
+PERF 1789514914.007126870 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3093376,,cycles:u,44238387,100.00,0.070,GHz
+ibgda_bench_int-419196,2513033,,instructions:u,44243596,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.24,msec,task-clock:u,44238716,100.00,0.043,CPUs utilized
+PERF 1789514917.336057174 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3136173,,cycles:u,44301658,100.00,0.071,GHz
+ibgda_bench_int-419196,2512344,,instructions:u,44301556,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.29,msec,task-clock:u,44292824,100.00,0.043,CPUs utilized
+PERF 1789514920.663101477 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3128584,,cycles:u,44311024,100.00,0.071,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44310459,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.31,msec,task-clock:u,44307037,100.00,0.043,CPUs utilized
+PERF 1789514923.992517101 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3162403,,cycles:u,44363258,100.00,0.071,GHz
+ibgda_bench_int-419196,2511805,,instructions:u,44355861,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.36,msec,task-clock:u,44357531,100.00,0.043,CPUs utilized
+PERF 1789514927.327342063 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3151297,,cycles:u,44349657,100.00,0.071,GHz
+ibgda_bench_int-419196,2512087,,instructions:u,44342348,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.34,msec,task-clock:u,44338559,100.00,0.043,CPUs utilized
+PERF 1789514930.656853748 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3162440,,cycles:u,44278757,100.00,0.071,GHz
+ibgda_bench_int-419196,2512087,,instructions:u,44277795,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.27,msec,task-clock:u,44273516,100.00,0.043,CPUs utilized
+PERF 1789514933.986494279 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3193218,,cycles:u,45049494,100.00,0.071,GHz
+ibgda_bench_int-419196,2510198,,instructions:u,45040380,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,45.04,msec,task-clock:u,45042306,100.00,0.044,CPUs utilized
+PERF 1789514937.317442293 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3131945,,cycles:u,44288091,100.00,0.071,GHz
+ibgda_bench_int-419196,2513006,,instructions:u,44285793,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.30,msec,task-clock:u,44303316,100.00,0.043,CPUs utilized
+PERF 1789514940.646631069 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3216872,,cycles:u,45730082,100.00,0.070,GHz
+ibgda_bench_int-419196,2508640,,instructions:u,45735992,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,45.73,msec,task-clock:u,45732034,100.00,0.045,CPUs utilized
+PERF 1789514943.975334935 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3124947,,cycles:u,44250077,100.00,0.071,GHz
+ibgda_bench_int-419196,2510947,,instructions:u,44241712,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.24,msec,task-clock:u,44242102,100.00,0.043,CPUs utilized
+PERF 1789514947.299184718 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3157401,,cycles:u,44441397,100.00,0.071,GHz
+ibgda_bench_int-419196,2509498,,instructions:u,44440480,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.44,msec,task-clock:u,44443585,100.00,0.043,CPUs utilized
+PERF 1789514950.626605091 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3107844,,cycles:u,44232210,100.00,0.070,GHz
+ibgda_bench_int-419196,2510160,,instructions:u,44227214,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.23,msec,task-clock:u,44225230,100.00,0.043,CPUs utilized
+PERF 1789514953.940264878 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3107240,,cycles:u,44247254,100.00,0.070,GHz
+ibgda_bench_int-419196,2510258,,instructions:u,44253236,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.25,msec,task-clock:u,44250341,100.00,0.043,CPUs utilized
+PERF 1789514957.263372909 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3166439,,cycles:u,44361496,100.00,0.071,GHz
+ibgda_bench_int-419196,2509807,,instructions:u,44360602,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.36,msec,task-clock:u,44356503,100.00,0.043,CPUs utilized
+PERF 1789514960.581940598 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3174376,,cycles:u,44507593,100.00,0.071,GHz
+ibgda_bench_int-419196,2511893,,instructions:u,44505623,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.50,msec,task-clock:u,44500131,100.00,0.043,CPUs utilized
+PERF 1789514963.907504343 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3159827,,cycles:u,44188687,100.00,0.072,GHz
+ibgda_bench_int-419196,2510187,,instructions:u,44192646,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.18,msec,task-clock:u,44183016,100.00,0.043,CPUs utilized
+PERF 1789514967.223323833 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3156546,,cycles:u,44304649,100.00,0.071,GHz
+ibgda_bench_int-419196,2511106,,instructions:u,44303556,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.31,msec,task-clock:u,44305894,100.00,0.043,CPUs utilized
+PERF 1789514970.551468019 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3184474,,cycles:u,44466192,100.00,0.072,GHz
+ibgda_bench_int-419196,2512653,,instructions:u,44459103,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.45,msec,task-clock:u,44450704,100.00,0.043,CPUs utilized
+PERF 1789514973.871827605 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3172256,,cycles:u,44407914,100.00,0.071,GHz
+ibgda_bench_int-419196,2510947,,instructions:u,44404799,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.40,msec,task-clock:u,44400149,100.00,0.043,CPUs utilized
+PERF 1789514977.193057825 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3202441,,cycles:u,44350484,100.00,0.072,GHz
+ibgda_bench_int-419196,2511018,,instructions:u,44362487,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44353769,100.00,0.043,CPUs utilized
+PERF 1789514980.513620690 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3151422,,cycles:u,44255865,100.00,0.071,GHz
+ibgda_bench_int-419196,2509807,,instructions:u,44260770,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.26,msec,task-clock:u,44257393,100.00,0.043,CPUs utilized
+PERF 1789514983.833945840 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3146374,,cycles:u,44283007,100.00,0.071,GHz
+ibgda_bench_int-419196,2511018,,instructions:u,44281290,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.28,msec,task-clock:u,44277852,100.00,0.043,CPUs utilized
+PERF 1789514987.159188403 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3162395,,cycles:u,44314589,100.00,0.071,GHz
+ibgda_bench_int-419196,2511354,,instructions:u,44314034,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.31,msec,task-clock:u,44310062,100.00,0.043,CPUs utilized
+PERF 1789514990.477254841 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3195520,,cycles:u,44447365,100.00,0.072,GHz
+ibgda_bench_int-419202,32606,,cycles:u,117834,100.00,0.277,GHz
+ibgda_bench_int-419196,2510568,,instructions:u,44447452,100.00,0.79,insn per cycle
+ibgda_bench_int-419202,2382,,instructions:u,117834,100.00,0.07,insn per cycle
+ibgda_bench_int-419196,44.43,msec,task-clock:u,44433984,100.00,0.043,CPUs utilized
+ibgda_bench_int-419202,0.12,msec,task-clock:u,117834,100.00,0.000,CPUs utilized
+PERF 1789514993.794506356 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3173345,,cycles:u,45026055,100.00,0.070,GHz
+ibgda_bench_int-419196,2507893,,instructions:u,45023181,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,45.01,msec,task-clock:u,45012732,100.00,0.044,CPUs utilized
+PERF 1789514997.129247450 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3169716,,cycles:u,44457444,100.00,0.071,GHz
+ibgda_bench_int-419196,2510187,,instructions:u,44449487,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.45,msec,task-clock:u,44452419,100.00,0.043,CPUs utilized
+PERF 1789515000.446024401 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3239111,,cycles:u,44535786,100.00,0.073,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44545022,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.54,msec,task-clock:u,44536594,100.00,0.043,CPUs utilized
+PERF 1789515003.775089669 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3189213,,cycles:u,44254491,100.00,0.072,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44251112,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.24,msec,task-clock:u,44242842,100.00,0.043,CPUs utilized
+PERF 1789515007.094997661 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3163532,,cycles:u,44300768,100.00,0.071,GHz
+ibgda_bench_int-419196,2511398,,instructions:u,44297860,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.29,msec,task-clock:u,44293238,100.00,0.043,CPUs utilized
+PERF 1789515010.423635730 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3211163,,cycles:u,44599073,100.00,0.072,GHz
+ibgda_bench_int-419196,2509047,,instructions:u,44597421,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.60,msec,task-clock:u,44603181,100.00,0.044,CPUs utilized
+PERF 1789515013.746155201 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3237423,,cycles:u,44496419,100.00,0.073,GHz
+ibgda_bench_int-419196,2510638,,instructions:u,44485030,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.48,msec,task-clock:u,44477731,100.00,0.043,CPUs utilized
+PERF 1789515017.060571467 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3145853,,cycles:u,44260197,100.00,0.071,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44251391,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.25,msec,task-clock:u,44254258,100.00,0.043,CPUs utilized
+PERF 1789515020.379421417 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3148977,,cycles:u,44202305,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44201538,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.21,msec,task-clock:u,44205159,100.00,0.043,CPUs utilized
+PERF 1789515023.687972295 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3122809,,cycles:u,44361855,100.00,0.070,GHz
+ibgda_bench_int-419196,2510187,,instructions:u,44353907,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44348290,100.00,0.043,CPUs utilized
+PERF 1789515027.016590278 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3143746,,cycles:u,44432333,100.00,0.071,GHz
+ibgda_bench_int-419196,2510947,,instructions:u,44437600,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.44,msec,task-clock:u,44435193,100.00,0.043,CPUs utilized
+PERF 1789515030.334405817 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3196082,,cycles:u,44374960,100.00,0.072,GHz
+ibgda_bench_int-419196,2510947,,instructions:u,44373744,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.37,msec,task-clock:u,44366466,100.00,0.043,CPUs utilized
+PERF 1789515033.653681235 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3140354,,cycles:u,44324072,100.00,0.071,GHz
+ibgda_bench_int-419196,2510947,,instructions:u,44329142,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.32,msec,task-clock:u,44317581,100.00,0.043,CPUs utilized
+PERF 1789515036.985017173 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3149398,,cycles:u,44358128,100.00,0.071,GHz
+ibgda_bench_int-419196,2511177,,instructions:u,44357709,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44353934,100.00,0.043,CPUs utilized
+PERF 1789515040.313879989 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3137843,,cycles:u,43610301,100.00,0.072,GHz
+ibgda_bench_int-419196,2512467,,instructions:u,43609101,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,43.61,msec,task-clock:u,43611959,100.00,0.043,CPUs utilized
+PERF 1789515043.624297539 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3164979,,cycles:u,44402326,100.00,0.071,GHz
+ibgda_bench_int-419196,2511557,,instructions:u,44406969,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.39,msec,task-clock:u,44390711,100.00,0.043,CPUs utilized
+PERF 1789515046.941732642 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3149497,,cycles:u,44397914,100.00,0.071,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44397418,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.39,msec,task-clock:u,44393642,100.00,0.043,CPUs utilized
+PERF 1789515050.261766227 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3158747,,cycles:u,44380295,100.00,0.071,GHz
+ibgda_bench_int-419196,2512246,,instructions:u,44386085,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.38,msec,task-clock:u,44382757,100.00,0.043,CPUs utilized
+PERF 1789515053.588419138 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3166550,,cycles:u,44274557,100.00,0.072,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44263539,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.25,msec,task-clock:u,44251955,100.00,0.043,CPUs utilized
+PERF 1789515056.913908141 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3124111,,cycles:u,44229092,100.00,0.071,GHz
+ibgda_bench_int-419196,2510187,,instructions:u,44227545,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.23,msec,task-clock:u,44225037,100.00,0.043,CPUs utilized
+PERF 1789515060.239569867 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3197591,,cycles:u,45236647,100.00,0.071,GHz
+ibgda_bench_int-419196,2509047,,instructions:u,45236822,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,45.24,msec,task-clock:u,45240138,100.00,0.044,CPUs utilized
+PERF 1789515063.564462981 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3168266,,cycles:u,44361660,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44360287,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44347947,100.00,0.043,CPUs utilized
+PERF 1789515066.887566503 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3107513,,cycles:u,44328855,100.00,0.070,GHz
+ibgda_bench_int-419196,2510187,,instructions:u,44321881,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.32,msec,task-clock:u,44315343,100.00,0.043,CPUs utilized
+PERF 1789515070.208320160 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3146861,,cycles:u,44333606,100.00,0.071,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44332160,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.33,msec,task-clock:u,44329664,100.00,0.043,CPUs utilized
+PERF 1789515073.534889664 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3164890,,cycles:u,44362736,100.00,0.071,GHz
+ibgda_bench_int-419196,2511018,,instructions:u,44351834,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.33,msec,task-clock:u,44327281,100.00,0.043,CPUs utilized
+PERF 1789515076.863086168 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3189690,,cycles:u,44461669,100.00,0.072,GHz
+ibgda_bench_int-419196,2512114,,instructions:u,44461886,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.46,msec,task-clock:u,44456735,100.00,0.043,CPUs utilized
+PERF 1789515080.194020182 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3158904,,cycles:u,44405165,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44395910,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.39,msec,task-clock:u,44392998,100.00,0.043,CPUs utilized
+PERF 1789515083.515947377 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3138299,,cycles:u,44382868,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44381770,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.38,msec,task-clock:u,44379473,100.00,0.043,CPUs utilized
+PERF 1789515086.840967996 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3107546,,cycles:u,44234411,100.00,0.070,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44239660,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.24,msec,task-clock:u,44239000,100.00,0.043,CPUs utilized
+PERF 1789515090.162616690 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3190577,,cycles:u,45128121,100.00,0.071,GHz
+ibgda_bench_int-419196,2510210,,instructions:u,45111623,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,45.11,msec,task-clock:u,45105005,100.00,0.044,CPUs utilized
+PERF 1789515093.491745948 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3160220,,cycles:u,44313077,100.00,0.071,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44296534,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.30,msec,task-clock:u,44299011,100.00,0.043,CPUs utilized
+PERF 1789515096.828828980 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3213494,,cycles:u,44525947,100.00,0.072,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44531308,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.53,msec,task-clock:u,44534273,100.00,0.043,CPUs utilized
+PERF 1789515100.152903986 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3122287,,cycles:u,43548816,100.00,0.072,GHz
+ibgda_bench_int-419196,2513634,,instructions:u,43541611,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,43.54,msec,task-clock:u,43541833,100.00,0.042,CPUs utilized
+PERF 1789515103.477795632 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3116921,,cycles:u,44219215,100.00,0.071,GHz
+ibgda_bench_int-419196,2511425,,instructions:u,44218164,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.21,msec,task-clock:u,44207823,100.00,0.043,CPUs utilized
+PERF 1789515106.798000312 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3141305,,cycles:u,44384351,100.00,0.071,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44392511,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.39,msec,task-clock:u,44390329,100.00,0.043,CPUs utilized
+PERF 1789515110.122779850 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3189429,,cycles:u,43063229,100.00,0.074,GHz
+ibgda_bench_int-419196,2515375,,instructions:u,43046665,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,43.04,msec,task-clock:u,43044922,100.00,0.042,CPUs utilized
+PERF 1789515113.446929489 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3170168,,cycles:u,44328441,100.00,0.072,GHz
+ibgda_bench_int-419196,2512494,,instructions:u,44327100,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.32,msec,task-clock:u,44318292,100.00,0.043,CPUs utilized
+PERF 1789515116.772148954 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3189442,,cycles:u,44294563,100.00,0.072,GHz
+ibgda_bench_int-419196,2512847,,instructions:u,44292943,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.30,msec,task-clock:u,44296669,100.00,0.043,CPUs utilized
+PERF 1789515120.102069931 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3119560,,cycles:u,42935324,100.00,0.073,GHz
+ibgda_bench_int-419196,2516322,,instructions:u,42934915,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,42.92,msec,task-clock:u,42921115,100.00,0.042,CPUs utilized
+PERF 1789515123.426186591 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3206001,,cycles:u,44417569,100.00,0.072,GHz
+ibgda_bench_int-419196,2513033,,instructions:u,44407517,100.00,0.78,insn per cycle
+ibgda_bench_int-419196,44.40,msec,task-clock:u,44399275,100.00,0.043,CPUs utilized
+PERF 1789515126.760173911 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3136381,,cycles:u,44352775,100.00,0.071,GHz
+ibgda_bench_int-419196,2512087,,instructions:u,44351821,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.35,msec,task-clock:u,44345599,100.00,0.043,CPUs utilized
+PERF 1789515130.089518670 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3117445,,cycles:u,44245083,100.00,0.070,GHz
+ibgda_bench_int-419196,2511486,,instructions:u,44237852,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.26,msec,task-clock:u,44257134,100.00,0.043,CPUs utilized
+PERF 1789515133.403888960 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3133198,,cycles:u,44458192,100.00,0.071,GHz
+ibgda_bench_int-419196,2512538,,instructions:u,44447175,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.44,msec,task-clock:u,44435322,100.00,0.043,CPUs utilized
+PERF 1789515136.738854670 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3135878,,cycles:u,44483810,100.00,0.070,GHz
+ibgda_bench_int-419196,2511893,,instructions:u,44482915,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.49,msec,task-clock:u,44485616,100.00,0.043,CPUs utilized
+PERF 1789515140.069275781 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3098793,,cycles:u,44464632,100.00,0.070,GHz
+ibgda_bench_int-419196,2511707,,instructions:u,44468163,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.46,msec,task-clock:u,44462296,100.00,0.043,CPUs utilized
+PERF 1789515143.394861940 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3120334,,cycles:u,44366738,100.00,0.070,GHz
+ibgda_bench_int-419196,2511734,,instructions:u,44365215,100.00,0.80,insn per cycle
+ibgda_bench_int-419196,44.36,msec,task-clock:u,44360139,100.00,0.043,CPUs utilized
+PERF 1789515146.719826228 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3161561,,cycles:u,44298521,100.00,0.071,GHz
+ibgda_bench_int-419196,2511734,,instructions:u,44302151,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.30,msec,task-clock:u,44300115,100.00,0.043,CPUs utilized
+PERF 1789515150.052170826 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3109126,,cycles:u,44240391,100.00,0.070,GHz
+ibgda_bench_int-419196,2511866,,instructions:u,44239384,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.24,msec,task-clock:u,44242127,100.00,0.043,CPUs utilized
+PERF 1789515153.368573441 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3165959,,cycles:u,44539127,100.00,0.071,GHz
+ibgda_bench_int-419196,2509400,,instructions:u,44538334,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.54,msec,task-clock:u,44538031,100.00,0.043,CPUs utilized
+PERF 1789515156.696425366 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3108142,,cycles:u,44363408,100.00,0.070,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44361249,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.36,msec,task-clock:u,44358682,100.00,0.043,CPUs utilized
+PERF 1789515160.025335113 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3189975,,cycles:u,44432167,100.00,0.072,GHz
+ibgda_bench_int-419196,2510567,,instructions:u,44431229,100.00,0.79,insn per cycle
+ibgda_bench_int-419196,44.43,msec,task-clock:u,44428521,100.00,0.043,CPUs utilized
+PERF 1789515163.347601535 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3077167,,cycles:u,44097188,100.00,0.070,GHz
+ibgda_bench_int-419196,2511018,,instructions:u,44096057,100.00,0.82,insn per cycle
+ibgda_bench_int-419196,44.09,msec,task-clock:u,44087694,100.00,0.043,CPUs utilized
+PERF 1789515166.665026746 host=kolyoz58 pid=419196 comm=ibgda_bench_int
+ibgda_bench_int-419196,3109682,,cycles:u,44236404,100.00,0.070,GHz
+ibgda_bench_int-419196,2511327,,instructions:u,44235020,100.00,0.81,insn per cycle
+ibgda_bench_int-419196,44.23,msec,task-clock:u,44231256,100.00,0.043,CPUs utilized
+PERF 1789515174.147015588 host=kolyoz58 pid=420805 comm=ibgda_bench_int
+ibgda_bench_int-420805,248752691,,cycles:u,624684533,100.00,0.398,GHz
+ibgda_bench_int-420811,542923,,cycles:u,1883261,100.00,0.288,GHz
+async-420821,2590539,,cycles:u,15219993,100.00,0.170,GHz
+ibgda_bench_int-420805,253202423,,instructions:u,624505612,100.00,1.02,insn per cycle
+ibgda_bench_int-420811,274959,,instructions:u,1883261,100.00,0.51,insn per cycle
+async-420821,1599630,,instructions:u,15219993,100.00,0.62,insn per cycle
+ibgda_bench_int-420805,624.32,msec,task-clock:u,624320971,100.00,0.608,CPUs utilized
+ibgda_bench_int-420811,1.88,msec,task-clock:u,1883261,100.00,0.002,CPUs utilized
+async-420821,15.22,msec,task-clock:u,15219993,100.00,0.015,CPUs utilized
+PERF 1789515177.484602408 host=kolyoz58 pid=420805 comm=ibgda_bench_int
+ibgda_bench_int-420805,168.79,msec,task-clock:u,168785709,100.00,0.165,CPUs utilized
+PERF 1789515182.900222957 host=kolyoz58 pid=420883 comm=ibgda_bench_int
+ibgda_bench_int-420883,306865944,,cycles:u,673848133,100.00,0.455,GHz
+async-420920,133741,,cycles:u,1833821,100.00,0.073,GHz
+ibgda_bench_int-420883,295847018,,instructions:u,673907441,100.00,0.96,insn per cycle
+async-420920,14006,,instructions:u,1833821,100.00,0.10,insn per cycle
+ibgda_bench_int-420883,673.91,msec,task-clock:u,673908824,100.00,0.657,CPUs utilized
+async-420920,1.83,msec,task-clock:u,1833821,100.00,0.002,CPUs utilized
+PERF 1789515186.236240091 host=kolyoz58 pid=420883 comm=ibgda_bench_int
+ibgda_bench_int-420883,3385507374,,cycles:u,1574613375,100.00,2.150,GHz
+cuda-EvtHandlr-420938,216957,,cycles:u,946463,100.00,0.229,GHz
+ibgda_bench_int-420883,7117735487,,instructions:u,1574707089,100.00,2.10,insn per cycle
+cuda-EvtHandlr-420938,59003,,instructions:u,946463,100.00,0.27,insn per cycle
+ibgda_bench_int-420883,1574.61,msec,task-clock:u,1574610241,100.00,1.534,CPUs utilized
+cuda-EvtHandlr-420938,0.95,msec,task-clock:u,946463,100.00,0.001,CPUs utilized
+PERF 1789515191.664437245 host=kolyoz58 pid=420989 comm=ibgda_bench_int
+ibgda_bench_int-420989,174687536,,cycles:u,717432042,100.00,0.243,GHz
+ibgda_bench_int-421006,1196545,,cycles:u,3281777,100.00,0.365,GHz
+ibgda_bench_int-420989,246709326,,instructions:u,717338341,100.00,1.41,insn per cycle
+ibgda_bench_int-421006,981725,,instructions:u,3281777,100.00,0.82,insn per cycle
+ibgda_bench_int-420989,717.43,msec,task-clock:u,717426134,100.00,0.699,CPUs utilized
+ibgda_bench_int-421006,3.28,msec,task-clock:u,3281777,100.00,0.003,CPUs utilized
+PERF 1789515194.988190062 host=kolyoz58 pid=420989 comm=ibgda_bench_int
+ibgda_bench_int-420989,2854199934,,cycles:u,1524972515,100.00,1.870,GHz
+ibgda_bench_int-421029,342950,,cycles:u,1741685,100.00,0.197,GHz
+ibgda_bench_int-420989,5720344391,,instructions:u,1525499916,100.00,2.00,insn per cycle
+ibgda_bench_int-421029,66304,,instructions:u,1741685,100.00,0.19,insn per cycle
+ibgda_bench_int-420989,1526.00,msec,task-clock:u,1525997793,100.00,1.487,CPUs utilized
+async-421012,0.03,msec,task-clock:u,30614,100.00,0.000,CPUs utilized
+ibgda_bench_int-421029,1.74,msec,task-clock:u,1741685,100.00,0.002,CPUs utilized
+PERF 1789515200.410287589 host=kolyoz58 pid=421069 comm=ibgda_bench_int
+ibgda_bench_int-421069,245914789,,cycles:u,626165697,100.00,0.392,GHz
+ibgda_bench_int-421075,422334,,cycles:u,1278415,100.00,0.330,GHz
+ibgda_bench_int-421069,232346472,,instructions:u,626371013,100.00,0.94,insn per cycle
+ibgda_bench_int-421075,239604,,instructions:u,1278415,100.00,0.57,insn per cycle
+ibgda_bench_int-421069,626.58,msec,task-clock:u,626575198,100.00,0.611,CPUs utilized
+ibgda_bench_int-421075,1.28,msec,task-clock:u,1278415,100.00,0.001,CPUs utilized
+PERF 1789515203.735114607 host=kolyoz58 pid=421069 comm=ibgda_bench_int
+ibgda_bench_int-421069,1392066875,,cycles:u,809194840,100.00,1.722,GHz
+ibgda_bench_int-421075,759791,,cycles:u,1770894,100.00,0.429,GHz
+async-421091,22880557,,cycles:u,74404255,100.00,0.308,GHz
+cuda-EvtHandlr-421100,171778,,cycles:u,811793,100.00,0.212,GHz
+ibgda_bench_int-421111,1311263614,,cycles:u,552043736,100.00,2.378,GHz
+ibgda_bench_int-421069,5681656097,,instructions:u,808899929,100.00,4.08,insn per cycle
+ibgda_bench_int-421075,328072,,instructions:u,1770894,100.00,0.43,insn per cycle
+async-421091,29785908,,instructions:u,74404255,100.00,1.30,insn per cycle
+cuda-EvtHandlr-421100,48402,,instructions:u,811793,100.00,0.28,insn per cycle
+ibgda_bench_int-421111,61737146,,instructions:u,551666719,100.00,0.05,insn per cycle
+ibgda_bench_int-421069,808.54,msec,task-clock:u,808542366,100.00,0.789,CPUs utilized
+ibgda_bench_int-421075,1.77,msec,task-clock:u,1770894,100.00,0.002,CPUs utilized
+cuda00005800017-421085,0.16,msec,task-clock:u,155845,100.00,0.000,CPUs utilized
+async-421091,74.40,msec,task-clock:u,74404255,100.00,0.073,CPUs utilized
+cuda-EvtHandlr-421100,0.81,msec,task-clock:u,811793,100.00,0.001,CPUs utilized
+ibgda_bench_int-421111,551.36,msec,task-clock:u,551363647,100.00,0.538,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.8263 ON kolyoz58 CANCELLED AT 2026-09-16T02:33:26 ***
+srun: error: kolyoz58: task 0: Killed

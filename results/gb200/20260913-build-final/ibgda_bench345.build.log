@@ -1,0 +1,6 @@
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench.cu(1018): warning #177-D: variable "AQ_MAXN" was declared but never referenced
+      const int AQ_MAXN = 131072;
+                ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+

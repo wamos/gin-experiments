@@ -1,0 +1,21 @@
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[mgda] RTT host=kolyoz58 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.3
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[bench] GEOM producers_per_queue=0 queues=2 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0

@@ -1,0 +1,151 @@
+---------------------------------------------------------------------------------------
+Post List requested - CQ moderation will be the size of the post list
+---------------------------------------------------------------------------------------
+                    RDMA_Write Post List BW Test
+ Dual-port       : OFF		Device         : mlx5_0
+ Number of qps   : 64		Transport type : IB
+ Connection type : DC		Using SRQ      : ON
+ PCIe relax order: ON		Lock-free      : OFF
+ ibv_wr* API     : ON		Using Enhanced Reorder      : OFF
+ TX depth        : 128
+ Post List       : 16
+ CQ Moderation   : 16
+ CQE Poll Batch  : Dynamic
+ Mtu             : 4096[B]
+ Link type       : IB
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0x2607 QPN 0x10a83 PSN 0xbdb7ee RKey 0x1a1d00 VAddr 0x007f9c9ad8c000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a84 PSN 0x368e40 RKey 0x1a1d00 VAddr 0x007f9c9ad8d000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a85 PSN 0x79928a RKey 0x1a1d00 VAddr 0x007f9c9ad8e000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a86 PSN 0xca0011 RKey 0x1a1d00 VAddr 0x007f9c9ad8f000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a87 PSN 0x2f0350 RKey 0x1a1d00 VAddr 0x007f9c9ad90000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a88 PSN 0x569e72 RKey 0x1a1d00 VAddr 0x007f9c9ad91000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a89 PSN 0x3da3e9 RKey 0x1a1d00 VAddr 0x007f9c9ad92000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8a PSN 0x135c2e RKey 0x1a1d00 VAddr 0x007f9c9ad93000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8b PSN 0x466d3a RKey 0x1a1d00 VAddr 0x007f9c9ad94000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8c PSN 0x5d1b34 RKey 0x1a1d00 VAddr 0x007f9c9ad95000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8d PSN 0x1682c8 RKey 0x1a1d00 VAddr 0x007f9c9ad96000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8e PSN 0xb01fbb RKey 0x1a1d00 VAddr 0x007f9c9ad97000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a8f PSN 0xec728b RKey 0x1a1d00 VAddr 0x007f9c9ad98000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a90 PSN 0x590dc RKey 0x1a1d00 VAddr 0x007f9c9ad99000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a91 PSN 0xd3da6a RKey 0x1a1d00 VAddr 0x007f9c9ad9a000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a92 PSN 0x710ae6 RKey 0x1a1d00 VAddr 0x007f9c9ad9b000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a93 PSN 0x18c303 RKey 0x1a1d00 VAddr 0x007f9c9ad9c000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a94 PSN 0xe75201 RKey 0x1a1d00 VAddr 0x007f9c9ad9d000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a95 PSN 0xfa0f48 RKey 0x1a1d00 VAddr 0x007f9c9ad9e000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a96 PSN 0xd59a95 RKey 0x1a1d00 VAddr 0x007f9c9ad9f000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a97 PSN 0xfb08d2 RKey 0x1a1d00 VAddr 0x007f9c9ada0000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a98 PSN 0x506939 RKey 0x1a1d00 VAddr 0x007f9c9ada1000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a99 PSN 0x77aa9 RKey 0x1a1d00 VAddr 0x007f9c9ada2000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9a PSN 0xac4fd RKey 0x1a1d00 VAddr 0x007f9c9ada3000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9b PSN 0x745eba RKey 0x1a1d00 VAddr 0x007f9c9ada4000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9c PSN 0xdea4fd RKey 0x1a1d00 VAddr 0x007f9c9ada5000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9d PSN 0xa385da RKey 0x1a1d00 VAddr 0x007f9c9ada6000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9e PSN 0xe7ad54 RKey 0x1a1d00 VAddr 0x007f9c9ada7000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10a9f PSN 0x39bee3 RKey 0x1a1d00 VAddr 0x007f9c9ada8000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa0 PSN 0xea3fa9 RKey 0x1a1d00 VAddr 0x007f9c9ada9000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa1 PSN 0xd1ff0b RKey 0x1a1d00 VAddr 0x007f9c9adaa000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa2 PSN 0xfca09e RKey 0x1a1d00 VAddr 0x007f9c9adab000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa3 PSN 0xf2543b RKey 0x1a1d00 VAddr 0x007f9c9adac000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa4 PSN 0x4bc5a0 RKey 0x1a1d00 VAddr 0x007f9c9adad000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa5 PSN 0x50a1c6 RKey 0x1a1d00 VAddr 0x007f9c9adae000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa6 PSN 0x7bcda4 RKey 0x1a1d00 VAddr 0x007f9c9adaf000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa7 PSN 0xa93887 RKey 0x1a1d00 VAddr 0x007f9c9adb0000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa8 PSN 0xbefb8d RKey 0x1a1d00 VAddr 0x007f9c9adb1000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aa9 PSN 0x6a6d0c RKey 0x1a1d00 VAddr 0x007f9c9adb2000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aaa PSN 0x884a04 RKey 0x1a1d00 VAddr 0x007f9c9adb3000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aab PSN 0x98c90b RKey 0x1a1d00 VAddr 0x007f9c9adb4000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aac PSN 0x3ea6c4 RKey 0x1a1d00 VAddr 0x007f9c9adb5000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aad PSN 0x6c010e RKey 0x1a1d00 VAddr 0x007f9c9adb6000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aae PSN 0x6f1661 RKey 0x1a1d00 VAddr 0x007f9c9adb7000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aaf PSN 0x4e5bd2 RKey 0x1a1d00 VAddr 0x007f9c9adb8000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab0 PSN 0x5139c6 RKey 0x1a1d00 VAddr 0x007f9c9adb9000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab1 PSN 0x1dde85 RKey 0x1a1d00 VAddr 0x007f9c9adba000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab2 PSN 0x96f3ba RKey 0x1a1d00 VAddr 0x007f9c9adbb000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab3 PSN 0x7bf9b RKey 0x1a1d00 VAddr 0x007f9c9adbc000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab4 PSN 0x7c86e3 RKey 0x1a1d00 VAddr 0x007f9c9adbd000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab5 PSN 0xdd01ae RKey 0x1a1d00 VAddr 0x007f9c9adbe000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab6 PSN 0xaefbd9 RKey 0x1a1d00 VAddr 0x007f9c9adbf000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab7 PSN 0x989060 RKey 0x1a1d00 VAddr 0x007f9c9adc0000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab8 PSN 0x16bafa RKey 0x1a1d00 VAddr 0x007f9c9adc1000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ab9 PSN 0xb7f2e6 RKey 0x1a1d00 VAddr 0x007f9c9adc2000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10aba PSN 0xf10ee2 RKey 0x1a1d00 VAddr 0x007f9c9adc3000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10abb PSN 0xbc0a84 RKey 0x1a1d00 VAddr 0x007f9c9adc4000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10abc PSN 0x8d025c RKey 0x1a1d00 VAddr 0x007f9c9adc5000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10abd PSN 0xfe06dd RKey 0x1a1d00 VAddr 0x007f9c9adc6000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10abe PSN 0x4c480b RKey 0x1a1d00 VAddr 0x007f9c9adc7000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10abf PSN 0x18a698 RKey 0x1a1d00 VAddr 0x007f9c9adc8000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ac0 PSN 0x1c59cf RKey 0x1a1d00 VAddr 0x007f9c9adc9000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ac1 PSN 0x90287a RKey 0x1a1d00 VAddr 0x007f9c9adca000 SRQn 00000000
+ local address: LID 0x2607 QPN 0x10ac2 PSN 0x1ccb6a RKey 0x1a1d00 VAddr 0x007f9c9adcb000 SRQn 00000000
+ remote address: LID 0x1190 QPN 0x1167a PSN 0xb8a3e RKey 0x00f500 VAddr 0x007f666bd47000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1167b PSN 0xcfa50 RKey 0x00f500 VAddr 0x007f666bd48000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1167c PSN 0x9bf55a RKey 0x00f500 VAddr 0x007f666bd49000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1167d PSN 0xf4f2a1 RKey 0x00f500 VAddr 0x007f666bd4a000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1167e PSN 0x25aaa0 RKey 0x00f500 VAddr 0x007f666bd4b000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1167f PSN 0x6dbb82 RKey 0x00f500 VAddr 0x007f666bd4c000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11680 PSN 0xf163b9 RKey 0x00f500 VAddr 0x007f666bd4d000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11681 PSN 0xb0e7be RKey 0x00f500 VAddr 0x007f666bd4e000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11682 PSN 0x7e398a RKey 0x00f500 VAddr 0x007f666bd4f000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11683 PSN 0x6ef944 RKey 0x00f500 VAddr 0x007f666bd50000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11684 PSN 0xf46f98 RKey 0x00f500 VAddr 0x007f666bd51000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11685 PSN 0xb0d44b RKey 0x00f500 VAddr 0x007f666bd52000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11686 PSN 0x32b3db RKey 0x00f500 VAddr 0x007f666bd53000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11687 PSN 0x5d3fec RKey 0x00f500 VAddr 0x007f666bd54000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11688 PSN 0x31c43a RKey 0x00f500 VAddr 0x007f666bd55000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11689 PSN 0x3e7876 RKey 0x00f500 VAddr 0x007f666bd56000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168a PSN 0xbfc953 RKey 0x00f500 VAddr 0x007f666bd57000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168b PSN 0x70e211 RKey 0x00f500 VAddr 0x007f666bd58000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168c PSN 0xbac618 RKey 0x00f500 VAddr 0x007f666bd59000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168d PSN 0xe25125 RKey 0x00f500 VAddr 0x007f666bd5a000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168e PSN 0x2a2422 RKey 0x00f500 VAddr 0x007f666bd5b000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1168f PSN 0xa8ea49 RKey 0x00f500 VAddr 0x007f666bd5c000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11690 PSN 0x6ace79 RKey 0x00f500 VAddr 0x007f666bd5d000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11691 PSN 0x62548d RKey 0x00f500 VAddr 0x007f666bd5e000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11692 PSN 0x77df0a RKey 0x00f500 VAddr 0x007f666bd5f000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11693 PSN 0x64270d RKey 0x00f500 VAddr 0x007f666bd60000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11694 PSN 0x1646aa RKey 0x00f500 VAddr 0x007f666bd61000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11695 PSN 0xbea5e4 RKey 0x00f500 VAddr 0x007f666bd62000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11696 PSN 0xd2f433 RKey 0x00f500 VAddr 0x007f666bd63000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11697 PSN 0xcbd2b9 RKey 0x00f500 VAddr 0x007f666bd64000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11698 PSN 0xbdfcdb RKey 0x00f500 VAddr 0x007f666bd65000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x11699 PSN 0x40922e RKey 0x00f500 VAddr 0x007f666bd66000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169a PSN 0xa78e8b RKey 0x00f500 VAddr 0x007f666bd67000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169b PSN 0x9979b0 RKey 0x00f500 VAddr 0x007f666bd68000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169c PSN 0xecac96 RKey 0x00f500 VAddr 0x007f666bd69000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169d PSN 0x634834 RKey 0x00f500 VAddr 0x007f666bd6a000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169e PSN 0x15c7d7 RKey 0x00f500 VAddr 0x007f666bd6b000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x1169f PSN 0x79e09d RKey 0x00f500 VAddr 0x007f666bd6c000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a0 PSN 0x8a54dc RKey 0x00f500 VAddr 0x007f666bd6d000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a1 PSN 0x22dd94 RKey 0x00f500 VAddr 0x007f666bd6e000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a2 PSN 0xbcfd5b RKey 0x00f500 VAddr 0x007f666bd6f000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a3 PSN 0x68ccd4 RKey 0x00f500 VAddr 0x007f666bd70000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a4 PSN 0x5095de RKey 0x00f500 VAddr 0x007f666bd71000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a5 PSN 0x3552f1 RKey 0x00f500 VAddr 0x007f666bd72000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a6 PSN 0xdf8522 RKey 0x00f500 VAddr 0x007f666bd73000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a7 PSN 0xfdb0d6 RKey 0x00f500 VAddr 0x007f666bd74000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a8 PSN 0x44f055 RKey 0x00f500 VAddr 0x007f666bd75000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116a9 PSN 0xfa694a RKey 0x00f500 VAddr 0x007f666bd76000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116aa PSN 0xc02deb RKey 0x00f500 VAddr 0x007f666bd77000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116ab PSN 0xdf5ef3 RKey 0x00f500 VAddr 0x007f666bd78000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116ac PSN 0xd1607e RKey 0x00f500 VAddr 0x007f666bd79000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116ad PSN 0xaa3a69 RKey 0x00f500 VAddr 0x007f666bd7a000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116ae PSN 0x8793b0 RKey 0x00f500 VAddr 0x007f666bd7b000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116af PSN 0x95040a RKey 0x00f500 VAddr 0x007f666bd7c000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b0 PSN 0xe16eb6 RKey 0x00f500 VAddr 0x007f666bd7d000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b1 PSN 0x97a672 RKey 0x00f500 VAddr 0x007f666bd7e000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b2 PSN 0x95f2d4 RKey 0x00f500 VAddr 0x007f666bd7f000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b3 PSN 0xcccc6c RKey 0x00f500 VAddr 0x007f666bd80000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b4 PSN 0x716fad RKey 0x00f500 VAddr 0x007f666bd81000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b5 PSN 0x5ac89b RKey 0x00f500 VAddr 0x007f666bd82000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b6 PSN 0x86c3e8 RKey 0x00f500 VAddr 0x007f666bd83000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b7 PSN 0x14b4df RKey 0x00f500 VAddr 0x007f666bd84000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b8 PSN 0xdf4e4a RKey 0x00f500 VAddr 0x007f666bd85000 SRQn 0x011679
+ remote address: LID 0x1190 QPN 0x116b9 PSN 0x88c4fa RKey 0x00f500 VAddr 0x007f666bd86000 SRQn 0x011679
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 8          1280000          2.21               1.94   		     30.285729
+---------------------------------------------------------------------------------------

@@ -1,0 +1,142 @@
+== sec62c pair=kolyoz59,kolyoz60 job=1542587 stamp=20260903T103228Z 10:32:28
+== sec62 pair=kolyoz59,kolyoz60 reps=3 -> /home/user/Code/Dissecting-IBGDA/results/sec62/20260903T103228Z
+===== REP 1/3 10:33:04 =====
+== rep1 minigda fence matrix (issue + put/CQE) 10:33:04
+== rep1 anchors: stages, pointer payload, rtt 10:56:17
+== rep1 placement + direction 11:22:21
+== rep1 GDAKI 11:23:34
+== rep1 GIN proxy 11:24:15
+== rep1 NVSHMEM 3.7.2 IBGDA, 2 RC/PE (the shipped default) 11:34:42
+== rep1 IBRC (same library, IBGDA off) 11:50:33
+== rep1 mini-proxy 11:50:49
+===== REP 2/3 11:51:15 =====
+== rep2 minigda fence matrix (issue + put/CQE) 11:51:15
+== rep2 anchors: stages, pointer payload, rtt 12:05:47
+== rep2 placement + direction 12:11:11
+== rep2 GDAKI 12:16:15
+== rep2 GIN proxy 12:22:00
+== rep2 NVSHMEM 3.7.2 IBGDA, 2 RC/PE (the shipped default) 12:22:21
+== rep2 IBRC (same library, IBGDA off) 12:33:08
+== rep2 mini-proxy 12:33:24
+===== REP 3/3 12:33:50 =====
+== rep3 minigda fence matrix (issue + put/CQE) 12:33:50
+== rep3 anchors: stages, pointer payload, rtt 12:44:22
+== rep3 placement + direction 12:57:56
+== rep3 GDAKI 13:03:02
+== rep3 GIN proxy 13:08:45
+== rep3 NVSHMEM 3.7.2 IBGDA, 2 RC/PE (the shipped default) 13:09:06
+== rep3 IBRC (same library, IBGDA off) 13:09:42
+== rep3 mini-proxy 13:09:58
+===== sec62 done 13:10:24 -> /home/user/Code/Dissecting-IBGDA/results/sec62/20260903T103228Z
+-- VALIDATE --
+      2 [bench] VALIDATE mode=internal_cost payload bytes checked=8 mismatched=0
+      3 [bench] VALIDATE mode=internal_lat payload bytes checked=8 mismatched=0
+      3 [bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=0
+      9 [bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+      6 [bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+      6 [bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+      3 [gin_bench] VALIDATE mode=issue pe=1 checked=1 mismatched=0
+      5 [gin_bench] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+      6 [gin_bench] VALIDATE mode=putc_ctr pe=1 checked=8 mismatched=0
+      3 [gin_bench] VALIDATE mode=putc pe=1 checked=1 mismatched=0
+      6 [gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+      9 [gin_bench] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+      9 [gin_bench] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+      6 [mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+      6 [mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+      6 [mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+      6 [mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+     22 stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000000000
+    119 stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+-- RTT flags --
+     48 flag=6000 expect=6000 err=0
+-- placement --
+    294 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0
+     36 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0
+== sec62 leg done 13:10:25
+== sec62b pair=kolyoz59,kolyoz60 reps=3 legs=proxyfloor proxystages proxygates proxyt4 warpcheck fencedrain hygiene -> /home/user/Code/Dissecting-IBGDA/results/sec62b/20260903T103228Z
+===== REP 1/3 13:10:54 =====
+== rep1 proxy floor: 18 variants x issue/putc/rtt 13:10:54
+== rep1 proxy CPU-hop stages 13:26:51
+== rep1 proxy G3 (+50 us responder hold) 13:27:25
+== rep1 proxy T4/R32/B16 13:29:43
+== rep1 warp check: issue and packed rate on the SAME build 13:32:23
+== rep1 fence drain (MGDA_STAGE_DEP) 13:32:55
+== rep1 hygiene: cross-switch redo + p_lat 13:41:40
+===== REP 2/3 13:44:28 =====
+== rep2 proxy floor: 18 variants x issue/putc/rtt 13:44:28
+== rep2 proxy CPU-hop stages 14:00:28
+== rep2 proxy G3 (+50 us responder hold) 14:03:08
+== rep2 proxy T4/R32/B16 14:07:26
+== rep2 warp check: issue and packed rate on the SAME build 14:08:00
+== rep2 fence drain (MGDA_STAGE_DEP) 14:10:38
+== rep2 hygiene: cross-switch redo + p_lat 14:19:25
+===== REP 3/3 14:24:18 =====
+== rep3 proxy floor: 18 variants x issue/putc/rtt 14:24:18
+== rep3 proxy CPU-hop stages 14:42:20
+== rep3 proxy G3 (+50 us responder hold) 14:42:55
+== rep3 proxy T4/R32/B16 14:43:08
+== rep3 warp check: issue and packed rate on the SAME build 14:43:43
+== rep3 fence drain (MGDA_STAGE_DEP) 14:49:16
+== rep3 hygiene: cross-switch redo + p_lat 14:58:05
+===== sec62b done 14:59:21 -> /home/user/Code/Dissecting-IBGDA/results/sec62b/20260903T103228Z
+-- VALIDATE --
+      3 mode=issue pe=1 checked=8 mismatched=0
+     30 mode=issue pe=1 inline=0 checked=8 mismatched=0
+     30 mode=issue pe=1 inline=1 checked=1 mismatched=0
+     12 mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+     78 mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+     12 mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+      3 mode=p_lat payload bytes checked=8 mismatched=0
+      3 mode=putc pe=1 checked=8 mismatched=0
+     33 mode=putc pe=1 inline=0 checked=8 mismatched=0
+     36 mode=putc pe=1 inline=1 checked=1 mismatched=0
+      3 mode=rtt pe=0 checked=1 mismatched=0
+     36 mode=rtt pe=0 inline=0 checked=1 mismatched=0
+     38 mode=rtt pe=0 inline=1 checked=1 mismatched=0
+      3 mode=rtt pe=1 checked=1 mismatched=0
+     36 mode=rtt pe=1 inline=0 checked=1 mismatched=0
+     38 mode=rtt pe=1 inline=1 checked=1 mismatched=0
+-- RTT flags --
+     12 flag=6000 expect=6000 err=0
+-- OPTS --
+      9 OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0
+     24 OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0
+      3 OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=50000
+      9 OPTS push=fenced inline=off consumed-cache=off producer=single compl=host resp_delay_ns=0
+      9 OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=fenced inline=on consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=fenced inline=on consumed-cache=on producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=plain inline=off consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=plain inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=plain inline=off consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=plain inline=off consumed-cache=on producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=plain inline=on consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0
+     15 OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0
+      9 OPTS push=plain inline=on consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0
+      9 OPTS push=plain inline=on consumed-cache=on producer=atomic compl=host resp_delay_ns=0
+     24 OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0
+      2 OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=50000
+== sec62b leg done 14:59:21
+== sec62b extra pair=kolyoz59,kolyoz60 reps=3 -> /home/user/Code/Dissecting-IBGDA/results/sec62b/20260903T103228Z
+===== REP 1/3 14:59:22 =====
+===== REP 2/3 15:01:38 =====
+===== REP 3/3 15:08:06 =====
+===== sec62b extra done 15:12:31 -> /home/user/Code/Dissecting-IBGDA/results/sec62b/20260903T103228Z
+      6 mode=issue pe=1 inline=1 checked=1 mismatched=0
+     12 mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+     36 mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+      6 mode=putc pe=1 inline=1 checked=1 mismatched=0
+      6 mode=rtt pe=0 inline=1 checked=1 mismatched=0
+      6 mode=rtt pe=1 inline=1 checked=1 mismatched=0
+      9 numa=0 dev=mlx5_0
+      9 numa=1 dev=mlx5_0
+== sec62b extra done 15:12:31
+===== pollctl REP 1/3 15:12:31 =====
+===== pollctl REP 2/3 15:13:15 =====
+===== pollctl REP 3/3 15:14:00 =====
+===== pollctl done 15:14:44 =====
+== sec62c ALL DONE 15:14:44 -> /home/user/Code/Dissecting-IBGDA/results/sec62/20260903T103228Z /home/user/Code/Dissecting-IBGDA/results/sec62b/20260903T103228Z

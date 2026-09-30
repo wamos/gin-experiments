@@ -1,0 +1,86 @@
+R4 8 B message rate (M msg/s, median over reps [lo..hi]/n)
+stack      cfg                     ctas   M msg/s         [lo..hi]  n
+fabriclib  k4096                      1      8.60     [8.58..8.60]  3
+fabriclib  k512                       1      8.14     [8.13..8.18]  3
+fabriclib  k64                        1      5.20     [5.18..5.45]  3
+fabriclib  w64                        1      0.34     [0.30..0.40]  3
+gdaki      dbagg_ctx16_t32           16     34.53   [34.46..34.54]  3
+ginproxy   nthr1_ctx4                16      2.43     [2.40..3.97]  3
+ginproxy   nthr2_ctx4                16      3.19     [3.15..5.39]  3
+ginproxy   nthr4_ctx4                16      3.31     [2.49..3.57]  3
+ibgda      rc16                      16    249.91 [249.75..251.25]  3
+mproxy     T1_R32_B1                 16      2.59     [2.47..2.79]  3
+mproxy     T1_R32_B16                16     14.40   [14.22..15.37]  3
+mproxy     T2_R32_B1                 16      3.80     [3.72..4.14]  3
+mproxy     T2_R32_B16                16     20.19   [19.65..20.75]  3
+mproxy     T4_R32_B1                 16      7.00     [6.90..7.74]  3
+mproxy     T4_R32_B16                16     28.14   [27.94..28.16]  3
+mproxy     T8_R32_B1                 16     13.32   [12.96..13.37]  3
+mproxy     T8_R32_B16                16     27.78   [27.68..27.95]  3
+mscclpp    svc1                       4      1.43     [1.43..1.45]  3
+mscclpp    svc1                      16      1.44     [1.43..1.46]  3
+mscclpp    svc1                      64      1.74     [1.61..1.81]  3
+mscclpp    svc2                       4      1.97     [1.92..1.97]  3
+mscclpp    svc2                      16      2.07     [1.93..2.11]  3
+mscclpp    svc2                      64      2.14     [2.10..2.30]  3
+mscclpp    svc4                       4      2.36     [1.22..2.41]  6
+mscclpp    svc4                      16      1.89     [1.19..2.60]  6
+mscclpp    svc4                      64      2.19     [1.91..2.48]  6
+mscclpp    svc8                       4      2.54     [2.48..2.69]  3
+mscclpp    svc8                      16      2.58     [2.48..2.63]  3
+mscclpp    svc8                      64      2.73     [2.66..2.78]  3
+mscclppt   svc1                       4      2.51     [2.00..2.51]  3
+mscclppt   svc1                      16      2.52     [1.75..2.55]  3
+mscclppt   svc1                      64      2.53     [2.08..2.55]  3
+mscclppt   svc2                       4      3.68     [2.34..4.24]  3
+mscclppt   svc2                      16      2.76     [2.72..4.19]  3
+mscclppt   svc2                      64      2.75     [2.65..3.84]  3
+mscclppt   svc4                       4      3.95     [3.26..4.72]  3
+mscclppt   svc4                      16      4.48     [4.04..4.66]  3
+mscclppt   svc4                      64      4.91     [4.52..5.78]  3
+mscclppt   svc8                       4      7.55     [5.53..8.34]  3
+mscclppt   svc8                      16      6.04     [5.62..8.46]  3
+mscclppt   svc8                      64      5.71     [5.44..8.39]  3
+ucclep     T1_C8                      4      4.43     [4.41..4.43]  3
+ucclep     T1_C8                     16      4.49     [4.48..4.50]  3
+ucclep     T1_C8                     64      4.47     [4.45..4.48]  3
+ucclep     T2_C8                      4      8.79     [8.78..8.82]  3
+ucclep     T2_C8                     16      8.88     [8.85..8.93]  3
+ucclep     T2_C8                     64      8.87     [8.83..8.95]  3
+ucclep     T4_C8                      4     16.20   [16.10..17.35]  3
+ucclep     T4_C8                     16     17.53   [16.80..17.60]  3
+ucclep     T4_C8                     64     17.56   [16.56..17.71]  3
+ucclep     T8_C8                      4     32.80   [30.04..34.61]  3
+ucclep     T8_C8                     16     33.31   [33.03..35.24]  3
+ucclep     T8_C8                     64     34.04   [33.52..35.73]  3
+
+best CTA count per configuration (median over reps first, then max over CTA counts):
+  fabriclib  k4096                  ctas=  1      8.60 M msg/s
+  fabriclib  k512                   ctas=  1      8.14 M msg/s
+  fabriclib  k64                    ctas=  1      5.20 M msg/s
+  fabriclib  w64                    ctas=  1      0.34 M msg/s
+  gdaki      dbagg_ctx16_t32        ctas= 16     34.53 M msg/s
+  ginproxy   nthr1_ctx4             ctas= 16      2.43 M msg/s
+  ginproxy   nthr2_ctx4             ctas= 16      3.19 M msg/s
+  ginproxy   nthr4_ctx4             ctas= 16      3.31 M msg/s
+  ibgda      rc16                   ctas= 16    249.91 M msg/s
+  mproxy     T1_R32_B1              ctas= 16      2.59 M msg/s
+  mproxy     T1_R32_B16             ctas= 16     14.40 M msg/s
+  mproxy     T2_R32_B1              ctas= 16      3.80 M msg/s
+  mproxy     T2_R32_B16             ctas= 16     20.19 M msg/s
+  mproxy     T4_R32_B1              ctas= 16      7.00 M msg/s
+  mproxy     T4_R32_B16             ctas= 16     28.14 M msg/s
+  mproxy     T8_R32_B1              ctas= 16     13.32 M msg/s
+  mproxy     T8_R32_B16             ctas= 16     27.78 M msg/s
+  mscclpp    svc1                   ctas= 64      1.74 M msg/s
+  mscclpp    svc2                   ctas= 64      2.14 M msg/s
+  mscclpp    svc4                   ctas=  4      2.36 M msg/s
+  mscclpp    svc8                   ctas= 64      2.73 M msg/s
+  mscclppt   svc1                   ctas= 64      2.53 M msg/s
+  mscclppt   svc2                   ctas=  4      3.68 M msg/s
+  mscclppt   svc4                   ctas= 64      4.91 M msg/s
+  mscclppt   svc8                   ctas=  4      7.55 M msg/s
+  ucclep     T1_C8                  ctas= 16      4.49 M msg/s
+  ucclep     T2_C8                  ctas= 16      8.88 M msg/s
+  ucclep     T4_C8                  ctas= 64     17.56 M msg/s
+  ucclep     T8_C8                  ctas= 64     34.04 M msg/s

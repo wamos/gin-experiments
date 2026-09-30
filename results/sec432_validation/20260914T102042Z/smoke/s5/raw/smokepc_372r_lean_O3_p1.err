@@ -1,0 +1,5 @@
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1559536.645 ON kolyoz58 CANCELLED AT 2026-09-14T14:30:02 DUE TO TIME LIMIT ***
+slurmstepd: error: *** REASON: Reservation ibdga, which this job was running under, has ended ***
+srun: error: kolyoz58: task 1: Terminated
+srun: error: kolyoz59: task 0: Terminated

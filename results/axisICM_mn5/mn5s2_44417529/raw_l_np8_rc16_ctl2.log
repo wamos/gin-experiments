@@ -1,0 +1,1173 @@
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+NVSHMEM configuration:
+  CUDA API                     12060
+  CUDA Runtime                 12060
+  CUDA Driver                  13020
+  Build Timestamp              Aug  6 2026 15:37:31
+  Build Variables             
+	NVSHMEM_DEBUG=OFF NVSHMEM_DEVEL=OFF NVSHMEM_DEFAULT_PMI2=ON
+	NVSHMEM_DEFAULT_PMIX=OFF NVSHMEM_DEFAULT_UCX=OFF
+	NVSHMEM_ENABLE_ALL_DEVICE_INLINING=OFF NVSHMEM_GPU_COLL_USE_LDST=OFF
+	NVSHMEM_IBGDA_SUPPORT=ON NVSHMEM_IBGDA_SUPPORT_GPUMEM_ONLY=OFF
+	NVSHMEM_IBDEVX_SUPPORT=OFF NVSHMEM_IBRC_SUPPORT=ON
+	NVSHMEM_MPI_SUPPORT=OFF NVSHMEM_NVTX=ON NVSHMEM_PMIX_SUPPORT=OFF
+	NVSHMEM_SHMEM_SUPPORT=OFF NVSHMEM_TEST_STATIC_LIB=OFF
+	NVSHMEM_TIMEOUT_DEVICE_POLLING=OFF NVSHMEM_TRACE=OFF NVSHMEM_UCX_SUPPORT=OFF
+	NVSHMEM_USE_DLMALLOC=OFF NVSHMEM_USE_NCCL=OFF NVSHMEM_USE_GDRCOPY=ON
+	NVSHMEM_VERBOSE=OFF CUDA_HOME=/apps/ACC/CUDA/12.6 GDRCOPY_HOME=/usr
+	LIBFABRIC_HOME=/usr/local/libfabric MPI_HOME=/usr/local/ompi
+	NCCL_HOME=/usr/local/nccl
+	NVSHMEM_PREFIX=/home/user/Code/nvshmem-install PMIX_HOME=/usr
+as04r4b03:916305:916305 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b03:916305:916305 [0] NVSHMEM INFO PE 1 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+	SHMEM_HOME=/usr/local/ompi UCX_HOME=/usr/local/ucx
+
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO PE 0 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b14:729381:729381 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b14:729381:729381 [0] NVSHMEM INFO PE 5 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b06:790689:790689 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b06:790689:790689 [0] NVSHMEM INFO PE 3 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b03:916305:916305 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO [0] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0xc182f0
+as04r4b14:729381:729381 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b06:790689:790689 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b03:916305:916305 [0] NVSHMEM INFO [1] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b03:916305:916305 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0xf482f0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO [0] Created stream 0x18ff860 for device 0
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b06:790689:790689 [0] NVSHMEM INFO [3] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b06:790689:790689 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x9992f0
+as04r4b14:729381:729381 [0] NVSHMEM INFO [5] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b14:729381:729381 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x11682f0
+as04r4b03:916305:916305 [0] NVSHMEM INFO [1] Created stream 0x1c2ee20 for device 0
+as04r4b14:729381:729381 [0] NVSHMEM INFO [5] Created stream 0x1e4ee20 for device 0
+as04r4b06:790689:790689 [0] NVSHMEM INFO [3] Created stream 0x167fee0 for device 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b13:737114:737114 [0] NVSHMEM INFO PE 4 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b13:737114:737114 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b13:737114:737114 [0] NVSHMEM INFO [4] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b13:737114:737114 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x21e82f0
+as04r4b05:825723:825723 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b05:825723:825723 [0] NVSHMEM INFO PE 2 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b13:737114:737114 [0] NVSHMEM INFO [4] Created stream 0x2ecee20 for device 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b16:898843:898843 [0] NVSHMEM INFO PE 6 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b17:875983:875983 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+as04r4b17:875983:875983 [0] NVSHMEM INFO PE 7 (process) affinity to 20 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 
+as04r4b05:825723:825723 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b16:898843:898843 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b17:875983:875983 [0] NVSHMEM INFO cudaDriverVersion 13020
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+as04r4b05:825723:825723 [0] NVSHMEM INFO [2] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b05:825723:825723 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x18172f0
+as04r4b16:898843:898843 [0] NVSHMEM INFO [6] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b16:898843:898843 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0xe602f0
+as04r4b17:875983:875983 [0] NVSHMEM INFO [7] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+as04r4b17:875983:875983 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0xe1b2f0
+as04r4b05:825723:825723 [0] NVSHMEM INFO [2] Created stream 0x24fddc0 for device 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO [6] Created stream 0x1b46e20 for device 0
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b17:875983:875983 [0] NVSHMEM INFO [7] Created stream 0x1b01ee0 for device 0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVLS: cuMulticast is not supported on CUDA or disabled by user
+
+as04r4b03:916305:916305 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b03:916305:916305 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b03:916305:916305 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b03:916305:916305 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b03:916305:916305 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b03:916305:916305 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+as04r4b06:790689:790689 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b06:790689:790689 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b06:790689:790689 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b06:790689:790689 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b06:790689:790689 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+
+as04r4b03:916305:916305 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b06:790689:790689 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+
+as04r4b06:790689:790689 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b17:875983:875983 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b17:875983:875983 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b17:875983:875983 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b17:875983:875983 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b17:875983:875983 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b17:875983:875983 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+
+as04r4b17:875983:875983 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b05:825723:825723 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b05:825723:825723 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b05:825723:825723 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b05:825723:825723 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b05:825723:825723 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b16:898843:898843 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b16:898843:898843 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b05:825723:825723 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+as04r4b16:898843:898843 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+
+as04r4b05:825723:825723 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+
+as04r4b16:898843:898843 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+as04r4b14:729381:729381 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b14:729381:729381 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b14:729381:729381 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b14:729381:729381 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b14:729381:729381 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+
+as04r4b01:3282041:3282041 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b14:729381:729381 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+
+as04r4b14:729381:729381 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as04r4b13:737114:737114 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+as04r4b13:737114:737114 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+as04r4b13:737114:737114 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO team psync mem req 516096 bytes, team mem total req 132121544 bytes, max teams 32
+
+
+as04r4b13:737114:737114 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1747 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7f290007f000
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1767 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1854 End - Enumerating IB devices in the system
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1857 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1861 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 1865 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7ff2149a0000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7fbcc833c000
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7fc7d0a3b000
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7fd2ec203000
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7f8b08ce4000
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7f2978be2000
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:1914 Ib Alloc Size 2097152 pointer 0x7f0574a2b000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_gdr_common.cpp 73 GDR driver version: (2, 5)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3762 NVSHMEM_IBGDA_NIC_HANDLER: cpu
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3765 Begin - Enumerating IB devices in the system ([<dev_id, device_name, num_ports>]) - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=0 (of 6), name=mlx5_0, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=1 (of 6), name=mlx5_1, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=2 (of 6), name=mlx5_2, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=3 (of 6), name=mlx5_3, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=4 (of 6), name=mlx5_4, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+as04r4b13:737114:737114 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b13:737114:737114 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+as04r4b03:916305:916305 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b03:916305:916305 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+as04r4b05:825723:825723 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b05:825723:825723 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3855 Enumerated IB devices in the system - device id=5 (of 6), name=mlx5_5, num_ports=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+as04r4b17:875983:875983 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b17:875983:875983 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 138 NVSHMEM_IB_ADDR_FAMILY set by environment to AF_INET
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 161 NVSHMEM_IB_ADDR_RANGE set by environment to ::/0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.h 173 NET/IB: Ip address '::' is invalid for family AF_INET, ignoring address
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3950 End - Enumerating IB devices in the system
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3953 Begin - Ordered list of devices for assignment (after processing user provdied env vars (if any))  - 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=0 (of 5), device id=0, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=1 (of 5), device id=1, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=2 (of 5), device id=2, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=3 (of 5), device id=4, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3957 Ordered list of devices for assignment - idx=4 (of 5), device id=5, port_num=1
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3969 End - Ordered list of devices for assignment (after processing user provdied env vars (if any))
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+as04r4b06:790689:790689 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b06:790689:790689 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+as04r4b16:898843:898843 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b16:898843:898843 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+as04r4b14:729381:729381 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b14:729381:729381 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4001 NIC buffer will be on GPU memory.
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO Successfully initialized the transport: ibrc
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2825 IBGDA_RC_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2829 IBGDA_DCI_MAP_BY is set to cta.
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x41d4120 mr 0x41d4150
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x5474120 mr 0x5474150
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x4a99770 mr 0x4a997a0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x42a9750 mr 0x42a9780
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x40a7120 mr 0x40a7150
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x3c25120 mr 0x3c25150
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x3d59890 mr 0x3d598c0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 1513 IBGDA: device: mlx5_0 for internal buffer, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x3fa1750 mr 0x3fa1780
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 2989 Creating 1 DCI QPs (shared: 1, exclusive: 0)
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 3017 Creating 16 RC QPs
+as04r4b13:737114:737114 [0] NVSHMEM INFO [4] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b14:729381:729381 [0] NVSHMEM INFO [5] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO [0] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b17:875983:875983 [0] NVSHMEM INFO [7] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b06:790689:790689 [0] NVSHMEM INFO [3] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b03:916305:916305 [0] NVSHMEM INFO [1] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b05:825723:825723 [0] NVSHMEM INFO [2] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+as04r4b16:898843:898843 [0] NVSHMEM INFO [6] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [1] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [2] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [7] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [4] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [0] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [6] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [5] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 518 [3] IBRC: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffdb59cc790 mr 0x49536c0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffd8d64f140 mr 0x3f9d400
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7fff77037680 mr 0x42a5400
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffd8986fc80 mr 0x4085b10
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffe28b875e0 mr 0x3ad5f00
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7fff62ad6b30 mr 0x3f58b10
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffe477e87c0 mr 0x3d560b0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x4c20000
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x426a000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [6] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [2] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x3da2000
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x4572000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [5] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffffebfe0f0 mr 0x5325b10
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [3] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x4351000
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x4224000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [7] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [1] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x4022000
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [0] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffdb59cc990 mr 0x4c1f220
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffd8d64f340 mr 0x4269790
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffe28b877e0 mr 0x3da3060
+/home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp 221 /home/user/Code/nvshmem/src/modules/transport/ibrc/ibrc.cpp:603 Ib Alloc Size 8 pointer 0x55f1000
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7fff77037880 mr 0x4571780
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 569 [4] IBGDA: device used mlx5_0, data_direct support: 0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7fff62ad6d30 mr 0x4225060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffd8986fe80 mr 0x4352060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffe477e89c0 mr 0x4021410
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 108 ibv_reg_dmabuf_mr handle 0x7ffffebfe2f0 mr 0x55f2060
+as04r4b05:825723:825723 [0] NVSHMEM INFO P2P list: 2 
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO P2P list: 0 
+as04r4b14:729381:729381 [0] NVSHMEM INFO P2P list: 5 
+as04r4b17:875983:875983 [0] NVSHMEM INFO P2P list: 7 
+as04r4b16:898843:898843 [0] NVSHMEM INFO P2P list: 6 
+as04r4b13:737114:737114 [0] NVSHMEM INFO P2P list: 4 
+as04r4b06:790689:790689 [0] NVSHMEM INFO P2P list: 3 
+as04r4b03:916305:916305 [0] NVSHMEM INFO P2P list: 1 
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=1, stride=1, size=1
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=7, stride=1, size=1
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=5, stride=1, size=1
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=3, stride=1, size=1
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=4, stride=1, size=1
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=2, stride=1, size=1
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=0, stride=1, size=1
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=6, stride=1, size=1
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=0, stride=1, size=1
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=0, stride=1, size=1
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=2, stride=1, size=1
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=6, stride=1, size=1
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=6, stride=1, size=1
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=2, stride=1, size=1
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=1, stride=1, size=1
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=4, stride=1, size=1
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=4, stride=1, size=1
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=1, stride=1, size=1
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=5, stride=1, size=1
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=3, stride=1, size=1
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=5, stride=1, size=1
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=3, stride=1, size=1
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=7, stride=1, size=1
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=8
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=7, stride=1, size=1
+as04r4b13:737114:737114 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b03:916305:916305 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b14:729381:729381 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b06:790689:790689 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b05:825723:825723 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b17:875983:875983 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+as04r4b16:898843:898843 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=8
+
+as04r4b13:737114:737114 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b13:737114:737114 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b13:737114:737114 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b06:790689:790689 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b06:790689:790689 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b06:790689:790689 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b17:875983:875983 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b17:875983:875983 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b17:875983:875983 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b03:916305:916305 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b03:916305:916305 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b03:916305:916305 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b05:825723:825723 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b05:825723:825723 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b05:825723:825723 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b14:729381:729381 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b14:729381:729381 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b14:729381:729381 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b01:3282041:3282041 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b01:3282041:3282041 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b01:3282041:3282041 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+as04r4b16:898843:898843 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+as04r4b16:898843:898843 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+as04r4b16:898843:898843 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+latload,as04r4b06,default,8,1,1,2000,2000,0.0000,0.0000,0.0000,0,0,3,0.0,0,0,0,0,0,0.0,0,16,128.5195
+latload,as04r4b03,default,8,1,1,2000,2000,0.0000,0.0000,0.0000,0,0,1,0.0,0,0,0,0,0,0.0,0,16,123.1743
+latload,as04r4b13,default,8,1,1,2000,2000,145.1478,0.0138,0.0001,58240,254560,4,1995.0,31840,41376,120928,315808,331264,72467.1,123872,16,125.6409
+latload,as04r4b16,default,8,1,1,2000,2000,148.6608,0.0135,0.0001,70016,164928,6,1994.0,41568,52224,99904,220192,229312,74229.0,105632,16,128.8348
+latload,as04r4b17,default,8,1,1,2000,2000,0.0000,0.0000,0.0000,0,0,7,0.0,0,0,0,0,0,0.0,0,16,128.8108
+latload,as04r4b01,default,8,1,1,2000,2000,142.3349,0.0141,0.0001,57952,254336,0,1995.0,32128,43776,114272,314112,336960,71065.3,89184,16,123.3247
+latload,as04r4b14,default,8,1,1,2000,2000,0.0000,0.0000,0.0000,0,0,5,0.0,0,0,0,0,0,0.0,0,16,140.6054
+latload,as04r4b05,default,8,1,1,2000,2000,150.8637,0.0133,0.0001,55936,300000,2,1995.0,32896,41760,133568,351680,386304,75325.6,92992,16,121.0409
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+[bench] VALIDATE mode=latload payload bytes checked=32768 mismatched=0
+as04r4b13:737114:737114 [0] NVSHMEM INFO [737114] in nvshmem_finalize:
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO [3282041] in nvshmem_finalize:
+as04r4b14:729381:729381 [0] NVSHMEM INFO [729381] in nvshmem_finalize:
+as04r4b03:916305:916305 [0] NVSHMEM INFO [916305] in nvshmem_finalize:
+as04r4b05:825723:825723 [0] NVSHMEM INFO [825723] in nvshmem_finalize:
+as04r4b06:790689:790689 [0] NVSHMEM INFO [790689] in nvshmem_finalize:
+as04r4b16:898843:898843 [0] NVSHMEM INFO [898843] in nvshmem_finalize:
+as04r4b17:875983:875983 [0] NVSHMEM INFO [875983] in nvshmem_finalize:
+as04r4b03:916305:916305 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b13:737114:737114 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b17:875983:875983 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b05:825723:825723 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b14:729381:729381 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b06:790689:790689 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+as04r4b13:737114:737114 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x55f30b0 handle->mr 0x5325b10
+as04r4b03:916305:916305 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+as04r4b06:790689:790689 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+as04r4b14:729381:729381 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x43524b0 handle->mr 0x4085b10
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4574410 handle->mr 0x42a5400
+as04r4b16:898843:898843 [0] NVSHMEM INFO In nvshmemi_proxy_finalize
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x3da3cb0 handle->mr 0x3ad5f00
+as04r4b17:875983:875983 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4226cb0 handle->mr 0x3f58b10
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4023400 handle->mr 0x3d560b0
+as04r4b05:825723:825723 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4c21a10 handle->mr 0x49536c0
+as04r4b16:898843:898843 [0] NVSHMEM INFO In nvshmemi_teardown_handles
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x426c810 handle->mr 0x3f9d400
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x55f32b0 handle->mr 0x55f2060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4226eb0 handle->mr 0x4225060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4574610 handle->mr 0x4571780
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4023600 handle->mr 0x4021410
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x43526b0 handle->mr 0x4352060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x3da3eb0 handle->mr 0x3da3060
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4c21c10 handle->mr 0x4c1f220
+as04r4b13:737114:737114 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b14:729381:729381 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b17:875983:875983 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b01:3282041:3282041 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b03:916305:916305 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b06:790689:790689 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x426ca10 handle->mr 0x4269790
+as04r4b05:825723:825723 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+as04r4b16:898843:898843 [0] NVSHMEM INFO In nvshmemi_transport_finalize
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x40a7120 handle->mr 0x40a7150
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x42a9750 handle->mr 0x42a9780
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x41d4120 handle->mr 0x41d4150
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x5474120 handle->mr 0x5474150
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x3d59890 handle->mr 0x3d598c0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x3fa1750 handle->mr 0x3fa1780
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x4a99770 handle->mr 0x4a997a0
+/home/user/Code/nvshmem/src/modules/transport/common/transport_ib_common.cpp 147 ibv_dereg_mr handle 0x3c25120 handle->mr 0x3c25150

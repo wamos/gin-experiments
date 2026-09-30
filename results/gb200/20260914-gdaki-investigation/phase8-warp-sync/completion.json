@@ -1,0 +1,11 @@
+{
+  "audit_eligible": 6,
+  "summary": {
+    "cells": 6,
+    "valid": 6,
+    "groups": 2,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase8-warp-sync/summary",
+    "notes": []
+  }
+}

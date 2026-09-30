@@ -1,0 +1,21 @@
+[package]
+name = "fabriclib_native"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Standalone crate (not a pplx-garden workspace member): path-depends on the
+# pinned fabric-lib tree so the library source is untouched. Expects a checkout
+# of the pplx-garden repository (fabric-lib), commit 2446003, placed next to
+# this repository.
+[workspace]
+
+[dependencies]
+fabric-lib = { path = "../../../pplx-garden/fabric-lib" }
+cuda-lib = { path = "../../../pplx-garden/rust/cuda-lib" }
+anyhow = "1.0"
+libc = "0.2"
+postcard = { version = "1.1", features = ["alloc"] }
+
+[profile.release]
+debug = 1

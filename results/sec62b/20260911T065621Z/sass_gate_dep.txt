@@ -1,0 +1,5 @@
+G4b MGDA_STAGE_DEP SASS gate -- sm_90a, Build cuda_13.0.r13.0/compiler.36424714_0
+o0p0   dep0: GPU=0 SYS=0 | dep1 GPU=1 | dep2 SYS=1  PASS
+o5p2   dep0: GPU=0 SYS=0 | dep1 GPU=1 | dep2 SYS=1  PASS
+o2p1   dep0: GPU=0 SYS=0 | dep1 GPU=1 | dep2 SYS=1  PASS
+o1p1   dep0: GPU=0 SYS=0 | dep1 GPU=1 | dep2 SYS=1  PASS

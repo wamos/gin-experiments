@@ -1,0 +1,4 @@
+mlx5_0 xmit=1704161109221 rcv=1957966779398 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=508 duplicate_request=2678
+mlx5_1 xmit=1066145666524 rcv=1067558380080 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0 duplicate_request=5529
+mlx5_4 xmit=977344542156 rcv=971961660427 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0 duplicate_request=4750
+mlx5_5 xmit=1010138773883 rcv=999747414637 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0 duplicate_request=3671

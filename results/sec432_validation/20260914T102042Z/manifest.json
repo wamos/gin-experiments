@@ -1,0 +1,118 @@
+{
+ "handoff": "sec432-validation",
+ "stamp": "20260914T102042Z",
+ "created_utc": "2026-09-14T11:22:07Z",
+ "allocation": {
+  "jobid": "1559536",
+  "nodes": null,
+  "roles": "rank 0 = first node (submitting GPU, initiator); rank 1 = target",
+  "gpu": "GPU 0 (0000:42:00.0) on both nodes, NIC mlx5_0 (PXB), 200 Gb/s NDR IB, MTU 4096"
+ },
+ "comparison_stamp": "results/regcost_review/20260913T173550Z/r2_seam",
+ "binaries": {
+  "seam2_372i_inst_O3": {
+   "md5": "17f3a3cf5ad22012274fa706cccf55d5",
+   "bytes": 11822952,
+   "mtime_utc": "2026-09-14T10:36:27Z"
+  },
+  "seam2_372i_lean_O3": {
+   "md5": "87ddd85fc4b2a0fe9d41c13bb108a74d",
+   "bytes": 11810008,
+   "mtime_utc": "2026-09-14T10:36:27Z"
+  },
+  "seam2_372r_inst_O3": {
+   "md5": "f4bf7ee9958415ecc29a4476601a6dcf",
+   "bytes": 4389320,
+   "mtime_utc": "2026-09-14T10:35:49Z"
+  },
+  "seam2_372r_lean_O3": {
+   "md5": "4b796350d261238f01e6e2d35bfe5edb",
+   "bytes": 4380480,
+   "mtime_utc": "2026-09-14T10:35:50Z"
+  },
+  "seam2_gin231_inst_O3": {
+   "md5": "796327273d1e7173ff8823833fc7cd6c",
+   "bytes": 5314624,
+   "mtime_utc": "2026-09-14T10:36:05Z"
+  },
+  "seam2_gin231_lean_O3": {
+   "md5": "a2547a27d231909724a9b4b00c715dec",
+   "bytes": 5313856,
+   "mtime_utc": "2026-09-14T10:36:04Z"
+  },
+  "seam2_mgda_inst_O2": {
+   "md5": "060577bfa63e9714b13d743be42f28c0",
+   "bytes": 539288,
+   "mtime_utc": "2026-09-14T10:35:23Z"
+  },
+  "seam2_mgda_inst_O3": {
+   "md5": "306578cd03b1224776f9627fd936d49f",
+   "bytes": 544488,
+   "mtime_utc": "2026-09-14T10:35:24Z"
+  },
+  "seam2_mgda_lean_O3": {
+   "md5": "a64be12bbaf390012ed14adf482fdef2",
+   "bytes": 535632,
+   "mtime_utc": "2026-09-14T10:35:24Z"
+  },
+  "seam2_mproxy_inst_O2": {
+   "md5": "b3962b5251f6454d736ca8b65d121733",
+   "bytes": 327128,
+   "mtime_utc": "2026-09-14T10:35:23Z"
+  },
+  "seam2_mproxy_inst_O3": {
+   "md5": "d0a85e4f3a54d41f500db23c9dbe2bbd",
+   "bytes": 332072,
+   "mtime_utc": "2026-09-14T10:35:23Z"
+  },
+  "seam2_mproxy_lean_O3": {
+   "md5": "6fcb5073970dff9ca0d3d6ca23fa4fac",
+   "bytes": 323448,
+   "mtime_utc": "2026-09-14T10:35:23Z"
+  }
+ },
+ "build_commands": {
+  "mgda_inst_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DMGDA_DB_ORDER=5 -DMGDA_POLL_ORDER=2 -DMGDA_DBREC_PLAIN mgda_host.cpp -o sec432/bin/seam2_mgda_inst_O3 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "mgda_lean_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DSEAM_LEAN -DMGDA_DB_ORDER=5 -DMGDA_POLL_ORDER=2 -DMGDA_DBREC_PLAIN mgda_host.cpp -o sec432/bin/seam2_mgda_lean_O3 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "mgda_inst_O2": "nvcc -O2 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O2\"' -DMGDA_DB_ORDER=5 -DMGDA_POLL_ORDER=2 -DMGDA_DBREC_PLAIN mgda_host.cpp -o sec432/bin/seam2_mgda_inst_O2 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "mproxy_inst_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -Imini_proxy -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DMPROXY_HAVE_GDR=1 mini_proxy/mproxy_host.cpp -o sec432/bin/seam2_mproxy_inst_O3 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lpthread -lgdrapi",
+  "mproxy_lean_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -Imini_proxy -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DSEAM_LEAN -DMPROXY_HAVE_GDR=1 mini_proxy/mproxy_host.cpp -o sec432/bin/seam2_mproxy_lean_O3 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lpthread -lgdrapi",
+  "mproxy_inst_O2": "nvcc -O2 -std=c++17 -arch=sm_90 -ccbin g++ -x cu -I. -Imini_proxy -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include --expt-relaxed-constexpr -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O2\"' -DMPROXY_HAVE_GDR=1 mini_proxy/mproxy_host.cpp -o sec432/bin/seam2_mproxy_inst_O2 -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -libverbs -lmlx5 -lcuda -lcudart -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lpthread -lgdrapi",
+  "372r_inst_O3": "nvcc -O3 -std=c++17 -rdc=true -arch=sm_90 -ccbin g++ -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DIMPL_NVSHMEM '-DBUILD_TAG=\"372r\"' -I. -I/home/user/Code/nvshmem-3.7.2/build/src/include -I/home/user/Code/nvshmem-3.7.2/src/include -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_372r_inst_O3 -L/home/user/Code/nvshmem-3.7.2/build/src/lib -lnvshmem_host -lnvshmem_device -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nvshmem-3.7.2/build/src/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "372r_lean_O3": "nvcc -O3 -std=c++17 -rdc=true -arch=sm_90 -ccbin g++ -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DSEAM_LEAN -DIMPL_NVSHMEM '-DBUILD_TAG=\"372r\"' -I. -I/home/user/Code/nvshmem-3.7.2/build/src/include -I/home/user/Code/nvshmem-3.7.2/src/include -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_372r_lean_O3 -L/home/user/Code/nvshmem-3.7.2/build/src/lib -lnvshmem_host -lnvshmem_device -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nvshmem-3.7.2/build/src/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "372i_inst_O3": "nvcc -O3 -std=c++17 -rdc=true -arch=sm_90 -ccbin g++ -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DIMPL_NVSHMEM '-DBUILD_TAG=\"372i\"' -I. -I/home/user/Code/nvshmem-3.7.2/build-inline/src/include -I/home/user/Code/nvshmem-3.7.2/src/include -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_372i_inst_O3 -L/home/user/Code/nvshmem-3.7.2/build-inline/src/lib -lnvshmem_host -lnvshmem_device -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nvshmem-3.7.2/build-inline/src/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "372i_lean_O3": "nvcc -O3 -std=c++17 -rdc=true -arch=sm_90 -ccbin g++ -Xptxas -v -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DSEAM_LEAN -DIMPL_NVSHMEM '-DBUILD_TAG=\"372i\"' -I. -I/home/user/Code/nvshmem-3.7.2/build-inline/src/include -I/home/user/Code/nvshmem-3.7.2/src/include -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_372i_lean_O3 -L/home/user/Code/nvshmem-3.7.2/build-inline/src/lib -lnvshmem_host -lnvshmem_device -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nvshmem-3.7.2/build-inline/src/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "gin231_inst_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -Xptxas -v --expt-relaxed-constexpr -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DIMPL_GIN '-DBUILD_TAG=\"gin231\"' -I. -I/home/user/Code/nccl-2.31.2/build/include -I/arf/sw/lib/cuda/13.0/include/cccl -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_gin231_inst_O3 -L/home/user/Code/nccl-2.31.2/build/lib -lnccl -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nccl-2.31.2/build/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib",
+  "gin231_lean_O3": "nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ -Xptxas -v --expt-relaxed-constexpr -DSEAM_V2 '-DSEAM_OPT_TAG=\"O3\"' -DSEAM_LEAN -DIMPL_GIN '-DBUILD_TAG=\"gin231\"' -I. -I/home/user/Code/nccl-2.31.2/build/include -I/arf/sw/lib/cuda/13.0/include/cccl -I/arf/sw/lib/openmpi/5.0.10-cuda-13.0/include regcost_bench.cu -o sec432/bin/seam2_gin231_lean_O3 -L/home/user/Code/nccl-2.31.2/build/lib -lnccl -L/arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib -lmpi -lcuda -lcudart -Xlinker -rpath -Xlinker /home/user/Code/nccl-2.31.2/build/lib -Xlinker -rpath -Xlinker /arf/sw/lib/openmpi/5.0.10-cuda-13.0/lib"
+ },
+ "versions": {
+  "nvcc": "Cuda compilation tools, release 13.0, V13.0.88",
+  "nvshmem_tree": "v3.7.2-0",
+  "nvshmem_builds": {
+   "372r": "/home/user/Code/nvshmem-3.7.2/build",
+   "372i": "/home/user/Code/nvshmem-3.7.2/build-inline (NVSHMEM_ENABLE_ALL_DEVICE_INLINING=ON)"
+  },
+  "nccl": "#define NCCL_MAJOR 2\n#define NCCL_MINOR 31\n#define NCCL_PATCH 2",
+  "openmpi": "/arf/sw/lib/openmpi/5.0.10-cuda-13.0",
+  "gdrcopy": "/usr/lib64/libgdrapi.so.2\n/usr/lib64/libgdrapi.so.2.5",
+  "experiments_git": "37281874699e436a1e2ffba4c42fe41d8ece3d34",
+  "experiments_dirty_files": 39
+ },
+ "sources": [
+  "c91fe7070f5188f175a25030cbff9849  Experiments/mgda_host.cpp",
+  "4e1108916438773bfc67bd730db108c2  Experiments/mini_proxy/mproxy_host.cpp",
+  "6a455ccce606115cd8e7ca196d6b0424  Experiments/regcost_bench.cu",
+  "16c8abb15574aea5c4114e4c48713715  Experiments/mgda_device.cuh",
+  "10271ba30059f5332a48e14944db7c49  Experiments/mini_proxy/mproxy_device.cuh",
+  "a91ee8cf19ae75284f842a90db7e867f  Experiments/mlx5_defs.h",
+  "d158262585e3d6f4dfebb4defc1db256  Experiments/sec432/analyze_sec432.py",
+  "e9c08a314f6809e6af78734d08246236  Experiments/sec432/build_sec432.sh",
+  "b9b1308ed3bbe75042af783c2f87bede  Experiments/sec432/check_seam_codegen.py",
+  "fcf7d03af6689e4e731065a83abdab6b  Experiments/sec432/make_manifest_sec432.py",
+  "928917aa3fe3b8e3fa6150aae6e19293  Experiments/sec432/run_campaign_sec432.sh",
+  "0b955ebf0ea8bab713e1b5a2363ab2fa  Experiments/sec432/run_sec432.sh",
+  "6de675a64e3ae80395a84b4d564051c2  Experiments/sec432/seamv2.cuh"
+ ],
+ "stage_logs": [],
+ "raw": []
+}

@@ -1,0 +1,39 @@
+====================================================================================================
+=== k4big2_45829667: 21 rows, 8 hosts
+    engaged 21, rejected 0
+
+   counters include the warm-up launch (100 iters per thread); messages below are scaled accordingly.
+   port_xmit_wait delta over all cells and hosts: min 0 max 0 (raw value 4294967295 on every node: the 32-bit counter is saturated, no information)
+   hw_counters/rx_write_requests per received message: max 0.000 over all NVSHMEM cells (the mlx5 per-port hw_counters do not see IBGDA's DEVX-created QPs; they count perftest's verbs QPs)
+
+-- wire sanity: xmit bytes per own message on each driver (expected data-only value in brackets; > +10 % flagged)
+   al_a32768_k4_p1              bytes=8     exp[    48] out/msg min=   50.0 max=   50.7 (pe1)
+   tg_d1_a8192_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   tg_d4_a8192_p1               bytes=8     exp[    48] out/msg min=   48.0 max=   48.2 (pe0)
+   tg_d7_a8192_p1               bytes=8     exp[    48] out/msg min=   48.0 max=   48.2 (pe0)
+   un_a32768_k4_p1              bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+
+-- pkt: 8 B, uni vs all (medians over passes; acks/in = responder ACK packets per message received;
+   pkts/msg = (xmit+rcv packets)/(msgs out+in) on the port; xwait/ms = port_xmit_wait ticks per ms of cell)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+       8  32768     4 |     239.8   1.92     0.612    1.611         0 |     37.6 ( 36.2.. 38.6)   0.30   0.058    1.058         0 |    0.16 1+1
+
+-- all arm, 8 B, per host: rate / acks per received msg / xmit_wait per ms / out_of_sequence (pass 1)
+   32768:4  pe0  37.6/0.050/     0/  0  pe1  36.2/0.076/     0/  0  pe2  38.0/0.052/     0/  0  pe3  37.5/0.052/     0/  0  pe4  37.8/0.061/     0/  0  pe5  36.2/0.058/     0/  0  pe6  38.6/0.067/     0/  0  pe7  36.8/0.051/     0/  0
+
+-- pay: payload sweep, uni vs all (GB/s = goodput; 8 B rows are the pkt cells at the same set)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+       8  32768     4 |     239.8   1.92     0.612    1.611         0 |     37.6 ( 36.2.. 38.6)   0.30   0.058    1.058         0 |    0.16 1+1
+
+   all/uni ratio by size and set:
+   bytes   32768:4
+       8      0.16
+   all-arm goodput, median PE, GB/s:
+   bytes   32768:4
+       8      0.30
+
+-- target: D drivers x A QPs -> one receive-only PE (serves D x A responder QPs, sends nothing); uni 1024:1 = 241.6 in k4
+   drivers  served | sender rates min/med/max | target acks/in  rx_write/in  xwait/ms | senders' xwait/ms
+         1    8192 |  241.0  241.0  241.0    |     0.562        0.000         0 |         0
+         4   32768 |   45.6   45.6   45.6    |     0.572        0.000         0 |         0
+         7   57344 |   12.7   12.7   12.7    |     0.493        0.000         0 |         0

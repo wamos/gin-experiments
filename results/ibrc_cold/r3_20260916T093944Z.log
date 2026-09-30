@@ -1,0 +1,14 @@
+== r3 ibrc cold pair=kolyoz58,kolyoz59 reps=3 legs=g_ibrc idle=45s -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/results/ibrc_cold/20260916T093944Z
+===== REP 1/3 09:39:58 =====
+== c1 r1 ibrc ibrc numa0_c16 msgrate b=8 bg=0 09:40:43
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory
+== c2 r1 ibrc ibrc numa0 put_lat b=8 bg=0 09:41:39
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory
+== c3 r1 ibrc ibrc numa0_c16 msgrate b=64 bg=0 09:42:32
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory
+== c4 r1 ibrc ibrc numa0 put_lat b=64 bg=0 09:43:27
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory
+== c5 r1 ibrc ibrc numa0_c16 msgrate b=512 bg=0 09:44:19
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory
+== c6 r1 ibrc ibrc numa0 put_lat b=512 bg=0 09:45:16
+/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/run_r3_ibrc_cold.sh: line 128: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/env/nvshmem372_env.sh: No such file or directory

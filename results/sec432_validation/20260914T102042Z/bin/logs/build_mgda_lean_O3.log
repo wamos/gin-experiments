@@ -1,0 +1,110 @@
+mgda_device.cuh(683): warning #550-D: variable "v" was set but never used
+          uint64_t v; asm volatile("ld.global.u64 %0, [%1];" : "=l"(v) : "l"((const char*)p + k) : "memory");
+                   ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+mgda_device.cuh(1033): warning #177-D: variable "S" was declared but never referenced
+      const int S = blockDim.x;
+                ^
+
+sec432/seamv2.cuh(589): warning #177-D: variable "nsl" was declared but never referenced
+      const size_t nthr = (size_t)H.grid * H.tpb, nsl = (size_t)H.grid * 16;
+                                                  ^
+
+ptxas info    : 32 bytes gmem
+ptxas info    : Compiling entry function '_Z4k_pcILi8EEv6PcArgs7SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z4k_pcILi8EEv6PcArgs7SeamNet
+    104 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 104 bytes cumulative stack size
+ptxas info    : Compile time = 54.002 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers
+ptxas info    : Compile time = 30.562 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers
+ptxas info    : Compile time = 47.233 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers
+ptxas info    : Compile time = 30.711 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers
+ptxas info    : Compile time = 48.281 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers
+ptxas info    : Compile time = 19.908 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers
+ptxas info    : Compile time = 37.439 ms
+ptxas info    : Compiling entry function '_Z18k_seam2_audit_mgdaP9mgda_qp_tPKjPm' for 'sm_90'
+ptxas info    : Function properties for _Z18k_seam2_audit_mgdaP9mgda_qp_tPKjPm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 3.907 ms
+ptxas info    : Compiling entry function '_Z17k_seam_drain_mgdaP9mgda_qp_tPi' for 'sm_90'
+ptxas info    : Function properties for _Z17k_seam_drain_mgdaP9mgda_qp_tPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 3.477 ms
+ptxas info    : Compiling entry function '_Z11k_seam2_clkPm' for 'sm_90'
+ptxas info    : Function properties for _Z11k_seam2_clkPm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 1.578 ms
+ptxas info    : Compiling entry function '_Z15k_mgda_rtt_respP9mgda_qp_timPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z15k_mgda_rtt_respP9mgda_qp_timPmPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 16.270 ms
+ptxas info    : Compiling entry function '_Z15k_mgda_rtt_initP9mgda_qp_tiiP11mgda_samplePmPi' for 'sm_90'
+ptxas info    : Function properties for _Z15k_mgda_rtt_initP9mgda_qp_tiiP11mgda_samplePmPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, used 0 barriers
+ptxas info    : Compile time = 18.029 ms
+ptxas info    : Compiling entry function '_Z19k_mgda_msgrate_warpP9mgda_qp_tiiiiPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z19k_mgda_msgrate_warpP9mgda_qp_tiiiiPmPi
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 24 bytes cumulative stack size, 28 bytes smem
+ptxas info    : Compile time = 48.475 ms
+ptxas info    : Compiling entry function '_Z20k_mgda_msgrate_multiP9mgda_qp_tiiiiPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z20k_mgda_msgrate_multiP9mgda_qp_tiiiiPmPi
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 24 bytes cumulative stack size, 24 bytes smem
+ptxas info    : Compile time = 49.445 ms
+ptxas info    : Compiling entry function '_Z17k_mgda_msgrate_rrP9mgda_qp_tiiiiPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z17k_mgda_msgrate_rrP9mgda_qp_tiiiiPmPi
+    544 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers, 544 bytes cumulative stack size
+ptxas info    : Compile time = 49.000 ms
+ptxas info    : Compiling entry function '_Z14k_mgda_msgrateP9mgda_qp_tiiiiPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z14k_mgda_msgrateP9mgda_qp_tiiiiPmPi
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 91.727 ms
+ptxas info    : Compiling entry function '_Z21k_mgda_msgrate_packedP9mgda_qp_tiiiiiPmPi' for 'sm_90'
+ptxas info    : Function properties for _Z21k_mgda_msgrate_packedP9mgda_qp_tiiiiiPmPi
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 72.674 ms
+ptxas info    : Compiling entry function '_Z12k_mgda_issueP9mgda_qp_tiiiP11mgda_samplePii' for 'sm_90'
+ptxas info    : Function properties for _Z12k_mgda_issueP9mgda_qp_tiiiP11mgda_samplePii
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 0 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 80.752 ms
+ptxas info    : Compiling entry function '_Z10k_mgda_latP9mgda_qp_tiiiP11mgda_samplePmPii' for 'sm_90'
+ptxas info    : Function properties for _Z10k_mgda_latP9mgda_qp_tiiiP11mgda_samplePmPii
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 42 registers, used 0 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 87.150 ms

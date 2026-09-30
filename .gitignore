@@ -1,0 +1,20 @@
+# Benchmark binaries and build logs
+Experiments/*
+!Experiments/*.*
+!Experiments/*/
+!Experiments/Makefile
+Experiments/*.log
+Experiments/*/**/*.log
+*.o
+*.cubin
+env/hostshim/hostshim.so
+Experiments/fabriclib_native/target/
+/build/gb200/
+
+# Vendored PRM headers: copied out of the NVSHMEM source tree by `make vendor`,
+# and they carry upstream licences. Regenerate rather than redistribute.
+Experiments/vendor/
+
+# Local tooling
+venv/
+__pycache__/

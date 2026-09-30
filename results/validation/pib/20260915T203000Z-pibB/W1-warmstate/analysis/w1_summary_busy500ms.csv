@@ -1,0 +1,17 @@
+stack,cfg,mode,unit,treat,n,value_med,value_min,value_max,p99_med,ghz_init_last_med,ghz_tgt_last_med,ghz_init_cell_med
+gdaki,ctx65_pv,gin_putc_pv,p50_us,cold,3,6.08,5.952,6.08,6.4,0.512,0.75,0.512
+gdaki,ctx65_pv,gin_putc_pv,p50_us,gpu20,3,5.952,5.952,5.952,6.272,2.405,1.771,0.959
+ibrc,numa0_c16,msgrate,mmps,cold,3,2.709,1.853,2.844,,1.524,1.391,1.524
+ibrc,numa0_c16,msgrate,mmps,gpu20,2,3.903,3.836,3.969,,3.265,3.629,2.489
+ibrc,numa0_c16,msgrate,mmps,cpu20,3,3.888,3.841,3.979,,4.042,4.042,3.207
+ibrc,numa0_c16,msgrate,mmps,gpu20busy,3,3.535,2.781,3.611,,2.999,3.025,2.491
+minigda,o5p2d,lat,p50_us,cold,3,4.032,4.032,4.032,4.192,0.817,0.719,0.817
+minigda,o5p2d,lat,p50_us,gpu20,3,4.032,4.032,4.032,4.192,4.038,2.489,2.488
+mproxy,T1_R1_B1_tuned,mproxy_putc,p50_us,cold,3,4.224,4.192,4.672,4.864,0.426,0.412,0.426
+mproxy,T1_R1_B1_tuned,mproxy_putc,p50_us,gpu20,3,3.584,3.584,3.616,3.872,3.265,3.265,2.49
+mproxy,T1_R1_B1_tuned,mproxy_putc,p50_us,cpu20,3,3.584,3.584,3.616,3.808,4.042,4.045,4.035
+mproxy,T1_R1_B1_tuned,mproxy_putc,p50_us,gpu20busy,3,3.648,3.616,3.648,3.872,3.056,3.066,2.49
+mproxy,T1_R1_B1_tuned,mproxy_rtt,p50_us,cold,3,5.824,5.76,6.304,9.088,0.454,0.431,0.453
+mproxy,T1_R1_B1_tuned,mproxy_rtt,p50_us,gpu20,3,5.216,5.184,5.216,5.696,4.039,3.265,3.251
+mproxy,T1_R1_B1_tuned,mproxy_rtt,p50_us,cpu20,3,5.216,5.216,5.216,5.536,4.042,4.047,4.04
+mproxy,T1_R1_B1_tuned,mproxy_rtt,p50_us,gpu20busy,2,5.216,5.184,5.248,5.904,3.75,3.07,2.49

@@ -1,0 +1,20 @@
+stamp=20260915T005320Z pair=kolyoz58,kolyoz59 jobid=1561452 reps=3 iters=20000 warmup=1000
+dev=auto nic=mlx5_0 xdev=mlx5_4 legs=minigda anchors placement nvshmem libs
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+gin_bench: 2026-09-15_00:54:49 /home/user/bigbin2/gin_bench_231s NCCL 2.31.2
+nvshmem: 3.7.2 (env/nvshmem372_env.sh)
+mgda_bench_o0p0: c28a507b4a22
+mgda_bench_o0p1: a365e97ac922
+mgda_bench_o1p1: 608760daacc9
+mgda_bench_o2p1: 6abbef34dfc5
+mgda_bench_o3p1: 9c82658e0455
+mgda_bench_o4p1: 6fe1443a7e02
+mgda_bench_o5p1: 6c99bd39b2d2
+mgda_bench_o7p1: 64a5156da878
+mgda_bench_o8p1: 45fbc9cbbe55
+mgda_bench_o3p3: 02ab9488bab0
+mgda_bench_o4p3: 5500b9c4da33
+mgda_bench_o5p2: 69fca80748d6
+mgda_bench_o4p2: 953007cdf340
+mgda_bench_o2p0: f94818788d1b
+mgda_bench_o5p2d: 6d3d1c030b75

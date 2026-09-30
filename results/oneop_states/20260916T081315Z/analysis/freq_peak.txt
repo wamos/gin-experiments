@@ -1,0 +1,25 @@
+stack     cfg              mode          treat   n peak_GHz_med         range  busiest thread
+ginproxy  nthr1_ctx1       issue         cold    3         0.51   0.45-0.98    gin_bench_231s
+ginproxy  nthr1_ctx1       issue         gpu20   3         4.04   4.04-4.05    gin_bench_231s
+ginproxy  nthr1_ctx1       putc          cold    3         0.69   0.46-0.85    gin_bench_231s
+ginproxy  nthr1_ctx1       putc          gpu20   2         4.04   4.04-4.04    gin_bench_231s
+ginproxy  nthr1_ctx1       rtt           cold    3         0.79   0.75-1.04    gin_bench_231s
+ginproxy  nthr1_ctx1       rtt           gpu20   3         4.04   4.04-4.04    gin_bench_231s
+ibrc      default          put_lat       cold    3         0.78   0.46-1.77    ibgda_bench_372
+ibrc      default          put_lat       gpu20   3         4.05   4.04-4.09    ibgda_bench_372
+ibrc      default          rtt           cold    3         0.59   0.56-0.68    ibgda_bench_372
+ibrc      default          rtt           gpu20   3         4.04   4.04-4.04    ibgda_bench_372
+ibrc      default          wqecost       cold    3         0.54   0.53-0.90    ibgda_bench_372
+ibrc      default          wqecost       gpu20   3         4.06   4.04-4.09    ibgda_bench_372
+mproxy    T1_R1_B1         issue         cold    3         0.53   0.47-0.55    mproxy_bench
+mproxy    T1_R1_B1         issue         gpu20   3         4.04   4.04-4.09    mproxy_bench
+mproxy    T1_R1_B1         putc          cold    3         0.55   0.52-0.57    mproxy_bench
+mproxy    T1_R1_B1         putc          gpu20   3         4.09   4.05-4.09    mproxy_bench
+mproxy    T1_R1_B1         rtt           cold    3         0.53   0.52-0.53    mproxy_bench
+mproxy    T1_R1_B1         rtt           gpu20   3         4.05   4.05-4.09    mproxy_bench
+mproxy    T1_R1_B1_tuned   issue         cold    3         0.51   0.50-0.53    mproxy_bench
+mproxy    T1_R1_B1_tuned   issue         gpu20   3         4.04   4.04-4.04    mproxy_bench
+mproxy    T1_R1_B1_tuned   putc          cold    3         0.55   0.52-0.55    mproxy_bench
+mproxy    T1_R1_B1_tuned   putc          gpu20   3         4.05   4.04-4.06    mproxy_bench
+mproxy    T1_R1_B1_tuned   rtt           cold    3         0.61   0.52-0.62    mproxy_bench
+mproxy    T1_R1_B1_tuned   rtt           gpu20   3         4.04   4.04-4.09    mproxy_bench

@@ -1,0 +1,10 @@
+R3 GPU-CPU handoff (mini-proxy): enqueue (issue) | GPU-observed consumption ack from a FIFO-only worker | put+completion via the normal worker -- p50/p99 us
+cfg                          mode        p50         [lo..hi]      p99  n
+shipped_fifo_p1              ack        4.80     [4.80..4.80]     4.93  2
+shipped_fifo_p1              issue      2.43     [2.37..2.43]     2.46  3
+shipped_fifo_p1024           ack       45.47   [44.48..45.70]    75.81  3
+shipped_normal_p1            ack        7.78     [7.71..7.97]    11.65  3
+tuned_fifo_p1                ack        1.79     [1.76..1.79]     1.89  3
+tuned_fifo_p1                issue      0.13     [0.13..0.13]     0.16  3
+tuned_fifo_p1024             ack      315.68 [314.05..319.26]   375.33  3
+tuned_normal_p1              ack        4.67     [4.67..4.67]     5.44  3

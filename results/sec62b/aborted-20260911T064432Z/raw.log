@@ -1,0 +1,177 @@
+### cell=1 rep=1 mproxy/ref_issue | /home/user/sec43bin/mproxy_bench_ref --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.4431 ON kolyoz58 CANCELLED AT 2026-09-11T09:47:03 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt 1 (timeout 120s), retrying: /home/user/sec43bin/mproxy_bench_ref --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000
+[mproxy] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+### cell=2 rep=1 mproxy/ref_putc | /home/user/sec43bin/mproxy_bench_ref --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.4436 ON kolyoz58 CANCELLED AT 2026-09-11T09:49:18 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 120s), retrying: /home/user/sec43bin/mproxy_bench_ref --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=3 rep=1 mproxy/ref_rtt | /home/user/sec43bin/mproxy_bench_ref --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+### cell=4 rep=1 mproxy/shipped_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.4443 ON kolyoz58 CANCELLED AT 2026-09-11T09:51:35 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 120s), retrying: /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=5 rep=1 mproxy/shipped_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=6 rep=1 mproxy/shipped_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=7 rep=1 mproxy/cg_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x151328fbe000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=8 rep=1 mproxy/cg_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14eab4007000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=9 rep=1 mproxy/cg_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14a6b3fe9000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=10 rep=1 mproxy/cc_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=11 rep=1 mproxy/cc_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --consumed-cache on
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.4465 ON kolyoz58 CANCELLED AT 2026-09-11T09:54:24 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 120s), retrying: /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=12 rep=1 mproxy/cc_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=13 rep=1 mproxy/cc_cg_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --consumed-cache on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x151398d4e000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=14 rep=1 mproxy/cc_cg_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --consumed-cache on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x148b60da4000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=15 rep=1 mproxy/cc_cg_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --consumed-cache on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14f26403e000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=on producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=16 rep=1 mproxy/id_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --inline on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=17 rep=1 mproxy/id_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --inline on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=18 rep=1 mproxy/id_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --inline on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+### cell=19 rep=1 mproxy/id_cg_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --inline on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14d53c035000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=20 rep=1 mproxy/id_cg_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --inline on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x146b1c006000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=21 rep=1 mproxy/id_cg_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --inline on --compl gpu
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14b9b8109000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=off producer=atomic compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=22 rep=1 mproxy/id_cc_issue | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode issue --bytes 8 --iters 5000 --inline on --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=on consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=23 rep=1 mproxy/id_cc_putc | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --inline on --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=on consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=24 rep=1 mproxy/id_cc_rtt | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --inline on --consumed-cache on
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=on consumed-cache=on producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0

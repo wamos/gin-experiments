@@ -1,0 +1,7 @@
+cellno,rep,cell,version,rc,attempt,rc_exit,rows,valid,reason,start_utc,secs
+1,1,v372_rc4_rtt,372,4,1,0,1,1,ok,2026-09-16T20:09:37Z,9
+2,1,v345_rc16_rtt,345,16,1,255,0,0,norow_rc255,2026-09-16T20:09:47Z,8
+2,1,v345_rc16_rtt,345,16,2,255,0,0,norow_rc255,2026-09-16T20:10:00Z,9
+3,1,v345_rc4_put_lat,345,4,1,255,0,0,norow_rc255,2026-09-16T20:10:14Z,9
+3,1,v345_rc4_put_lat,345,4,2,255,0,0,norow_rc255,2026-09-16T20:10:28Z,9
+4,1,v345_rc16_put_lat,345,16,1,255,0,0,norow_rc255,2026-09-16T20:10:42Z,10

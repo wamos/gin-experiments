@@ -1,0 +1,22 @@
+sec62b follow-ups -- why the tuned proxy wins, and what it costs
+
+== mini-gda with the SQ/CQ/dbrec in HOST memory (--sq-loc host) ==
+The proxy builds its WQE in host memory; mini-gda builds it in GPU
+memory, so after the doorbell the NIC has to DMA-READ the WQE back
+across PCIe from the GPU. This moves mini-gda's queues to where the
+proxy's are and leaves everything else alone.
+
+cell   sq        issue   put+compl      rtt
+o5p2   gpu          --          --       --
+o5p2   host         --          --       --
+o2p1   gpu          --          --       --
+o2p1   host         --          --       --
+
+For comparison, the five-knob mini-proxy floor's round trip: -- us.
+
+== the floor proxy's dedicated core, on the near and far socket ==
+mlx5_0 is NUMA 0 (cores 0-31, 64-95). cpu-base 8 is local to it;
+cpu-base 40 puts the busy proxy thread on the other socket.
+cpu-base      issue   put+compl      rtt
+8                --          --       --
+40               --          --       --

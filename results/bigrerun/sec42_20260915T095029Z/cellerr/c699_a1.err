@@ -1,0 +1,6 @@
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499913451
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499926948
+[bench] GEOM producers_per_queue=2560 queues=7 queue_slots=1024 probe_queue=7 bg_map=per-cta bg_pace_ns=4000000 worker=normal
+[bench] GEOM OVERSUBSCRIBED producers_per_queue=2560 > queue_slots=1024
+srun: error: kolyoz59: task 0: Exited with exit code 5
+srun: error: kolyoz58: task 1: Exited with exit code 5

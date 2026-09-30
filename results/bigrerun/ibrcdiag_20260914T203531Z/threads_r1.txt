@@ -1,0 +1,42 @@
+== kolyoz59 20:39:42
+top - 23:39:44 up  8:31,  0 users,  load average: 1.52, 0.75, 0.37
+Threads:   6 total,   2 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  0.0 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem : 1031261.+total, 1013841.+free,  20239.7 used,   1105.0 buff/cache
+MiB Swap:  32768.0 total,  32768.0 free,      0.0 used. 1011022.+avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 100187 user     20   0  284.7g   1.4g 155648 R  99.9   0.1   0:12.60 ibgda_b+
+ 100205 user     20   0  284.7g   1.4g 155648 R  99.9   0.1   0:09.81 ibgda_b+
+ 100193 user     20   0  284.7g   1.4g 155648 S   0.0   0.1   0:00.00 ibgda_b+
+ 100197 user     20   0  284.7g   1.4g 155648 S   0.0   0.1   0:00.00 cuda000+
+ 100198 user     20   0  284.7g   1.4g 155648 S   0.0   0.1   0:00.02 async
+ 100204 user     20   0  284.7g   1.4g 155648 S   0.0   0.1   0:00.00 cuda-Ev+
+    TID PSR STAT COMMAND
+ 100187  15 Rl   ibgda_bench_372
+ 100193   9 Sl   ibgda_bench_372
+ 100197  15 Sl   cuda00005c00018
+ 100198  10 Sl   async
+ 100204   9 Sl   cuda-EvtHandlr
+ 100205   8 Rl   ibgda_bench_372
+== kolyoz58 20:39:44
+top - 23:39:47 up  8:31,  0 users,  load average: 1.22, 0.60, 0.32
+Threads:   6 total,   2 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  0.0 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem : 1031261.+total, 1022849.+free,  11262.6 used,   1042.8 buff/cache
+MiB Swap:  32768.0 total,  32768.0 free,      0.0 used. 1019999.+avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 100854 user     20   0  284.7g   1.4g 156672 R  99.9   0.1   0:15.26 ibgda_b+
+ 100869 user     20   0  284.7g   1.4g 156672 R  99.9   0.1   0:12.52 ibgda_b+
+ 100860 user     20   0  284.7g   1.4g 156672 S   0.0   0.1   0:00.00 ibgda_b+
+ 100864 user     20   0  284.7g   1.4g 156672 S   0.0   0.1   0:00.00 cuda000+
+ 100865 user     20   0  284.7g   1.4g 156672 S   0.0   0.1   0:00.02 async
+ 100868 user     20   0  284.7g   1.4g 156672 S   0.0   0.1   0:00.00 cuda-Ev+
+    TID PSR STAT COMMAND
+ 100854   9 Rl   ibgda_bench_372
+ 100860   8 Sl   ibgda_bench_372
+ 100864  10 Sl   cuda00005800017
+ 100865  11 Sl   async
+ 100868  11 Sl   cuda-EvtHandlr
+ 100869  10 Rl   ibgda_bench_372

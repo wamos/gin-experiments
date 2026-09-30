@@ -1,0 +1,2 @@
+### 2026-09-16T07:41:59Z TAG=t2_stack BIN=seam2_372r_lean_O3 RC=16 TMO=300 args='--seam-grid 8 --seam-tpb 64 --seam-iters 2 --seam-rounds 60000 --seam-warm-min 2 --seam-pc 1 --seam-pc-nev 4 --seam-pass 1'
+### rc=0 rows=5 hdr=1

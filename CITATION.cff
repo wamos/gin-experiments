@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper."
+title: "GPU-Initiated Communication: Dissecting Down to the Bone — experiments"
+authors:
+  - family-names: Baydamirli
+    given-names: Javid
+  - family-names: Ismayilov
+    given-names: Ismayil
+  - family-names: Oktay
+    given-names: Kaan
+  - family-names: Unat
+    given-names: Didem
+license: MIT
+repository-code: "https://github.com/ParCoreLab/Dissecting-GPU-Communication-Experiments"
+preferred-citation:
+  type: article
+  title: "GPU-Initiated Communication: Dissecting Down to the Bone"
+  authors:
+    - family-names: Baydamirli
+      given-names: Javid
+    - family-names: Ismayilov
+      given-names: Ismayil
+    - family-names: Oktay
+      given-names: Kaan
+    - family-names: Unat
+      given-names: Didem
+  year: 2026
+  # TODO: add the arXiv identifier once assigned, e.g.
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"

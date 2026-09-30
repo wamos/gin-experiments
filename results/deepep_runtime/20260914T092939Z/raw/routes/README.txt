@@ -1,0 +1,1 @@
+generated on first use by ll_runtime.py gen_or_load_routes (seed=1+rank, original test_low_latency.py order and masking); t128 by the first smoke launch, t32/t256 by the first matrix launch of that token count

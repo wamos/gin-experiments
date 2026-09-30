@@ -1,0 +1,44 @@
+--- /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914-v2/gin_bench.cu	2026-09-14 00:26:09.078645440 +0000
++++ /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-doorbells-20260914/gin_bench.cu	2026-09-14 00:35:50.394793952 +0000
+@@ -84,6 +84,8 @@
+ #include <mpi.h>
+ #include <cuda_runtime.h>
+ #include <nccl.h>
++__device__ unsigned long long gb200_db_attempt[131072];
++__device__ unsigned long long gb200_db_actual[131072];
+ #include <nccl_device.h>
+ 
+ #define CUDACHECK(x)                                                             \
+@@ -733,6 +735,11 @@
+     if (is_msgrate) gb200_queue_state(devComm,nctx,peer,rank,"before-warmup");
+     phase(warmup, nullptr, nullptr);
+     if (is_msgrate) gb200_queue_state(devComm,nctx,peer,rank,"after-warmup");
++    if (is_msgrate) {
++        std::vector<unsigned long long> zero(131072,0);
++        CUDACHECK(cudaMemcpyToSymbol(gb200_db_attempt,zero.data(),zero.size()*sizeof(zero[0])));
++        CUDACHECK(cudaMemcpyToSymbol(gb200_db_actual,zero.data(),zero.size()*sizeof(zero[0])));
++    }
+     cudaEvent_t e0, e1;
+     CUDACHECK(cudaEventCreate(&e0)); CUDACHECK(cudaEventCreate(&e1));
+     float ms = 0.f, bg_ms = 0.f;
+@@ -846,6 +853,20 @@
+ 
+     if (is_msgrate) gb200_queue_state(devComm,nctx,peer,rank,"after-measurement");
+ 
++    if (is_msgrate && driver) {
++        std::vector<unsigned long long> attempts(131072),actual(131072);
++        CUDACHECK(cudaMemcpyFromSymbol(attempts.data(),gb200_db_attempt,attempts.size()*sizeof(attempts[0])));
++        CUDACHECK(cudaMemcpyFromSymbol(actual.data(),gb200_db_actual,actual.size()*sizeof(actual[0])));
++        unsigned long long total_attempts=0,total_actual=0;
++        for (int b=0;b<ctas;b++) {
++            unsigned long long a=0,r=0;
++            for(int t=0;t<threads;t++){a+=attempts[b*threads+t];r+=actual[b*threads+t];}
++            total_attempts+=a; total_actual+=r;
++            fprintf(stderr,"[gb200-db] cta=%d attempts=%llu actual=%llu\n",b,a,r);
++        }
++        fprintf(stderr,"[gb200-db-total] attempts=%llu actual=%llu mmio_writes=%llu\n",total_attempts,total_actual,2*total_actual);
++    }
++
+     /* Post-run state audit: per-context signal +
+      * counter values and both kernels' wall time. For rtt/latload the probe
+      * ctx signal must be exactly `iters` on both ranks; higher = stale

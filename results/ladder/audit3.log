@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/ladder/audit-20260910T225013Z/stages_o5p2_fw3.csv'
+===== audit3 done

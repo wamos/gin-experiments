@@ -1,0 +1,24 @@
+### ro=1 hca=4 dist=PIX rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=1 hca=4 dist=PIX rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=1 hca=6 dist=NODE rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=1 hca=6 dist=NODE rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=1 hca=0 dist=SYS rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=1 hca=0 dist=SYS rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=4 dist=PIX rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=4 dist=PIX rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=6 dist=NODE rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=6 dist=NODE rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=0 dist=SYS rep=1
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### ro=0 hca=0 dist=SYS rep=2
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0

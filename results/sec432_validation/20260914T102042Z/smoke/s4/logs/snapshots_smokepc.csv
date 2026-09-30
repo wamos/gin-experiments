@@ -1,0 +1,128 @@
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_0,1083982720812,1037112772018,825707250569565,836811543017778
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_1,949490260718,969633943671,818322882081089,818408176226036
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_4,948160739486,968528728901,817397560280613,817580406479821
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_5,935948244168,955901701297,811926394277613,811992542205779
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 38, 74.68 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.04 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.30 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.26 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,load,0.34 0.19 0.14
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,top,16.5,root,slurmstepd
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,top,5.2,root,systemd
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,top,3.0,user,bash
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.4,root,pmdalinux
+pre_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.2,root,kcompactd1
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_0,272419839265,343676635230,90064198355753,93940858976009
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_1,150897447081,151194762819,88782587595642,88794680842969
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_4,150780487855,150814208355,88704172912809,88694038600407
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_5,149084187395,149013707750,87630775949101,87617458756559
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 75.35 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 76.61 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.44 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.77 W
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,load,0.34 0.39 0.40
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,top,12.5,root,slurmstepd
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,top,3.8,root,systemd
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,top,3.0,user,bash
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+pre_smokepc_mgda_lean_O3_p1,kolyoz58,top,0.7,root,kcompactd1
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_0,1083982792005,1037112843573,825707251820510,836811544440333
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_1,949490260718,969633943874,818322882081089,818408176232735
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_4,948160739486,968528729104,817397560280613,817580406486520
+post_smokepc_mgda_lean_O3_p1,kolyoz59,nic,mlx5_5,935948244168,955901701499,811926394277613,811992542212445
+post_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 40, 75.47 W
+post_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 40, 75.52 W
+post_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.74 W
+post_smokepc_mgda_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 40, 75.61 W
+post_smokepc_mgda_lean_O3_p1,kolyoz59,load,0.44 0.21 0.14
+post_smokepc_mgda_lean_O3_p1,kolyoz59,top,16.5,root,slurmstepd
+post_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.5,user,bash
+post_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.4,root,pmdalinux
+post_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.2,root,kcompactd1
+post_smokepc_mgda_lean_O3_p1,kolyoz59,top,1.1,root,systemd
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_0,272419910363,343676706620,90064199594836,93940860386568
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_1,150897447081,151194762960,88782587595642,88794680847622
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_4,150780487856,150814208497,88704172912881,88694038605132
+post_smokepc_mgda_lean_O3_p1,kolyoz58,nic,mlx5_5,149084187395,149013707891,87630775949101,87617458761212
+post_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 76.05 W
+post_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 40, 77.10 W
+post_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 40, 76.04 W
+post_smokepc_mgda_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.22 W
+post_smokepc_mgda_lean_O3_p1,kolyoz58,load,0.48 0.42 0.41
+post_smokepc_mgda_lean_O3_p1,kolyoz58,top,13.0,root,slurmstepd
+post_smokepc_mgda_lean_O3_p1,kolyoz58,top,1.5,user,bash
+post_smokepc_mgda_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+post_smokepc_mgda_lean_O3_p1,kolyoz58,top,1.0,root,systemd
+post_smokepc_mgda_lean_O3_p1,kolyoz58,top,0.7,root,kcompactd1
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_0,1083982795168,1037112846740,825707252114509,836811544761990
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_1,949490260718,969633943876,818322882081089,818408176232834
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_4,948160739486,968528729107,817397560280613,817580406486619
+pre_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_5,935948244168,955901701502,811926394277613,811992542212544
+pre_smokepc_372r_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 40, 75.37 W
+pre_smokepc_372r_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 40, 75.63 W
+pre_smokepc_372r_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 74.85 W
+pre_smokepc_372r_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 40, 75.68 W
+pre_smokepc_372r_lean_O3_p1,kolyoz59,load,0.40 0.21 0.14
+pre_smokepc_372r_lean_O3_p1,kolyoz59,top,15.5,root,slurmstepd
+pre_smokepc_372r_lean_O3_p1,kolyoz59,top,1.4,root,pmdalinux
+pre_smokepc_372r_lean_O3_p1,kolyoz59,top,1.2,root,kcompactd1
+pre_smokepc_372r_lean_O3_p1,kolyoz59,top,1.0,user,bash
+pre_smokepc_372r_lean_O3_p1,kolyoz59,top,0.7,prometh+,prometheus-node
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_0,272419913452,343676709714,90064199881576,93940860700399
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_1,150897447081,151194762962,88782587595642,88794680847688
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_4,150780487856,150814208499,88704172912881,88694038605198
+pre_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_5,149084187395,149013707893,87630775949101,87617458761278
+pre_smokepc_372r_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 76.16 W
+pre_smokepc_372r_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 77.21 W
+pre_smokepc_372r_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.16 W
+pre_smokepc_372r_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.38 W
+pre_smokepc_372r_lean_O3_p1,kolyoz58,load,0.44 0.41 0.40
+pre_smokepc_372r_lean_O3_p1,kolyoz58,top,13.0,root,slurmstepd
+pre_smokepc_372r_lean_O3_p1,kolyoz58,top,1.5,user,bash
+pre_smokepc_372r_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+pre_smokepc_372r_lean_O3_p1,kolyoz58,top,0.7,root,kcompactd1
+pre_smokepc_372r_lean_O3_p1,kolyoz58,top,0.7,prometh+,prometheus-node
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_0,1083982812786,1037112880484,825707253327610,836811557596832
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_1,949490260921,969633948576,818322882095670,818408176400403
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_4,948160739686,968528733804,817397560295013,817580406654044
+post_smokepc_372r_lean_O3_p1,kolyoz59,nic,mlx5_5,935948244368,955901706199,811926394292013,811992542379969
+post_smokepc_372r_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.97 W
+post_smokepc_372r_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.26 W
+post_smokepc_372r_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.40 W
+post_smokepc_372r_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.41 W
+post_smokepc_372r_lean_O3_p1,kolyoz59,load,1.46 1.07 1.03
+post_smokepc_372r_lean_O3_p1,kolyoz59,top,19.0,root,systemd
+post_smokepc_372r_lean_O3_p1,kolyoz59,top,12.0,root,slurmstepd
+post_smokepc_372r_lean_O3_p1,kolyoz59,top,1.5,user,bash
+post_smokepc_372r_lean_O3_p1,kolyoz59,top,1.4,root,pmdalinux
+post_smokepc_372r_lean_O3_p1,kolyoz59,top,1.2,root,kcompactd1
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_0,272419930944,343676743284,90064201083204,93940873484045
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_1,150897447284,151194767662,88782587610223,88794681015290
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_4,150780488056,150814213198,88704172927281,88694038772689
+post_smokepc_372r_lean_O3_p1,kolyoz58,nic,mlx5_5,149084187598,149013712594,87630775963682,87617458928913
+post_smokepc_372r_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 74.91 W
+post_smokepc_372r_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 76.67 W
+post_smokepc_372r_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.54 W
+post_smokepc_372r_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.78 W
+post_smokepc_372r_lean_O3_p1,kolyoz58,load,1.44 1.10 1.11
+post_smokepc_372r_lean_O3_p1,kolyoz58,top,9.5,root,slurmstepd
+post_smokepc_372r_lean_O3_p1,kolyoz58,top,6.0,root,systemd
+post_smokepc_372r_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+post_smokepc_372r_lean_O3_p1,kolyoz58,top,1.0,user,bash
+post_smokepc_372r_lean_O3_p1,kolyoz58,top,0.7,root,kcompactd1

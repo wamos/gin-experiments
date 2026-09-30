@@ -1,0 +1,24 @@
+### bytes=8 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### bytes=16 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=16 mismatched=0
+### bytes=32 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=32 mismatched=0
+### bytes=64 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### bytes=128 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=128 mismatched=0
+### bytes=256 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=256 mismatched=0
+### bytes=512 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### bytes=1024 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=1024 mismatched=0
+### bytes=4096 iters=20000
+[bench] VALIDATE mode=put_lat payload bytes checked=4096 mismatched=0
+### max-rate run (tuned RC=16, 64 CTAs)
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+msgrate,fal-b200-a,ibgda,8,64,256,2000,32768000,617.4070,53.0736,0.4246,0,0,0,1962.6,0,0,0,0,0,0.0,0,0,0.0000
+### max-bandwidth run (32 KB)
+[bench] VALIDATE mode=msgrate payload bytes checked=134217728 mismatched=0
+msgrate,fal-b200-a,ibgda,32768,16,256,200,819200,564.2545,1.4518,47.5735,0,0,0,1962.9,0,0,0,0,0,0.0,0,0,0.0000

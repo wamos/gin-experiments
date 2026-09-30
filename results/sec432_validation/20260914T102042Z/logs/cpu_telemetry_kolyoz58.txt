@@ -1,0 +1,1201 @@
+PERF 1789506700.928928389 host=kolyoz58 pid=383401 comm=seam2_gin231_in
+seam2_gin231_in-383401,705526117,,cycles:u,841028284,100.00,0.839,GHz
+cuda-EvtHandlr-383413,153889,,cycles:u,689329,100.00,0.223,GHz
+seam2_gin231_in-383418,18576,,cycles:u,109716,100.00,0.169,GHz
+seam2_gin231_in-383419,3077,,cycles:u,96410,100.00,0.032,GHz
+seam2_gin231_in-383420,2814,,cycles:u,69547,100.00,0.040,GHz
+seam2_gin231_in-383421,575077516,,cycles:u,1025106289,100.00,0.561,GHz
+seam2_gin231_in-383401,2230905188,,instructions:u,840937661,100.00,3.16,insn per cycle
+cuda-EvtHandlr-383413,54290,,instructions:u,689329,100.00,0.35,insn per cycle
+seam2_gin231_in-383418,5590,,instructions:u,109716,100.00,0.30,insn per cycle
+seam2_gin231_in-383419,164,,instructions:u,96410,100.00,0.05,insn per cycle
+seam2_gin231_in-383420,144,,instructions:u,69547,100.00,0.05,insn per cycle
+seam2_gin231_in-383421,708677150,,instructions:u,1025108253,100.00,1.23,insn per cycle
+seam2_gin231_in-383401,840.85,msec,task-clock:u,840847895,100.00,0.820,CPUs utilized
+cuda-EvtHandlr-383413,0.69,msec,task-clock:u,689329,100.00,0.001,CPUs utilized
+seam2_gin231_in-383418,0.11,msec,task-clock:u,109716,100.00,0.000,CPUs utilized
+seam2_gin231_in-383419,0.10,msec,task-clock:u,96410,100.00,0.000,CPUs utilized
+seam2_gin231_in-383420,0.07,msec,task-clock:u,69547,100.00,0.000,CPUs utilized
+seam2_gin231_in-383421,1024.93,msec,task-clock:u,1024934263,100.00,1.000,CPUs utilized
+PERF 1789506792.469367695 host=kolyoz58 pid=384187 comm=seam2_gin231_in
+seam2_gin231_in-384187,766847070,,cycles:u,861932495,100.00,0.888,GHz
+cuda-EvtHandlr-384199,191308,,cycles:u,839193,100.00,0.228,GHz
+seam2_gin231_in-384204,26875,,cycles:u,219403,100.00,0.122,GHz
+seam2_gin231_in-384205,3744,,cycles:u,88857,100.00,0.042,GHz
+seam2_gin231_in-384206,4043,,cycles:u,82569,100.00,0.049,GHz
+seam2_gin231_in-384207,728459227,,cycles:u,1027765434,100.00,0.709,GHz
+seam2_gin231_in-384187,2392534014,,instructions:u,862790110,100.00,3.12,insn per cycle
+cuda-EvtHandlr-384199,54290,,instructions:u,839193,100.00,0.28,insn per cycle
+seam2_gin231_in-384204,5277,,instructions:u,219403,100.00,0.20,insn per cycle
+seam2_gin231_in-384205,164,,instructions:u,88857,100.00,0.04,insn per cycle
+seam2_gin231_in-384206,144,,instructions:u,82569,100.00,0.04,insn per cycle
+seam2_gin231_in-384207,649498244,,instructions:u,1027695564,100.00,0.89,insn per cycle
+seam2_gin231_in-384187,863.67,msec,task-clock:u,863674891,100.00,0.841,CPUs utilized
+cuda-EvtHandlr-384199,0.84,msec,task-clock:u,839193,100.00,0.001,CPUs utilized
+seam2_gin231_in-384204,0.22,msec,task-clock:u,219403,100.00,0.000,CPUs utilized
+seam2_gin231_in-384205,0.09,msec,task-clock:u,88857,100.00,0.000,CPUs utilized
+seam2_gin231_in-384206,0.08,msec,task-clock:u,82569,100.00,0.000,CPUs utilized
+seam2_gin231_in-384207,1027.55,msec,task-clock:u,1027553217,100.00,1.000,CPUs utilized
+PERF 1789506853.875808467 host=kolyoz58 pid=384359 comm=seam2_gin231_in
+seam2_gin231_in-384359,3206337,,cycles:u,44483718,100.00,0.072,GHz
+seam2_gin231_in-384359,2509807,,instructions:u,44467321,100.00,0.78,insn per cycle
+seam2_gin231_in-384359,44.47,msec,task-clock:u,44472647,100.00,0.043,CPUs utilized
+PERF 1789506885.192446582 host=kolyoz58 pid=384359 comm=seam2_gin231_in
+seam2_gin231_in-384359,3183527,,cycles:u,44465447,100.00,0.072,GHz
+seam2_gin231_in-384359,2509091,,instructions:u,44452949,100.00,0.79,insn per cycle
+seam2_gin231_in-384359,44.45,msec,task-clock:u,44454443,100.00,0.043,CPUs utilized
+PERF 1789506946.603494190 host=kolyoz58 pid=384535 comm=seam2_gin231_in
+seam2_gin231_in-384535,3114567,,cycles:u,44269527,100.00,0.070,GHz
+seam2_gin231_in-384535,2510947,,instructions:u,44265971,100.00,0.81,insn per cycle
+seam2_gin231_in-384535,44.25,msec,task-clock:u,44252483,100.00,0.043,CPUs utilized
+PERF 1789506977.928110611 host=kolyoz58 pid=384535 comm=seam2_gin231_in
+seam2_gin231_in-384535,3316176,,cycles:u,44509461,100.00,0.075,GHz
+seam2_gin231_in-384535,2509808,,instructions:u,44499357,100.00,0.76,insn per cycle
+seam2_gin231_in-384535,44.50,msec,task-clock:u,44499718,100.00,0.043,CPUs utilized
+PERF 1789507009.254405708 host=kolyoz58 pid=384535 comm=seam2_gin231_in
+seam2_gin231_in-384535,3242040,,cycles:u,44530889,100.00,0.073,GHz
+seam2_gin231_in-384535,2509878,,instructions:u,44514240,100.00,0.77,insn per cycle
+seam2_gin231_in-384535,44.51,msec,task-clock:u,44510968,100.00,0.043,CPUs utilized
+PERF 1789507040.579500600 host=kolyoz58 pid=384694 comm=seam2_gin231_in
+seam2_gin231_in-384694,68178261,,cycles:u,181702006,100.00,0.375,GHz
+cuda-EvtHandlr-384707,171014,,cycles:u,710854,100.00,0.241,GHz
+seam2_gin231_in-384712,14227,,cycles:u,140205,100.00,0.101,GHz
+seam2_gin231_in-384713,5665,,cycles:u,133781,100.00,0.042,GHz
+seam2_gin231_in-384714,4178,,cycles:u,110475,100.00,0.038,GHz
+seam2_gin231_in-384715,1041189741,,cycles:u,1025418183,100.00,1.015,GHz
+seam2_gin231_in-384694,98762162,,instructions:u,181760682,100.00,1.45,insn per cycle
+cuda-EvtHandlr-384707,54290,,instructions:u,710854,100.00,0.32,insn per cycle
+seam2_gin231_in-384712,4409,,instructions:u,140205,100.00,0.31,insn per cycle
+seam2_gin231_in-384713,248,,instructions:u,133781,100.00,0.04,insn per cycle
+seam2_gin231_in-384714,216,,instructions:u,110475,100.00,0.05,insn per cycle
+seam2_gin231_in-384715,1130277329,,instructions:u,1025633417,100.00,1.09,insn per cycle
+seam2_gin231_in-384694,181.78,msec,task-clock:u,181775528,100.00,0.177,CPUs utilized
+cuda-EvtHandlr-384707,0.71,msec,task-clock:u,710854,100.00,0.001,CPUs utilized
+seam2_gin231_in-384712,0.14,msec,task-clock:u,140205,100.00,0.000,CPUs utilized
+seam2_gin231_in-384713,0.13,msec,task-clock:u,133781,100.00,0.000,CPUs utilized
+seam2_gin231_in-384714,0.11,msec,task-clock:u,110475,100.00,0.000,CPUs utilized
+seam2_gin231_in-384715,1025.76,msec,task-clock:u,1025757013,100.00,1.000,CPUs utilized
+PERF 1789507071.887902458 host=kolyoz58 pid=384861 comm=seam2_gin231_le
+seam2_gin231_le-384861,71182257,,cycles:u,208405966,100.00,0.342,GHz
+cuda-EvtHandlr-384874,170484,,cycles:u,768561,100.00,0.222,GHz
+seam2_gin231_le-384879,24932,,cycles:u,234912,100.00,0.106,GHz
+seam2_gin231_le-384880,3689,,cycles:u,100827,100.00,0.037,GHz
+seam2_gin231_le-384881,2841,,cycles:u,82677,100.00,0.034,GHz
+seam2_gin231_le-384882,568579094,,cycles:u,1023601982,100.00,0.555,GHz
+seam2_gin231_le-384861,104621671,,instructions:u,208427066,100.00,1.47,insn per cycle
+cuda-EvtHandlr-384874,54315,,instructions:u,768561,100.00,0.32,insn per cycle
+seam2_gin231_le-384879,5283,,instructions:u,234912,100.00,0.21,insn per cycle
+seam2_gin231_le-384880,166,,instructions:u,100827,100.00,0.04,insn per cycle
+seam2_gin231_le-384881,144,,instructions:u,82677,100.00,0.05,insn per cycle
+seam2_gin231_le-384882,714461703,,instructions:u,1023705782,100.00,1.26,insn per cycle
+seam2_gin231_le-384861,208.44,msec,task-clock:u,208439023,100.00,0.204,CPUs utilized
+cuda-EvtHandlr-384874,0.77,msec,task-clock:u,768561,100.00,0.001,CPUs utilized
+seam2_gin231_le-384879,0.23,msec,task-clock:u,234912,100.00,0.000,CPUs utilized
+seam2_gin231_le-384880,0.10,msec,task-clock:u,100827,100.00,0.000,CPUs utilized
+seam2_gin231_le-384881,0.08,msec,task-clock:u,82677,100.00,0.000,CPUs utilized
+seam2_gin231_le-384882,1023.64,msec,task-clock:u,1023635909,100.00,1.000,CPUs utilized
+PERF 1789507103.187945617 host=kolyoz58 pid=385050 comm=seam2_gin231_le
+seam2_gin231_le-385050,616884704,,cycles:u,830286038,100.00,0.742,GHz
+seam2_gin231_le-385056,667783,,cycles:u,2188023,100.00,0.305,GHz
+async-385061,2861724,,cycles:u,17420759,100.00,0.164,GHz
+seam2_gin231_le-385050,1047082561,,instructions:u,830596991,100.00,1.70,insn per cycle
+seam2_gin231_le-385056,463993,,instructions:u,2188023,100.00,0.69,insn per cycle
+async-385061,2412345,,instructions:u,17401649,100.00,0.84,insn per cycle
+seam2_gin231_le-385050,830.91,msec,task-clock:u,830906825,100.00,0.811,CPUs utilized
+seam2_gin231_le-385056,2.19,msec,task-clock:u,2188023,100.00,0.002,CPUs utilized
+async-385061,17.40,msec,task-clock:u,17401649,100.00,0.017,CPUs utilized
+PERF 1789507164.574586224 host=kolyoz58 pid=385220 comm=seam2_gin231_in
+seam2_gin231_in-385220,50536221,,cycles:u,315662305,100.00,0.160,GHz
+seam2_gin231_in-385226,205433,,cycles:u,948359,100.00,0.217,GHz
+async-385231,12025323,,cycles:u,38944462,100.00,0.309,GHz
+cuda-EvtHandlr-385234,72641,,cycles:u,544203,100.00,0.133,GHz
+seam2_gin231_in-385254,24837,,cycles:u,411488,100.00,0.060,GHz
+seam2_gin231_in-385256,19897,,cycles:u,96154,100.00,0.207,GHz
+seam2_gin231_in-385264,244865914,,cycles:u,248759407,100.00,0.992,GHz
+seam2_gin231_in-385220,213989909,,instructions:u,315662305,100.00,4.23,insn per cycle
+seam2_gin231_in-385226,46358,,instructions:u,948359,100.00,0.23,insn per cycle
+async-385231,16165221,,instructions:u,38944462,100.00,1.34,insn per cycle
+cuda-EvtHandlr-385234,27145,,instructions:u,544203,100.00,0.37,insn per cycle
+seam2_gin231_in-385254,5540,,instructions:u,411488,100.00,0.22,insn per cycle
+seam2_gin231_in-385256,4025,,instructions:u,96154,100.00,0.20,insn per cycle
+seam2_gin231_in-385264,281950073,,instructions:u,247819802,100.00,1.15,insn per cycle
+seam2_gin231_in-385220,315.66,msec,task-clock:u,315662305,100.00,0.309,CPUs utilized
+seam2_gin231_in-385226,0.95,msec,task-clock:u,948359,100.00,0.001,CPUs utilized
+cuda00005800017-385230,0.04,msec,task-clock:u,37871,100.00,0.000,CPUs utilized
+async-385231,38.94,msec,task-clock:u,38944462,100.00,0.038,CPUs utilized
+cuda-EvtHandlr-385234,0.54,msec,task-clock:u,544203,100.00,0.001,CPUs utilized
+seam2_gin231_in-385242,0.03,msec,task-clock:u,29568,100.00,0.000,CPUs utilized
+seam2_gin231_in-385244,0.03,msec,task-clock:u,30718,100.00,0.000,CPUs utilized
+seam2_gin231_in-385252,0.03,msec,task-clock:u,29886,100.00,0.000,CPUs utilized
+seam2_gin231_in-385253,0.05,msec,task-clock:u,46451,100.00,0.000,CPUs utilized
+seam2_gin231_in-385254,0.41,msec,task-clock:u,411488,100.00,0.000,CPUs utilized
+seam2_gin231_in-385256,0.10,msec,task-clock:u,96154,100.00,0.000,CPUs utilized
+seam2_gin231_in-385264,246.84,msec,task-clock:u,246838238,100.00,0.242,CPUs utilized
+PERF 1789507195.880941548 host=kolyoz58 pid=385410 comm=seam2_gin231_le
+seam2_gin231_le-385410,939977569,,cycles:u,892532271,100.00,1.054,GHz
+cuda-EvtHandlr-385424,152210,,cycles:u,673662,100.00,0.226,GHz
+seam2_gin231_le-385429,15690,,cycles:u,129645,100.00,0.121,GHz
+seam2_gin231_le-385430,3841,,cycles:u,94961,100.00,0.040,GHz
+seam2_gin231_le-385431,3123,,cycles:u,84326,100.00,0.037,GHz
+seam2_gin231_le-385432,966849792,,cycles:u,1025115999,100.00,0.943,GHz
+seam2_gin231_le-385410,2990492709,,instructions:u,892415085,100.00,3.18,insn per cycle
+cuda-EvtHandlr-385424,54295,,instructions:u,673662,100.00,0.36,insn per cycle
+seam2_gin231_le-385429,4413,,instructions:u,129645,100.00,0.28,insn per cycle
+seam2_gin231_le-385430,166,,instructions:u,94961,100.00,0.04,insn per cycle
+seam2_gin231_le-385431,145,,instructions:u,84326,100.00,0.05,insn per cycle
+seam2_gin231_le-385432,1145642936,,instructions:u,1025169595,100.00,1.18,insn per cycle
+seam2_gin231_le-385410,891.63,msec,task-clock:u,891625519,100.00,0.870,CPUs utilized
+cuda-EvtHandlr-385424,0.67,msec,task-clock:u,673662,100.00,0.001,CPUs utilized
+seam2_gin231_le-385429,0.13,msec,task-clock:u,129645,100.00,0.000,CPUs utilized
+seam2_gin231_le-385430,0.09,msec,task-clock:u,94961,100.00,0.000,CPUs utilized
+seam2_gin231_le-385431,0.08,msec,task-clock:u,84326,100.00,0.000,CPUs utilized
+seam2_gin231_le-385432,1025.30,msec,task-clock:u,1025298672,100.00,1.000,CPUs utilized
+PERF 1789507227.180026037 host=kolyoz58 pid=385624 comm=seam2_gin231_in
+seam2_gin231_in-385624,1357428405,,cycles:u,643007388,100.00,2.117,GHz
+cuda-EvtHandlr-385638,156043,,cycles:u,697695,100.00,0.224,GHz
+seam2_gin231_in-385643,16524,,cycles:u,125484,100.00,0.132,GHz
+seam2_gin231_in-385644,3235,,cycles:u,89637,100.00,0.036,GHz
+seam2_gin231_in-385645,2580,,cycles:u,65227,100.00,0.040,GHz
+seam2_gin231_in-385646,553961750,,cycles:u,1023892353,100.00,0.541,GHz
+seam2_gin231_in-385624,8367925038,,instructions:u,642157969,100.00,6.16,insn per cycle
+cuda-EvtHandlr-385638,59719,,instructions:u,697695,100.00,0.38,insn per cycle
+seam2_gin231_in-385643,4414,,instructions:u,125484,100.00,0.27,insn per cycle
+seam2_gin231_in-385644,164,,instructions:u,89637,100.00,0.05,insn per cycle
+seam2_gin231_in-385645,144,,instructions:u,65227,100.00,0.06,insn per cycle
+seam2_gin231_in-385646,715707869,,instructions:u,1023944699,100.00,1.29,insn per cycle
+seam2_gin231_in-385624,641.27,msec,task-clock:u,641266100,100.00,0.626,CPUs utilized
+cuda-EvtHandlr-385638,0.70,msec,task-clock:u,697695,100.00,0.001,CPUs utilized
+seam2_gin231_in-385643,0.13,msec,task-clock:u,125484,100.00,0.000,CPUs utilized
+seam2_gin231_in-385644,0.09,msec,task-clock:u,89637,100.00,0.000,CPUs utilized
+seam2_gin231_in-385645,0.07,msec,task-clock:u,65227,100.00,0.000,CPUs utilized
+seam2_gin231_in-385646,1023.96,msec,task-clock:u,1023955466,100.00,1.000,CPUs utilized
+PERF 1789507348.733757260 host=kolyoz58 pid=385894 comm=seam2_mgda_inst
+seam2_mgda_inst-385894,429649780,,cycles:u,483165698,100.00,0.889,GHz
+cuda-EvtHandlr-385908,171721,,cycles:u,799942,100.00,0.215,GHz
+seam2_mgda_inst-385894,1871562550,,instructions:u,483080386,100.00,4.36,insn per cycle
+cuda-EvtHandlr-385908,44090,,instructions:u,799942,100.00,0.26,insn per cycle
+seam2_mgda_inst-385894,483.08,msec,task-clock:u,483082669,100.00,0.471,CPUs utilized
+cuda-EvtHandlr-385908,0.80,msec,task-clock:u,799942,100.00,0.001,CPUs utilized
+PERF 1789507410.143498755 host=kolyoz58 pid=386359 comm=seam2_mproxy_le
+seam2_mproxy_le-386359,9783092419,,cycles:u,4790434512,100.00,2.040,GHz
+seam2_mproxy_le-386376,201042,,cycles:u,861135,100.00,0.233,GHz
+seam2_mproxy_le-386359,58130989510,,instructions:u,4792520221,100.00,5.94,insn per cycle
+seam2_mproxy_le-386376,44101,,instructions:u,861135,100.00,0.22,insn per cycle
+seam2_mproxy_le-386359,4794.61,msec,task-clock:u,4794614082,100.00,4.677,CPUs utilized
+seam2_mproxy_le-386376,0.86,msec,task-clock:u,861135,100.00,0.001,CPUs utilized
+PERF 1789507501.612158513 host=kolyoz58 pid=386964 comm=seam2_372i_lean
+seam2_372i_lean-386964,2730331335,,cycles:u,1484405143,100.00,1.839,GHz
+cuda-EvtHandlr-386979,210272,,cycles:u,868373,100.00,0.242,GHz
+seam2_372i_lean-386964,13973831202,,instructions:u,1484744320,100.00,5.12,insn per cycle
+cuda-EvtHandlr-386979,54780,,instructions:u,868373,100.00,0.26,insn per cycle
+seam2_372i_lean-386964,1484.98,msec,task-clock:u,1484981890,100.00,1.449,CPUs utilized
+async-386976,0.08,msec,task-clock:u,77023,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-386979,0.87,msec,task-clock:u,868373,100.00,0.001,CPUs utilized
+PERF 1789507623.178216111 host=kolyoz58 pid=388573 comm=seam2_mgda_inst
+seam2_mgda_inst-388573,65047523,,cycles:u,328552644,100.00,0.198,GHz
+cuda-EvtHandlr-388609,190799,,cycles:u,873015,100.00,0.219,GHz
+seam2_mgda_inst-388573,20441514,,instructions:u,328455924,100.00,0.31,insn per cycle
+cuda-EvtHandlr-388609,44141,,instructions:u,873015,100.00,0.23,insn per cycle
+seam2_mgda_inst-388573,328.46,msec,task-clock:u,328457387,100.00,0.320,CPUs utilized
+cuda-EvtHandlr-388609,0.87,msec,task-clock:u,873015,100.00,0.001,CPUs utilized
+PERF 1789507684.580391794 host=kolyoz58 pid=389166 comm=seam2_372i_lean
+seam2_372i_lean-389166,691816418,,cycles:u,888535390,100.00,0.779,GHz
+seam2_372i_lean-389177,167026,,cycles:u,435837,100.00,0.383,GHz
+async-389182,8168245,,cycles:u,41082036,100.00,0.199,GHz
+seam2_372i_lean-389166,1184447977,,instructions:u,888635638,100.00,1.71,insn per cycle
+seam2_372i_lean-389177,219441,,instructions:u,435837,100.00,1.31,insn per cycle
+async-389182,7983930,,instructions:u,41082036,100.00,0.98,insn per cycle
+seam2_372i_lean-389166,888.65,msec,task-clock:u,888647926,100.00,0.867,CPUs utilized
+seam2_372i_lean-389177,0.44,msec,task-clock:u,435837,100.00,0.000,CPUs utilized
+async-389182,41.08,msec,task-clock:u,41082036,100.00,0.040,CPUs utilized
+PERF 1789507776.057986528 host=kolyoz58 pid=389861 comm=seam2_mproxy_le
+seam2_mproxy_le-389861,901165703,,cycles:u,886679898,100.00,1.016,GHz
+cuda-EvtHandlr-389880,195583,,cycles:u,864248,100.00,0.226,GHz
+seam2_mproxy_le-389886,2549880342,,cycles:u,1025600766,100.00,2.486,GHz
+seam2_mproxy_le-389887,2551100248,,cycles:u,1025597207,100.00,2.487,GHz
+seam2_mproxy_le-389888,2551161894,,cycles:u,1025586350,100.00,2.487,GHz
+seam2_mproxy_le-389889,2551163807,,cycles:u,1025562104,100.00,2.488,GHz
+seam2_mproxy_le-389861,4186584820,,instructions:u,886647785,100.00,4.65,insn per cycle
+cuda-EvtHandlr-389880,44101,,instructions:u,864248,100.00,0.23,insn per cycle
+seam2_mproxy_le-389886,14791742958,,instructions:u,1025625659,100.00,5.80,insn per cycle
+seam2_mproxy_le-389887,15363040984,,instructions:u,1025624660,100.00,6.02,insn per cycle
+seam2_mproxy_le-389888,15082486001,,instructions:u,1025617210,100.00,5.91,insn per cycle
+seam2_mproxy_le-389889,15344111881,,instructions:u,1025593199,100.00,6.01,insn per cycle
+seam2_mproxy_le-389861,886.68,msec,task-clock:u,886681854,100.00,0.865,CPUs utilized
+async-389877,0.03,msec,task-clock:u,31534,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-389880,0.86,msec,task-clock:u,864248,100.00,0.001,CPUs utilized
+seam2_mproxy_le-389886,1025.62,msec,task-clock:u,1025617222,100.00,1.000,CPUs utilized
+seam2_mproxy_le-389887,1025.62,msec,task-clock:u,1025615690,100.00,1.000,CPUs utilized
+seam2_mproxy_le-389888,1025.61,msec,task-clock:u,1025610128,100.00,1.000,CPUs utilized
+seam2_mproxy_le-389889,1025.58,msec,task-clock:u,1025583910,100.00,1.000,CPUs utilized
+PERF 1789507837.464275698 host=kolyoz58 pid=390210 comm=seam2_mgda_lean
+seam2_mgda_lean-390210,3255663,,cycles:u,44349359,100.00,0.073,GHz
+seam2_mgda_lean-390210,2509807,,instructions:u,44340879,100.00,0.77,insn per cycle
+seam2_mgda_lean-390210,44.33,msec,task-clock:u,44329895,100.00,0.043,CPUs utilized
+PERF 1789507868.789079926 host=kolyoz58 pid=390210 comm=seam2_mgda_lean
+seam2_mgda_lean-390210,3186769,,cycles:u,44215225,100.00,0.072,GHz
+seam2_mgda_lean-390210,2508640,,instructions:u,44204964,100.00,0.79,insn per cycle
+seam2_mgda_lean-390210,44.20,msec,task-clock:u,44204317,100.00,0.043,CPUs utilized
+PERF 1789507900.068785599 host=kolyoz58 pid=390210 comm=seam2_mgda_lean
+seam2_mgda_lean-390210,3219066,,cycles:u,45252298,100.00,0.071,GHz
+seam2_mgda_lean-390210,2508385,,instructions:u,45250660,100.00,0.78,insn per cycle
+seam2_mgda_lean-390210,45.25,msec,task-clock:u,45245524,100.00,0.044,CPUs utilized
+PERF 1789507991.555916731 host=kolyoz58 pid=390816 comm=seam2_372i_lean
+seam2_372i_lean-390816,1149472322,,cycles:u,914411923,100.00,1.257,GHz
+cuda-EvtHandlr-390828,215449,,cycles:u,863202,100.00,0.226,GHz
+seam2_372i_lean-390829,2548948384,,cycles:u,1024880642,100.00,2.486,GHz
+seam2_372i_lean-390816,4698642250,,instructions:u,914334037,100.00,4.09,insn per cycle
+cuda-EvtHandlr-390828,59589,,instructions:u,953077,100.00,0.28,insn per cycle
+seam2_372i_lean-390829,15184976417,,instructions:u,1024923928,100.00,5.96,insn per cycle
+seam2_372i_lean-390816,914.38,msec,task-clock:u,914380172,100.00,0.892,CPUs utilized
+cuda-EvtHandlr-390828,0.95,msec,task-clock:u,953077,100.00,0.001,CPUs utilized
+seam2_372i_lean-390829,1025.13,msec,task-clock:u,1025127895,100.00,1.000,CPUs utilized
+PERF 1789508143.227092885 host=kolyoz58 pid=391911 comm=seam2_mproxy_in
+seam2_mproxy_in-391911,712184968,,cycles:u,834947372,100.00,0.853,GHz
+cuda-EvtHandlr-391923,190289,,cycles:u,798389,100.00,0.238,GHz
+seam2_mproxy_in-391924,2550535193,,cycles:u,1024962001,100.00,2.489,GHz
+seam2_mproxy_in-391925,2548942249,,cycles:u,1024956315,100.00,2.487,GHz
+seam2_mproxy_in-391926,2551352048,,cycles:u,1024949710,100.00,2.490,GHz
+seam2_mproxy_in-391927,2551240706,,cycles:u,1024942972,100.00,2.489,GHz
+seam2_mproxy_in-391911,3265903639,,instructions:u,834950889,100.00,4.59,insn per cycle
+cuda-EvtHandlr-391923,44091,,instructions:u,798389,100.00,0.23,insn per cycle
+seam2_mproxy_in-391924,14761766201,,instructions:u,1024940439,100.00,5.79,insn per cycle
+seam2_mproxy_in-391925,14803328331,,instructions:u,1024934238,100.00,5.81,insn per cycle
+seam2_mproxy_in-391926,14675183928,,instructions:u,1024930154,100.00,5.75,insn per cycle
+seam2_mproxy_in-391927,14729573666,,instructions:u,1024926882,100.00,5.77,insn per cycle
+seam2_mproxy_in-391911,834.94,msec,task-clock:u,834937966,100.00,0.815,CPUs utilized
+cuda-EvtHandlr-391923,0.80,msec,task-clock:u,798389,100.00,0.001,CPUs utilized
+seam2_mproxy_in-391924,1024.83,msec,task-clock:u,1024832231,100.00,1.000,CPUs utilized
+seam2_mproxy_in-391925,1024.83,msec,task-clock:u,1024829925,100.00,1.000,CPUs utilized
+seam2_mproxy_in-391926,1024.83,msec,task-clock:u,1024827359,100.00,1.000,CPUs utilized
+seam2_mproxy_in-391927,1024.82,msec,task-clock:u,1024822648,100.00,1.000,CPUs utilized
+PERF 1789508204.640214759 host=kolyoz58 pid=392373 comm=seam2_372r_lean
+seam2_372r_lean-392373,263676599,,cycles:u,649397269,100.00,0.406,GHz
+seam2_372r_lean-392379,1259382,,cycles:u,3432553,100.00,0.367,GHz
+seam2_372r_lean-392373,307762409,,instructions:u,649475389,100.00,1.17,insn per cycle
+seam2_372r_lean-392379,1044142,,instructions:u,3432553,100.00,0.83,insn per cycle
+seam2_372r_lean-392373,649.70,msec,task-clock:u,649697115,100.00,0.634,CPUs utilized
+seam2_372r_lean-392379,3.43,msec,task-clock:u,3432553,100.00,0.003,CPUs utilized
+PERF 1789508326.236246434 host=kolyoz58 pid=392748 comm=seam2_372r_lean
+seam2_372r_lean-392748,3253104,,cycles:u,44225842,100.00,0.074,GHz
+seam2_372r_lean-392748,2509427,,instructions:u,44222806,100.00,0.77,insn per cycle
+seam2_372r_lean-392748,44.23,msec,task-clock:u,44230909,100.00,0.043,CPUs utilized
+PERF 1789508357.562354512 host=kolyoz58 pid=392748 comm=seam2_372r_lean
+seam2_372r_lean-392748,3278904,,cycles:u,44161225,100.00,0.074,GHz
+seam2_372r_lean-392748,2510947,,instructions:u,44157789,100.00,0.77,insn per cycle
+seam2_372r_lean-392748,44.15,msec,task-clock:u,44149384,100.00,0.043,CPUs utilized
+PERF 1789508388.872579951 host=kolyoz58 pid=392748 comm=seam2_372r_lean
+seam2_372r_lean-392748,3238432,,cycles:u,44256557,100.00,0.073,GHz
+seam2_372r_lean-392748,2508260,,instructions:u,44235553,100.00,0.77,insn per cycle
+seam2_372r_lean-392748,44.23,msec,task-clock:u,44229817,100.00,0.043,CPUs utilized
+PERF 1789508480.387088537 host=kolyoz58 pid=393525 comm=seam2_372i_inst
+PERF 1789508510.684631477 host=kolyoz58 pid=393811 comm=seam2_372r_inst
+seam2_372r_inst-393811,182122532,,cycles:u,565337392,100.00,0.322,GHz
+seam2_372r_inst-393817,578096,,cycles:u,1940966,100.00,0.298,GHz
+async-393822,2590117,,cycles:u,15088059,100.00,0.172,GHz
+seam2_372r_inst-393811,200698255,,instructions:u,565099524,100.00,1.10,insn per cycle
+seam2_372r_inst-393817,281606,,instructions:u,1940966,100.00,0.49,insn per cycle
+async-393822,1566663,,instructions:u,15088059,100.00,0.60,insn per cycle
+seam2_372r_inst-393811,565.11,msec,task-clock:u,565105615,100.00,0.551,CPUs utilized
+seam2_372r_inst-393817,1.94,msec,task-clock:u,1940966,100.00,0.002,CPUs utilized
+async-393822,15.09,msec,task-clock:u,15088059,100.00,0.015,CPUs utilized
+PERF 1789508542.005348244 host=kolyoz58 pid=393982 comm=seam2_372i_inst
+seam2_372i_inst-393982,3177210,,cycles:u,44551703,100.00,0.071,GHz
+seam2_372i_inst-393982,2510160,,instructions:u,44549120,100.00,0.79,insn per cycle
+seam2_372i_inst-393982,44.54,msec,task-clock:u,44541105,100.00,0.043,CPUs utilized
+PERF 1789508573.330470641 host=kolyoz58 pid=393982 comm=seam2_372i_inst
+seam2_372i_inst-393982,3211550,,cycles:u,44330747,100.00,0.072,GHz
+seam2_372i_inst-393982,2510947,,instructions:u,44328209,100.00,0.78,insn per cycle
+seam2_372i_inst-393982,44.32,msec,task-clock:u,44315653,100.00,0.043,CPUs utilized
+PERF 1789508604.663666508 host=kolyoz58 pid=393982 comm=seam2_372i_inst
+seam2_372i_inst-393982,3182518,,cycles:u,44271152,100.00,0.072,GHz
+seam2_372i_inst-393982,2509878,,instructions:u,44261469,100.00,0.79,insn per cycle
+seam2_372i_inst-393982,44.26,msec,task-clock:u,44255791,100.00,0.043,CPUs utilized
+PERF 1789508666.076107003 host=kolyoz58 pid=394424 comm=seam2_372r_inst
+seam2_372r_inst-394424,914063193,,cycles:u,990015167,100.00,0.923,GHz
+seam2_372r_inst-394430,192944,,cycles:u,471349,100.00,0.409,GHz
+async-394435,5186154,,cycles:u,28034284,100.00,0.185,GHz
+seam2_372r_inst-394424,3751065145,,instructions:u,990257765,100.00,4.10,insn per cycle
+seam2_372r_inst-394430,198413,,instructions:u,471349,100.00,1.03,insn per cycle
+async-394435,5380446,,instructions:u,28034284,100.00,1.04,insn per cycle
+seam2_372r_inst-394424,990.42,msec,task-clock:u,990417419,100.00,0.966,CPUs utilized
+seam2_372r_inst-394430,0.47,msec,task-clock:u,471349,100.00,0.000,CPUs utilized
+async-394435,28.03,msec,task-clock:u,28034284,100.00,0.027,CPUs utilized
+PERF 1789508757.572565835 host=kolyoz58 pid=394794 comm=seam2_372r_inst
+seam2_372r_inst-394794,3295233,,cycles:u,44327449,100.00,0.074,GHz
+seam2_372r_inst-394794,2511106,,instructions:u,44324454,100.00,0.76,insn per cycle
+seam2_372r_inst-394794,44.32,msec,task-clock:u,44316150,100.00,0.043,CPUs utilized
+PERF 1789508788.886535244 host=kolyoz58 pid=394794 comm=seam2_372r_inst
+seam2_372r_inst-394794,3217680,,cycles:u,44121525,100.00,0.073,GHz
+seam2_372r_inst-394794,2509807,,instructions:u,44110195,100.00,0.78,insn per cycle
+seam2_372r_inst-394794,44.10,msec,task-clock:u,44104455,100.00,0.043,CPUs utilized
+PERF 1789508820.203124519 host=kolyoz58 pid=394794 comm=seam2_372r_inst
+seam2_372r_inst-394794,3228609,,cycles:u,45020538,100.00,0.072,GHz
+seam2_372r_inst-394794,2507890,,instructions:u,45018835,100.00,0.78,insn per cycle
+seam2_372r_inst-394794,45.00,msec,task-clock:u,45000118,100.00,0.044,CPUs utilized
+PERF 1789508911.694358974 host=kolyoz58 pid=395400 comm=seam2_372i_lean
+seam2_372i_lean-395400,797971703,,cycles:u,931215259,100.00,0.857,GHz
+seam2_372i_lean-395406,195168,,cycles:u,455698,100.00,0.428,GHz
+async-395411,3623992,,cycles:u,19711981,100.00,0.184,GHz
+seam2_372i_lean-395400,1717838613,,instructions:u,931321912,100.00,2.15,insn per cycle
+seam2_372i_lean-395406,197680,,instructions:u,455698,100.00,1.01,insn per cycle
+async-395411,3775960,,instructions:u,19711981,100.00,1.04,insn per cycle
+seam2_372i_lean-395400,931.40,msec,task-clock:u,931395517,100.00,0.908,CPUs utilized
+seam2_372i_lean-395406,0.46,msec,task-clock:u,455698,100.00,0.000,CPUs utilized
+async-395411,19.71,msec,task-clock:u,19711981,100.00,0.019,CPUs utilized
+PERF 1789508973.130651587 host=kolyoz58 pid=395852 comm=seam2_372r_lean
+seam2_372r_lean-395852,3221551,,cycles:u,44487665,100.00,0.072,GHz
+seam2_372r_lean-395852,2510231,,instructions:u,44474870,100.00,0.78,insn per cycle
+seam2_372r_lean-395852,44.46,msec,task-clock:u,44463930,100.00,0.043,CPUs utilized
+PERF 1789509004.457882610 host=kolyoz58 pid=395852 comm=seam2_372r_lean
+seam2_372r_lean-395852,3214181,,cycles:u,44265425,100.00,0.073,GHz
+seam2_372r_lean-395852,2509427,,instructions:u,44253192,100.00,0.78,insn per cycle
+seam2_372r_lean-395852,44.24,msec,task-clock:u,44238307,100.00,0.043,CPUs utilized
+PERF 1789509035.781832955 host=kolyoz58 pid=395852 comm=seam2_372r_lean
+seam2_372r_lean-395852,3170008,,cycles:u,44200176,100.00,0.072,GHz
+seam2_372r_lean-395852,2510567,,instructions:u,44187624,100.00,0.79,insn per cycle
+seam2_372r_lean-395852,44.18,msec,task-clock:u,44180986,100.00,0.043,CPUs utilized
+PERF 1789509067.104454609 host=kolyoz58 pid=396040 comm=seam2_372r_lean
+seam2_372r_lean-396040,1584593567,,cycles:u,1034390236,100.00,1.531,GHz
+cuda-EvtHandlr-396059,213076,,cycles:u,983288,100.00,0.217,GHz
+seam2_372r_lean-396040,7666414617,,instructions:u,1034833111,100.00,4.84,insn per cycle
+cuda-EvtHandlr-396059,54247,,instructions:u,983288,100.00,0.25,insn per cycle
+seam2_372r_lean-396040,1035.29,msec,task-clock:u,1035291562,100.00,1.009,CPUs utilized
+async-396051,0.03,msec,task-clock:u,33280,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-396059,0.98,msec,task-clock:u,983288,100.00,0.001,CPUs utilized
+PERF 1789509158.586483169 host=kolyoz58 pid=396777 comm=seam2_372r_lean
+seam2_372r_lean-396777,1193538752,,cycles:u,933711133,100.00,1.278,GHz
+cuda-EvtHandlr-396789,261678,,cycles:u,1198034,100.00,0.218,GHz
+seam2_372r_lean-396790,2544815896,,cycles:u,1022993140,100.00,2.488,GHz
+seam2_372r_lean-396777,5214780221,,instructions:u,933692657,100.00,4.37,insn per cycle
+cuda-EvtHandlr-396789,54208,,instructions:u,1198034,100.00,0.21,insn per cycle
+seam2_372r_lean-396790,15074208525,,instructions:u,1022924676,100.00,5.92,insn per cycle
+seam2_372r_lean-396777,933.63,msec,task-clock:u,933630545,100.00,0.913,CPUs utilized
+cuda-EvtHandlr-396789,1.20,msec,task-clock:u,1198034,100.00,0.001,CPUs utilized
+seam2_372r_lean-396790,1022.92,msec,task-clock:u,1022915830,100.00,1.000,CPUs utilized
+PERF 1789509280.148571935 host=kolyoz58 pid=397289 comm=seam2_372i_inst
+seam2_372i_inst-397289,125839998,,cycles:u,401532938,100.00,0.313,GHz
+cuda-EvtHandlr-397303,196910,,cycles:u,826553,100.00,0.238,GHz
+seam2_372i_inst-397289,176308194,,instructions:u,401537845,100.00,1.40,insn per cycle
+cuda-EvtHandlr-397303,52420,,instructions:u,826553,100.00,0.27,insn per cycle
+seam2_372i_inst-397289,401.62,msec,task-clock:u,401620023,100.00,0.392,CPUs utilized
+async-397300,0.03,msec,task-clock:u,28520,100.00,0.000,CPUs utilized
+cuda-EvtHandlr-397303,0.83,msec,task-clock:u,826553,100.00,0.001,CPUs utilized
+PERF 1789509371.660918707 host=kolyoz58 pid=398593 comm=seam2_372r_lean
+seam2_372r_lean-398593,117827085,,cycles:u,413092727,100.00,0.285,GHz
+cuda-EvtHandlr-398605,230507,,cycles:u,919875,100.00,0.251,GHz
+seam2_372r_lean-398593,55374270,,instructions:u,413146490,100.00,0.47,insn per cycle
+cuda-EvtHandlr-398605,57676,,instructions:u,919875,100.00,0.25,insn per cycle
+seam2_372r_lean-398593,413.43,msec,task-clock:u,413426024,100.00,0.402,CPUs utilized
+cuda-EvtHandlr-398605,0.92,msec,task-clock:u,919875,100.00,0.001,CPUs utilized
+PERF 1789509463.153230496 host=kolyoz58 pid=399195 comm=seam2_372r_inst
+seam2_372r_inst-399195,114446413,,cycles:u,415710522,100.00,0.275,GHz
+cuda-EvtHandlr-399209,206635,,cycles:u,864044,100.00,0.239,GHz
+seam2_372r_inst-399195,54537895,,instructions:u,415720702,100.00,0.48,insn per cycle
+cuda-EvtHandlr-399209,52421,,instructions:u,864044,100.00,0.25,insn per cycle
+seam2_372r_inst-399195,415.49,msec,task-clock:u,415490323,100.00,0.405,CPUs utilized
+cuda-EvtHandlr-399209,0.86,msec,task-clock:u,864044,100.00,0.001,CPUs utilized
+PERF 1789509644.876045533 host=kolyoz58 pid=399973 comm=seam2_mgda_lean
+seam2_mgda_lean-399973,2005482494,,cycles:u,998774470,100.00,2.007,GHz
+cuda-EvtHandlr-399987,167210,,cycles:u,811363,100.00,0.206,GHz
+seam2_mgda_lean-399973,7920261720,,instructions:u,998976928,100.00,3.95,insn per cycle
+cuda-EvtHandlr-399987,48499,,instructions:u,811363,100.00,0.29,insn per cycle
+seam2_mgda_lean-399973,999.13,msec,task-clock:u,999133862,100.00,0.974,CPUs utilized
+cuda-EvtHandlr-399987,0.81,msec,task-clock:u,811363,100.00,0.001,CPUs utilized
+PERF 1789509676.270011726 host=kolyoz58 pid=400129 comm=seam2_mproxy_in
+seam2_mproxy_in-400129,2064152952,,cycles:u,1001151009,100.00,2.062,GHz
+cuda-EvtHandlr-400143,129704,,cycles:u,632072,100.00,0.205,GHz
+seam2_mproxy_in-400144,4155007130,,cycles:u,1023608867,100.00,4.059,GHz
+seam2_mproxy_in-400145,4136107399,,cycles:u,1023605206,100.00,4.041,GHz
+seam2_mproxy_in-400146,4135267034,,cycles:u,1023600793,100.00,4.040,GHz
+seam2_mproxy_in-400147,4153346940,,cycles:u,1023598599,100.00,4.058,GHz
+seam2_mproxy_in-400129,7669598972,,instructions:u,1001167994,100.00,3.72,insn per cycle
+cuda-EvtHandlr-400143,44090,,instructions:u,632072,100.00,0.34,insn per cycle
+seam2_mproxy_in-400144,24110497723,,instructions:u,1023608648,100.00,5.80,insn per cycle
+seam2_mproxy_in-400145,24075913049,,instructions:u,1023606078,100.00,5.82,insn per cycle
+seam2_mproxy_in-400146,24120338789,,instructions:u,1023603920,100.00,5.83,insn per cycle
+seam2_mproxy_in-400147,24307400520,,instructions:u,1023604008,100.00,5.85,insn per cycle
+seam2_mproxy_in-400129,1001.17,msec,task-clock:u,1001169829,100.00,0.978,CPUs utilized
+cuda-EvtHandlr-400143,0.63,msec,task-clock:u,632072,100.00,0.001,CPUs utilized
+seam2_mproxy_in-400144,1023.62,msec,task-clock:u,1023620899,100.00,1.000,CPUs utilized
+seam2_mproxy_in-400145,1023.62,msec,task-clock:u,1023618620,100.00,1.000,CPUs utilized
+seam2_mproxy_in-400146,1023.62,msec,task-clock:u,1023616318,100.00,1.000,CPUs utilized
+seam2_mproxy_in-400147,1023.62,msec,task-clock:u,1023615092,100.00,1.000,CPUs utilized
+PERF 1789509707.581829689 host=kolyoz58 pid=400326 comm=seam2_mproxy_le
+seam2_mproxy_le-400326,1625494558,,cycles:u,874991803,100.00,1.859,GHz
+seam2_mproxy_le-400332,458569,,cycles:u,1262462,100.00,0.363,GHz
+async-400337,23055482,,cycles:u,76128132,100.00,0.303,GHz
+cuda-EvtHandlr-400344,143511,,cycles:u,683771,100.00,0.210,GHz
+seam2_mproxy_le-400345,3172382593,,cycles:u,781614674,100.00,4.062,GHz
+seam2_mproxy_le-400346,3157457195,,cycles:u,781636067,100.00,4.043,GHz
+seam2_mproxy_le-400347,3157876564,,cycles:u,781598787,100.00,4.044,GHz
+seam2_mproxy_le-400348,3162791190,,cycles:u,781590120,100.00,4.050,GHz
+seam2_mproxy_le-400326,5852290386,,instructions:u,874777002,100.00,3.60,insn per cycle
+seam2_mproxy_le-400332,328129,,instructions:u,1262462,100.00,0.72,insn per cycle
+async-400337,30760703,,instructions:u,76128132,100.00,1.33,insn per cycle
+cuda-EvtHandlr-400344,48499,,instructions:u,683771,100.00,0.34,insn per cycle
+seam2_mproxy_le-400345,18247366042,,instructions:u,781287793,100.00,5.75,insn per cycle
+seam2_mproxy_le-400346,18765692470,,instructions:u,781310895,100.00,5.94,insn per cycle
+seam2_mproxy_le-400347,18633889516,,instructions:u,781275119,100.00,5.90,insn per cycle
+seam2_mproxy_le-400348,18989768817,,instructions:u,781267196,100.00,6.00,insn per cycle
+seam2_mproxy_le-400326,874.51,msec,task-clock:u,874513770,100.00,0.855,CPUs utilized
+seam2_mproxy_le-400332,1.26,msec,task-clock:u,1262462,100.00,0.001,CPUs utilized
+async-400337,76.13,msec,task-clock:u,76128132,100.00,0.074,CPUs utilized
+cuda-EvtHandlr-400344,0.68,msec,task-clock:u,683771,100.00,0.001,CPUs utilized
+seam2_mproxy_le-400345,780.96,msec,task-clock:u,780962042,100.00,0.763,CPUs utilized
+seam2_mproxy_le-400346,780.99,msec,task-clock:u,780985967,100.00,0.763,CPUs utilized
+seam2_mproxy_le-400347,780.95,msec,task-clock:u,780950536,100.00,0.763,CPUs utilized
+seam2_mproxy_le-400348,780.94,msec,task-clock:u,780942700,100.00,0.763,CPUs utilized
+PERF 1789509889.269605728 host=kolyoz58 pid=401442 comm=seam2_gin231_le
+seam2_gin231_le-401442,748939326,,cycles:u,1002272948,100.00,0.746,GHz
+cuda-EvtHandlr-401454,178477,,cycles:u,769809,100.00,0.232,GHz
+seam2_gin231_le-401442,1247180055,,instructions:u,1003294067,100.00,1.67,insn per cycle
+cuda-EvtHandlr-401454,53389,,instructions:u,769809,100.00,0.30,insn per cycle
+seam2_gin231_le-401442,1003.94,msec,task-clock:u,1003938089,100.00,0.979,CPUs utilized
+cuda-EvtHandlr-401454,0.77,msec,task-clock:u,769809,100.00,0.001,CPUs utilized
+PERF 1789509920.566720935 host=kolyoz58 pid=401648 comm=seam2_gin231_in
+seam2_gin231_in-401648,1977462250,,cycles:u,1003623710,100.00,1.972,GHz
+cuda-EvtHandlr-401662,211621,,cycles:u,942724,100.00,0.224,GHz
+seam2_gin231_in-401667,26613,,cycles:u,231828,100.00,0.115,GHz
+seam2_gin231_in-401668,3214,,cycles:u,77058,100.00,0.042,GHz
+seam2_gin231_in-401669,3064,,cycles:u,70825,100.00,0.043,GHz
+seam2_gin231_in-401670,1075215892,,cycles:u,1025699577,100.00,1.048,GHz
+seam2_gin231_in-401648,5636969923,,instructions:u,1003571361,100.00,2.85,insn per cycle
+cuda-EvtHandlr-401662,59751,,instructions:u,942724,100.00,0.28,insn per cycle
+seam2_gin231_in-401667,5283,,instructions:u,231828,100.00,0.20,insn per cycle
+seam2_gin231_in-401668,164,,instructions:u,77058,100.00,0.05,insn per cycle
+seam2_gin231_in-401669,144,,instructions:u,70825,100.00,0.05,insn per cycle
+seam2_gin231_in-401670,1093294515,,instructions:u,1025855564,100.00,1.02,insn per cycle
+seam2_gin231_in-401648,1002.79,msec,task-clock:u,1002785954,100.00,0.977,CPUs utilized
+cuda-EvtHandlr-401662,0.94,msec,task-clock:u,942724,100.00,0.001,CPUs utilized
+seam2_gin231_in-401667,0.23,msec,task-clock:u,231828,100.00,0.000,CPUs utilized
+seam2_gin231_in-401668,0.08,msec,task-clock:u,77058,100.00,0.000,CPUs utilized
+seam2_gin231_in-401669,0.07,msec,task-clock:u,70825,100.00,0.000,CPUs utilized
+seam2_gin231_in-401670,1025.87,msec,task-clock:u,1025865511,100.00,1.000,CPUs utilized
+PERF 1789509951.872004157 host=kolyoz58 pid=401807 comm=seam2_372i_lean
+seam2_372i_lean-401807,1765141444,,cycles:u,987353541,100.00,1.788,GHz
+cuda-EvtHandlr-401824,150815,,cycles:u,699608,100.00,0.216,GHz
+seam2_372i_lean-401825,2544874609,,cycles:u,1021966110,100.00,2.490,GHz
+seam2_372i_lean-401807,6048387075,,instructions:u,987300209,100.00,3.43,insn per cycle
+cuda-EvtHandlr-401824,54177,,instructions:u,699608,100.00,0.36,insn per cycle
+seam2_372i_lean-401825,15199624260,,instructions:u,1021992292,100.00,5.97,insn per cycle
+seam2_372i_lean-401807,987.33,msec,task-clock:u,987325683,100.00,0.966,CPUs utilized
+cuda-EvtHandlr-401824,0.70,msec,task-clock:u,699608,100.00,0.001,CPUs utilized
+seam2_372i_lean-401825,1021.99,msec,task-clock:u,1021993224,100.00,1.000,CPUs utilized
+PERF 1789509983.169277891 host=kolyoz58 pid=401982 comm=seam2_372i_inst
+seam2_372i_inst-401982,1986301431,,cycles:u,994632775,100.00,1.997,GHz
+cuda-EvtHandlr-401998,150654,,cycles:u,666653,100.00,0.207,GHz
+seam2_372i_inst-402002,4134837063,,cycles:u,1024067138,100.00,4.038,GHz
+seam2_372i_inst-401982,7839866479,,instructions:u,994616697,100.00,3.95,insn per cycle
+cuda-EvtHandlr-401998,59587,,instructions:u,726912,100.00,0.40,insn per cycle
+seam2_372i_inst-402002,24475258960,,instructions:u,1024066855,100.00,5.92,insn per cycle
+seam2_372i_inst-401982,994.62,msec,task-clock:u,994619378,100.00,0.971,CPUs utilized
+cuda-EvtHandlr-401998,0.73,msec,task-clock:u,726912,100.00,0.001,CPUs utilized
+seam2_372i_inst-402002,1024.08,msec,task-clock:u,1024079661,100.00,1.000,CPUs utilized
+PERF 1789510014.474490943 host=kolyoz58 pid=402139 comm=seam2_372r_lean
+seam2_372r_lean-402139,1591617351,,cycles:u,936240885,100.00,1.701,GHz
+cuda-EvtHandlr-402151,145851,,cycles:u,639593,100.00,0.228,GHz
+seam2_372r_lean-402152,4020218800,,cycles:u,995716311,100.00,4.041,GHz
+seam2_372r_lean-402139,5824565373,,instructions:u,936009121,100.00,3.66,insn per cycle
+cuda-EvtHandlr-402151,54120,,instructions:u,639593,100.00,0.37,insn per cycle
+seam2_372r_lean-402152,23806986827,,instructions:u,995266619,100.00,5.92,insn per cycle
+seam2_372r_lean-402139,935.60,msec,task-clock:u,935599326,100.00,0.913,CPUs utilized
+cuda-EvtHandlr-402151,0.64,msec,task-clock:u,639593,100.00,0.001,CPUs utilized
+seam2_372r_lean-402152,994.84,msec,task-clock:u,994839421,100.00,0.970,CPUs utilized
+PERF 1789510136.013077969 host=kolyoz58 pid=402791 comm=seam2_mgda_lean
+PERF 1789510166.256149612 host=kolyoz58 pid=402966 comm=seam2_mgda_inst
+seam2_mgda_inst-402966,65848670,,cycles:u,349473760,100.00,0.188,GHz
+seam2_mgda_inst-402972,209812,,cycles:u,993176,100.00,0.211,GHz
+async-402977,24739208,,cycles:u,79953541,100.00,0.309,GHz
+cuda-EvtHandlr-402979,77451,,cycles:u,464167,100.00,0.167,GHz
+seam2_mgda_inst-402966,222110360,,instructions:u,349473760,100.00,3.37,insn per cycle
+seam2_mgda_inst-402972,46448,,instructions:u,993176,100.00,0.22,insn per cycle
+async-402977,33398673,,instructions:u,79953541,100.00,1.35,insn per cycle
+cuda-EvtHandlr-402979,26454,,instructions:u,464167,100.00,0.34,insn per cycle
+seam2_mgda_inst-402966,349.47,msec,task-clock:u,349473760,100.00,0.342,CPUs utilized
+seam2_mgda_inst-402972,0.99,msec,task-clock:u,993176,100.00,0.001,CPUs utilized
+cuda00005800017-402976,0.06,msec,task-clock:u,57210,100.00,0.000,CPUs utilized
+async-402977,79.95,msec,task-clock:u,79953541,100.00,0.078,CPUs utilized
+cuda-EvtHandlr-402979,0.46,msec,task-clock:u,464167,100.00,0.000,CPUs utilized
+PERF 1789510197.562191498 host=kolyoz58 pid=403121 comm=seam2_372r_lean
+seam2_372r_lean-403121,3205237,,cycles:u,44062876,100.00,0.073,GHz
+seam2_372r_lean-403121,2507120,,instructions:u,44043891,100.00,0.78,insn per cycle
+seam2_372r_lean-403121,44.05,msec,task-clock:u,44045359,100.00,0.043,CPUs utilized
+PERF 1789510228.882473401 host=kolyoz58 pid=403121 comm=seam2_372r_lean
+seam2_372r_lean-403121,3195376,,cycles:u,43059218,100.00,0.074,GHz
+seam2_372r_lean-403121,2509020,,instructions:u,43055429,100.00,0.79,insn per cycle
+seam2_372r_lean-403121,43.05,msec,task-clock:u,43049889,100.00,0.042,CPUs utilized
+PERF 1789510260.188766765 host=kolyoz58 pid=403121 comm=seam2_372r_lean
+seam2_372r_lean-403121,3197284,,cycles:u,44651748,100.00,0.072,GHz
+seam2_372r_lean-403121,2507582,,instructions:u,44649116,100.00,0.78,insn per cycle
+seam2_372r_lean-403121,44.65,msec,task-clock:u,44649564,100.00,0.044,CPUs utilized
+PERF 1789510291.488114466 host=kolyoz58 pid=403310 comm=seam2_372r_lean
+seam2_372r_lean-403310,1785615012,,cycles:u,982718945,100.00,1.817,GHz
+cuda-EvtHandlr-403322,147533,,cycles:u,640198,100.00,0.230,GHz
+seam2_372r_lean-403323,4143309815,,cycles:u,1023794292,100.00,4.047,GHz
+seam2_372r_lean-403310,6758497155,,instructions:u,982738644,100.00,3.78,insn per cycle
+cuda-EvtHandlr-403322,54120,,instructions:u,640198,100.00,0.37,insn per cycle
+seam2_372r_lean-403323,24779516585,,instructions:u,1023733063,100.00,5.98,insn per cycle
+seam2_372r_lean-403310,982.68,msec,task-clock:u,982677785,100.00,0.960,CPUs utilized
+cuda-EvtHandlr-403322,0.64,msec,task-clock:u,640198,100.00,0.001,CPUs utilized
+seam2_372r_lean-403323,1023.75,msec,task-clock:u,1023753937,100.00,1.000,CPUs utilized
+PERF 1789510322.795099667 host=kolyoz58 pid=403464 comm=seam2_372i_inst
+seam2_372i_inst-403464,1478371741,,cycles:u,947956663,100.00,1.560,GHz
+cuda-EvtHandlr-403482,198697,,cycles:u,789027,100.00,0.252,GHz
+seam2_372i_inst-403483,2806318871,,cycles:u,1022795219,100.00,2.744,GHz
+seam2_372i_inst-403464,6248090414,,instructions:u,947961272,100.00,4.23,insn per cycle
+cuda-EvtHandlr-403482,54170,,instructions:u,789027,100.00,0.27,insn per cycle
+seam2_372i_inst-403483,16649090874,,instructions:u,1022788003,100.00,5.93,insn per cycle
+seam2_372i_inst-403464,947.96,msec,task-clock:u,947958426,100.00,0.927,CPUs utilized
+cuda-EvtHandlr-403482,0.79,msec,task-clock:u,789027,100.00,0.001,CPUs utilized
+seam2_372i_inst-403483,1022.68,msec,task-clock:u,1022676151,100.00,1.000,CPUs utilized
+PERF 1789510354.104282619 host=kolyoz58 pid=403641 comm=seam2_372i_lean
+seam2_372i_lean-403641,3266107,,cycles:u,44245201,100.00,0.074,GHz
+seam2_372i_lean-403641,2507983,,instructions:u,44235205,100.00,0.77,insn per cycle
+seam2_372i_lean-403641,44.23,msec,task-clock:u,44229305,100.00,0.043,CPUs utilized
+PERF 1789510385.417099044 host=kolyoz58 pid=403641 comm=seam2_372i_lean
+seam2_372i_lean-403641,3244927,,cycles:u,44294216,100.00,0.073,GHz
+seam2_372i_lean-403641,2511398,,instructions:u,44282350,100.00,0.77,insn per cycle
+seam2_372i_lean-403641,44.28,msec,task-clock:u,44276044,100.00,0.043,CPUs utilized
+PERF 1789510416.734302236 host=kolyoz58 pid=403641 comm=seam2_372i_lean
+seam2_372i_lean-403641,3276150,,cycles:u,44252420,100.00,0.074,GHz
+seam2_372i_lean-403641,2511106,,instructions:u,44243091,100.00,0.77,insn per cycle
+seam2_372i_lean-403641,44.24,msec,task-clock:u,44235693,100.00,0.043,CPUs utilized
+PERF 1789510448.060531503 host=kolyoz58 pid=403778 comm=seam2_372i_lean
+seam2_372i_lean-403778,2373737779,,cycles:u,1012322118,100.00,2.345,GHz
+cuda-EvtHandlr-403814,181669,,cycles:u,761825,100.00,0.238,GHz
+seam2_372i_lean-403820,2552090874,,cycles:u,1025600467,100.00,2.488,GHz
+seam2_372i_lean-403778,9666578495,,instructions:u,1012368061,100.00,4.07,insn per cycle
+cuda-EvtHandlr-403814,54170,,instructions:u,761825,100.00,0.30,insn per cycle
+seam2_372i_lean-403820,15216264735,,instructions:u,1025538468,100.00,5.96,insn per cycle
+seam2_372i_lean-403778,1012.31,msec,task-clock:u,1012308607,100.00,0.987,CPUs utilized
+cuda-EvtHandlr-403814,0.76,msec,task-clock:u,761825,100.00,0.001,CPUs utilized
+seam2_372i_lean-403820,1025.57,msec,task-clock:u,1025572696,100.00,1.000,CPUs utilized
+PERF 1789510479.377112517 host=kolyoz58 pid=403962 comm=seam2_gin231_in
+seam2_gin231_in-403962,1926295027,,cycles:u,996167706,100.00,1.933,GHz
+cuda-EvtHandlr-403980,205359,,cycles:u,860305,100.00,0.261,GHz
+seam2_gin231_in-403985,16684,,cycles:u,191472,100.00,0.087,GHz
+seam2_gin231_in-403986,3803,,cycles:u,96582,100.00,0.039,GHz
+seam2_gin231_in-403987,2910,,cycles:u,70442,100.00,0.041,GHz
+seam2_gin231_in-403988,647157807,,cycles:u,1026096269,100.00,0.631,GHz
+seam2_gin231_in-403962,5657371635,,instructions:u,996451665,100.00,2.94,insn per cycle
+cuda-EvtHandlr-403980,59726,,instructions:u,834060,100.00,0.29,insn per cycle
+seam2_gin231_in-403985,4496,,instructions:u,191472,100.00,0.27,insn per cycle
+seam2_gin231_in-403986,165,,instructions:u,96582,100.00,0.04,insn per cycle
+seam2_gin231_in-403987,144,,instructions:u,70442,100.00,0.05,insn per cycle
+seam2_gin231_in-403988,679520809,,instructions:u,1026170432,100.00,1.05,insn per cycle
+seam2_gin231_in-403962,996.53,msec,task-clock:u,996526747,100.00,0.971,CPUs utilized
+cuda-EvtHandlr-403980,0.79,msec,task-clock:u,785428,100.00,0.001,CPUs utilized
+seam2_gin231_in-403985,0.19,msec,task-clock:u,191472,100.00,0.000,CPUs utilized
+seam2_gin231_in-403986,0.10,msec,task-clock:u,96582,100.00,0.000,CPUs utilized
+seam2_gin231_in-403987,0.07,msec,task-clock:u,70442,100.00,0.000,CPUs utilized
+seam2_gin231_in-403988,1026.27,msec,task-clock:u,1026273349,100.00,1.000,CPUs utilized
+PERF 1789510510.692610461 host=kolyoz58 pid=404125 comm=seam2_gin231_le
+seam2_gin231_le-404125,1729268043,,cycles:u,990476236,100.00,1.746,GHz
+cuda-EvtHandlr-404137,256420,,cycles:u,1097781,100.00,0.234,GHz
+seam2_gin231_le-404158,16400,,cycles:u,124528,100.00,0.132,GHz
+seam2_gin231_le-404159,3186,,cycles:u,81181,100.00,0.039,GHz
+seam2_gin231_le-404160,3381,,cycles:u,75221,100.00,0.045,GHz
+seam2_gin231_le-404171,708897615,,cycles:u,1026950909,100.00,0.690,GHz
+seam2_gin231_le-404125,4657514095,,instructions:u,990534480,100.00,2.69,insn per cycle
+cuda-EvtHandlr-404137,54376,,instructions:u,1097781,100.00,0.21,insn per cycle
+seam2_gin231_le-404158,4409,,instructions:u,124528,100.00,0.27,insn per cycle
+seam2_gin231_le-404159,164,,instructions:u,81181,100.00,0.05,insn per cycle
+seam2_gin231_le-404160,144,,instructions:u,75221,100.00,0.04,insn per cycle
+seam2_gin231_le-404171,660600034,,instructions:u,1026971902,100.00,0.93,insn per cycle
+seam2_gin231_le-404125,990.56,msec,task-clock:u,990560167,100.00,0.964,CPUs utilized
+cuda-EvtHandlr-404137,1.10,msec,task-clock:u,1097781,100.00,0.001,CPUs utilized
+seam2_gin231_le-404158,0.12,msec,task-clock:u,124528,100.00,0.000,CPUs utilized
+seam2_gin231_le-404159,0.08,msec,task-clock:u,81181,100.00,0.000,CPUs utilized
+seam2_gin231_le-404160,0.08,msec,task-clock:u,75221,100.00,0.000,CPUs utilized
+seam2_gin231_le-404171,1027.01,msec,task-clock:u,1027013397,100.00,1.000,CPUs utilized
+PERF 1789510542.019709956 host=kolyoz58 pid=404339 comm=seam2_mgda_inst
+seam2_mgda_inst-404339,1703256617,,cycles:u,996933794,100.00,1.708,GHz
+cuda-EvtHandlr-404351,173607,,cycles:u,821621,100.00,0.211,GHz
+seam2_mgda_inst-404339,5395290666,,instructions:u,996947587,100.00,3.17,insn per cycle
+cuda-EvtHandlr-404351,48499,,instructions:u,821621,100.00,0.28,insn per cycle
+seam2_mgda_inst-404339,996.96,msec,task-clock:u,996959742,100.00,0.973,CPUs utilized
+cuda-EvtHandlr-404351,0.82,msec,task-clock:u,821621,100.00,0.001,CPUs utilized
+PERF 1789510573.335063565 host=kolyoz58 pid=404492 comm=seam2_mgda_lean
+seam2_mgda_lean-404492,1675395227,,cycles:u,947519007,100.00,1.768,GHz
+cuda-EvtHandlr-404529,173836,,cycles:u,785872,100.00,0.221,GHz
+seam2_mgda_lean-404492,7019795615,,instructions:u,947540194,100.00,4.19,insn per cycle
+cuda-EvtHandlr-404529,44102,,instructions:u,785872,100.00,0.25,insn per cycle
+seam2_mgda_lean-404492,947.52,msec,task-clock:u,947523310,100.00,0.925,CPUs utilized
+cuda-EvtHandlr-404529,0.79,msec,task-clock:u,785872,100.00,0.001,CPUs utilized
+PERF 1789510604.655795789 host=kolyoz58 pid=404666 comm=seam2_mproxy_in
+seam2_mproxy_in-404666,1793685153,,cycles:u,969436782,100.00,1.850,GHz
+cuda-EvtHandlr-404685,121893,,cycles:u,617580,100.00,0.197,GHz
+seam2_mproxy_in-404686,2552263561,,cycles:u,1024063745,100.00,2.492,GHz
+seam2_mproxy_in-404687,2550956880,,cycles:u,1024059815,100.00,2.491,GHz
+seam2_mproxy_in-404688,4152757387,,cycles:u,1024057549,100.00,4.055,GHz
+seam2_mproxy_in-404689,4156385580,,cycles:u,1024055588,100.00,4.059,GHz
+seam2_mproxy_in-404666,6506285321,,instructions:u,969425341,100.00,3.63,insn per cycle
+cuda-EvtHandlr-404685,44090,,instructions:u,617580,100.00,0.36,insn per cycle
+seam2_mproxy_in-404686,15017693970,,instructions:u,1024099801,100.00,5.88,insn per cycle
+seam2_mproxy_in-404687,14852352057,,instructions:u,1024097929,100.00,5.82,insn per cycle
+seam2_mproxy_in-404688,23973124764,,instructions:u,1024096974,100.00,5.77,insn per cycle
+seam2_mproxy_in-404689,23853736077,,instructions:u,1024096051,100.00,5.74,insn per cycle
+seam2_mproxy_in-404666,969.47,msec,task-clock:u,969466728,100.00,0.947,CPUs utilized
+cuda-EvtHandlr-404685,0.62,msec,task-clock:u,617580,100.00,0.001,CPUs utilized
+seam2_mproxy_in-404686,1024.06,msec,task-clock:u,1024060274,100.00,1.000,CPUs utilized
+seam2_mproxy_in-404687,1024.06,msec,task-clock:u,1024059481,100.00,1.000,CPUs utilized
+seam2_mproxy_in-404688,1024.06,msec,task-clock:u,1024058066,100.00,1.000,CPUs utilized
+seam2_mproxy_in-404689,1024.06,msec,task-clock:u,1024057392,100.00,1.000,CPUs utilized
+PERF 1789510635.949698967 host=kolyoz58 pid=404853 comm=seam2_mproxy_le
+seam2_mproxy_le-404853,1374759387,,cycles:u,941748671,100.00,1.460,GHz
+cuda-EvtHandlr-404866,127744,,cycles:u,631172,100.00,0.202,GHz
+seam2_mproxy_le-404867,4147381389,,cycles:u,1021740787,100.00,4.059,GHz
+seam2_mproxy_le-404868,4177003653,,cycles:u,1021738970,100.00,4.088,GHz
+seam2_mproxy_le-404869,4128348231,,cycles:u,1021737651,100.00,4.041,GHz
+seam2_mproxy_le-404870,4138805846,,cycles:u,1021735404,100.00,4.051,GHz
+seam2_mproxy_le-404853,5020030083,,instructions:u,941639117,100.00,3.65,insn per cycle
+cuda-EvtHandlr-404866,44090,,instructions:u,631172,100.00,0.35,insn per cycle
+seam2_mproxy_le-404867,23560970157,,instructions:u,1021753728,100.00,5.68,insn per cycle
+seam2_mproxy_le-404868,25186763337,,instructions:u,1021751646,100.00,6.03,insn per cycle
+seam2_mproxy_le-404869,24157735711,,instructions:u,1021750302,100.00,5.85,insn per cycle
+seam2_mproxy_le-404870,24830462419,,instructions:u,1021748693,100.00,6.00,insn per cycle
+seam2_mproxy_le-404853,941.65,msec,task-clock:u,941654860,100.00,0.922,CPUs utilized
+cuda-EvtHandlr-404866,0.63,msec,task-clock:u,631172,100.00,0.001,CPUs utilized
+seam2_mproxy_le-404867,1021.73,msec,task-clock:u,1021733673,100.00,1.000,CPUs utilized
+seam2_mproxy_le-404868,1021.73,msec,task-clock:u,1021731854,100.00,1.000,CPUs utilized
+seam2_mproxy_le-404869,1021.73,msec,task-clock:u,1021731076,100.00,1.000,CPUs utilized
+seam2_mproxy_le-404870,1021.73,msec,task-clock:u,1021730117,100.00,1.000,CPUs utilized
+PERF 1789510667.244689907 host=kolyoz58 pid=405008 comm=seam2_372r_inst
+seam2_372r_inst-405008,2081517046,,cycles:u,999639014,100.00,2.082,GHz
+cuda-EvtHandlr-405027,142437,,cycles:u,648861,100.00,0.220,GHz
+seam2_372r_inst-405028,4136502659,,cycles:u,1024150912,100.00,4.039,GHz
+seam2_372r_inst-405008,7397427304,,instructions:u,999628662,100.00,3.55,insn per cycle
+cuda-EvtHandlr-405027,54120,,instructions:u,648861,100.00,0.38,insn per cycle
+seam2_372r_inst-405028,24479068884,,instructions:u,1024132412,100.00,5.92,insn per cycle
+seam2_372r_inst-405008,999.62,msec,task-clock:u,999615573,100.00,0.976,CPUs utilized
+cuda-EvtHandlr-405027,0.65,msec,task-clock:u,648861,100.00,0.001,CPUs utilized
+seam2_372r_inst-405028,1024.13,msec,task-clock:u,1024126409,100.00,1.000,CPUs utilized
+PERF 1789510728.619658152 host=kolyoz58 pid=405332 comm=seam2_372r_lean
+seam2_372r_lean-405332,4134112791,,cycles:u,1023552362,100.00,4.039,GHz
+cuda-EvtHandlr-405344,154859,,cycles:u,727335,100.00,0.213,GHz
+seam2_372r_lean-405345,4134117528,,cycles:u,1023834724,100.00,4.038,GHz
+seam2_372r_lean-405332,16510674737,,instructions:u,1023518537,100.00,3.99,insn per cycle
+cuda-EvtHandlr-405344,54141,,instructions:u,727335,100.00,0.35,insn per cycle
+seam2_372r_lean-405345,24756131717,,instructions:u,1023815523,100.00,5.99,insn per cycle
+seam2_372r_lean-405332,1023.50,msec,task-clock:u,1023499323,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405344,0.73,msec,task-clock:u,727335,100.00,0.001,CPUs utilized
+seam2_372r_lean-405345,1023.82,msec,task-clock:u,1023816232,100.00,1.000,CPUs utilized
+PERF 1789510759.925985807 host=kolyoz58 pid=405332 comm=seam2_372r_lean
+seam2_372r_lean-405332,4135907270,,cycles:u,1023766340,100.00,4.040,GHz
+cuda-EvtHandlr-405344,142695,,cycles:u,646225,100.00,0.221,GHz
+seam2_372r_lean-405345,4138774460,,cycles:u,1024275181,100.00,4.041,GHz
+seam2_372r_lean-405332,16525167638,,instructions:u,1023839611,100.00,4.00,insn per cycle
+cuda-EvtHandlr-405344,54120,,instructions:u,646225,100.00,0.38,insn per cycle
+seam2_372r_lean-405345,24814725681,,instructions:u,1024285534,100.00,6.00,insn per cycle
+seam2_372r_lean-405332,1023.85,msec,task-clock:u,1023850486,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405344,0.65,msec,task-clock:u,646225,100.00,0.001,CPUs utilized
+seam2_372r_lean-405345,1024.18,msec,task-clock:u,1024183254,100.00,1.000,CPUs utilized
+PERF 1789510791.227688444 host=kolyoz58 pid=405332 comm=seam2_372r_lean
+seam2_372r_lean-405332,4134003032,,cycles:u,1023281910,100.00,4.040,GHz
+cuda-EvtHandlr-405344,140066,,cycles:u,673361,100.00,0.208,GHz
+seam2_372r_lean-405345,4132330368,,cycles:u,1023699990,100.00,4.036,GHz
+seam2_372r_lean-405332,16534227896,,instructions:u,1023247427,100.00,4.00,insn per cycle
+cuda-EvtHandlr-405344,54121,,instructions:u,673361,100.00,0.39,insn per cycle
+seam2_372r_lean-405345,24734505890,,instructions:u,1023781583,100.00,5.99,insn per cycle
+seam2_372r_lean-405332,1023.33,msec,task-clock:u,1023328630,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405344,0.67,msec,task-clock:u,673361,100.00,0.001,CPUs utilized
+seam2_372r_lean-405345,1023.78,msec,task-clock:u,1023784009,100.00,1.000,CPUs utilized
+PERF 1789510822.520065546 host=kolyoz58 pid=405491 comm=seam2_372r_lean
+seam2_372r_lean-405491,2544858695,,cycles:u,1021554275,100.00,2.491,GHz
+cuda-EvtHandlr-405524,153830,,cycles:u,668925,100.00,0.230,GHz
+seam2_372r_lean-405530,2545876588,,cycles:u,1021579954,100.00,2.492,GHz
+seam2_372r_lean-405491,9971637811,,instructions:u,1021577762,100.00,3.92,insn per cycle
+cuda-EvtHandlr-405524,54120,,instructions:u,668925,100.00,0.35,insn per cycle
+seam2_372r_lean-405530,15242648682,,instructions:u,1021540405,100.00,5.99,insn per cycle
+seam2_372r_lean-405491,1021.54,msec,task-clock:u,1021539155,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405524,0.67,msec,task-clock:u,668925,100.00,0.001,CPUs utilized
+seam2_372r_lean-405530,1021.52,msec,task-clock:u,1021521864,100.00,1.000,CPUs utilized
+PERF 1789510853.812142091 host=kolyoz58 pid=405491 comm=seam2_372r_lean
+seam2_372r_lean-405491,4144667966,,cycles:u,1021460095,100.00,4.058,GHz
+cuda-EvtHandlr-405524,165032,,cycles:u,748984,100.00,0.220,GHz
+seam2_372r_lean-405530,4128871670,,cycles:u,1021480569,100.00,4.042,GHz
+seam2_372r_lean-405491,16313114517,,instructions:u,1021481387,100.00,3.94,insn per cycle
+cuda-EvtHandlr-405524,54143,,instructions:u,748984,100.00,0.33,insn per cycle
+seam2_372r_lean-405530,24751923482,,instructions:u,1021479272,100.00,5.99,insn per cycle
+seam2_372r_lean-405491,1021.48,msec,task-clock:u,1021479195,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405524,0.75,msec,task-clock:u,748984,100.00,0.001,CPUs utilized
+seam2_372r_lean-405530,1021.48,msec,task-clock:u,1021480879,100.00,1.000,CPUs utilized
+PERF 1789510885.094037861 host=kolyoz58 pid=405491 comm=seam2_372r_lean
+seam2_372r_lean-405491,4146428445,,cycles:u,1021597001,100.00,4.059,GHz
+cuda-EvtHandlr-405524,163600,,cycles:u,726292,100.00,0.225,GHz
+seam2_372r_lean-405530,4128713223,,cycles:u,1021633558,100.00,4.041,GHz
+seam2_372r_lean-405491,16327793396,,instructions:u,1021635381,100.00,3.94,insn per cycle
+cuda-EvtHandlr-405524,59532,,instructions:u,726292,100.00,0.36,insn per cycle
+seam2_372r_lean-405530,24714575341,,instructions:u,1021632720,100.00,5.99,insn per cycle
+seam2_372r_lean-405491,1021.63,msec,task-clock:u,1021633762,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405524,0.73,msec,task-clock:u,726292,100.00,0.001,CPUs utilized
+seam2_372r_lean-405530,1021.64,msec,task-clock:u,1021644755,100.00,1.000,CPUs utilized
+PERF 1789510916.384805578 host=kolyoz58 pid=405654 comm=seam2_372r_lean
+seam2_372r_lean-405654,2546352295,,cycles:u,1022916108,100.00,2.489,GHz
+cuda-EvtHandlr-405673,175024,,cycles:u,797695,100.00,0.219,GHz
+seam2_372r_lean-405674,2548855915,,cycles:u,1023452377,100.00,2.490,GHz
+seam2_372r_lean-405654,10503362604,,instructions:u,1023008604,100.00,4.12,insn per cycle
+cuda-EvtHandlr-405673,54163,,instructions:u,797695,100.00,0.31,insn per cycle
+seam2_372r_lean-405674,15278982701,,instructions:u,1023443910,100.00,5.99,insn per cycle
+seam2_372r_lean-405654,1023.00,msec,task-clock:u,1023001830,100.00,0.999,CPUs utilized
+cuda-EvtHandlr-405673,0.80,msec,task-clock:u,797695,100.00,0.001,CPUs utilized
+seam2_372r_lean-405674,1023.52,msec,task-clock:u,1023517655,100.00,1.000,CPUs utilized
+PERF 1789510947.690900217 host=kolyoz58 pid=405654 comm=seam2_372r_lean
+seam2_372r_lean-405654,4132427902,,cycles:u,1022979006,100.00,4.039,GHz
+cuda-EvtHandlr-405673,147017,,cycles:u,660274,100.00,0.223,GHz
+seam2_372r_lean-405674,4133916864,,cycles:u,1023424005,100.00,4.039,GHz
+seam2_372r_lean-405654,17114562946,,instructions:u,1022982774,100.00,4.14,insn per cycle
+cuda-EvtHandlr-405673,54121,,instructions:u,660274,100.00,0.37,insn per cycle
+seam2_372r_lean-405674,24770172548,,instructions:u,1023496526,100.00,5.99,insn per cycle
+seam2_372r_lean-405654,1023.06,msec,task-clock:u,1023057327,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405673,0.66,msec,task-clock:u,660274,100.00,0.001,CPUs utilized
+seam2_372r_lean-405674,1023.52,msec,task-clock:u,1023517705,100.00,1.000,CPUs utilized
+PERF 1789510978.990692868 host=kolyoz58 pid=405654 comm=seam2_372r_lean
+seam2_372r_lean-405654,4137307842,,cycles:u,1023901566,100.00,4.040,GHz
+cuda-EvtHandlr-405673,160933,,cycles:u,705703,100.00,0.228,GHz
+seam2_372r_lean-405674,4133805442,,cycles:u,1023986340,100.00,4.037,GHz
+seam2_372r_lean-405654,17320416044,,instructions:u,1023990069,100.00,4.19,insn per cycle
+cuda-EvtHandlr-405673,59532,,instructions:u,705703,100.00,0.37,insn per cycle
+seam2_372r_lean-405674,24750969321,,instructions:u,1023986924,100.00,5.99,insn per cycle
+seam2_372r_lean-405654,1023.99,msec,task-clock:u,1023989359,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405673,0.71,msec,task-clock:u,705703,100.00,0.001,CPUs utilized
+seam2_372r_lean-405674,1023.89,msec,task-clock:u,1023894863,100.00,1.000,CPUs utilized
+PERF 1789511040.368713132 host=kolyoz58 pid=405822 comm=seam2_372r_lean
+seam2_372r_lean-405822,4138015178,,cycles:u,1023666288,100.00,4.043,GHz
+cuda-EvtHandlr-405840,161167,,cycles:u,721388,100.00,0.223,GHz
+seam2_372r_lean-405841,4136245767,,cycles:u,1023580000,100.00,4.041,GHz
+seam2_372r_lean-405822,17784183148,,instructions:u,1023574717,100.00,4.30,insn per cycle
+cuda-EvtHandlr-405840,59532,,instructions:u,721388,100.00,0.37,insn per cycle
+seam2_372r_lean-405841,24770099266,,instructions:u,1023466140,100.00,5.99,insn per cycle
+seam2_372r_lean-405822,1023.47,msec,task-clock:u,1023465572,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405840,0.72,msec,task-clock:u,721388,100.00,0.001,CPUs utilized
+seam2_372r_lean-405841,1023.48,msec,task-clock:u,1023478951,100.00,1.000,CPUs utilized
+PERF 1789511071.663300534 host=kolyoz58 pid=405822 comm=seam2_372r_lean
+seam2_372r_lean-405822,4135086378,,cycles:u,1023403272,100.00,4.040,GHz
+cuda-EvtHandlr-405840,139925,,cycles:u,640878,100.00,0.218,GHz
+seam2_372r_lean-405841,4135628430,,cycles:u,1023435499,100.00,4.041,GHz
+seam2_372r_lean-405822,17730986389,,instructions:u,1023435581,100.00,4.29,insn per cycle
+cuda-EvtHandlr-405840,54120,,instructions:u,640878,100.00,0.39,insn per cycle
+seam2_372r_lean-405841,24761515044,,instructions:u,1023465395,100.00,5.99,insn per cycle
+seam2_372r_lean-405822,1023.47,msec,task-clock:u,1023466020,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-405840,0.64,msec,task-clock:u,640878,100.00,0.001,CPUs utilized
+seam2_372r_lean-405841,1023.51,msec,task-clock:u,1023508080,100.00,1.000,CPUs utilized
+PERF 1789511133.040630928 host=kolyoz58 pid=406570 comm=seam2_372r_lean
+seam2_372r_lean-406570,4132831819,,cycles:u,1023270244,100.00,4.039,GHz
+cuda-EvtHandlr-406677,139967,,cycles:u,630118,100.00,0.222,GHz
+seam2_372r_lean-406678,4135560200,,cycles:u,1023781796,100.00,4.039,GHz
+seam2_372r_lean-406570,17130075680,,instructions:u,1023276062,100.00,4.14,insn per cycle
+cuda-EvtHandlr-406677,54120,,instructions:u,630118,100.00,0.39,insn per cycle
+seam2_372r_lean-406678,24543975292,,instructions:u,1023792591,100.00,5.93,insn per cycle
+seam2_372r_lean-406570,1023.29,msec,task-clock:u,1023289295,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406677,0.63,msec,task-clock:u,630118,100.00,0.001,CPUs utilized
+seam2_372r_lean-406678,1023.78,msec,task-clock:u,1023783346,100.00,1.000,CPUs utilized
+PERF 1789511164.349672361 host=kolyoz58 pid=406570 comm=seam2_372r_lean
+seam2_372r_lean-406570,2910907651,,cycles:u,1023686476,100.00,2.843,GHz
+cuda-EvtHandlr-406677,138623,,cycles:u,690165,100.00,0.201,GHz
+seam2_372r_lean-406678,4133440070,,cycles:u,1023866001,100.00,4.037,GHz
+seam2_372r_lean-406570,12333141852,,instructions:u,1023726843,100.00,4.24,insn per cycle
+cuda-EvtHandlr-406677,54120,,instructions:u,690165,100.00,0.39,insn per cycle
+seam2_372r_lean-406678,24455876835,,instructions:u,1023907152,100.00,5.92,insn per cycle
+seam2_372r_lean-406570,1023.77,msec,task-clock:u,1023768298,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406677,0.69,msec,task-clock:u,690165,100.00,0.001,CPUs utilized
+seam2_372r_lean-406678,1023.90,msec,task-clock:u,1023897543,100.00,1.000,CPUs utilized
+PERF 1789511195.652222065 host=kolyoz58 pid=406570 comm=seam2_372r_lean
+seam2_372r_lean-406570,4133170262,,cycles:u,1022995604,100.00,4.040,GHz
+cuda-EvtHandlr-406677,138915,,cycles:u,626089,100.00,0.222,GHz
+seam2_372r_lean-406678,4129982884,,cycles:u,1023015555,100.00,4.037,GHz
+seam2_372r_lean-406570,17213806824,,instructions:u,1023011927,100.00,4.16,insn per cycle
+cuda-EvtHandlr-406677,54120,,instructions:u,626089,100.00,0.39,insn per cycle
+seam2_372r_lean-406678,24414512365,,instructions:u,1023055602,100.00,5.91,insn per cycle
+seam2_372r_lean-406570,1023.05,msec,task-clock:u,1023053085,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406677,0.63,msec,task-clock:u,626089,100.00,0.001,CPUs utilized
+seam2_372r_lean-406678,1022.97,msec,task-clock:u,1022974691,100.00,1.000,CPUs utilized
+PERF 1789511226.953702935 host=kolyoz58 pid=406803 comm=seam2_372r_lean
+seam2_372r_lean-406803,2550385696,,cycles:u,1023776383,100.00,2.491,GHz
+cuda-EvtHandlr-406817,156848,,cycles:u,716692,100.00,0.219,GHz
+seam2_372r_lean-406818,4136316797,,cycles:u,1023803961,100.00,4.040,GHz
+seam2_372r_lean-406803,10223131252,,instructions:u,1023802327,100.00,4.01,insn per cycle
+cuda-EvtHandlr-406817,54140,,instructions:u,716692,100.00,0.35,insn per cycle
+seam2_372r_lean-406818,24664466021,,instructions:u,1023773217,100.00,5.96,insn per cycle
+seam2_372r_lean-406803,1023.77,msec,task-clock:u,1023772035,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406817,0.72,msec,task-clock:u,716692,100.00,0.001,CPUs utilized
+seam2_372r_lean-406818,1023.79,msec,task-clock:u,1023785767,100.00,1.000,CPUs utilized
+PERF 1789511258.249714947 host=kolyoz58 pid=406803 comm=seam2_372r_lean
+seam2_372r_lean-406803,4133359326,,cycles:u,1023126640,100.00,4.040,GHz
+cuda-EvtHandlr-406817,143924,,cycles:u,651213,100.00,0.221,GHz
+seam2_372r_lean-406818,4134927535,,cycles:u,1023139796,100.00,4.041,GHz
+seam2_372r_lean-406803,16518215015,,instructions:u,1023136751,100.00,4.00,insn per cycle
+cuda-EvtHandlr-406817,54120,,instructions:u,651213,100.00,0.38,insn per cycle
+seam2_372r_lean-406818,24643759607,,instructions:u,1023131081,100.00,5.96,insn per cycle
+seam2_372r_lean-406803,1023.13,msec,task-clock:u,1023128873,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406817,0.65,msec,task-clock:u,651213,100.00,0.001,CPUs utilized
+seam2_372r_lean-406818,1023.14,msec,task-clock:u,1023136417,100.00,1.000,CPUs utilized
+PERF 1789511289.542469200 host=kolyoz58 pid=406803 comm=seam2_372r_lean
+seam2_372r_lean-406803,4134490150,,cycles:u,1023502045,100.00,4.039,GHz
+cuda-EvtHandlr-406817,161320,,cycles:u,739057,100.00,0.218,GHz
+seam2_372r_lean-406818,4136368177,,cycles:u,1023506684,100.00,4.041,GHz
+seam2_372r_lean-406803,16518463877,,instructions:u,1023505375,100.00,4.00,insn per cycle
+cuda-EvtHandlr-406817,59532,,instructions:u,739057,100.00,0.37,insn per cycle
+seam2_372r_lean-406818,24703080282,,instructions:u,1023556143,100.00,5.97,insn per cycle
+seam2_372r_lean-406803,1023.56,msec,task-clock:u,1023555938,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-406817,0.74,msec,task-clock:u,739057,100.00,0.001,CPUs utilized
+seam2_372r_lean-406818,1023.55,msec,task-clock:u,1023548191,100.00,1.000,CPUs utilized
+PERF 1789511350.932306643 host=kolyoz58 pid=407263 comm=seam2_372r_lean
+seam2_372r_lean-407263,4123307985,,cycles:u,1020501062,100.00,4.039,GHz
+cuda-EvtHandlr-407282,150153,,cycles:u,688607,100.00,0.218,GHz
+seam2_372r_lean-407283,4142352754,,cycles:u,1020657625,100.00,4.057,GHz
+seam2_372r_lean-407263,16788864057,,instructions:u,1020654474,100.00,4.07,insn per cycle
+cuda-EvtHandlr-407282,54120,,instructions:u,688607,100.00,0.36,insn per cycle
+seam2_372r_lean-407283,24743648921,,instructions:u,1020770805,100.00,5.97,insn per cycle
+seam2_372r_lean-407263,1020.77,msec,task-clock:u,1020768892,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407282,0.69,msec,task-clock:u,688607,100.00,0.001,CPUs utilized
+seam2_372r_lean-407283,1020.94,msec,task-clock:u,1020935194,100.00,1.000,CPUs utilized
+PERF 1789511382.213227518 host=kolyoz58 pid=407263 comm=seam2_372r_lean
+seam2_372r_lean-407263,4125677665,,cycles:u,1021245341,100.00,4.040,GHz
+cuda-EvtHandlr-407282,151345,,cycles:u,666027,100.00,0.227,GHz
+seam2_372r_lean-407283,4142909779,,cycles:u,1021278477,100.00,4.057,GHz
+seam2_372r_lean-407263,16822737845,,instructions:u,1021279300,100.00,4.08,insn per cycle
+cuda-EvtHandlr-407282,54120,,instructions:u,666027,100.00,0.36,insn per cycle
+seam2_372r_lean-407283,24752585852,,instructions:u,1021284891,100.00,5.97,insn per cycle
+seam2_372r_lean-407263,1021.29,msec,task-clock:u,1021285778,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407282,0.67,msec,task-clock:u,666027,100.00,0.001,CPUs utilized
+seam2_372r_lean-407283,1021.28,msec,task-clock:u,1021279122,100.00,1.000,CPUs utilized
+PERF 1789511443.584009108 host=kolyoz58 pid=407441 comm=seam2_372r_lean
+seam2_372r_lean-407441,4152255338,,cycles:u,1022953306,100.00,4.059,GHz
+cuda-EvtHandlr-407464,151948,,cycles:u,701105,100.00,0.217,GHz
+seam2_372r_lean-407465,4135196376,,cycles:u,1022993089,100.00,4.043,GHz
+seam2_372r_lean-407441,16181171313,,instructions:u,1022989459,100.00,3.90,insn per cycle
+cuda-EvtHandlr-407464,59532,,instructions:u,701105,100.00,0.39,insn per cycle
+seam2_372r_lean-407465,24439456049,,instructions:u,1022900348,100.00,5.91,insn per cycle
+seam2_372r_lean-407441,1022.90,msec,task-clock:u,1022897380,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407464,0.70,msec,task-clock:u,701105,100.00,0.001,CPUs utilized
+seam2_372r_lean-407465,1022.82,msec,task-clock:u,1022821620,100.00,1.000,CPUs utilized
+PERF 1789511474.879742114 host=kolyoz58 pid=407441 comm=seam2_372r_lean
+seam2_372r_lean-407441,4155254019,,cycles:u,1023745972,100.00,4.059,GHz
+cuda-EvtHandlr-407464,131624,,cycles:u,675647,100.00,0.195,GHz
+seam2_372r_lean-407465,4134542235,,cycles:u,1023670431,100.00,4.039,GHz
+seam2_372r_lean-407441,17576549843,,instructions:u,1023667877,100.00,4.23,insn per cycle
+cuda-EvtHandlr-407464,54128,,instructions:u,675647,100.00,0.41,insn per cycle
+seam2_372r_lean-407465,24415902568,,instructions:u,1023680416,100.00,5.91,insn per cycle
+seam2_372r_lean-407441,1023.68,msec,task-clock:u,1023678249,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407464,0.68,msec,task-clock:u,675647,100.00,0.001,CPUs utilized
+seam2_372r_lean-407465,1023.70,msec,task-clock:u,1023695625,100.00,1.000,CPUs utilized
+PERF 1789511506.172620766 host=kolyoz58 pid=407441 comm=seam2_372r_lean
+seam2_372r_lean-407441,4153119885,,cycles:u,1023329887,100.00,4.058,GHz
+cuda-EvtHandlr-407464,126981,,cycles:u,611893,100.00,0.208,GHz
+seam2_372r_lean-407465,4132731623,,cycles:u,1023374210,100.00,4.038,GHz
+seam2_372r_lean-407441,17607431812,,instructions:u,1023373986,100.00,4.24,insn per cycle
+cuda-EvtHandlr-407464,54120,,instructions:u,611893,100.00,0.43,insn per cycle
+seam2_372r_lean-407465,24466710535,,instructions:u,1023374611,100.00,5.92,insn per cycle
+seam2_372r_lean-407441,1023.38,msec,task-clock:u,1023375074,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407464,0.61,msec,task-clock:u,611893,100.00,0.001,CPUs utilized
+seam2_372r_lean-407465,1023.40,msec,task-clock:u,1023395430,100.00,1.000,CPUs utilized
+PERF 1789511537.476316521 host=kolyoz58 pid=407609 comm=seam2_372r_lean
+seam2_372r_lean-407609,2546264010,,cycles:u,1022606349,100.00,2.490,GHz
+cuda-EvtHandlr-407623,158399,,cycles:u,776389,100.00,0.204,GHz
+seam2_372r_lean-407624,4010574684,,cycles:u,1023195341,100.00,3.920,GHz
+seam2_372r_lean-407609,10243013316,,instructions:u,1022617972,100.00,4.02,insn per cycle
+cuda-EvtHandlr-407623,54141,,instructions:u,776389,100.00,0.34,insn per cycle
+seam2_372r_lean-407624,24005996204,,instructions:u,1023216479,100.00,5.99,insn per cycle
+seam2_372r_lean-407609,1022.64,msec,task-clock:u,1022641049,100.00,0.999,CPUs utilized
+cuda-EvtHandlr-407623,0.78,msec,task-clock:u,776389,100.00,0.001,CPUs utilized
+seam2_372r_lean-407624,1023.23,msec,task-clock:u,1023227977,100.00,1.000,CPUs utilized
+PERF 1789511568.776230306 host=kolyoz58 pid=407609 comm=seam2_372r_lean
+seam2_372r_lean-407609,4131467560,,cycles:u,1022634859,100.00,4.040,GHz
+cuda-EvtHandlr-407623,146773,,cycles:u,655117,100.00,0.224,GHz
+seam2_372r_lean-407624,4132870291,,cycles:u,1022984213,100.00,4.040,GHz
+seam2_372r_lean-407609,16695874319,,instructions:u,1022667421,100.00,4.04,insn per cycle
+cuda-EvtHandlr-407623,54121,,instructions:u,655117,100.00,0.37,insn per cycle
+seam2_372r_lean-407624,24763877168,,instructions:u,1022960354,100.00,5.99,insn per cycle
+seam2_372r_lean-407609,1022.64,msec,task-clock:u,1022643929,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407623,0.66,msec,task-clock:u,655117,100.00,0.001,CPUs utilized
+seam2_372r_lean-407624,1022.96,msec,task-clock:u,1022957961,100.00,1.000,CPUs utilized
+PERF 1789511600.080791993 host=kolyoz58 pid=407609 comm=seam2_372r_lean
+seam2_372r_lean-407609,4131556707,,cycles:u,1022681610,100.00,4.040,GHz
+cuda-EvtHandlr-407623,143663,,cycles:u,648394,100.00,0.222,GHz
+seam2_372r_lean-407624,4133126386,,cycles:u,1023160252,100.00,4.039,GHz
+seam2_372r_lean-407609,16685008870,,instructions:u,1022696654,100.00,4.04,insn per cycle
+cuda-EvtHandlr-407623,54120,,instructions:u,648394,100.00,0.38,insn per cycle
+seam2_372r_lean-407624,24736016108,,instructions:u,1023201089,100.00,5.98,insn per cycle
+seam2_372r_lean-407609,1022.74,msec,task-clock:u,1022737200,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407623,0.65,msec,task-clock:u,648394,100.00,0.001,CPUs utilized
+seam2_372r_lean-407624,1023.20,msec,task-clock:u,1023200414,100.00,1.000,CPUs utilized
+PERF 1789511631.371683132 host=kolyoz58 pid=407755 comm=seam2_372r_lean
+seam2_372r_lean-407755,2542952889,,cycles:u,1020717161,100.00,2.491,GHz
+cuda-EvtHandlr-407769,165205,,cycles:u,720337,100.00,0.229,GHz
+seam2_372r_lean-407770,2543931760,,cycles:u,1020716076,100.00,2.492,GHz
+seam2_372r_lean-407755,10469450222,,instructions:u,1020712977,100.00,4.12,insn per cycle
+cuda-EvtHandlr-407769,59532,,instructions:u,720337,100.00,0.36,insn per cycle
+seam2_372r_lean-407770,15240302345,,instructions:u,1020695823,100.00,5.99,insn per cycle
+seam2_372r_lean-407755,1020.69,msec,task-clock:u,1020694673,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407769,0.72,msec,task-clock:u,720337,100.00,0.001,CPUs utilized
+seam2_372r_lean-407770,1020.71,msec,task-clock:u,1020708507,100.00,1.000,CPUs utilized
+PERF 1789511662.654954971 host=kolyoz58 pid=407755 comm=seam2_372r_lean
+seam2_372r_lean-407755,4123450259,,cycles:u,1020611829,100.00,4.041,GHz
+cuda-EvtHandlr-407769,152524,,cycles:u,665512,100.00,0.229,GHz
+seam2_372r_lean-407770,4139846556,,cycles:u,1020555289,100.00,4.057,GHz
+seam2_372r_lean-407755,16976954812,,instructions:u,1020555564,100.00,4.12,insn per cycle
+cuda-EvtHandlr-407769,54121,,instructions:u,665512,100.00,0.35,insn per cycle
+seam2_372r_lean-407770,24812501154,,instructions:u,1020487834,100.00,5.99,insn per cycle
+seam2_372r_lean-407755,1020.49,msec,task-clock:u,1020488760,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407769,0.67,msec,task-clock:u,665512,100.00,0.001,CPUs utilized
+seam2_372r_lean-407770,1020.42,msec,task-clock:u,1020415314,100.00,1.000,CPUs utilized
+PERF 1789511693.927061995 host=kolyoz58 pid=407755 comm=seam2_372r_lean
+seam2_372r_lean-407755,4109705866,,cycles:u,1017134586,100.00,4.040,GHz
+cuda-EvtHandlr-407769,151585,,cycles:u,651598,100.00,0.233,GHz
+seam2_372r_lean-407770,4114228897,,cycles:u,1017128381,100.00,4.045,GHz
+seam2_372r_lean-407755,16919686336,,instructions:u,1017128822,100.00,4.12,insn per cycle
+cuda-EvtHandlr-407769,54120,,instructions:u,651598,100.00,0.36,insn per cycle
+seam2_372r_lean-407770,24669190063,,instructions:u,1017170101,100.00,6.00,insn per cycle
+seam2_372r_lean-407755,1017.17,msec,task-clock:u,1017171102,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407769,0.65,msec,task-clock:u,651598,100.00,0.001,CPUs utilized
+seam2_372r_lean-407770,1017.15,msec,task-clock:u,1017148549,100.00,1.000,CPUs utilized
+PERF 1789511725.219639906 host=kolyoz58 pid=407943 comm=seam2_372r_lean
+seam2_372r_lean-407943,175197879,,cycles:u,698790088,100.00,0.251,GHz
+seam2_372r_lean-407956,1092482,,cycles:u,2900093,100.00,0.377,GHz
+seam2_372r_lean-407943,258730326,,instructions:u,698803802,100.00,1.48,insn per cycle
+seam2_372r_lean-407956,983761,,instructions:u,2900093,100.00,0.90,insn per cycle
+seam2_372r_lean-407943,698.87,msec,task-clock:u,698865809,100.00,0.683,CPUs utilized
+seam2_372r_lean-407956,2.90,msec,task-clock:u,2900093,100.00,0.003,CPUs utilized
+PERF 1789511756.523537039 host=kolyoz58 pid=407943 comm=seam2_372r_lean
+seam2_372r_lean-407943,4151258264,,cycles:u,1022874942,100.00,4.059,GHz
+cuda-EvtHandlr-407967,141992,,cycles:u,643205,100.00,0.221,GHz
+seam2_372r_lean-407968,4133653469,,cycles:u,1022883607,100.00,4.041,GHz
+seam2_372r_lean-407943,16658588227,,instructions:u,1022881163,100.00,4.01,insn per cycle
+cuda-EvtHandlr-407967,54120,,instructions:u,643205,100.00,0.38,insn per cycle
+seam2_372r_lean-407968,24759109735,,instructions:u,1022852680,100.00,5.99,insn per cycle
+seam2_372r_lean-407943,1022.85,msec,task-clock:u,1022852656,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407967,0.64,msec,task-clock:u,643205,100.00,0.001,CPUs utilized
+seam2_372r_lean-407968,1022.84,msec,task-clock:u,1022842685,100.00,1.000,CPUs utilized
+PERF 1789511787.815000697 host=kolyoz58 pid=407943 comm=seam2_372r_lean
+seam2_372r_lean-407943,4152603358,,cycles:u,1023184558,100.00,4.058,GHz
+cuda-EvtHandlr-407967,157043,,cycles:u,708329,100.00,0.222,GHz
+seam2_372r_lean-407968,4135958208,,cycles:u,1023272018,100.00,4.042,GHz
+seam2_372r_lean-407943,16663749914,,instructions:u,1023272807,100.00,4.01,insn per cycle
+cuda-EvtHandlr-407967,59532,,instructions:u,708329,100.00,0.38,insn per cycle
+seam2_372r_lean-407968,24781940024,,instructions:u,1023241250,100.00,5.99,insn per cycle
+seam2_372r_lean-407943,1023.24,msec,task-clock:u,1023242787,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-407967,0.71,msec,task-clock:u,708329,100.00,0.001,CPUs utilized
+seam2_372r_lean-407968,1023.23,msec,task-clock:u,1023232229,100.00,1.000,CPUs utilized
+PERF 1789511849.195203179 host=kolyoz58 pid=408106 comm=seam2_372r_lean
+seam2_372r_lean-408106,4151801004,,cycles:u,1023322409,100.00,4.057,GHz
+cuda-EvtHandlr-408119,158307,,cycles:u,689879,100.00,0.229,GHz
+seam2_372r_lean-408120,4135081381,,cycles:u,1023364644,100.00,4.041,GHz
+seam2_372r_lean-408106,16796907936,,instructions:u,1023365849,100.00,4.05,insn per cycle
+cuda-EvtHandlr-408119,54120,,instructions:u,689879,100.00,0.34,insn per cycle
+seam2_372r_lean-408120,24683225888,,instructions:u,1023406850,100.00,5.97,insn per cycle
+seam2_372r_lean-408106,1023.41,msec,task-clock:u,1023407082,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408119,0.69,msec,task-clock:u,689879,100.00,0.001,CPUs utilized
+seam2_372r_lean-408120,1023.41,msec,task-clock:u,1023406094,100.00,1.000,CPUs utilized
+PERF 1789511880.507903821 host=kolyoz58 pid=408106 comm=seam2_372r_lean
+seam2_372r_lean-408106,4150727619,,cycles:u,1023379238,100.00,4.055,GHz
+cuda-EvtHandlr-408119,161469,,cycles:u,768863,100.00,0.210,GHz
+seam2_372r_lean-408120,4135469201,,cycles:u,1023391220,100.00,4.040,GHz
+seam2_372r_lean-408106,17387175786,,instructions:u,1023389604,100.00,4.19,insn per cycle
+cuda-EvtHandlr-408119,59540,,instructions:u,768863,100.00,0.37,insn per cycle
+seam2_372r_lean-408120,24678984085,,instructions:u,1023510850,100.00,5.97,insn per cycle
+seam2_372r_lean-408106,1023.51,msec,task-clock:u,1023510016,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408119,0.77,msec,task-clock:u,768863,100.00,0.001,CPUs utilized
+seam2_372r_lean-408120,1023.52,msec,task-clock:u,1023521111,100.00,1.000,CPUs utilized
+PERF 1789511911.815068482 host=kolyoz58 pid=408106 comm=seam2_372r_lean
+seam2_372r_lean-408106,4152051959,,cycles:u,1023352164,100.00,4.058,GHz
+cuda-EvtHandlr-408119,146132,,cycles:u,664539,100.00,0.220,GHz
+seam2_372r_lean-408120,4135016388,,cycles:u,1023294164,100.00,4.041,GHz
+seam2_372r_lean-408106,17470136276,,instructions:u,1023296603,100.00,4.21,insn per cycle
+cuda-EvtHandlr-408119,54120,,instructions:u,664539,100.00,0.37,insn per cycle
+seam2_372r_lean-408120,24686313504,,instructions:u,1023253165,100.00,5.97,insn per cycle
+seam2_372r_lean-408106,1023.25,msec,task-clock:u,1023253929,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408119,0.66,msec,task-clock:u,664539,100.00,0.001,CPUs utilized
+seam2_372r_lean-408120,1023.28,msec,task-clock:u,1023275374,100.00,1.000,CPUs utilized
+PERF 1789511973.191002493 host=kolyoz58 pid=408512 comm=seam2_372r_lean
+seam2_372r_lean-408512,4158001366,,cycles:u,1024580681,100.00,4.058,GHz
+cuda-EvtHandlr-408530,140382,,cycles:u,635889,100.00,0.221,GHz
+seam2_372r_lean-408531,4141025263,,cycles:u,1024622367,100.00,4.041,GHz
+seam2_372r_lean-408512,16902386315,,instructions:u,1024620942,100.00,4.07,insn per cycle
+cuda-EvtHandlr-408530,54120,,instructions:u,635889,100.00,0.39,insn per cycle
+seam2_372r_lean-408531,24468910490,,instructions:u,1024562152,100.00,5.91,insn per cycle
+seam2_372r_lean-408512,1024.56,msec,task-clock:u,1024562310,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408530,0.64,msec,task-clock:u,635889,100.00,0.001,CPUs utilized
+seam2_372r_lean-408531,1024.77,msec,task-clock:u,1024765453,100.00,1.000,CPUs utilized
+PERF 1789512004.502599758 host=kolyoz58 pid=408512 comm=seam2_372r_lean
+seam2_372r_lean-408512,4153753697,,cycles:u,1023544097,100.00,4.059,GHz
+cuda-EvtHandlr-408530,142776,,cycles:u,652618,100.00,0.219,GHz
+seam2_372r_lean-408531,4136494934,,cycles:u,1023463056,100.00,4.042,GHz
+seam2_372r_lean-408512,16851513376,,instructions:u,1023461768,100.00,4.06,insn per cycle
+cuda-EvtHandlr-408530,54120,,instructions:u,652618,100.00,0.38,insn per cycle
+seam2_372r_lean-408531,24461637673,,instructions:u,1023314931,100.00,5.91,insn per cycle
+seam2_372r_lean-408512,1023.31,msec,task-clock:u,1023314904,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408530,0.65,msec,task-clock:u,652618,100.00,0.001,CPUs utilized
+seam2_372r_lean-408531,1023.42,msec,task-clock:u,1023415783,100.00,1.000,CPUs utilized
+PERF 1789512035.812019211 host=kolyoz58 pid=408512 comm=seam2_372r_lean
+seam2_372r_lean-408512,4155202359,,cycles:u,1023752695,100.00,4.059,GHz
+cuda-EvtHandlr-408530,142641,,cycles:u,646371,100.00,0.221,GHz
+seam2_372r_lean-408531,4137396420,,cycles:u,1023671073,100.00,4.042,GHz
+seam2_372r_lean-408512,16914173528,,instructions:u,1023670540,100.00,4.07,insn per cycle
+cuda-EvtHandlr-408530,54120,,instructions:u,646371,100.00,0.38,insn per cycle
+seam2_372r_lean-408531,24493002537,,instructions:u,1023602601,100.00,5.92,insn per cycle
+seam2_372r_lean-408512,1023.60,msec,task-clock:u,1023603335,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408530,0.65,msec,task-clock:u,646371,100.00,0.001,CPUs utilized
+seam2_372r_lean-408531,1023.62,msec,task-clock:u,1023621367,100.00,1.000,CPUs utilized
+PERF 1789512067.105808272 host=kolyoz58 pid=408679 comm=seam2_372r_lean
+seam2_372r_lean-408679,2828263941,,cycles:u,1021673861,100.00,2.768,GHz
+cuda-EvtHandlr-408694,149430,,cycles:u,658048,100.00,0.227,GHz
+seam2_372r_lean-408695,4146816598,,cycles:u,1021660348,100.00,4.058,GHz
+seam2_372r_lean-408679,11572353661,,instructions:u,1021655713,100.00,4.09,insn per cycle
+cuda-EvtHandlr-408694,54120,,instructions:u,658048,100.00,0.36,insn per cycle
+seam2_372r_lean-408695,24850020185,,instructions:u,1021736849,100.00,5.99,insn per cycle
+seam2_372r_lean-408679,1021.73,msec,task-clock:u,1021734254,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408694,0.66,msec,task-clock:u,658048,100.00,0.001,CPUs utilized
+seam2_372r_lean-408695,1021.77,msec,task-clock:u,1021774320,100.00,1.000,CPUs utilized
+PERF 1789512098.394256491 host=kolyoz58 pid=408679 comm=seam2_372r_lean
+seam2_372r_lean-408679,4127360884,,cycles:u,1021617003,100.00,4.040,GHz
+cuda-EvtHandlr-408694,152778,,cycles:u,645780,100.00,0.237,GHz
+seam2_372r_lean-408695,4122488414,,cycles:u,1021634350,100.00,4.035,GHz
+seam2_372r_lean-408679,16894282328,,instructions:u,1021634149,100.00,4.09,insn per cycle
+cuda-EvtHandlr-408694,54120,,instructions:u,645780,100.00,0.35,insn per cycle
+seam2_372r_lean-408695,24665701090,,instructions:u,1021623593,100.00,5.98,insn per cycle
+seam2_372r_lean-408679,1021.62,msec,task-clock:u,1021622957,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408694,0.65,msec,task-clock:u,645780,100.00,0.001,CPUs utilized
+seam2_372r_lean-408695,1021.70,msec,task-clock:u,1021696548,100.00,1.000,CPUs utilized
+PERF 1789512129.676140944 host=kolyoz58 pid=408679 comm=seam2_372r_lean
+seam2_372r_lean-408679,4127748452,,cycles:u,1021773643,100.00,4.040,GHz
+cuda-EvtHandlr-408694,149824,,cycles:u,652349,100.00,0.230,GHz
+seam2_372r_lean-408695,4148811903,,cycles:u,1021798488,100.00,4.061,GHz
+seam2_372r_lean-408679,16922803271,,instructions:u,1021798322,100.00,4.10,insn per cycle
+cuda-EvtHandlr-408694,54120,,instructions:u,652349,100.00,0.36,insn per cycle
+seam2_372r_lean-408695,24866266043,,instructions:u,1021716537,100.00,5.99,insn per cycle
+seam2_372r_lean-408679,1021.72,msec,task-clock:u,1021715715,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408694,0.65,msec,task-clock:u,652349,100.00,0.001,CPUs utilized
+seam2_372r_lean-408695,1021.73,msec,task-clock:u,1021726986,100.00,1.000,CPUs utilized
+PERF 1789512160.971343500 host=kolyoz58 pid=408843 comm=seam2_372r_lean
+seam2_372r_lean-408843,2549020727,,cycles:u,1023003642,100.00,2.492,GHz
+cuda-EvtHandlr-408857,152912,,cycles:u,718069,100.00,0.213,GHz
+seam2_372r_lean-408858,2548503092,,cycles:u,1023470110,100.00,2.490,GHz
+seam2_372r_lean-408843,9836906179,,instructions:u,1023032000,100.00,3.86,insn per cycle
+cuda-EvtHandlr-408857,54132,,instructions:u,718069,100.00,0.35,insn per cycle
+seam2_372r_lean-408858,15074868229,,instructions:u,1023407619,100.00,5.92,insn per cycle
+seam2_372r_lean-408843,1022.97,msec,task-clock:u,1022972228,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408857,0.72,msec,task-clock:u,718069,100.00,0.001,CPUs utilized
+seam2_372r_lean-408858,1023.36,msec,task-clock:u,1023359135,100.00,1.000,CPUs utilized
+PERF 1789512192.264719103 host=kolyoz58 pid=408843 comm=seam2_372r_lean
+seam2_372r_lean-408843,4131993069,,cycles:u,1022864298,100.00,4.040,GHz
+cuda-EvtHandlr-408857,153336,,cycles:u,650660,100.00,0.236,GHz
+seam2_372r_lean-408858,4132914351,,cycles:u,1023090191,100.00,4.040,GHz
+seam2_372r_lean-408843,15909950714,,instructions:u,1022770807,100.00,3.85,insn per cycle
+cuda-EvtHandlr-408857,54120,,instructions:u,650660,100.00,0.35,insn per cycle
+seam2_372r_lean-408858,24585424072,,instructions:u,1023117289,100.00,5.95,insn per cycle
+seam2_372r_lean-408843,1022.80,msec,task-clock:u,1022799226,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408857,0.65,msec,task-clock:u,650660,100.00,0.001,CPUs utilized
+seam2_372r_lean-408858,1023.12,msec,task-clock:u,1023119201,100.00,1.000,CPUs utilized
+PERF 1789512223.567184392 host=kolyoz58 pid=408843 comm=seam2_372r_lean
+seam2_372r_lean-408843,4134950847,,cycles:u,1023514656,100.00,4.040,GHz
+cuda-EvtHandlr-408857,152239,,cycles:u,653126,100.00,0.233,GHz
+seam2_372r_lean-408858,4132177727,,cycles:u,1023948535,100.00,4.036,GHz
+seam2_372r_lean-408843,15904596209,,instructions:u,1023503557,100.00,3.85,insn per cycle
+cuda-EvtHandlr-408857,54120,,instructions:u,653126,100.00,0.36,insn per cycle
+seam2_372r_lean-408858,24598439501,,instructions:u,1023978754,100.00,5.95,insn per cycle
+seam2_372r_lean-408843,1023.53,msec,task-clock:u,1023532763,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-408857,0.65,msec,task-clock:u,653126,100.00,0.001,CPUs utilized
+seam2_372r_lean-408858,1023.90,msec,task-clock:u,1023897291,100.00,1.000,CPUs utilized
+PERF 1789512254.878954368 host=kolyoz58 pid=409005 comm=seam2_372r_lean
+seam2_372r_lean-409005,174939872,,cycles:u,717828044,100.00,0.244,GHz
+seam2_372r_lean-409018,1044469,,cycles:u,2827898,100.00,0.369,GHz
+seam2_372r_lean-409005,246265568,,instructions:u,718010410,100.00,1.41,insn per cycle
+seam2_372r_lean-409018,978881,,instructions:u,2827898,100.00,0.94,insn per cycle
+seam2_372r_lean-409005,718.30,msec,task-clock:u,718302412,100.00,0.702,CPUs utilized
+seam2_372r_lean-409018,2.83,msec,task-clock:u,2827898,100.00,0.003,CPUs utilized
+PERF 1789512286.196872261 host=kolyoz58 pid=409005 comm=seam2_372r_lean
+seam2_372r_lean-409005,4136976911,,cycles:u,1023687982,100.00,4.041,GHz
+cuda-EvtHandlr-409031,131701,,cycles:u,620099,100.00,0.212,GHz
+seam2_372r_lean-409032,4151211271,,cycles:u,1023752183,100.00,4.055,GHz
+seam2_372r_lean-409005,17566171486,,instructions:u,1023695253,100.00,4.25,insn per cycle
+cuda-EvtHandlr-409031,54120,,instructions:u,620099,100.00,0.41,insn per cycle
+seam2_372r_lean-409032,24550013860,,instructions:u,1023740989,100.00,5.91,insn per cycle
+seam2_372r_lean-409005,1023.69,msec,task-clock:u,1023686683,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409031,0.62,msec,task-clock:u,620099,100.00,0.001,CPUs utilized
+seam2_372r_lean-409032,1023.75,msec,task-clock:u,1023753476,100.00,1.000,CPUs utilized
+PERF 1789512317.508166057 host=kolyoz58 pid=409005 comm=seam2_372r_lean
+seam2_372r_lean-409005,4136641122,,cycles:u,1023748102,100.00,4.041,GHz
+cuda-EvtHandlr-409031,132383,,cycles:u,636957,100.00,0.208,GHz
+seam2_372r_lean-409032,4142871173,,cycles:u,1023758350,100.00,4.047,GHz
+seam2_372r_lean-409005,17552004793,,instructions:u,1023756039,100.00,4.24,insn per cycle
+cuda-EvtHandlr-409031,54120,,instructions:u,636957,100.00,0.41,insn per cycle
+seam2_372r_lean-409032,24781664422,,instructions:u,1023772988,100.00,5.98,insn per cycle
+seam2_372r_lean-409005,1023.77,msec,task-clock:u,1023772119,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409031,0.64,msec,task-clock:u,636957,100.00,0.001,CPUs utilized
+seam2_372r_lean-409032,1023.77,msec,task-clock:u,1023773399,100.00,1.000,CPUs utilized
+PERF 1789512378.887057392 host=kolyoz58 pid=409172 comm=seam2_372r_lean
+seam2_372r_lean-409172,4128017966,,cycles:u,1021710174,100.00,4.040,GHz
+cuda-EvtHandlr-409186,144901,,cycles:u,660030,100.00,0.220,GHz
+seam2_372r_lean-409187,4146803096,,cycles:u,1021713219,100.00,4.059,GHz
+seam2_372r_lean-409172,16881795463,,instructions:u,1021709697,100.00,4.09,insn per cycle
+cuda-EvtHandlr-409186,54120,,instructions:u,660030,100.00,0.37,insn per cycle
+seam2_372r_lean-409187,24755536464,,instructions:u,1021683392,100.00,5.97,insn per cycle
+seam2_372r_lean-409172,1021.68,msec,task-clock:u,1021680200,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409186,0.66,msec,task-clock:u,660030,100.00,0.001,CPUs utilized
+seam2_372r_lean-409187,1021.51,msec,task-clock:u,1021508393,100.00,1.000,CPUs utilized
+PERF 1789512410.174869538 host=kolyoz58 pid=409172 comm=seam2_372r_lean
+seam2_372r_lean-409172,4123039100,,cycles:u,1020458405,100.00,4.040,GHz
+cuda-EvtHandlr-409186,144190,,cycles:u,637266,100.00,0.226,GHz
+seam2_372r_lean-409187,4124667493,,cycles:u,1020497175,100.00,4.042,GHz
+seam2_372r_lean-409172,16845004817,,instructions:u,1020497838,100.00,4.09,insn per cycle
+cuda-EvtHandlr-409186,54120,,instructions:u,637266,100.00,0.38,insn per cycle
+seam2_372r_lean-409187,24641748533,,instructions:u,1020521858,100.00,5.97,insn per cycle
+seam2_372r_lean-409172,1020.52,msec,task-clock:u,1020522546,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409186,0.64,msec,task-clock:u,637266,100.00,0.001,CPUs utilized
+seam2_372r_lean-409187,1020.56,msec,task-clock:u,1020558765,100.00,1.000,CPUs utilized
+PERF 1789512441.446432602 host=kolyoz58 pid=409172 comm=seam2_372r_lean
+seam2_372r_lean-409172,4122669649,,cycles:u,1020470062,100.00,4.040,GHz
+cuda-EvtHandlr-409186,162565,,cycles:u,722549,100.00,0.225,GHz
+seam2_372r_lean-409187,4133564870,,cycles:u,1020507236,100.00,4.051,GHz
+seam2_372r_lean-409172,16826126661,,instructions:u,1020506452,100.00,4.08,insn per cycle
+cuda-EvtHandlr-409186,59532,,instructions:u,722549,100.00,0.37,insn per cycle
+seam2_372r_lean-409187,24685505350,,instructions:u,1020359231,100.00,5.97,insn per cycle
+seam2_372r_lean-409172,1020.36,msec,task-clock:u,1020358471,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409186,0.72,msec,task-clock:u,722549,100.00,0.001,CPUs utilized
+seam2_372r_lean-409187,1020.39,msec,task-clock:u,1020385001,100.00,1.000,CPUs utilized
+PERF 1789512472.731436197 host=kolyoz58 pid=409338 comm=seam2_372r_lean
+seam2_372r_lean-409338,4129147159,,cycles:u,1022364517,100.00,4.039,GHz
+cuda-EvtHandlr-409352,140577,,cycles:u,627879,100.00,0.224,GHz
+seam2_372r_lean-409353,4134301943,,cycles:u,1022393975,100.00,4.044,GHz
+seam2_372r_lean-409338,16957819843,,instructions:u,1022391367,100.00,4.11,insn per cycle
+cuda-EvtHandlr-409352,54120,,instructions:u,627879,100.00,0.38,insn per cycle
+seam2_372r_lean-409353,24631911391,,instructions:u,1022312776,100.00,5.96,insn per cycle
+seam2_372r_lean-409338,1022.31,msec,task-clock:u,1022311393,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409352,0.63,msec,task-clock:u,627879,100.00,0.001,CPUs utilized
+seam2_372r_lean-409353,1022.23,msec,task-clock:u,1022228277,100.00,1.000,CPUs utilized
+PERF 1789512504.015792668 host=kolyoz58 pid=409338 comm=seam2_372r_lean
+seam2_372r_lean-409338,4123621476,,cycles:u,1021896317,100.00,4.035,GHz
+cuda-EvtHandlr-409352,139706,,cycles:u,629227,100.00,0.222,GHz
+seam2_372r_lean-409353,4130183702,,cycles:u,1021869852,100.00,4.042,GHz
+seam2_372r_lean-409338,16927656081,,instructions:u,1021869906,100.00,4.11,insn per cycle
+cuda-EvtHandlr-409352,54120,,instructions:u,629227,100.00,0.39,insn per cycle
+seam2_372r_lean-409353,24660283678,,instructions:u,1021932160,100.00,5.97,insn per cycle
+seam2_372r_lean-409338,1021.93,msec,task-clock:u,1021932702,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409352,0.63,msec,task-clock:u,629227,100.00,0.001,CPUs utilized
+seam2_372r_lean-409353,1021.86,msec,task-clock:u,1021859868,100.00,1.000,CPUs utilized
+PERF 1789512535.298586255 host=kolyoz58 pid=409338 comm=seam2_372r_lean
+seam2_372r_lean-409338,4123379437,,cycles:u,1021732679,100.00,4.036,GHz
+cuda-EvtHandlr-409352,154077,,cycles:u,705408,100.00,0.218,GHz
+seam2_372r_lean-409353,4129394096,,cycles:u,1021756213,100.00,4.041,GHz
+seam2_372r_lean-409338,16948976608,,instructions:u,1021755623,100.00,4.11,insn per cycle
+cuda-EvtHandlr-409352,59532,,instructions:u,705408,100.00,0.39,insn per cycle
+seam2_372r_lean-409353,24678231121,,instructions:u,1021765537,100.00,5.98,insn per cycle
+seam2_372r_lean-409338,1021.77,msec,task-clock:u,1021765153,100.00,1.000,CPUs utilized
+cuda-EvtHandlr-409352,0.71,msec,task-clock:u,705408,100.00,0.001,CPUs utilized
+seam2_372r_lean-409353,1021.82,msec,task-clock:u,1021817492,100.00,1.000,CPUs utilized
+PERF 1789512566.594704047 host=kolyoz58 pid=409611 comm=seam2_mgda_lean
+seam2_mgda_lean-409611,194061884,,cycles:u,595699545,100.00,0.326,GHz
+seam2_mgda_lean-409617,599601,,cycles:u,2094140,100.00,0.286,GHz
+async-409622,2637691,,cycles:u,15972171,100.00,0.165,GHz
+seam2_mgda_lean-409611,216679827,,instructions:u,595722173,100.00,1.12,insn per cycle
+seam2_mgda_lean-409617,275200,,instructions:u,2094140,100.00,0.46,insn per cycle
+async-409622,1755021,,instructions:u,15972171,100.00,0.67,insn per cycle
+seam2_mgda_lean-409611,595.74,msec,task-clock:u,595744702,100.00,0.582,CPUs utilized
+seam2_mgda_lean-409617,2.09,msec,task-clock:u,2094140,100.00,0.002,CPUs utilized
+async-409622,15.97,msec,task-clock:u,15972171,100.00,0.016,CPUs utilized
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.7242 ON kolyoz58 CANCELLED AT 2026-09-16T01:49:38 ***
+srun: error: kolyoz58: task 0: Killed

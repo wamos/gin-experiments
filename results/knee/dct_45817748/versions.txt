@@ -1,0 +1,7 @@
+== Sun Sep 13 12:33:31 UTC 2026 STAMP=dct_45817748 JOB=45817748 NODES=as06r5b[01,03,05-08,11-12]
+== npes=32 sched=dctsweep iters=2000 A_KS=[40 48 56 64 72 80 88 96 112 127] LAT_KS=[40 56 64 72 80 88 96 112 127] KS32=[64 96 112 127] FEW_KS=[64 96 127] num_dct=2
+== bin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b nvenv=env/nvshmem345_mn5.sh
+NVIDIA H100, 595.71.05
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+-rwxr-xr-x 1 user group 4314064 Sep  3 16:39 /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b

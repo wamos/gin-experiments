@@ -1,0 +1,87 @@
+=== K0.2 stage-3 dense scan (mn5s3_44420710), series A, per-node M msg/s; wall 496.7
+ctx  pass1 pass2 pass3  mean
+  640  530.7  548.9  539.6   539.7
+  768  489.1  487.8  494.8   490.6
+  896  494.9  490.9  485.0   490.3
+  928  484.0  492.6  486.6   487.7
+  960  485.9  481.6  485.4   484.3
+  976  482.2  480.4  487.2   483.3
+  992  488.0  485.6  487.0   486.9
+ 1008  485.8  484.1  487.9   486.0
+ 1024  498.7  492.5  500.1   497.1
+ 1040  487.6  490.1  486.0   487.9
+ 1056  501.1  505.1  498.7   501.6
+ 1088  547.0  522.6  483.5   517.7
+ 1120  490.8  498.2  533.3   507.4
+ 1152  494.7  495.6  493.8   494.7
+ 1216  494.7  493.6  492.8   493.7
+ 1280  531.6  527.9  502.9   520.8
+ 1408  493.4  474.7  498.5   488.9
+ 1536  422.7  434.3  395.4   417.5
+ 1792  323.6  320.2  342.3   328.7
+ 2032  313.1  279.4  328.6   307.1
+
+archived profile fit: break 1344, flat 497.9, slope -1.256, rss 0.02050
+residuals (log): 640:+0.081 768:-0.015 896:-0.015 928:-0.021 960:-0.028 976:-0.030 992:-0.022 1008:-0.024 1024:-0.002 1040:-0.020 1056:+0.007 1088:+0.039 1120:+0.019 1152:-0.006 1216:-0.008 1280:+0.045 1408:+0.040 1536:-0.008 1792:-0.054 2032:+0.036
+joint level/slope fit, grid 1000..2048 step 8: break 1360, flat 497.7, slope -1.304, rss 0.02036
+  next-best breakpoints (rss within): 1360:0.02036, 1352:0.02036, 1344:0.02049, 1368:0.02050, 1336:0.02074, 1376:0.02079, 1328:0.02109, 1384:0.02124
+  breakpoints within 10% of the best rss: 1312..1392
+  archived model pinned at 1024: rss x5.72
+  archived model pinned at 1344: rss x1.00
+  archived model pinned at 1408: rss x1.17
+  archived model pinned at 1536: rss x3.05
+  archived model pinned at 1736: rss xnan
+smooth crossover y = L/(1+(x/c)^k): c 2152, L 511.0, k 5.0, rss 0.04215 (vs break model 0.02050)
+  read: the smooth curve fits worse (rss ratio 2.06); a sharper transition describes these means better, but a curve shape is not a mechanism.
+
+=== K0.3 bootstrap audit (stage-3 series A)
+(i)  per-context repeat resampling (archived): 2.5..97.5% = 1280..1408; distinct values [1280, 1344, 1408]
+(ii) whole-pass resampling (3 passes, mean of the drawn passes): 2.5..97.5% = 1344..1344; distinct [1344]
+(iii) leave-one-pass-out breaks: [1344, 1344, 1344]
+(iv) per-pass fits: pass 1: break 1344 slope -1.24; pass 2: break 1344 slope -1.41; pass 3: break 1344 slope -1.12
+  read: three passes of one job; the intervals are conditional on this job's fabric state and node set,
+  and the breakpoint grid is discrete (observed counts and midpoints), so the CI edges are grid points.
+
+=== K0.2 stage-2 collapse tail (a2_stage2.csv): the -0.970 fit
+rc npes   ctx  per-PE  stamp
+ 8   32   248   140.3  mn5s2d
+ 8   64   504   140.2  mn5s2_44417529
+ 8  128  1016   119.4  mn5s2xl_44417530
+ 8  256  2040    75.5  mn5s2xl_44417530
+ 8  400  3192    51.6  mn5s2xl_44359937
+16   32   496   131.9  mn5s2d
+16   64  1008   139.2  mn5s2_44417529
+16  128  2032    78.0  mn5s2xl_44417530
+16  256  4080    42.6  mn5s2xl_44417530
+16  400  6384    24.6  mn5s2xl_44359937
+log-log OLS over 5 post-knee cells (ctx > 1500): slope -0.970, R^2 0.991, intersect with wall 131.2 M/PE at 1195 ctx
+  read: this slope belongs to these cells (RC 8/16, 128-400 PEs, several jobs), not to the dense scan (-1.26).
+
+=== K0.4 tail statistics: stage-3 latency arm, per-rank p99 (us)
+series   ctx   mean   max    min   ranks   (pooled p99 not available: no raw samples archived)
+     A   640   1185   1568    756    64
+     A   768   1229   1704    916    64
+     A   896   1209   1737    933    64
+     A   928   1241   1647    930    64
+     A   960   1280   1726   1040    64
+     A   976   1266   1553    996    64
+     A   992   1321   1873    994    64
+     A  1008   1299   1741    953    64
+     A  1024   1314   1811   1059    64
+     A  1040   1312   1908   1017    64
+     A  1056   1313   1821   1000    64
+     A  1088   1322   1797   1002    64
+     A  1120   1350   1920   1117    64
+     A  1152   1324   1973   1074    64
+     A  1216   1359   2015   1029    64
+     A  1280   1336   1942    947    64
+     A  1408   1336   2031    986    64
+     A  1536   1467   2271   1108    64
+     A  1792   1392   2334   1025    64
+     A  2032   1448   1970   1007    64
+     C    32    269    437    130    64
+  read: mean-of-p99 rises from ~1.2 ms at 640 to ~1.5 ms at 2,032 under load; the 2-peer control is 0.27 ms mean, 0.44 ms worst rank.
+
+=== K0.5 per-PE spread (min over PEs / mean over PEs) of every stage-3 rate cell
+  worst six: C/32/p2=0.80, C/32/p3=0.80, C/32/p1=0.81, A/640/p3=0.82, A/640/p2=0.82, A/640/p1=0.84
+  read: tight spreads do not exclude a fabric-wide slowdown; the three failed 32-node jobs were uniformly slow.

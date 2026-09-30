@@ -1,0 +1,48 @@
+### mode=msgrate bytes=8 iters=20000 warmup=0
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### mode=msgrate bytes=64 iters=20000 warmup=0
+[bench] VALIDATE mode=msgrate payload bytes checked=64 mismatched=0
+### mode=msgrate bytes=512 iters=20000 warmup=0
+[bench] VALIDATE mode=msgrate payload bytes checked=512 mismatched=0
+### mode=msgrate bytes=2048 iters=20000 warmup=0
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### part=1 mode=msgrate bytes=8 ctas=1 threads=1 iters=20000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=1 mode=msgrate bytes=8 ctas=1 threads=1 iters=50000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=1 mode=msgrate bytes=8 ctas=1 threads=1 iters=100000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=1 mode=msgrate bytes=8 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=1 mode=msgrate bytes=8 ctas=1 threads=1 iters=400000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=2 mode=msgrate bytes=8 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=16384 mismatched=0
+### part=2 mode=msgrate bytes=64 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### part=2 mode=msgrate bytes=512 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=1048576 mismatched=0
+### part=2 mode=msgrate bytes=2048 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=4194304 mismatched=0
+### part=2 mode=msgrate bytes=4096 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=8388608 mismatched=0
+### part=2 mode=msgrate bytes=8192 ctas=8 threads=256 iters=2000
+[bench] VALIDATE mode=msgrate payload bytes checked=16777216 mismatched=0
+### part=2 mode=msgrate bytes=16384 ctas=8 threads=256 iters=1192
+[bench] VALIDATE mode=msgrate payload bytes checked=33554432 mismatched=0
+### part=2 mode=msgrate bytes=32768 ctas=8 threads=256 iters=596
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### part=2 mode=msgrate bytes=65536 ctas=8 threads=256 iters=298
+[bench] VALIDATE mode=msgrate payload bytes checked=134217728 mismatched=0
+### part=3 mode=msgrate bytes=8 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=msgrate payload bytes checked=8 mismatched=0
+### part=3 mode=put_lat bytes=8 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### part=3 mode=msgrate bytes=512 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=msgrate payload bytes checked=512 mismatched=0
+### part=3 mode=put_lat bytes=512 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### part=3 mode=msgrate bytes=4096 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=msgrate payload bytes checked=4096 mismatched=0
+### part=3 mode=put_lat bytes=4096 ctas=1 threads=1 iters=200000
+[bench] VALIDATE mode=put_lat payload bytes checked=4096 mismatched=0

@@ -1,0 +1,19 @@
+{
+  "result_sha256": "c32b06f2cf3c59063c20e79b9c53e9572aaf9301594cc8581e81032fdfe64544",
+  "raw_sha256": "05e1a7d70e62138a6a018eec8a8b8601a52c3a752d2802737cc4bbdc5ba2f603",
+  "reviewed_ns": 1789338190948179712,
+  "valid": true,
+  "extra_flags": [],
+  "evidence": {
+    "ibrc_initialized_ranks": [
+      "0",
+      "1"
+    ],
+    "selected_nic_ranks": [
+      "0",
+      "1"
+    ],
+    "nic": "ibp3s0"
+  },
+  "reason": "Initial runner required uppercase IBRC plus a trailing period. The library logs lowercase ibrc without a period. Both ranks explicitly initialized IBRC on the selected NIC. All original process, log, sample, and traffic gates are retained."
+}

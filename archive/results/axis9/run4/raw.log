@@ -1,0 +1,22 @@
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.189 ON kolyoz41 CANCELLED AT 2026-08-01T13:49:20 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz58: task 3: Exited with exit code 1
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz41: task 2: Exited with exit code 1
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+[bench] CUDA ibgda_bench.cu:152 cudaSetDevice(nvshmem_team_my_pe(NVSHMEMX_TEAM_NODE)) -> invalid device ordinal
+slurmstepd: error: *** STEP 1445298.190 ON kolyoz41 CANCELLED AT 2026-08-01T13:49:27 ***
+srun: error: kolyoz58: tasks 3,7: Exited with exit code 1
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz58: task 5: Exited with exit code 1
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz41: tasks 2,4,6: Exited with exit code 1

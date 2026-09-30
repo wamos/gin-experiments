@@ -1,0 +1,3 @@
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz,transport,dcts,submitters,db_order,poll_order,gpu_bdf,nic,rep,pair,stack,cfg,leg,cell
+minigda,kolyoz59,msgrate,bf,2,gpu,0,8,16,1048576,16,14368384,72.978,1979.6,rc,0,1,5,2,0000:42:00.0,mlx5_0,1,kolyoz58-kolyoz59,minigda,o5p2d_q16_b16_cold,warm,23
+minigda,kolyoz59,msgrate,bf,2,gpu,0,8,16,1048576,16,14369984,72.970,1979.6,rc,0,1,5,2,0000:42:00.0,mlx5_0,1,kolyoz58-kolyoz59,minigda,o5p2d_q16_b16_warm,warm,24

@@ -1,0 +1,882 @@
+diff --git a/.gitignore b/.gitignore
+index d67d24f8..6bc55afa 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -53,3 +53,6 @@ Experiments/fabriclib_native/target/
+ Experiments/mgda_bench_seam
+ Experiments/mgda_bench_seam_o0p0
+ Experiments/mproxy_bench_seam
++
++# GB200 rebuildable binaries and compiler intermediates. Evidence is in results/gb200.
++/build/gb200/
+diff --git a/Experiments/gin_bench.cu b/Experiments/gin_bench.cu
+index 1c5d170d..b51fb347 100644
+--- a/Experiments/gin_bench.cu
++++ b/Experiments/gin_bench.cu
+@@ -372,11 +372,15 @@ __global__ void k_bgload(struct ncclDevComm dc, ncclWindow_t win, int peer,
+                          int chunk /* bounded as in k_msgrate */, int disc,
+                          unsigned int *started /* SEC43 §1, mapped host */,
+                          unsigned long long *live_posts /* SEC43 §2, mapped host */,
+-                         int pace_ns /* SEC43 §4, 0 = unpaced */)
++                         int pace_ns /* SEC43 §4, 0 = unpaced */,
++                         int probe_shares_context /* a separate probe kernel uses a load context */)
+ {
+     int gtid = blockIdx.x * blockDim.x + threadIdx.x;
+     int ctx = nctx_bg > 0 ? (blockIdx.x % nctx_bg) : 0;
+-    ncclGinResourceSharingMode sm = ((int)gridDim.x <= nctx_bg)
++    /* A context used by the concurrently running probe is shared beyond
++     * this CTA even when only one background CTA runs. In that case both
++     * the probe and background must use GPU-wide resource sharing. */
++    ncclGinResourceSharingMode sm = (!probe_shares_context && (int)gridDim.x <= nctx_bg)
+         ? NCCL_GIN_RESOURCE_SHARING_CTA : NCCL_GIN_RESOURCE_SHARING_GPU;
+     ncclGin gin{dc, ctx, sm};
+     ncclTeam world = ncclTeamWorld(dc);
+@@ -731,10 +735,16 @@ int main(int argc, char **argv)
+             if (bg_ctas > 0) {
+                 CUDACHECK(cudaEventRecord(b0, s_bg));
+                 int bg_chunk = 8192 / (2 * bg_tpc); if (bg_chunk < 1) bg_chunk = 1; if (bg_chunk > 64) bg_chunk = 64;
++                const int k_bgload_probe_shares_context = probe_ctx_idx < nctx_bg;
++                if (k_bgload_probe_shares_context && probe_scope != "gpu") {
++                    fprintf(stderr, "[gin_bench] shared background/probe context requires --probe-scope gpu\n");
++                    MPI_Abort(MPI_COMM_WORLD, 2);
++                }
+                 auto t_launch = clk_t::now();
+                 k_bgload<<<bg_ctas, bg_threads, 0, s_bg>>>(devComm, win, peer, bytes, nctx_bg,
+                                                            stride, SRC_OFF, d_stop, d_posts, bg_chunk,
+-                                                           gin_disc, d_started, d_live, bg_pace_ns);
++                                                           gin_disc, d_started, d_live, bg_pace_ns,
++                                                           k_bgload_probe_shares_context);
+                 /* SEC43 §1: wait until every background CTA has completed its
+                  * first batch (bounded), then settle. */
+                 while (*(volatile unsigned int *)h_started < (unsigned)bg_ctas) {
+diff --git a/Experiments/ibgda_bench.cu b/Experiments/ibgda_bench.cu
+index 136122e7..ecf1af2a 100644
+--- a/Experiments/ibgda_bench.cu
++++ b/Experiments/ibgda_bench.cu
+@@ -26,6 +26,9 @@
+  *   latload    rtt probe on one stream while --bg-ctas CTAs saturate the NIC on
+  *              another: the latency-vs-offered-load curve. Reports both the
+  *              probe latency and the background message rate achieved.
++ *   --resp-delay-ns N holds every rtt/latload reply after request arrival;
++ *              a causal progress control (e.g. 50000 adds about 50 us/RTT).
++ *              Default 0 selects the unchanged original responder kernel.
+  *
+  * Every timed kernel also measures the SM clock it actually ran at, by pairing
+  * %clock64 (SM cycles) against %globaltimer (fixed-frequency ns). These GPUs
+@@ -284,6 +287,22 @@ __global__ void k_rtt_resp(char *dst, char *src, int bytes, int iters, int peer,
+     }
+ }
+ 
++/* Causal progress control: hold each reply after observing its request.
++ * Use elapsed time on the responder GPU only; no GPU clock synchronization
++ * is assumed. Keep the original zero-delay kernel above unchanged, so the
++ * default RTT/latload measurement adds no device branch or timer reads. */
++__global__ void k_rtt_resp_delayed(char *dst, char *src, int bytes, int iters, int peer,
++                                   uint64_t *sig, uint64_t resp_delay_ns)
++{
++    if (blockIdx.x || threadIdx.x) return;
++    for (int i = 0; i < iters; ++i) {
++        nvshmem_signal_wait_until(sig, NVSHMEM_CMP_GE, (uint64_t)(i + 1));
++        const uint64_t begin = gtime_ns();
++        while (gtime_ns() - begin < resp_delay_ns) {}
++        nvshmem_putmem_signal_nbi(dst, src, bytes, sig, 1, NVSHMEM_SIGNAL_ADD, peer);
++    }
++}
++
+ #ifdef BENCH_INTERNAL
+ /* ibgda_device.cuh puts its entire body behind `#ifdef __CUDA_ARCH__`, so the
+  * internal symbols do not exist in nvcc's host pass even though the kernels are
+@@ -292,6 +311,18 @@ __global__ void k_rtt_resp(char *dst, char *src, int bytes, int iters, int peer,
+ #define IBGDA_INTERNAL_BODY 1
+ #endif
+ 
++/* Read actual initialized geometry outside timed work; env requests alone
++ * do not prove the QP selected by a single-QP completion mode. */
++__global__ void k_single_qp_geometry(int *geometry)
++{
++#ifdef IBGDA_INTERNAL_BODY
++    if (blockIdx.x || threadIdx.x) return;
++    const auto state = ibgda_get_state();
++    geometry[0] = state->num_devices_initialized;
++    geometry[1] = state->num_rc_per_pe;
++#endif
++}
++
+ /* Quiet used by the internal modes.
+  *
+  * On 3.4.5 this was `nvshmemi_ibgda_quiet<SCOPE>()`: an IBGDA-only routine that
+@@ -376,7 +407,7 @@ __global__ void k_internal_msgrate(char *dst, char *src, int bytes, int iters, i
+  * Ported from DeepEP csrc/kernels/legacy/{utils,ibgda_device}.cuh (checkout
+  * dd758ca), prefixed dpep_. S4 spike (2026-08-06) confirmed every struct field
+  * this path touches is layout-identical in stock 3.4.5: rcs[] indexing
+- * (pe * num_rc_per_pe * num_devices_initialized + id % (...)), tx_wq.cq,
++ * (version-selected PE-major or QP-major RC layout), tx_wq.cq,
+  * cq->{cqe,ncqes,cons_idx}, mvars.tx_wq.ready_head, state->use_async_postsend;
+  * the versioned structs static_assert to the same 72/96/184 B on both sides.
+  *
+@@ -420,8 +451,14 @@ __device__ static __forceinline__ uint16_t dpep_HtoBE16(uint16_t x) {
+ __device__ static __forceinline__ nvshmemi_ibgda_device_qp_t *dpep_get_rc(int pe, int id) {
+     auto state = ibgda_get_state();
+     const auto num_rc_per_pe = state->num_rc_per_pe;
+-    return &state->globalmem.rcs[pe * num_rc_per_pe * state->num_devices_initialized +
+-                                 id % (num_rc_per_pe * state->num_devices_initialized)];
++    const int local_qp = id % (num_rc_per_pe * state->num_devices_initialized);
++#if NVSHMEM_VENDOR_MAJOR_VERSION > 3 || NVSHMEM_VENDOR_MINOR_VERSION >= 5
++    // 3.5+ stores RCs in QP-major order; match native ibgda_get_rc.
++    return &state->globalmem.rcs[local_qp * nvshmemi_device_state_d.npes + pe];
++#else
++    // 3.4 uses PE-major order (the original DeepEP layout).
++    return &state->globalmem.rcs[pe * num_rc_per_pe * state->num_devices_initialized + local_qp];
++#endif
+ }
+ /* DeepEP's simplified ibgda_poll_cq: not thread-safe (single submitter per QP
+  * is DeepEP's contract and this benchmark's configuration). */
+@@ -452,7 +489,9 @@ __device__ static __forceinline__ void dpep_quiet(int dst_pe, int qp_id) {
+  * quiet. With RC_MAP_BY=cta and this kernel's single thread in CTA 0, the put
+  * path deterministically selects RC QP id 0 for the peer -- the same (peer,QP)
+  * the quiet polls. Guarded: multi-device mapping would break that determinism,
+- * and the engagement check catches a quiet that degenerated into a no-op. */
++ * and the engagement check catches a quiet that degenerated into a no-op.
++ * On 3.5+, the default put instead round-robins RCs; these single-QP completion
++ * modes require RC1 and one NIC, even though activeqp supports larger pools. */
+ __global__ void k_internal_vlat(char *dst, char *src, int bytes, int iters, int peer,
+                                 uint64_t *out, uint64_t *clk)
+ {
+@@ -536,7 +575,12 @@ __device__ static __forceinline__ void aq_put(nvshmemi_ibgda_device_qp_t *qp, in
+     ibgda_get_lkey((uint64_t)lptr, &lkey, &lchunk, &in_sysmem, qp->dev_idx);
+     __be32 rkey; uint64_t raddr; size_t rchunk;
+     ibgda_get_raddr_rkey((uint64_t)rptr, pe, pe, &raddr, &rkey, &rchunk, qp->dev_idx);
++    // NVSHMEM 3.5+ passes a DCT index; 3.4 retains the DCT-pointer API.
++#if NVSHMEM_VENDOR_MAJOR_VERSION > 3 || NVSHMEM_VENDOR_MINOR_VERSION >= 5
++    const uint32_t dct = ibgda_get_dct_id(pe, qp->dev_idx);
++#else
+     nvshmemi_ibgda_device_dct_t *dct = ibgda_get_dct(pe, qp->dev_idx);
++#endif
+     uint64_t idx = ibgda_reserve_wqe_slots(qp, 1, true);
+     void *wqe_ptrs[2] = { ibgda_get_wqe_ptr(qp, (uint16_t)idx),
+                           ibgda_get_wqe_ptr(qp, (uint16_t)(idx + 1)) };
+@@ -565,7 +609,12 @@ __device__ static __forceinline__ void aq_put_warp(nvshmemi_ibgda_device_qp_t *q
+     ibgda_get_lkey((uint64_t)lptr, &lkey, &lchunk, &in_sysmem, qp->dev_idx);
+     __be32 rkey; uint64_t raddr; size_t rchunk;
+     ibgda_get_raddr_rkey((uint64_t)rptr, pe, pe, &raddr, &rkey, &rchunk, qp->dev_idx);
++    // NVSHMEM 3.5+ passes a DCT index; 3.4 retains the DCT-pointer API.
++#if NVSHMEM_VENDOR_MAJOR_VERSION > 3 || NVSHMEM_VENDOR_MINOR_VERSION >= 5
++    const uint32_t dct = ibgda_get_dct_id(pe, qp->dev_idx);
++#else
+     nvshmemi_ibgda_device_dct_t *dct = ibgda_get_dct(pe, qp->dev_idx);
++#endif
+     uint64_t base = 0;
+     if (lane == 0) base = ibgda_reserve_wqe_slots(qp, 32, true);
+     base = __shfl_sync(0xffffffffu, base, 0);
+@@ -735,6 +784,7 @@ struct Cfg {
+     int bytes = 8, iters = 1000, ctas = 1, threads = 1, warmup = 100;
+     int header = 0, inflight = 0, bg_ctas = 0, bg_threads = 256;
+     int boost_ms = 0, ndrivers = 0;
++    long long resp_delay_ns = 0; /* --resp-delay-ns: RTT/latload reply hold; default unchanged */
+     /* --cycle-peers K: msgrate/latload-background destinations round-robin
+      * over the K peers after (mype+1) in ring order; 0 = fixed peer (legacy).
+      * Every PE drives (all-to-all); active RC contexts per PE ~= RC_PER_PE*K.
+@@ -835,6 +885,7 @@ int main(int argc, char **argv)
+         else if (a == "--cycle-stride") c.cycle_stride = atoi(nx().c_str());
+         else if (a == "--peer-xor") c.peer_xor = 1;
+         else if (a == "--boost-ms") c.boost_ms = atoi(nx().c_str());
++        else if (a == "--resp-delay-ns") c.resp_delay_ns = atoll(nx().c_str());
+         else if (a == "--ndrivers") c.ndrivers = atoi(nx().c_str());
+         else if (a == "--dump")     c.dump = nx();
+         else if (a == "--header")   c.header = 1;
+@@ -851,6 +902,12 @@ int main(int argc, char **argv)
+         else { fprintf(stderr, "unknown arg %s\n", a.c_str()); return 2; }
+     }
+ 
++    if (c.resp_delay_ns < 0 ||
++        (c.resp_delay_ns > 0 && c.mode != "rtt" && c.mode != "latload")) {
++        fprintf(stderr, "--resp-delay-ns must be nonnegative and applies only to rtt/latload\n");
++        return 2;
++    }
++
+ #ifdef BENCH_NO_MPI
+     /* PMI bootstrap (srun --mpi=pmi2). Bind a GPU BEFORE nvshmem init, from
+      * SLURM's node-local task id, modulo the visible device count (under
+@@ -1003,6 +1060,9 @@ int main(int argc, char **argv)
+     const int print_row  = driver || ((c.mode == "latload") && cycle);
+     const int probe_init = is_rtt && driver;
+     const int probe_resp = is_rtt && !driver;
++    if (probe_resp && c.resp_delay_ns > 0)
++        fprintf(stderr, "[bench] RTT_REPLY_DELAY pe=%d ns=%lld clock=responder-local-globaltimer\n",
++                mype, c.resp_delay_ns);
+     if (cycle && is_rtt && !c.peer_xor) {
+         if (!mype) fprintf(stderr, "--cycle-peers with rtt/latload needs --peer-xor "
+                                    "(the probe must be a pairwise ping-pong)\n");
+@@ -1044,7 +1104,13 @@ int main(int argc, char **argv)
+         else if (c.mode == "wqecost")   k_wqecost<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, c.inflight, d_out, clk);
+         else if (is_rtt) {
+             if      (probe_init) k_rtt_init<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, sig, d_out, clk);
+-            else if (probe_resp) k_rtt_resp<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, sig);
++            else if (probe_resp) {
++                if (c.resp_delay_ns > 0)
++                    k_rtt_resp_delayed<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, sig,
++                                                       (uint64_t)c.resp_delay_ns);
++                else
++                    k_rtt_resp<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, sig);
++            }
+         }
+ #ifdef BENCH_INTERNAL
+         else if (c.mode == "internal_lat")     k_internal_lat<<<1, 1, 0, s>>>(dst, src, c.bytes, iters, peer, d_out, clk);
+@@ -1073,6 +1139,29 @@ int main(int argc, char **argv)
+         nvshmem_barrier_all();
+     };
+ 
++#ifdef BENCH_INTERNAL
++    if (c.mode == "internal_vlat" || c.mode == "internal_sqlat") {
++        int geometry[2] = {0, 0};
++        int *d_geometry = nullptr;
++        CUDACHECK(cudaMalloc(&d_geometry, sizeof(geometry)));
++        k_single_qp_geometry<<<1, 1>>>(d_geometry);
++        CUDACHECK(cudaMemcpy(geometry, d_geometry, sizeof(geometry), cudaMemcpyDeviceToHost));
++        CUDACHECK(cudaFree(d_geometry));
++        bool invalid = geometry[0] != 1 || geometry[1] < 1;
++#if NVSHMEM_VENDOR_MAJOR_VERSION > 3 || NVSHMEM_VENDOR_MINOR_VERSION >= 5
++        // Default puts round-robin across RCs in 3.5+; only RC1 selects QP0.
++        invalid = invalid || geometry[1] != 1;
++#endif
++        fprintf(stderr, "[bench] SINGLE_QP_STATE pe=%d nics=%d rc_per_pe=%d valid=%d\n",
++                mype, geometry[0], geometry[1], !invalid);
++        if (invalid) {
++            fprintf(stderr, "[bench] %s requires one NIC and one selected RC QP "
++                            "(NVSHMEM 3.5+ requires RC1); refusing timing\n", c.mode.c_str());
++            nvshmem_global_exit(2);
++        }
++    }
++#endif
++
+     /* Pull the GPU out of its 345 MHz idle state before anything is timed. */
+     if (c.boost_ms > 0) {
+         float *sink = nullptr; CUDACHECK(cudaMalloc(&sink, sizeof(float)));
+diff --git a/Experiments/mini_proxy/mproxy_device.cuh b/Experiments/mini_proxy/mproxy_device.cuh
+index d96d0b9c..09b4adbb 100644
+--- a/Experiments/mini_proxy/mproxy_device.cuh
++++ b/Experiments/mini_proxy/mproxy_device.cuh
+@@ -73,10 +73,10 @@ struct mp_opts_t {
+ };
+ 
+ struct mproxy_ring_t {
+-    uint64_t* slots;      /* host-pinned, mapped: MPROXY_RING_SLOTS x 16 B     */
++    uint64_t* slots;      /* mapped host or coherent managed: RING_SLOTS x 16 B     */
+     uint64_t* completed;  /* host-written, GPU-polled: host-pinned, or GPU mem
+                              written through GDRCopy when opts.compl_gpu      */
+-    uint64_t* consumed;   /* host-pinned, mapped: host has read up to here     */
++    uint64_t* consumed;   /* mapped host/coherent managed: host read up to here     */
+     uint64_t* head;       /* GPU memory: next slot to reserve (atomicAdd)      */
+ };
+ 
+@@ -89,7 +89,9 @@ __device__ __forceinline__ uint64_t mp_ld_acquire_sys(const uint64_t* p) {
+ /* GPU-memory completion flag written by the host over the GDRCopy BAR
+  * mapping. Inbound PCIe writes land through the GPU's L2, so a volatile load
+  * is what NCCL polls such a flag with -- no system-scope acquire, no PCIe
+- * read. G6 (the flag/stamp gates) is what proves this is not too weak. */
++ * read. G6 checks observed flag/stamp behavior; passing it is not a proof
++ * of ordering for every mapping/platform. Managed coherent completion
++ * experiments use ld.acquire.sys below and do not reuse the GDRCopy path. */
+ __device__ __forceinline__ uint64_t mp_ld_volatile(const uint64_t* p) {
+     uint64_t v; asm volatile("ld.volatile.global.u64 %0, [%1];" : "=l"(v) : "l"(p) : "memory"); return v;
+ }
+diff --git a/Experiments/mini_proxy/mproxy_host.cpp b/Experiments/mini_proxy/mproxy_host.cpp
+index 4d3ab6d2..23fdfc77 100644
+--- a/Experiments/mini_proxy/mproxy_host.cpp
++++ b/Experiments/mini_proxy/mproxy_host.cpp
+@@ -68,6 +68,9 @@
+ #include <sched.h>
+ #include <pthread.h>
+ #include <dirent.h>
++#include <sys/mman.h>
++#include <sys/syscall.h>
++#include <linux/mempolicy.h>
+ #include <mpi.h>
+ #include <cuda.h>
+ #include <cuda_runtime.h>
+@@ -119,14 +122,23 @@ __global__ void k_seam_drain_mp(mproxy_ring_t* rings, mp_opts_t o, uint64_t scra
+ #include <gdrapi.h>
+ #endif
+ 
++/* --local runs the FIFO handoff without initializing MPI or opening a NIC. */
++static bool g_mpi_initialized = false;
++[[noreturn]] static void mp_abort(int status) {
++    if (g_mpi_initialized) MPI_Abort(MPI_COMM_WORLD, status);
++    exit(status);
++}
++static void mp_barrier() { if (g_mpi_initialized) MPI_Barrier(MPI_COMM_WORLD); }
++static void mp_finalize() { if (g_mpi_initialized) { MPI_Finalize(); g_mpi_initialized = false; } }
++
+ #define CHECK(x) do { if (!(x)) { fprintf(stderr, "[mproxy] FAIL %s:%d: %s (errno=%d %s)\n", \
+-    __FILE__, __LINE__, #x, errno, strerror(errno)); MPI_Abort(MPI_COMM_WORLD, 1); } } while (0)
++    __FILE__, __LINE__, #x, errno, strerror(errno)); mp_abort(1); } } while (0)
+ #define CUCHECK(x) do { CUresult _r = (x); if (_r != CUDA_SUCCESS) { const char* s = "?"; \
+     cuGetErrorString(_r, &s); fprintf(stderr, "[mproxy] CUDA FAIL %s:%d: %s -> %s\n", \
+-    __FILE__, __LINE__, #x, s); MPI_Abort(MPI_COMM_WORLD, 1); } } while (0)
++    __FILE__, __LINE__, #x, s); mp_abort(1); } } while (0)
+ #define CUDACHECK(x) do { cudaError_t _e = (x); if (_e != cudaSuccess) { \
+     fprintf(stderr, "[mproxy] CUDART FAIL %s:%d: %s -> %s\n", __FILE__, __LINE__, #x, \
+-    cudaGetErrorString(_e)); MPI_Abort(MPI_COMM_WORLD, 1); } } while (0)
++    cudaGetErrorString(_e)); mp_abort(1); } } while (0)
+ 
+ /* ------------------------- config ------------------------- */
+ struct Cfg {
+@@ -155,6 +167,8 @@ struct Cfg {
+     int bg_settle_ms = 50;          /* --bg-settle-ms: sleep after BGREADY  */
+     int allow_oversub = 0;          /* --allow-oversub: GEOM check warns only */
+     unsigned bg_pace_ns = 0;        /* --bg-pace-ns: __nanosleep between puts */
++    int local = 0;                  /* --local: one process, FIFO-only, no MPI/NIC */
++    std::string ring_loc = "pinned", ack_loc = "pinned";
+     int fifo_only = 0;              /* --worker {normal,fifo-only}          */
+     std::vector<std::pair<std::string, std::string>> seam_opts; /* --seam-* (regseam.cuh) */
+ };
+@@ -173,7 +187,11 @@ static void usage(FILE* f)
+ "  --push fenced|plain --inline off|on --consumed-cache off|on --producer atomic|single\n"
+ "  --compl host|gpu --resp-delay-ns N --stages-file <path>\n"
+ "  SEC43: --bg-settle-ms N (50) --bg-pace-ns N (0) --allow-oversub --worker normal|fifo-only\n"
+-"exit codes: 2 usage, 3 VALIDATE mismatch, 4 BGREADY timeout, 5 GEOM OVERSUBSCRIBED, 6 no gdrcopy\n");
++"  GB200: --local (requires --worker fifo-only; no MPI or NIC initialization)\n"
++"  --ring-loc LOC --ack-loc LOC  (LOC: pinned|system-host|managed-host|managed-gpu)\n"
++"    ring-loc changes descriptors; ack-loc changes consumed and completed counters.\n"
++"    Coherent modes require ATS; managed-gpu additionally requires direct host access. --compl gpu uses GDRCopy.\n"
++"exit codes: 2 usage, 3 VALIDATE mismatch, 4 BGREADY timeout, 5 GEOM OVERSUBSCRIBED, 6 unavailable completion/mapping capability\n");
+ }
+ 
+ static void parse(Cfg& c, int argc, char** argv)
+@@ -212,11 +230,21 @@ static void parse(Cfg& c, int argc, char** argv)
+         else if (a == "--bg-settle-ms")   c.bg_settle_ms = atoi(nx().c_str());
+         else if (a == "--bg-pace-ns")     c.bg_pace_ns = (unsigned)strtoul(nx().c_str(), nullptr, 10);
+         else if (a == "--allow-oversub")  c.allow_oversub = 1;
++        else if (a == "--local")          c.local = 1;
++        else if (a == "--ring-loc")       c.ring_loc = nx();
++        else if (a == "--ack-loc")        c.ack_loc = nx();
+         else if (a == "--worker")         c.fifo_only = onoff(nx(), "fifo-only");
+         else if (a.rfind("--seam-", 0) == 0) { std::string v = nx(); c.seam_opts.emplace_back(a, v); }
+         else if (a == "--help" || a == "-h") { usage(stdout); exit(0); }
+         else { fprintf(stderr, "unknown arg %s\n", a.c_str()); usage(stderr); exit(2); }
+     }
++    auto valid_loc = [](const std::string& loc) {
++        return loc == "pinned" || loc == "system-host" || loc == "managed-host" || loc == "managed-gpu";
++    };
++    CHECK(valid_loc(c.ring_loc) && valid_loc(c.ack_loc));
++    CHECK(!c.local || c.fifo_only);
++    CHECK(!c.compl_gpu || c.ack_loc == "pinned");
++    CHECK(c.bytes >= 1 && c.iters >= 1 && c.warmup >= 0 && c.sig_every >= 1);
+     CHECK(c.threads >= 1 && c.rings >= c.threads && c.chain >= 1 && c.chain <= 64);
+     CHECK(c.ctas >= 1 && c.cta_threads >= 1 && c.bg_ctas >= 0 && c.bg_threads >= 1);
+     /* fifo-only never reaches the NIC, so no mode that needs the peer to
+@@ -228,19 +256,48 @@ static void parse(Cfg& c, int argc, char** argv)
+ }
+ 
+ /* ------------------------- tsc ------------------------- */
++/* CPU stage timestamps are counter ticks, converted using a wall-clock
++ * calibration. Arm's virtual counter runs at a fixed frequency, not CPU GHz.
++ * ISB orders counter sampling with instruction execution; these stamps do
++ * not establish CPU/GPU/NIC memory visibility or replace publication fences. */
++static const char* cpu_clock_source() {
++#if defined(__aarch64__)
++    return "cntvct_el0";
++#elif defined(__x86_64__) || defined(__i386__)
++    return "rdtscp";
++#else
++    return "clock_monotonic_raw";
++#endif
++}
+ static inline uint64_t rdtsc_() {
++#if defined(__aarch64__)
++    uint64_t t;
++    __asm__ __volatile__("isb; mrs %0, cntvct_el0; isb" : "=r"(t) :: "memory");
++    return t;
++#elif defined(__x86_64__) || defined(__i386__)
+     unsigned a, d, x;
+     __asm__ __volatile__("rdtscp" : "=a"(a), "=d"(d), "=c"(x) :: "memory");
+     return ((uint64_t)d << 32) | a;
++#else
++    struct timespec t; CHECK(clock_gettime(CLOCK_MONOTONIC_RAW, &t) == 0);
++    return (uint64_t)t.tv_sec * 1000000000ull + (uint64_t)t.tv_nsec;
++#endif
+ }
+ static double g_tsc_ghz = 0.0;
+ static void calibrate_tsc() {
+     struct timespec a, b;
+-    clock_gettime(CLOCK_MONOTONIC, &a); uint64_t t0 = rdtsc_();
++    CHECK(clock_gettime(CLOCK_MONOTONIC_RAW, &a) == 0); uint64_t t0 = rdtsc_();
+     struct timespec req = {0, 50 * 1000 * 1000}; nanosleep(&req, nullptr);
+-    uint64_t t1 = rdtsc_(); clock_gettime(CLOCK_MONOTONIC, &b);
++    uint64_t t1 = rdtsc_(); CHECK(clock_gettime(CLOCK_MONOTONIC_RAW, &b) == 0);
+     double ns = (double)(b.tv_sec - a.tv_sec) * 1e9 + (double)(b.tv_nsec - a.tv_nsec);
++    CHECK(t1 > t0 && ns > 0);
+     g_tsc_ghz = (double)(t1 - t0) / ns;
++    fprintf(stderr, "[mproxy] CLOCK source=%s calibrated_ticks_per_ns=%.9f", cpu_clock_source(), g_tsc_ghz);
++#if defined(__aarch64__)
++    uint64_t hz; __asm__ __volatile__("mrs %0, cntfrq_el0" : "=r"(hz));
++    fprintf(stderr, " nominal_hz=%llu", (unsigned long long)hz);
++#endif
++    fprintf(stderr, "\n");
+ }
+ static inline uint64_t tsc_to_ns(uint64_t d) { return (uint64_t)((double)d / g_tsc_ghz); }
+ 
+@@ -323,6 +380,100 @@ struct HostRing {
+     uint64_t  tail = 0;   /* host: next slot to read */
+ };
+ 
++/* Coherent placement uses CUDA managed or ordinary system allocations,
++ * never assumes CPU access to a raw cudaMalloc address. Host allocations
++ * require ATS and native host atomics; GPU managed allocations additionally
++ * require direct CPU access without migration. Preferred location
++ * and prefetch are allocation policy, not an observation of physical residency;
++ * record migration/residency separately before making placement claims. */
++static void check_shared_capabilities(const Cfg& cfg, int device) {
++    int managed = 0, concurrent = 0, direct = 0, ats = 0, atomics = 0, pageable = 0;
++    CUDACHECK(cudaDeviceGetAttribute(&pageable, cudaDevAttrPageableMemoryAccess, device));
++    CUDACHECK(cudaDeviceGetAttribute(&managed, cudaDevAttrManagedMemory, device));
++    CUDACHECK(cudaDeviceGetAttribute(&concurrent, cudaDevAttrConcurrentManagedAccess, device));
++    CUDACHECK(cudaDeviceGetAttribute(&direct, cudaDevAttrDirectManagedMemAccessFromHost, device));
++    CUDACHECK(cudaDeviceGetAttribute(&ats, cudaDevAttrPageableMemoryAccessUsesHostPageTables, device));
++    CUDACHECK(cudaDeviceGetAttribute(&atomics, cudaDevAttrHostNativeAtomicSupported, device));
++    fprintf(stderr, "[mproxy] SHARED_CAPS device=%d managed=%d concurrent=%d direct_host_access=%d"
++                    " host_page_tables=%d native_host_atomics=%d pageable=%d ring_loc=%s ack_loc=%s\n",
++            device, managed, concurrent, direct, ats, atomics, pageable, cfg.ring_loc.c_str(), cfg.ack_loc.c_str());
++    if (cfg.ring_loc != "pinned" || cfg.ack_loc != "pinned") {
++        if (!(managed && concurrent && pageable && ats && atomics)) {
++            fprintf(stderr, "[mproxy] coherent placement requires managed/concurrent/pageable/ATS/native-atomic support;"
++                            " this device does not advertise every required capability\n");
++            mp_abort(6);
++        }
++    }
++    if ((cfg.ring_loc == "managed-gpu" || cfg.ack_loc == "managed-gpu") && !direct) {
++        fprintf(stderr, "[mproxy] managed-gpu requires directManagedMemAccessFromHost=1;"
++                        " CPU access may migrate GPU-resident managed pages on this configuration\n");
++        mp_abort(6);
++    }
++}
++/* Query the NUMA node of an already-populated CPU page. This does not move
++ * memory or establish HBM residency; -1 means the kernel query was unavailable. */
++static int page_numa_node(void* p) {
++    int node = -1;
++    if (syscall(SYS_get_mempolicy, &node, nullptr, 0, p, MPOL_F_NODE | MPOL_F_ADDR) < 0) return -1;
++    return node;
++}
++static void alloc_shared(uint64_t** host, uint64_t** device, size_t bytes,
++                         const std::string& loc, const char* name, int ring) {
++    void* p = nullptr;
++    if (loc == "pinned") {
++        CUDACHECK(cudaHostAlloc(&p, bytes, cudaHostAllocMapped));
++        memset(p, 0, bytes);
++        *host = (uint64_t*)p;
++        CUDACHECK(cudaHostGetDevicePointer((void**)device, p, 0));
++        return;
++    }
++    if (loc == "system-host") {
++        const size_t allocated = round_up(bytes, (size_t)g_psz);
++        p = mmap(nullptr, allocated, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
++        CHECK(p != MAP_FAILED);
++        memset(p, 0, allocated);  /* CPU first-touch, under the launcher's NUMA policy. */
++        *host = *device = (uint64_t*)p;  /* ATS capability was checked before allocation. */
++        fprintf(stderr, "[mproxy] SHARED_MAP ring=%d field=%s policy=system-host ptr=%p bytes=%zu allocated=%zu"
++                        " allocator=mmap cpu_first_touch=%d first_page_numa=%d\n",
++                ring, name, p, bytes, allocated, sched_getcpu(), page_numa_node(p));
++        return;
++    }
++    /* Separate policy regions even when CUDA suballocates small requests. */
++    const size_t allocated = round_up(bytes, std::max<size_t>((size_t)g_psz, 65536));
++    CUDACHECK(cudaMallocManaged(&p, allocated, cudaMemAttachGlobal));
++    memset(p, 0, allocated);
++    const bool on_gpu = loc == "managed-gpu";
++#if CUDART_VERSION >= 13000
++    cudaMemLocation target{};
++    target.type = on_gpu ? cudaMemLocationTypeDevice : cudaMemLocationTypeHost;
++    target.id = 0;
++    cudaMemLocation cpu{}; cpu.type = cudaMemLocationTypeHost;
++    cudaMemLocation gpu{}; gpu.type = cudaMemLocationTypeDevice; gpu.id = 0;
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetPreferredLocation, target));
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetAccessedBy, cpu));
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetAccessedBy, gpu));
++    CUDACHECK(cudaMemPrefetchAsync(p, allocated, target, 0, 0));
++#else
++    const int target = on_gpu ? 0 : cudaCpuDeviceId;
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetPreferredLocation, target));
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetAccessedBy, cudaCpuDeviceId));
++    CUDACHECK(cudaMemAdvise(p, allocated, cudaMemAdviseSetAccessedBy, 0));
++    CUDACHECK(cudaMemPrefetchAsync(p, allocated, target, 0));
++#endif
++    CUDACHECK(cudaDeviceSynchronize());
++    *host = *device = (uint64_t*)p;
++    cudaPointerAttributes attr{}; CUDACHECK(cudaPointerGetAttributes(&attr, p));
++    CHECK(attr.type == cudaMemoryTypeManaged);
++    int preferred = cudaInvalidDeviceId, prefetched = cudaInvalidDeviceId;
++    CUDACHECK(cudaMemRangeGetAttribute(&preferred, sizeof preferred, cudaMemRangeAttributePreferredLocation, p, allocated));
++    CUDACHECK(cudaMemRangeGetAttribute(&prefetched, sizeof prefetched, cudaMemRangeAttributeLastPrefetchLocation, p, allocated));
++    CHECK(preferred == (on_gpu ? 0 : cudaCpuDeviceId));
++    CHECK(prefetched == (on_gpu ? 0 : cudaCpuDeviceId));
++    fprintf(stderr, "[mproxy] SHARED_MAP ring=%d field=%s policy=%s ptr=%p bytes=%zu allocated=%zu"
++                    " preferred=%d last_prefetch=%d residency=unmeasured\n",
++            ring, name, loc.c_str(), p, bytes, allocated, preferred, prefetched);
++}
++
+ /* ------------------------- descriptor decode ------------------------- */
+ struct Desc { uint32_t bytes; uint64_t off; uint32_t flags; uint64_t payload; };
+ /* Returns false when slot `slot` has not been written for this lap yet.
+@@ -334,6 +485,9 @@ static inline bool read_desc(const uint64_t* d, uint64_t slot, const Cfg& c, Des
+     /* w1 carries the validity field, so it is read FIRST and with acquire:
+      * under the release store (--push fenced) that is what makes the later
+      * read of w0 see the descriptor this seq belongs to. */
++    /* These GCC atomics retain acquire/release ordering on Arm; replacing
++     * them with volatile accesses would rely on x86 ordering accidentally.
++     * The existing two-word validity/parity protocol remains unchanged. */
+     uint64_t w1 = __atomic_load_n(d + 1, __ATOMIC_ACQUIRE);
+     const uint64_t lap = slot / MPROXY_RING_SLOTS;
+     if (c.push_plain && ((w1 >> 63) != ((lap + 1) & 1ull))) return false;
+@@ -594,10 +748,16 @@ int main(int argc, char** argv)
+ {
+     for (int i = 1; i < argc; ++i)                /* usage without MPI/GPU/NIC */
+         if (!strcmp(argv[i], "--help") || !strcmp(argv[i], "-h")) { usage(stdout); return 0; }
+-    MPI_Init(&argc, &argv);
+-    int rank, nranks; MPI_Comm_rank(MPI_COMM_WORLD, &rank); MPI_Comm_size(MPI_COMM_WORLD, &nranks);
+-    CHECK(nranks == 2);
+     Cfg cfg; parse(cfg, argc, argv);
++    int rank = 0, nranks = 1;
++    if (!cfg.local) {
++        CHECK(MPI_Init(&argc, &argv) == MPI_SUCCESS);
++        g_mpi_initialized = true;
++        MPI_Comm_rank(MPI_COMM_WORLD, &rank); MPI_Comm_size(MPI_COMM_WORLD, &nranks);
++        CHECK(nranks == 2);
++    } else {
++        fprintf(stderr, "[mproxy] LOCAL ranks=1 mpi=disabled nic=disabled worker=fifo-only\n");
++    }
+     const bool is_rtt = cfg.mode == "rtt", is_latload = cfg.mode == "latload",
+                is_msgrate = cfg.mode == "msgrate", is_ack = cfg.mode == "ack",
+                is_seam = cfg.mode == "seam";
+@@ -654,12 +814,13 @@ int main(int argc, char** argv)
+                     cfg.allow_oversub ? " (--allow-oversub: continuing)" : "");
+     }
+     if (producers_per_queue > MPROXY_RING_SLOTS && !cfg.allow_oversub) {
+-        MPI_Finalize(); return 5;                 /* both ranks decide identically */
++        mp_finalize(); return 5;                 /* both ranks decide identically */
+     }
+ 
+     CUCHECK(cuInit(0)); CUDACHECK(cudaSetDevice(0));
+     CUdevice cudev; CUCHECK(cuDeviceGet(&cudev, 0));
+     CUcontext cuctx; CUCHECK(cuDevicePrimaryCtxRetain(&cuctx, cudev)); CUCHECK(cuCtxSetCurrent(cuctx));
++    check_shared_capabilities(cfg, 0);
+ 
+     /* layout: dst region [0, src_off), src region [src_off, 2*src_off) */
+     const size_t stride = std::max<size_t>(64, round_up(cfg.bytes, 8));
+@@ -673,45 +834,51 @@ int main(int argc, char** argv)
+      * descriptor shares with off bit 31. Offsets stay below 2 GiB here. */
+     CHECK(!cfg.push_plain || cfg.inline_desc || src_off < (1ull << 31));
+ 
+-    /* --- verbs --- */
+-    int ndev = 0; struct ibv_device** devs = ibv_get_device_list(&ndev); CHECK(devs);
+-    struct ibv_device* dev = nullptr;
+-    for (int i = 0; i < ndev; ++i) if (cfg.dev == ibv_get_device_name(devs[i])) dev = devs[i];
+-    CHECK(dev);
+-    struct ibv_context* ctx = ibv_open_device(dev); CHECK(ctx);
+-    ibv_free_device_list(devs);
+-    struct ibv_pd* pd = ibv_alloc_pd(ctx); CHECK(pd);
+-    struct ibv_port_attr pattr; CHECK(ibv_query_port(ctx, cfg.port, &pattr) == 0);
++    /* --local keeps the benchmark's payload allocation for kernel compatibility,
++     * but has no MR, QP, CQ, peer exchange, or dependency on a NIC device. */
++    struct ibv_context* ctx = nullptr;
++    struct ibv_pd* pd = nullptr;
++    struct ibv_port_attr pattr = {};
+     union ibv_gid gid = {};
+-    if (cfg.gid_idx >= 0) CHECK(ibv_query_gid(ctx, cfg.port, cfg.gid_idx, &gid) == 0);
+-
++    if (!cfg.local) {
++        int ndev = 0; struct ibv_device** devs = ibv_get_device_list(&ndev); CHECK(devs);
++        struct ibv_device* dev = nullptr;
++        for (int i = 0; i < ndev; ++i) if (cfg.dev == ibv_get_device_name(devs[i])) dev = devs[i];
++        CHECK(dev);
++        ctx = ibv_open_device(dev); CHECK(ctx);
++        ibv_free_device_list(devs);
++        pd = ibv_alloc_pd(ctx); CHECK(pd);
++        CHECK(ibv_query_port(ctx, cfg.port, &pattr) == 0);
++        if (cfg.gid_idx >= 0) CHECK(ibv_query_gid(ctx, cfg.port, cfg.gid_idx, &gid) == 0);
++    }
+     const bool hostbuf = (cfg.buf == "host");
+-    CUdeviceptr buf; struct ibv_mr* mr;
++    CUdeviceptr buf; struct ibv_mr* mr = nullptr;
+     if (hostbuf) {
+         void* hp; CUDACHECK(cudaHostAlloc(&hp, buf_sz, cudaHostAllocMapped));
+         memset(hp, 0, src_off); memset((char*)hp + src_off, 0xA5, src_off);
+         buf = (CUdeviceptr)hp;  /* UVA: same address valid on the GPU */
+-        mr = ibv_reg_mr(pd, hp, buf_sz,
++        if (!cfg.local) mr = ibv_reg_mr(pd, hp, buf_sz,
+                         IBV_ACCESS_LOCAL_WRITE | IBV_ACCESS_REMOTE_WRITE | IBV_ACCESS_REMOTE_READ);
+     } else {
+         buf = gpu_alloc_aligned(buf_sz);
+         CUCHECK(cuMemsetD8(buf, 0, src_off));
+         CUCHECK(cuMemsetD8(buf + src_off, 0xA5, src_off));
+-        mr = reg_gpu_dmabuf(pd, buf, buf_sz);
++        if (!cfg.local) mr = reg_gpu_dmabuf(pd, buf, buf_sz);
+     }
+-    CHECK(mr);
+-
++    CHECK(cfg.local || mr);
+     std::vector<Qp> qps(cfg.threads);
+     std::vector<Wire> mine(cfg.threads), theirs(cfg.threads);
+-    for (int t = 0; t < cfg.threads; ++t) {
+-        qps[t] = create_rc_qp(ctx, pd, 1024);
+-        mine[t] = Wire{ qps[t].qp->qp_num, (uint32_t)(0x2000 + t), mr->rkey, pattr.lid, (uint64_t)buf, {} };
+-        if (cfg.gid_idx >= 0) memcpy(mine[t].gid, gid.raw, 16);
++    if (!cfg.local) {
++        for (int t = 0; t < cfg.threads; ++t) {
++            qps[t] = create_rc_qp(ctx, pd, 1024);
++            mine[t] = Wire{ qps[t].qp->qp_num, (uint32_t)(0x2000 + t), mr->rkey, pattr.lid, (uint64_t)buf, {} };
++            if (cfg.gid_idx >= 0) memcpy(mine[t].gid, gid.raw, 16);
++        }
++        MPI_Sendrecv(mine.data(), sizeof(Wire) * cfg.threads, MPI_BYTE, 1 - rank, 7,
++                     theirs.data(), sizeof(Wire) * cfg.threads, MPI_BYTE, 1 - rank, 7,
++                     MPI_COMM_WORLD, MPI_STATUS_IGNORE);
++        for (int t = 0; t < cfg.threads; ++t) connect_rc_qp(qps[t], cfg, theirs[t], mine[t].psn);
+     }
+-    MPI_Sendrecv(mine.data(), sizeof(Wire) * cfg.threads, MPI_BYTE, 1 - rank, 7,
+-                 theirs.data(), sizeof(Wire) * cfg.threads, MPI_BYTE, 1 - rank, 7,
+-                 MPI_COMM_WORLD, MPI_STATUS_IGNORE);
+-    for (int t = 0; t < cfg.threads; ++t) connect_rc_qp(qps[t], cfg, theirs[t], mine[t].psn);
+ 
+     /* --- completion counters: host-pinned, or GPU memory via GDRCopy --- */
+     ProxyShared S;
+@@ -727,7 +894,7 @@ int main(int argc, char** argv)
+         CUCHECK(cuMemsetD8(cbuf, 0, GPU_PAGE));
+         gdr = gdr_open();
+         if (!gdr) { fprintf(stderr, "[mproxy] gdr_open failed (%s): --compl gpu unavailable\n",
+-                            strerror(errno)); MPI_Abort(MPI_COMM_WORLD, 6); }
++                            strerror(errno)); mp_abort(6); }
+         CHECK(gdr_pin_buffer(gdr, (unsigned long)cbuf, GPU_PAGE, 0, 0, &gmh) == 0);
+         CHECK(gdr_map(gdr, gmh, &gdr_va, GPU_PAGE) == 0);
+         gdr_info_t info; CHECK(gdr_get_info_v2(gdr, gmh, &info) == 0);
+@@ -739,7 +906,7 @@ int main(int argc, char** argv)
+         (void)moff;
+ #else
+         fprintf(stderr, "[mproxy] built without gdrcopy: --compl gpu unavailable\n");
+-        MPI_Abort(MPI_COMM_WORLD, 6);
++        mp_abort(6);
+ #endif
+     }
+ 
+@@ -747,18 +914,11 @@ int main(int argc, char** argv)
+     std::vector<HostRing> rings(cfg.rings);
+     std::vector<mproxy_ring_t> dring(cfg.rings);
+     for (int r = 0; r < cfg.rings; ++r) {
+-        void* p;
+-        CUDACHECK(cudaHostAlloc(&p, MPROXY_RING_SLOTS * 16, cudaHostAllocMapped)); memset(p, 0, MPROXY_RING_SLOTS * 16);
+-        rings[r].slots = (uint64_t*)p;
+-        CUDACHECK(cudaHostAlloc(&p, 128, cudaHostAllocMapped)); memset(p, 0, 128);
+-        rings[r].completed = (uint64_t*)p;
++        alloc_shared(&rings[r].slots, &dring[r].slots, MPROXY_RING_SLOTS * 16, cfg.ring_loc, "slots", r);
++        alloc_shared(&rings[r].completed, &dring[r].completed, 128, cfg.ack_loc, "completed", r);
++        alloc_shared(&rings[r].consumed, &dring[r].consumed, 128, cfg.ack_loc, "consumed", r);
+         rings[r].compl_bar = nullptr;
+-        CUDACHECK(cudaHostAlloc(&p, 128, cudaHostAllocMapped)); memset(p, 0, 128);
+-        rings[r].consumed = (uint64_t*)p;
+         CUDACHECK(cudaMalloc(&rings[r].head_dev, 128)); CUDACHECK(cudaMemset(rings[r].head_dev, 0, 128));
+-        CUDACHECK(cudaHostGetDevicePointer((void**)&dring[r].slots, rings[r].slots, 0));
+-        CUDACHECK(cudaHostGetDevicePointer((void**)&dring[r].completed, rings[r].completed, 0));
+-        CUDACHECK(cudaHostGetDevicePointer((void**)&dring[r].consumed, rings[r].consumed, 0));
+         dring[r].head = rings[r].head_dev;
+ #if MPROXY_HAVE_GDR
+         if (cfg.compl_gpu) {
+@@ -807,15 +967,17 @@ int main(int argc, char** argv)
+                     (unsigned long long)wp, (unsigned long long)wc);
+         }
+     });
+-    MPI_Barrier(MPI_COMM_WORLD);
++    mp_barrier();
+ 
+     /* --- seam: R2 of regcost-deepep-review (regseam.cuh) --- */
+     if (is_seam) {
+         CHECK(!hostbuf && !cfg.inline_desc && !cfg.fifo_only);
+-        static char btag[96];
+-        snprintf(btag, sizeof btag, "T%d_R%d_B%d%s%s%s%s", cfg.threads, cfg.rings, cfg.chain,
++        static char btag[256];
++        snprintf(btag, sizeof btag, "T%d_R%d_B%d%s%s%s%s%s%s%s%s", cfg.threads, cfg.rings, cfg.chain,
+                  cfg.push_plain ? "_pl" : "", cfg.consumed_cache ? "_cc" : "",
+-                 cfg.single_prod ? "_sp(ignored)" : "", cfg.compl_gpu ? "_cg" : "");
++                 cfg.single_prod ? "_sp(ignored)" : "", cfg.compl_gpu ? "_cg" : "",
++                 cfg.ring_loc != "pinned" ? "_ring-" : "", cfg.ring_loc != "pinned" ? cfg.ring_loc.c_str() : "",
++                 cfg.ack_loc != "pinned" ? "_ack-" : "", cfg.ack_loc != "pinned" ? cfg.ack_loc.c_str() : "");
+         auto now_ns_static = []() { struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t);
+                                     return (double)t.tv_sec * 1e9 + (double)t.tv_nsec; };
+         H.impl = "mproxy"; H.build = btag; H.driver = driver;
+@@ -834,13 +996,13 @@ int main(int argc, char** argv)
+         net.o.single_prod = 0;                              /* shared ring: atomic head */
+         net.bytes = 8; net.stride = 64; net.signal_all = 0; net.last_slot = d_last;
+         const uint64_t scratch_off = (uint64_t)H.grid * SEAM_MAX_EV * seam_stride(seam_max_bytes(H));
+-        H.barrier = [&]() { CUDACHECK(cudaDeviceSynchronize()); MPI_Barrier(MPI_COMM_WORLD); };
++        H.barrier = [&]() { CUDACHECK(cudaDeviceSynchronize()); mp_barrier(); };
+         H.allreduce_min = [&](int v) { int o = v; MPI_Allreduce(&v, &o, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD); return o; };
+         H.set_cell = [&](int bytes, int wait) { net.bytes = bytes; net.stride = seam_stride(bytes); net.signal_all = wait; };
+         H.drain = [&]() {
+             k_seam_drain_mp<<<cfg.rings, 1>>>(d_rings, net.o, scratch_off);
+             CUDACHECK(cudaDeviceSynchronize());
+-            if (S.stop.load() == 2) { fprintf(stderr, "[mproxy] seam: worker error during drain\n"); MPI_Abort(MPI_COMM_WORLD, 4); }
++            if (S.stop.load() == 2) { fprintf(stderr, "[mproxy] seam: worker error during drain\n"); mp_abort(4); }
+         };
+         H.stamp_src = [&](uint64_t s, int bytes) { seam_fill_src((void*)(buf + src_off), H.grid, bytes, s); };
+         H.check_dst = [&](uint64_t s, int bytes, int nev) {
+@@ -859,16 +1021,16 @@ int main(int argc, char** argv)
+                         "elapsed_ms=%.1f (workers spin 100%% of it)\n",
+                 rank, cfg.threads, cfg.rings, cfg.chain, S.cpu[0], S.numa[0],
+                 (unsigned long long)(wp1 - wp0), (unsigned long long)(wc1 - wc0), (t_seam1 - t_seam0) / 1e6);
+-        MPI_Barrier(MPI_COMM_WORLD);
++        mp_barrier();
+         S.stop.store(1);
+         for (auto& t : th) t.join();
+         if (dbg.joinable()) dbg.join();
+ #if MPROXY_HAVE_GDR
+         if (cfg.compl_gpu && gdr) { gdr_unmap(gdr, gmh, gdr_va, GPU_PAGE); gdr_unpin_buffer(gdr, gmh); gdr_close(gdr); }
+ #endif
+-        for (auto& q : qps) { ibv_destroy_qp(q.qp); ibv_destroy_cq(q.cq); }
+-        ibv_dereg_mr(mr); ibv_dealloc_pd(pd); ibv_close_device(ctx);
+-        MPI_Finalize();
++        for (auto& q : qps) { if (q.qp) ibv_destroy_qp(q.qp); if (q.cq) ibv_destroy_cq(q.cq); }
++        if (mr) ibv_dereg_mr(mr); if (pd) ibv_dealloc_pd(pd); if (ctx) ibv_close_device(ctx);
++        mp_finalize();
+         return 0;
+     }
+ 
+@@ -887,15 +1049,15 @@ int main(int argc, char** argv)
+         else if (cfg.mode == "putc")  k_mp_lat<<<1, 1, 0, s>>>(d_rings, opts, cfg.bytes, n, 1, out);
+         else if (is_ack) k_mp_ack<<<cfg.ctas, cfg.cta_threads, 0, s>>>(d_rings, opts_probe, cfg.bytes, n, stride, out);
+         else if (is_msgrate) k_mp_msgrate<<<cfg.ctas, cfg.cta_threads, 0, s>>>(d_rings, opts, cfg.rings, cfg.bytes, n, stride);
+-        else { fprintf(stderr, "unknown mode %s\n", cfg.mode.c_str()); MPI_Abort(MPI_COMM_WORLD, 2); }
++        else { fprintf(stderr, "unknown mode %s\n", cfg.mode.c_str()); mp_abort(2); }
+     };
+     /* warmup. rtt flag values restart at 1 each launch: reset the flag words. */
+     auto reset_flags = [&]() {
+         if (hostbuf) memset((void*)(buf + flag_off), 0, 8);
+         else CUCHECK(cuMemsetD8(buf + flag_off, 0, 8));
+-        CUDACHECK(cudaDeviceSynchronize()); MPI_Barrier(MPI_COMM_WORLD); };
++        CUDACHECK(cudaDeviceSynchronize()); mp_barrier(); };
+     reset_flags();
+-    launch(cfg.warmup, nullptr, 0); CUDACHECK(cudaDeviceSynchronize()); MPI_Barrier(MPI_COMM_WORLD);
++    launch(cfg.warmup, nullptr, 0); CUDACHECK(cudaDeviceSynchronize()); mp_barrier();
+     reset_flags();
+     const uint64_t stage_first = (uint64_t)cfg.warmup;   /* rows before this are warmup */
+ 
+@@ -932,7 +1094,7 @@ int main(int argc, char** argv)
+                 if (now_ns() - t_launch > 30e9) {
+                     fprintf(stderr, "[bench] BGREADY timeout started=%u/%d pe=%d\n",
+                             __atomic_load_n(h_started, __ATOMIC_ACQUIRE), cfg.bg_ctas, rank);
+-                    MPI_Abort(MPI_COMM_WORLD, 4);
++                    mp_abort(4);
+                 }
+             }
+             const double t_ready_ms = (now_ns() - t_launch) / 1e6;
+@@ -940,7 +1102,7 @@ int main(int argc, char** argv)
+                     cfg.bg_ctas, cfg.bg_settle_ms, t_ready_ms, rank);
+             if (cfg.bg_settle_ms > 0) usleep((useconds_t)cfg.bg_settle_ms * 1000);
+         }
+-        MPI_Barrier(MPI_COMM_WORLD);              /* ranks without background too */
++        mp_barrier();              /* ranks without background too */
+         /* T0 */
+         const unsigned long long P0 = __atomic_load_n(h_live, __ATOMIC_ACQUIRE);
+         uint64_t W0p, W0c; wsum(W0p, W0c);
+@@ -964,7 +1126,7 @@ int main(int argc, char** argv)
+                 win_posted_mmps, win_cqe_mmps, win_offered_mmps, win_ms, cfg.bg_ctas, rank);
+         MPI_Allgather(&win_cqe_mmps, 1, MPI_DOUBLE, win_all, 1, MPI_DOUBLE, MPI_COMM_WORLD);
+         if (cfg.bg_ctas > 0) {
+-            *h_stop = 1;
++            __atomic_store_n(h_stop, 1, __ATOMIC_RELEASE);
+             CUDACHECK(cudaEventRecord(b1, s_bg)); CUDACHECK(cudaStreamSynchronize(s_bg));
+             CUDACHECK(cudaEventElapsedTime(&bg_ms, b0, b1));
+             CUDACHECK(cudaMemcpy(&bg_posts, d_posts, 8, cudaMemcpyDeviceToHost));
+@@ -976,28 +1138,31 @@ int main(int argc, char** argv)
+         CUDACHECK(cudaDeviceSynchronize());
+         CUDACHECK(cudaEventElapsedTime(&ms, e0, e1));
+     }
+-    MPI_Barrier(MPI_COMM_WORLD);
++    mp_barrier();
+ 
+     /* knob tag: the CSV must say which floor variant produced the row */
+-    char knobs[64]; knobs[0] = 0;
+-    snprintf(knobs, sizeof knobs, "%s%s%s%s%s",
++    char knobs[192]; knobs[0] = 0;
++    snprintf(knobs, sizeof knobs, "%s%s%s%s%s%s%s%s%s%s",
+              cfg.push_plain ? "_pl" : "", cfg.inline_desc ? "_id" : "",
+              cfg.consumed_cache ? "_cc" : "", cfg.single_prod ? "_sp" : "",
+-             cfg.compl_gpu ? "_cg" : "");
++             cfg.compl_gpu ? "_cg" : "", cfg.local ? "_local" : "",
++             cfg.ring_loc != "pinned" ? "_ring-" : "", cfg.ring_loc != "pinned" ? cfg.ring_loc.c_str() : "",
++             cfg.ack_loc != "pinned" ? "_ack-" : "", cfg.ack_loc != "pinned" ? cfg.ack_loc.c_str() : "");
+     if (driver) {
+         char host[64]; gethostname(host, sizeof host);
+         fprintf(stderr, "[mproxy] OPTS push=%s inline=%s consumed-cache=%s producer=%s compl=%s"
+-                        " resp_delay_ns=%llu host=%s cpu=%d numa=%d dev=%s tsc_ghz=%.4f worker=%s\n",
++                        " resp_delay_ns=%llu host=%s cpu=%d numa=%d dev=%s tsc_ghz=%.4f worker=%s ring_loc=%s ack_loc=%s local=%d clock=%s\n",
+                 cfg.push_plain ? "plain" : "fenced", cfg.inline_desc ? "on" : "off",
+                 cfg.consumed_cache ? "on" : "off", cfg.single_prod ? "single" : "atomic",
+                 cfg.compl_gpu ? "gpu" : "host", (unsigned long long)cfg.resp_delay_ns,
+                 host, S.cpu[0], S.numa[0], cfg.dev.c_str(), g_tsc_ghz,
+-                cfg.fifo_only ? "fifo-only" : "normal");
++                cfg.fifo_only ? "fifo-only" : "normal", cfg.ring_loc.c_str(), cfg.ack_loc.c_str(), cfg.local,
++                cpu_clock_source());
+         if (is_ack)
+             fprintf(stderr, "[mproxy] ACK worker=%s poll=completed[0] where=%s producers=%d ring=0"
+                             " event=%s\n",
+                     cfg.fifo_only ? "fifo-only" : "normal",
+-                    cfg.compl_gpu ? "gpu-mem(gdrcopy,ld.volatile)" : "host-pinned(ld.acquire.sys)",
++                    cfg.compl_gpu ? "gpu-mem(gdrcopy,ld.volatile)" : cfg.ack_loc == "pinned" ? "host-pinned(ld.acquire.sys)" : cfg.ack_loc == "managed-gpu" ? "managed-gpu(ld.acquire.sys)" : cfg.ack_loc == "system-host" ? "system-host(ld.acquire.sys)" : "managed-host(ld.acquire.sys)",
+                     nprod, cfg.fifo_only ? "descriptor-consumed" : "cqe(put+completion)");
+     }
+ 
+@@ -1068,13 +1233,43 @@ int main(int argc, char** argv)
+         if (total) fprintf(stderr, "[mproxy] VALIDATE mode=%s pe=%d inline=%d checked=%ld mismatched=%ld\n",
+                            cfg.mode.c_str(), rank, cfg.inline_desc, total, bad);
+         /* SEC43 §7: a mismatch on either rank makes both exit 3 (after cleanup) */
+-        MPI_Allreduce(&bad, &bad_any, 1, MPI_LONG, MPI_MAX, MPI_COMM_WORLD);
++        if (cfg.local) bad_any = bad;
++        else MPI_Allreduce(&bad, &bad_any, 1, MPI_LONG, MPI_MAX, MPI_COMM_WORLD);
+     }
+-    MPI_Barrier(MPI_COMM_WORLD);
++    mp_barrier();
+     S.stop.store(1);
+     for (auto& t : th) t.join();
+     if (dbg.joinable()) dbg.join();
+ 
++    /* Local FIFO runs have no remote payload to validate. After GPU and
++     * workers stop, check the exact produced/consumed/acknowledged counts.
++     * This checks accounting, not every descriptor's payload or memory-model
++     * correctness. No extra checks enter the measured worker/kernel loops. */
++    if (cfg.local) {
++        for (int r = 0; r < cfg.rings; ++r) {
++            uint64_t producers = 0;
++            if (is_msgrate) {
++                const uint64_t total_producers = (uint64_t)cfg.ctas * cfg.cta_threads;
++                if ((uint64_t)r < total_producers)
++                    producers = (total_producers - 1 - r) / cfg.rings + 1;
++            } else if (r == 0) producers = is_ack ? (uint64_t)nprod : 1;
++            const uint64_t expected = producers * ((uint64_t)cfg.warmup + cfg.iters + (is_msgrate ? 2 : 0));
++            uint64_t head = 0, completed = 0;
++            CUDACHECK(cudaMemcpy(&head, rings[r].head_dev, sizeof head, cudaMemcpyDeviceToHost));
++            if (cfg.compl_gpu) CUDACHECK(cudaMemcpy(&completed, dring[r].completed, sizeof completed, cudaMemcpyDeviceToHost));
++            else completed = __atomic_load_n(rings[r].completed, __ATOMIC_ACQUIRE);
++            const uint64_t consumed = __atomic_load_n(rings[r].consumed, __ATOMIC_ACQUIRE);
++            const int bad = head != expected || rings[r].tail != expected || consumed != expected || completed != expected;
++            bad_any += bad;
++            fprintf(stderr, "[mproxy] LOCAL_VALIDATE ring=%d expected=%llu head=%llu tail=%llu consumed=%llu completed=%llu mismatched=%d\n",
++                    r, (unsigned long long)expected, (unsigned long long)head, (unsigned long long)rings[r].tail,
++                    (unsigned long long)consumed, (unsigned long long)completed, bad);
++            if (cfg.ring_loc == "system-host" || cfg.ack_loc == "system-host")
++                fprintf(stderr, "[mproxy] SHARED_MAP_AFTER ring=%d slots_first_page_numa=%d completed_first_page_numa=%d consumed_first_page_numa=%d\n",
++                        r, page_numa_node(rings[r].slots), page_numa_node(rings[r].completed), page_numa_node(rings[r].consumed));
++        }
++    }
++
+     /* --- CPU-hop stage decomposition (ring 0, this rank's proxy thread) --- */
+     if (!cfg.stages.empty()) {
+         char path[1024];
+@@ -1106,8 +1301,8 @@ int main(int argc, char** argv)
+         gdr_unmap(gdr, gmh, gdr_va, GPU_PAGE); gdr_unpin_buffer(gdr, gmh); gdr_close(gdr);
+     }
+ #endif
+-    for (auto& q : qps) { ibv_destroy_qp(q.qp); ibv_destroy_cq(q.cq); }
+-    ibv_dereg_mr(mr); ibv_dealloc_pd(pd); ibv_close_device(ctx);
+-    MPI_Finalize();
++    for (auto& q : qps) { if (q.qp) ibv_destroy_qp(q.qp); if (q.cq) ibv_destroy_cq(q.cq); }
++    if (mr) ibv_dereg_mr(mr); if (pd) ibv_dealloc_pd(pd); if (ctx) ibv_close_device(ctx);
++    mp_finalize();
+     return bad_any ? 3 : 0;
+ }

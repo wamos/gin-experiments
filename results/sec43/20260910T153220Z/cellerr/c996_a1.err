@@ -1,0 +1,21 @@
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=512 queues=8 queue_slots=16384 probe_queue=0 bg_map=per-thread
+[bench] AFFINITY numa=0 pe=1 services=8
+[bench] AFFINITY numa=0 pe=0 services=8
+[bench] AFFINITY thread=0 cpu=73 numa=0 pe=0 tid=1403331 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=10 numa=0 pe=0 tid=1403332 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=76 numa=0 pe=0 tid=1403333 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=77 numa=0 pe=0 tid=1403334 allowed=0-31,64-95
+[bench] AFFINITY thread=4 cpu=14 numa=0 pe=0 tid=1403335 allowed=0-31,64-95
+[bench] AFFINITY thread=5 cpu=16 numa=0 pe=0 tid=1403336 allowed=0-31,64-95
+[bench] AFFINITY thread=6 cpu=17 numa=0 pe=0 tid=1403337 allowed=0-31,64-95
+[bench] AFFINITY thread=7 cpu=18 numa=0 pe=0 tid=1403338 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=29 numa=0 pe=1 tid=2507178 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=30 numa=0 pe=1 tid=2507179 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=31 numa=0 pe=1 tid=2507180 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=0 numa=0 pe=1 tid=2507181 allowed=0-31,64-95
+[bench] AFFINITY thread=4 cpu=1 numa=0 pe=1 tid=2507182 allowed=0-31,64-95
+[bench] AFFINITY thread=5 cpu=2 numa=0 pe=1 tid=2507183 allowed=0-31,64-95
+[bench] AFFINITY thread=6 cpu=3 numa=0 pe=1 tid=2507184 allowed=0-31,64-95
+[bench] AFFINITY thread=7 cpu=68 numa=0 pe=1 tid=2507185 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0

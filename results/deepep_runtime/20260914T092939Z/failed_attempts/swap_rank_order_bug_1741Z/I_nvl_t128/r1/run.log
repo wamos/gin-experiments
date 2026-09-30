@@ -1,0 +1,361 @@
+[E914 20:50:06.233396312 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:50:06.695514645 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=35796ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14eb2c985bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14eb2c986bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14eb2c987092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x14eb469103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x14eb4bab87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x14eb4bab8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x14eb4bab8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x14eb4ba10d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x14eb4ba18c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x14eb5b075e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x14eb5a56abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x14eb5a56907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x14ec6d23feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x14ec6d23ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:50:27.058237285 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:50:27.186408111 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=65480ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14a739ce5bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14a739ce6bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14a739ce7092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x14a753d103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x14a758eb87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x14a758eb8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x14a758eb8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x14a758e10d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x14a758e18c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x14a768475e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x14a76796abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x14a76796907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x14a87a43feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x14a87a43ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:50:27.380793227 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:50:27.381538169 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=87810ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x154bdcf85bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x154bdcf86bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x154bdcf87092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x154bf6f103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x154bfc0b87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x154bfc0b8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x154bfc0b8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x154bfc010d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x154bfc018c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x154c0b675e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x154c0ab6abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x154c0ab6907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x154d1d83feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x154d1d83ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:51:09.847520525 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:51:09.848613938 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=36304ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1514f7ce5bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x1514f7ce6bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x1514f7ce7092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x151511d103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x151516eb87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x151516eb8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x151516eb8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x151516e10d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x151516e18c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x151526475e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x15152596abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x15152596907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x15163843feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x15163843ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:51:10.033731353 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:51:10.034717258 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=71948ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x150414785bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x150414786bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x150414787092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x15042e7103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x1504338b87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x1504338b8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x1504338b8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x150433810d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x150433818c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x150442e75e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x15044236abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x15044236907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x15055503feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x15055503ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:51:11.040779871 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:51:11.041708467 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=30399ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x150fbb585bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x150fbb586bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x150fbb587092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x150fd55103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x150fda6b87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x150fda6b8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x150fda6b8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x150fda610d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x150fda618c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x150fe9c75e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x150fe916abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x150fe916907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x1510fbe3feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x1510fbe3ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:51:18.328280812 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:51:18.329265335 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=49463ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14f900185bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14f900186bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14f900187092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x14f91a1103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x14f91f2b87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x14f91f2b8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x14f91f2b8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x14f91f210d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x14f91f218c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x14f92e875e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x14f92dd6abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x14f92dd6907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x14fa40a3feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x14fa40a3ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:51:24.483811071 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[W914 20:51:24.484598590 TCPStore.cpp:340] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - retrying (try=0, timeout=600000ms, delay=68422ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x146bfbb85bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x146bfbb86bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x146bfbb87092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x146c15b103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x146c1acb87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x146c1acb8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x146c1acb8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x146c1ac10d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x146c1ac18c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x146c2a275e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x146c2976abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x146c2976907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x146d3c43feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x146d3c43ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+[E914 20:59:52.085050963 socket.cpp:1028] [c10d] The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+[E914 20:59:52.085309711 TCPStore.cpp:328] [c10d] TCP client failed to connect/validate to host kolyoz59:29648 - timed out (try=1, timeout=600000ms): The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+Exception raised from throwTimeoutError at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/socket.cpp:1030 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x14eb2c985bfd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14eb2c986bd2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x14eb2c987092 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x15a13fc (0x14eb469103fc in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x67497dd (0x14eb4bab87dd in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: <unknown function> + 0x6749a1f (0x14eb4bab8a1f in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: <unknown function> + 0x6749ef2 (0x14eb4bab8ef2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x66a1d73 (0x14eb4ba10d73 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #8: c10d::TCPStore::TCPStore(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, c10d::TCPStoreOptions const&) + 0x41d (0x14eb4ba18c3d in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #9: <unknown function> + 0xefde79 (0x14eb5b075e79 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #10: <unknown function> + 0x3f2bb2 (0x14eb5a56abb2 in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #11: /home/user/Code/deepep-venv/bin/python() [0x1826a7f]
+frame #12: /home/user/Code/deepep-venv/bin/python() [0x1b02294]
+frame #13: /home/user/Code/deepep-venv/bin/python() [0x1b542d2]
+frame #14: /home/user/Code/deepep-venv/bin/python() [0x1ac30ce]
+frame #15: /home/user/Code/deepep-venv/bin/python() [0x180256d]
+frame #16: <unknown function> + 0x3f107b (0x14eb5a56907b in /home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #17: _PyEval_EvalFrameDefault + 0x30e6 (0x1815ea6 in /home/user/Code/deepep-venv/bin/python)
+frame #18: /home/user/Code/deepep-venv/bin/python() [0x1812d43]
+frame #19: /home/user/Code/deepep-venv/bin/python() [0x181214d]
+frame #20: /home/user/Code/deepep-venv/bin/python() [0x180410a]
+frame #21: _PyEval_EvalFrameDefault + 0x3271 (0x1816031 in /home/user/Code/deepep-venv/bin/python)
+frame #22: PyEval_EvalCode + 0xde (0x1896b20 in /home/user/Code/deepep-venv/bin/python)
+frame #23: /home/user/Code/deepep-venv/bin/python() [0x18b1949]
+frame #24: PyRun_SimpleStringFlags + 0xe0 (0x19609a0 in /home/user/Code/deepep-venv/bin/python)
+frame #25: /home/user/Code/deepep-venv/bin/python() [0x1ae9555]
+frame #26: /home/user/Code/deepep-venv/bin/python() [0x1979298]
+frame #27: /home/user/Code/deepep-venv/bin/python() [0x19790ac]
+frame #28: <unknown function> + 0x3feb0 (0x14ec6d23feb0 in /lib64/libc.so.6)
+frame #29: __libc_start_main + 0x80 (0x14ec6d23ff60 in /lib64/libc.so.6)
+frame #30: _start + 0x29 (0x19c1ea9 in /home/user/Code/deepep-venv/bin/python)
+
+W0914 20:59:53.247000 71395 torch/multiprocessing/spawn.py:165] Terminating process 71463 via signal SIGTERM
+W0914 20:59:53.250000 71395 torch/multiprocessing/spawn.py:165] Terminating process 71464 via signal SIGTERM
+W0914 20:59:53.252000 71395 torch/multiprocessing/spawn.py:165] Terminating process 71466 via signal SIGTERM
+Traceback (most recent call last):
+  File "/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/deepep_runtime/ll_runtime.py", line 640, in <module>
+    torch.multiprocessing.spawn(test_loop, args=(args.num_processes, args), nprocs=args.num_processes)
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/multiprocessing/spawn.py", line 340, in spawn
+    return start_processes(fn, args, nprocs, join, daemon, start_method="spawn")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/multiprocessing/spawn.py", line 296, in start_processes
+    while not context.join():
+              ^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/multiprocessing/spawn.py", line 211, in join
+    raise ProcessRaisedException(msg, error_index, failed_process.pid)
+torch.multiprocessing.spawn.ProcessRaisedException: 
+
+-- Process 2 terminated with the following error:
+Traceback (most recent call last):
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/multiprocessing/spawn.py", line 87, in _wrap
+    fn(i, *args)
+  File "/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/deepep_runtime/ll_runtime.py", line 193, in test_loop
+    rank, num_ranks, group = init_dist(local_rank, num_local_ranks)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/DeepEP-rt/deep_ep/utils/envs.py", line 107, in init_dist
+    dist.init_process_group(**params)
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 83, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 97, in wrapper
+    func_return = func(*args, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 1892, in init_process_group
+    store, rank, world_size = next(rendezvous_iterator)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/rendezvous.py", line 232, in _tcp_rendezvous_handler
+    store = _create_c10d_store(
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/rendezvous.py", line 199, in _create_c10d_store
+    return TCPStore(
+           ^^^^^^^^^
+torch.distributed.DistNetworkError: The client socket has timed out after 600000ms while trying to connect to (kolyoz59, 29648).
+
+srun: error: kolyoz58: task 0: Exited with exit code 1
+srun: Terminating StepId=1561452.319
+srun: error: kolyoz59: task 1: Terminated
+srun: Force Terminated StepId=1561452.319

@@ -1,0 +1,22 @@
+{
+  "cpu_mask": "0-31",
+  "inherited_runtime_values": {
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"
+  },
+  "inherited_variable_names": [
+    "LANG",
+    "LC_ALL",
+    "LC_CTYPE",
+    "PATH",
+    "PWD",
+    "SHELL"
+  ],
+  "overrides": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "removed_variable_names": [],
+  "timeout_seconds": 30
+}

@@ -1,0 +1,57 @@
+gates
+cells: 1347 total, 48 invalid/empty, 54 needed a retry
+   INVALID c26 r1 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c27 r1 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c28 r1 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c93 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c108 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC137 RC1
+   INVALID c123 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c138 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c153 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c154 r1 r2/mproxy/T4_R32_B16_other/latload b=8 bg=64 rc=4 rows=0 BGREADY_TIMEOUT RC4
+   INVALID c161 r1 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c162 r1 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c163 r1 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c226 r1 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c227 r1 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c228 r1 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c229 r1 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c433 r2 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c434 r2 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c435 r2 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c498 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c512 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c526 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c540 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c554 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c562 r2 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c563 r2 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c564 r2 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c565 r2 r3/mproxy/shipped_fifo_p1/ack b=8 bg=0 rc=137 rows=0 RC137 RC137
+   INVALID c627 r2 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c628 r2 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c629 r2 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c630 r2 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c834 r3 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c835 r3 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c836 r3 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c899 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c913 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c927 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c941 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c955 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c963 r3 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c964 r3 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c965 r3 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c1028 r3 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1029 r3 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1030 r3 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1031 r3 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1092 r3 r5/mscclpp/svc4/msgrate b=2048 bg=0 rc=137 rows=0 RC137
+valid cells with <3 reps: 10 of 398
+G3 responder-delay gate (p50 rtt_d50u - rtt, rep 1; must be +50.00 +- 0.1 us):
+   fabriclib  dom1           10.11 ->   59.84  delta +49.74
+   gdaki      ctx65          10.56 ->   60.48  delta +49.92
+   minigda    o5p2d           6.69 ->   56.70  delta +50.02
+   minigda    o5p2dcq         6.85 ->   56.90  delta +50.05
+   mproxy     T1_R1_B1       14.98 ->   64.61  delta +49.63

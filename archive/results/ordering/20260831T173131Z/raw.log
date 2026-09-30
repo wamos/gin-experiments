@@ -1,0 +1,225 @@
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1977.2
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o0p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o1p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o2p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1979.4
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o4p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1976.7
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1978.9
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o5p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1979.2
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1977.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o7p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode lat --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode issue --bytes 8 --inline on --iters 20000 --qps 1
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 1 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --batch 16 --qps 1
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 1 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=2 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o8p1 --mode msgrate --bytes 8 --inline on --posts 65536 --qps 16 --submitters 8
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### rep=1 /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_o3p3 --mode lat --bytes 8 --inline on --iters 20000 --qps 1

@@ -1,0 +1,7 @@
+binary,kernel,gate,detail
+seam2_gin231_inst_O3,"k_seam2<8,0,0>",PASS,baseline; local_calls 1 runtime_helper_calls 0 atomics 3 timer_reads 0 spills 0
+seam2_gin231_inst_O3,"k_seam2<8,0,1>",PASS,"comm ops +225 (ext_calls 0 = baseline 0 + 0, mmio 26, atomics 60); hot leaf work loops equivalent (lengths present [11, 11, 35, 35, 36] baseline [11, 11, 35, 35, 35], max delta 1) (present 5 loops / 112 FMA, baseline 5 / 112); spills 62 vs 0; timer_reads 2"
+seam2_gin231_inst_O3,"k_seam2<16,0,0>",PASS,baseline; local_calls 1 runtime_helper_calls 0 atomics 3 timer_reads 0 spills 0
+seam2_gin231_inst_O3,"k_seam2<16,0,1>",PASS,"comm ops +225 (ext_calls 0 = baseline 0 + 0, mmio 26, atomics 60); hot leaf work loops equivalent (lengths present [19, 19, 67, 67, 68] baseline [19, 19, 67, 67, 68], max delta 0) (present 5 loops / 224 FMA, baseline 5 / 224); spills 62 vs 0; timer_reads 2"
+seam2_gin231_inst_O3,"k_seam2<16,1,0>",PASS,baseline; local_calls 2 runtime_helper_calls 0 atomics 3 timer_reads 0 spills 0
+seam2_gin231_inst_O3,"k_seam2<16,1,1>",PASS,"comm ops +225 (ext_calls 0 = baseline 0 + 0, mmio 26, atomics 60); hot leaf work loops equivalent (lengths present [19, 19, 22, 67, 67] baseline [18, 19, 19, 67, 67], max delta 3) (present 5 loops / 161 FMA, baseline 5 / 161); spills 62 vs 0; timer_reads 2"

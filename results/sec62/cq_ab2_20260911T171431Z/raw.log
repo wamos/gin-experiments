@@ -1,0 +1,197 @@
+### A /home/user/ladderbin3 rep=1 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### A /home/user/ladderbin3 rep=1 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### A /home/user/ladderbin3 rep=1 rtt | --mode rtt --iters 5000 --warmup 500
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.10935 ON kolyoz58 CANCELLED AT 2026-09-11T20:18:41 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### A /home/user/ladderbin3 rep=1 rtt_d50u | --mode rtt --iters 2000 --warmup 200 --resp-delay-ns 50000
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=0 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1979.9
+### D /home/user/ladderbin4 rep=1 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### D /home/user/ladderbin4 rep=1 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### D /home/user/ladderbin4 rep=1 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.9
+### D /home/user/ladderbin4 rep=1 rtt_d50u | --mode rtt --iters 2000 --warmup 200 --resp-delay-ns 50000
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=0 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1979.9
+### E /home/user/ladderbin7 rep=1 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### E /home/user/ladderbin7 rep=1 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### E /home/user/ladderbin7 rep=1 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8
+### E /home/user/ladderbin7 rep=1 rtt_d50u | --mode rtt --iters 2000 --warmup 200 --resp-delay-ns 50000
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=0 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1979.8
+### G /home/user/ladderbin9 rep=1 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.8
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### G /home/user/ladderbin9 rep=1 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.6
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### G /home/user/ladderbin9 rep=1 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=0 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=0 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.7
+### G /home/user/ladderbin9 rep=1 rtt_d50u | --mode rtt --iters 2000 --warmup 200 --resp-delay-ns 50000
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=0 expect=2200 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=0 flag=0 expect=2200 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1979.8
+### I /home/user/ladderbin10 rep=1 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.10949 ON kolyoz58 CANCELLED AT 2026-09-11T20:23:50 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### I /home/user/ladderbin10 rep=1 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.8
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### I /home/user/ladderbin10 rep=1 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8
+### I /home/user/ladderbin10 rep=1 rtt_d50u | --mode rtt --iters 2000 --warmup 200 --resp-delay-ns 50000
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=0 flag=2200 expect=2200 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1979.8
+### A /home/user/ladderbin3 rep=2 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### A /home/user/ladderbin3 rep=2 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### A /home/user/ladderbin3 rep=2 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.7
+### D /home/user/ladderbin4 rep=2 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.8
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### D /home/user/ladderbin4 rep=2 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.6
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### D /home/user/ladderbin4 rep=2 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8
+### E /home/user/ladderbin7 rep=2 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### E /home/user/ladderbin7 rep=2 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.10960 ON kolyoz58 CANCELLED AT 2026-09-11T20:28:42 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### E /home/user/ladderbin7 rep=2 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8
+### G /home/user/ladderbin9 rep=2 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.8
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### G /home/user/ladderbin9 rep=2 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### G /home/user/ladderbin9 rep=2 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=0 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=0 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.9
+### I /home/user/ladderbin10 rep=2 issue | --mode issue --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.9
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### I /home/user/ladderbin10 rep=2 lat | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.10966 ON kolyoz58 CANCELLED AT 2026-09-11T20:33:09 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### I /home/user/ladderbin10 rep=2 rtt | --mode rtt --iters 5000 --warmup 500
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz58 rank=1 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz59 rank=0 flag=5500 expect=5500 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8

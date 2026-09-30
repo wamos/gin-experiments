@@ -1,0 +1,18 @@
+[fabriclib r1] START mode=putc pid=3389331
+[fabriclib r0] START mode=putc pid=2788974
+[fabriclib r1] SYNC tcp kolyoz59:47311 ok
+[fabriclib r0] SYNC tcp kolyoz59:47311 ok
+[fabriclib r1] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r1] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r1] CUDA buf=0x1457ac000000 size=67108864
+[fabriclib r0] CUDA buf=0x148520000000 size=67108864
+[fabriclib r1] MR registered; exchanging descriptor
+[fabriclib r0] MR registered; exchanging descriptor
+[fabriclib r1] MR local_ptr=0x1457ac000000 peer_ptr=0x148520000000 peer_domains=1
+[fabriclib r1] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] MR local_ptr=0x148520000000 peer_ptr=0x1457ac000000 peer_domains=1
+[fabriclib r0] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] VALIDATE mode=putc pe=0 checked=0 mismatched=0
+[fabriclib r1] VALIDATE mode=putc pe=1 checked=512 mismatched=0

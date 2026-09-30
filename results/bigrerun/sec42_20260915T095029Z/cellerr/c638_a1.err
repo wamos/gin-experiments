@@ -1,0 +1,22 @@
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=4097 queues=4 queue_slots=8192 probe_queue=0 bg_map=per-cta
+[bench] AFFINITY numa=0 pe=0 services=4
+[bench] AFFINITY numa=0 pe=1 services=4
+[bench] AFFINITY thread=0 cpu=12 numa=0 pe=0 tid=329351 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=79 numa=0 pe=0 tid=329352 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=80 numa=0 pe=0 tid=329353 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=81 numa=0 pe=0 tid=329354 allowed=0-31,64-95
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[bench] AFFINITY thread=0 cpu=1 numa=0 pe=1 tid=330947 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=66 numa=0 pe=1 tid=330948 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=67 numa=0 pe=1 tid=330949 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=4 numa=0 pe=1 tid=330950 allowed=0-31,64-95
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] mscclpp BOOST_DONE ms=20000 sms=132
+[boost] mscclpp BOOST_DONE ms=20000 sms=132
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=368.1 pe=0 pace_ns=0
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=369.2 pe=1 pace_ns=0
+[bench] WIN pe=1 posts=141039040 ms=48593.913 bg_win_mmps=2.9024 peer=2.9949
+[bench] WIN pe=0 posts=145552896 ms=48600.760 bg_win_mmps=2.9949 peer=2.9024
+[mscclpp] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[mscclpp] VALIDATE mode=latload pe=0 checked=1 mismatched=0

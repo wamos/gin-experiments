@@ -1,0 +1,184 @@
+{
+  "audit_passed": 24,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n1000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n1000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n1000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n1000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n10000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n10000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n10000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r01-gdaki-n10000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n1000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n1000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n1000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n1000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n10000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n10000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n10000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r02-gdaki-n10000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n1000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n1000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n1000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n1000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n10000-w100-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n10000-w100-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n10000-w1000-ras0",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/r03-gdaki-n10000-w1000-ras1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 24,
+  "eligible_for_analysis": 24,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase1-environment/campaign/manifest.json",
+    "sha256": "53e9b72e9ca167326b68e13f06ccf729fc1d280e91c7349f9c5c94cbdac83a39"
+  }
+}

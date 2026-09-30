@@ -1,0 +1,109 @@
+== c1 r1 345 gpu aq 23:11:01
+   rc=0 8s handler=GPU value=245.4802 mmps
+== c2 r1 345 gpu mr 23:11:11
+   rc=0 6s handler=GPU value=258.4361 mmps
+== c3 r1 345 gpu pl 23:11:19
+   rc=0 5s handler=GPU value=11776 p50_ns
+== c4 r1 345 cpu aq 23:11:26
+   rc=0 7s handler=CPU_with_gdrcopy_backend value=245.3747 mmps
+== c5 r1 345 cpu mr 23:11:35
+   rc=0 5s handler=CPU_with_gdrcopy_backend value=258.4530 mmps
+== c6 r1 345 cpu pl 23:11:43
+   rc=0 5s handler=CPU_with_gdrcopy_backend value=17536 p50_ns
+== c7 r1 345 cpu_host_memory aq 23:11:50
+   rc=0 7s handler=CPU_with_host_memory_backend value=89.0263 mmps
+== c8 r1 345 cpu_host_memory mr 23:11:59
+   rc=0 6s handler=CPU_with_host_memory_backend value=28.8665 mmps
+== c9 r1 345 cpu_host_memory pl 23:12:08
+   rc=0 5s handler=CPU_with_host_memory_backend value=12896 p50_ns
+== c10 r1 372 gpu aq 23:12:15
+   rc=0 9s handler=GPU value=245.8915 mmps
+== c11 r1 372 gpu mr 23:12:26
+   rc=0 6s handler=GPU value=254.1990 mmps
+== c12 r1 372 gpu pl 23:12:34
+   rc=0 6s handler=GPU value=10944 p50_ns
+== c13 r1 372 cpu aq 23:12:42
+   rc=0 8s handler=CPU_with_gdrcopy_backend value=245.3637 mmps
+== c14 r1 372 cpu mr 23:12:52
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=255.0301 mmps
+== c15 r1 372 cpu pl 23:13:00
+   rc=0 5s handler=CPU_with_gdrcopy_backend value=13504 p50_ns
+== c16 r1 372 cpu_host_memory aq 23:13:09
+   rc=0 8s handler=CPU_with_host_memory_backend value=246.3306 mmps
+== c17 r1 372 cpu_host_memory mr 23:13:19
+   rc=0 6s handler=CPU_with_host_memory_backend value=169.8719 mmps
+== c18 r1 372 cpu_host_memory pl 23:13:28
+   rc=0 5s handler=CPU_with_host_memory_backend value=11296 p50_ns
+== c19 r2 345 cpu aq 23:13:36
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=245.3877 mmps
+== c20 r2 345 cpu mr 23:13:44
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=258.5583 mmps
+== c21 r2 345 cpu pl 23:13:52
+   rc=0 5s handler=CPU_with_gdrcopy_backend value=20256 p50_ns
+== c22 r2 345 cpu_host_memory aq 23:14:00
+   rc=0 6s handler=CPU_with_host_memory_backend value=92.0928 mmps
+== c23 r2 345 cpu_host_memory mr 23:14:09
+   rc=0 6s handler=CPU_with_host_memory_backend value=20.5483 mmps
+== c24 r2 345 cpu_host_memory pl 23:14:17
+   rc=0 6s handler=CPU_with_host_memory_backend value=13088 p50_ns
+== c25 r2 345 gpu aq 23:14:25
+   rc=0 6s handler=GPU value=245.6024 mmps
+== c26 r2 345 gpu mr 23:14:34
+   rc=0 5s handler=GPU value=258.4416 mmps
+== c27 r2 345 gpu pl 23:14:41
+   rc=0 5s handler=GPU value=11808 p50_ns
+== c28 r2 372 cpu aq 23:14:49
+   rc=0 8s handler=CPU_with_gdrcopy_backend value=245.4114 mmps
+== c29 r2 372 cpu mr 23:15:00
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=255.8758 mmps
+== c30 r2 372 cpu pl 23:15:08
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=13440 p50_ns
+== c31 r2 372 cpu_host_memory aq 23:15:16
+   rc=0 8s handler=CPU_with_host_memory_backend value=246.2754 mmps
+== c32 r2 372 cpu_host_memory mr 23:15:26
+   rc=0 7s handler=CPU_with_host_memory_backend value=171.3235 mmps
+== c33 r2 372 cpu_host_memory pl 23:15:35
+   rc=0 6s handler=CPU_with_host_memory_backend value=11328 p50_ns
+== c34 r2 372 gpu aq 23:15:43
+   rc=0 8s handler=GPU value=245.8248 mmps
+== c35 r2 372 gpu mr 23:15:53
+   rc=0 6s handler=GPU value=253.4568 mmps
+== c36 r2 372 gpu pl 23:16:02
+   rc=0 5s handler=GPU value=10880 p50_ns
+== c37 r3 345 cpu_host_memory aq 23:16:10
+   rc=0 6s handler=CPU_with_host_memory_backend value=87.1181 mmps
+== c38 r3 345 cpu_host_memory mr 23:16:19
+   rc=0 6s handler=CPU_with_host_memory_backend value=20.5137 mmps
+== c39 r3 345 cpu_host_memory pl 23:16:27
+   rc=0 6s handler=CPU_with_host_memory_backend value=12416 p50_ns
+== c40 r3 345 gpu aq 23:16:35
+   rc=0 6s handler=GPU value=245.5356 mmps
+== c41 r3 345 gpu mr 23:16:44
+   rc=0 5s handler=GPU value=258.7045 mmps
+== c42 r3 345 gpu pl 23:16:51
+   rc=0 6s handler=GPU value=11776 p50_ns
+== c43 r3 345 cpu aq 23:16:59
+   rc=124 300s handler=none value=na mmps
+== c44 r3 345 cpu mr 23:22:02
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=258.5177 mmps
+== c45 r3 345 cpu pl 23:22:10
+   rc=0 5s handler=CPU_with_gdrcopy_backend value=15648 p50_ns
+== c46 r3 372 cpu_host_memory aq 23:22:18
+   rc=0 8s handler=CPU_with_host_memory_backend value=246.4288 mmps
+== c47 r3 372 cpu_host_memory mr 23:22:29
+   rc=0 6s handler=CPU_with_host_memory_backend value=165.1290 mmps
+== c48 r3 372 cpu_host_memory pl 23:22:37
+   rc=0 6s handler=CPU_with_host_memory_backend value=11328 p50_ns
+== c49 r3 372 gpu aq 23:22:45
+   rc=124 301s handler=none value=na mmps
+== c50 r3 372 gpu mr 23:27:48
+   rc=124 300s handler=none value=na mmps
+== c51 r3 372 gpu pl 23:32:50
+   rc=0 6s handler=GPU value=10880 p50_ns
+== c52 r3 372 cpu aq 23:32:59
+   rc=0 8s handler=CPU_with_gdrcopy_backend value=245.3700 mmps
+== c53 r3 372 cpu mr 23:33:09
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=254.7423 mmps
+== c54 r3 372 cpu pl 23:33:18
+   rc=0 6s handler=CPU_with_gdrcopy_backend value=13472 p50_ns
+== H2 preflight done 2026-09-15T23:33:26Z

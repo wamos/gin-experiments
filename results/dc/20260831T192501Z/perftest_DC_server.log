@@ -1,0 +1,25 @@
+ WARNING: BW peak won't be measured in this run.
+
+************************************
+* Waiting for client to connect... *
+************************************
+---------------------------------------------------------------------------------------
+                    RDMA_Write BW Test
+ Dual-port       : OFF		Device         : mlx5_0
+ Number of qps   : 1		Transport type : IB
+ Connection type : DC		Using SRQ      : ON
+ PCIe relax order: ON
+ ibv_wr* API     : ON
+ CQ Moderation   : 100
+ Mtu             : 4096[B]
+ Link type       : IB
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0x7d4 QPN 0x52e1 PSN 0xf130bf RKey 0x0c6100 VAddr 0x0055b1ac2f0000 SRQn 0x0052e0
+ remote address: LID 0x7c0 QPN 0x510a PSN 0x9995b0 RKey 0x0c5200 VAddr 0x00559f0f006000 SRQn 00000000
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[MiB/sec]    BW average[MiB/sec]   MsgRate[Mpps]
+ 8          200000           0.00               20.36  		     2.668918
+---------------------------------------------------------------------------------------

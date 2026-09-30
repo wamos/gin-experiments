@@ -1,0 +1,65 @@
+diff --git a/ep/include/common.hpp b/ep/include/common.hpp
+index 8506510..a02bab9 100644
+--- a/ep/include/common.hpp
++++ b/ep/include/common.hpp
+@@ -65,8 +65,12 @@ static constexpr int kMaxMRChunks = 128;
+ // imm for reordering buffer sequence tracking.
+ #define kMaxInflightLowLatency 32
+ #define kMaxInflightNormal 8
++#ifndef kChannelPerProxy
+ #define kChannelPerProxy 8
++#endif
++#ifndef kNumProxyThs
+ #define kNumProxyThs 4
++#endif
+ // NCCL EFA plugin default: 8 MB mimicing (512KB*16)
+ // NCCL IB net.cc default: 2 MB (128KB*16)
+ #define kMaxInflightBytes SIZE_MAX
+diff --git a/ep/src/proxy.cpp b/ep/src/proxy.cpp
+index beb513e..16d702d 100644
+--- a/ep/src/proxy.cpp
++++ b/ep/src/proxy.cpp
+@@ -44,8 +44,15 @@ static std::string shm_name_for_barrier(std::string const& ip,
+   // thread_idx 0..N-1) would collide on /dev/shm and corrupt each other's
+   // LocalBarrier counters.
+   uid_t uid = getuid();
+-  return "/uccl_barrier_" + ip + "_uid" + std::to_string(uid) +
+-         (use_normal_mode ? "_ht" : "_ll") + "_th" + std::to_string(thread_idx);
++  std::string name = "/uccl_barrier_" + ip + "_uid" + std::to_string(uid) +
++                     (use_normal_mode ? "_ht" : "_ll") + "_th" + std::to_string(thread_idx);
++#ifdef UCCL_BENCH_ISOLATED_BARRIERS
++  // The standalone benchmark requires one MPI rank per node. Its local
++  // barriers need no cross-process attachment; fail closed on stale PID reuse.
++  name.insert(1, "gb200bench_");
++  name += "_gb200pid" + std::to_string(getpid());
++#endif
++  return name;
+ }
+ 
+ LocalBarrier* map_local_barrier_shm(std::string const& name, bool* out_owner) {
+@@ -62,6 +69,12 @@ LocalBarrier* map_local_barrier_shm(std::string const& name, bool* out_owner) {
+       return nullptr;
+     }
+   } else {
++#ifdef UCCL_BENCH_ISOLATED_BARRIERS
++    if (errno == EEXIST) {
++      fprintf(stderr, "Refusing existing benchmark barrier: %s\n", name.c_str());
++      return nullptr;
++    }
++#endif
+     if (errno != EEXIST) {
+       perror("shm_open");
+       return nullptr;
+diff --git a/include/util/pause.h b/include/util/pause.h
+index ccd9712..7180247 100644
+--- a/include/util/pause.h
++++ b/include/util/pause.h
+@@ -7,7 +7,7 @@ extern "C" {
+ #if defined(__x86_64__)
+ #include <immintrin.h>
+ #elif defined(__aarch64__) || defined(_M_ARM64)
+-#include <arm_acle.h>
++// Arm uses inline asm below; omit unused ACLE intrinsics (NVCC symbol collision).
+ #else
+ static_assert(false,
+               "Unsupported architecture, please add the pause intrinsic for "

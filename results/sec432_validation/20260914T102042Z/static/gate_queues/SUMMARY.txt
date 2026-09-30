@@ -1,0 +1,5 @@
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_inst_O3 md5 17f3a3cf5ad2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 28 kernels, 28 gate rows, 0 FAIL

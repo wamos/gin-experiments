@@ -1,0 +1,7 @@
+cell,rep,pair,stack,cfg,mode,when,host,ibdev,xmit_pkts,rcv_pkts
+1,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,pre,kolyoz58,mlx5_0,271037582828,341160111461
+1,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,pre,kolyoz59,mlx5_0,1081478664159,1035738730247
+1,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,post,kolyoz58,mlx5_0,271037604467,341160133208
+1,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,post,kolyoz59,mlx5_0,1081478686696,1035738752607
+2,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,pre,kolyoz58,mlx5_0,271037604812,341160133553
+2,1,kolyoz58-kolyoz59,minigda,inline8,o0p0,pre,kolyoz59,mlx5_0,1081478687056,1035738752967

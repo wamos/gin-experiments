@@ -1,0 +1,157 @@
+diff --git a/include/mscclpp/core.hpp b/include/mscclpp/core.hpp
+index a0c9f749..c1b532e2 100644
+--- a/include/mscclpp/core.hpp
++++ b/include/mscclpp/core.hpp
+@@ -639,7 +639,7 @@ class Connection {
+   /// @param src The source RegisteredMemory.
+   /// @param srcOffset The offset in bytes from the start of the source RegisteredMemory.
+   /// @param size The number of bytes to write.
+-  void write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset, uint64_t size);
++  void write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset, uint64_t size);
+ 
+   /// Update an 8-byte value in a destination RegisteredMemory and synchronize the change with the remote process.
+   ///
+@@ -647,7 +647,7 @@ class Connection {
+   /// @param dstOffset The offset in bytes from the start of the destination RegisteredMemory.
+   /// @param src A pointer to the value to update.
+   /// @param newValue The new value to write.
+-  void updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue);
++  void updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue);
+ 
+   /// Flush any pending writes to the remote process.
+   /// @param timeoutUsec Timeout in microseconds. Default: -1 (no timeout)
+diff --git a/src/core/connection.cc b/src/core/connection.cc
+index e01c4a6e..dfaed928 100644
+--- a/src/core/connection.cc
++++ b/src/core/connection.cc
+@@ -21,7 +21,7 @@
+ 
+ namespace mscclpp {
+ 
+-static void validateTransport(RegisteredMemory mem, Transport transport, uint64_t offset = 0, uint64_t size = 0) {
++static void validateTransport(const RegisteredMemory& mem, Transport transport, uint64_t offset = 0, uint64_t size = 0) {
+   if (!mem.transports().has(transport)) {
+     THROW(CONN, Error, ErrorCode::InvalidUsage, "RegisteredMemory does not support this transport");
+   }
+@@ -58,12 +58,12 @@ MSCCLPP_API_CPP int BaseConnection::getMaxWriteQueueSize() const { return maxWri
+ 
+ Connection::Connection(std::shared_ptr<BaseConnection> impl) : impl_(impl) {}
+ 
+-MSCCLPP_API_CPP void Connection::write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src,
++MSCCLPP_API_CPP void Connection::write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src,
+                                        uint64_t srcOffset, uint64_t size) {
+   impl_->write(dst, dstOffset, src, srcOffset, size);
+ }
+ 
+-MSCCLPP_API_CPP void Connection::updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src,
++MSCCLPP_API_CPP void Connection::updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src,
+                                                uint64_t newValue) {
+   impl_->updateAndSync(dst, dstOffset, src, newValue);
+ }
+@@ -135,7 +135,7 @@ Transport CudaIpcConnection::transport() const { return Transport::CudaIpc; }
+ 
+ Transport CudaIpcConnection::remoteTransport() const { return Transport::CudaIpc; }
+ 
+-void CudaIpcConnection::write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++void CudaIpcConnection::write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+                               uint64_t size) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_CUDA_IPC_WRITE_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_CUDA_IPC_WRITE_ENTRY, uint32_t(size), 0, *NpKit::GetCpuTimestamp(), 0);
+@@ -156,7 +156,7 @@ void CudaIpcConnection::write(RegisteredMemory dst, uint64_t dstOffset, Register
+ #endif
+ }
+ 
+-void CudaIpcConnection::updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
++void CudaIpcConnection::updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_CUDA_IPC_UPDATE_AND_SYNC_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_CUDA_IPC_UPDATE_AND_SYNC_ENTRY, 0, 0, *NpKit::GetCpuTimestamp(), 0);
+ #endif
+@@ -375,7 +375,7 @@ void IBConnection::stopSignalForwarding() {
+   INFO(CONN, "IBConnection stopSignalForwarding");
+ }
+ 
+-void IBConnection::write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++void IBConnection::write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+                          uint64_t size) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_IB_WRITE_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_IB_WRITE_ENTRY, uint32_t(size), 0, *NpKit::GetCpuTimestamp(), 0);
+@@ -408,7 +408,7 @@ void IBConnection::write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMem
+ #endif
+ }
+ 
+-void IBConnection::updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
++void IBConnection::updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_IB_UPDATE_AND_SYNC_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_IB_UPDATE_AND_SYNC_ENTRY, 0, 0, *NpKit::GetCpuTimestamp(), 0);
+ #endif
+@@ -574,7 +574,7 @@ Transport EthernetConnection::transport() const { return Transport::Ethernet; }
+ 
+ Transport EthernetConnection::remoteTransport() const { return Transport::Ethernet; }
+ 
+-void EthernetConnection::write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++void EthernetConnection::write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+                                uint64_t size) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_ETH_WRITE_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_ETH_WRITE_ENTRY, uint32_t(size), 0, *NpKit::GetCpuTimestamp(), 0);
+@@ -617,7 +617,7 @@ void EthernetConnection::write(RegisteredMemory dst, uint64_t dstOffset, Registe
+ #endif
+ }
+ 
+-void EthernetConnection::updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
++void EthernetConnection::updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) {
+ #if defined(ENABLE_NPKIT) && defined(ENABLE_NPKIT_EVENT_CONN_ETH_UPDATE_AND_SYNC_ENTRY)
+   NpKit::CollectCpuEvent(NPKIT_EVENT_CONN_ETH_UPDATE_AND_SYNC_ENTRY, 0, 0, *NpKit::GetCpuTimestamp(), 0);
+ #endif
+diff --git a/src/core/include/connection.hpp b/src/core/include/connection.hpp
+index eda4b3ef..0b85e4b8 100644
+--- a/src/core/include/connection.hpp
++++ b/src/core/include/connection.hpp
+@@ -30,10 +30,10 @@ class BaseConnection {
+ 
+   virtual ~BaseConnection() = default;
+ 
+-  virtual void write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++  virtual void write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+                      uint64_t size) = 0;
+ 
+-  virtual void updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) = 0;
++  virtual void updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) = 0;
+ 
+   virtual void flush(int64_t timeoutUsec = -1) = 0;
+ 
+@@ -110,9 +110,9 @@ class CudaIpcConnection : public BaseConnection {
+ 
+   Transport remoteTransport() const override;
+ 
+-  void write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++  void write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+              uint64_t size) override;
+-  void updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
++  void updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
+ 
+   void flush(int64_t timeoutUsec) override;
+ };
+@@ -166,9 +166,9 @@ class IBConnection : public BaseConnection {
+ 
+   Transport remoteTransport() const override;
+ 
+-  void write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++  void write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+              uint64_t size) override;
+-  void updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
++  void updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
+ 
+   void flush(int64_t timeoutUsec) override;
+ 
+@@ -200,9 +200,9 @@ class EthernetConnection : public BaseConnection {
+ 
+   Transport remoteTransport() const override;
+ 
+-  void write(RegisteredMemory dst, uint64_t dstOffset, RegisteredMemory src, uint64_t srcOffset,
++  void write(const RegisteredMemory& dst, uint64_t dstOffset, const RegisteredMemory& src, uint64_t srcOffset,
+              uint64_t size) override;
+-  void updateAndSync(RegisteredMemory dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
++  void updateAndSync(const RegisteredMemory& dst, uint64_t dstOffset, uint64_t* src, uint64_t newValue) override;
+ 
+   void flush(int64_t timeoutUsec) override;
+ };

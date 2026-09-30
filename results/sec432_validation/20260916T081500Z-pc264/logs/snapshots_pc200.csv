@@ -1,0 +1,576 @@
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_0,19854794593,11876972524,927316510770,254944482578
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_1,261464711,211647985,148223692850,148383709041
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_4,263129767,215474310,150982366613,149394124426
+pre_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_5,260510131,209930104,147206875414,146993104682
+pre_pc200_mgda_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.27 W
+pre_pc200_mgda_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.81 W
+pre_pc200_mgda_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 42, 75.20 W
+pre_pc200_mgda_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.64 W
+pre_pc200_mgda_lean_O3_p1,kolyoz59,load,0.39 1.11 1.02
+pre_pc200_mgda_lean_O3_p1,kolyoz59,top,16.0,root,slurmstepd
+pre_pc200_mgda_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p1,kolyoz59,top,1.0,user,bash
+pre_pc200_mgda_lean_O3_p1,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p1,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_0,10965633370,18934623592,248895311961,914275515933
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_1,210273877,264261939,148285723974,148968838249
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_4,211724122,268486197,149170730938,150072757229
+pre_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_5,210149244,258212401,145141142278,146828842258
+pre_pc200_mgda_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.85 W
+pre_pc200_mgda_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 78.03 W
+pre_pc200_mgda_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.74 W
+pre_pc200_mgda_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.46 W
+pre_pc200_mgda_lean_O3_p1,kolyoz58,load,0.40 1.10 1.01
+pre_pc200_mgda_lean_O3_p1,kolyoz58,top,15.5,root,slurmstepd
+pre_pc200_mgda_lean_O3_p1,kolyoz58,top,1.5,user,bash
+pre_pc200_mgda_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p1,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_0,19855198740,11877377396,927322281563,254950435525
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_1,261464723,211648565,148223693714,148383729417
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_4,263129779,215474890,150982367477,149394144802
+post_pc200_mgda_lean_O3_p1,kolyoz59,nic,mlx5_5,260510143,209930684,147206876278,146993125058
+post_pc200_mgda_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.77 W
+post_pc200_mgda_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.06 W
+post_pc200_mgda_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.42 W
+post_pc200_mgda_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 74.96 W
+post_pc200_mgda_lean_O3_p1,kolyoz59,load,0.25 0.74 0.89
+post_pc200_mgda_lean_O3_p1,kolyoz59,top,17.0,root,slurmstepd
+post_pc200_mgda_lean_O3_p1,kolyoz59,top,7.0,user,ps
+post_pc200_mgda_lean_O3_p1,kolyoz59,top,2.1,root,systemd
+post_pc200_mgda_lean_O3_p1,kolyoz59,top,1.5,user,bash
+post_pc200_mgda_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_0,10966037508,18935028466,248901082055,914281468244
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_1,210273889,264262519,148285724838,148968858625
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_4,211724134,268486777,149170731802,150072777605
+post_pc200_mgda_lean_O3_p1,kolyoz58,nic,mlx5_5,210149256,258212981,145141143142,146828862634
+post_pc200_mgda_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 74.93 W
+post_pc200_mgda_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.24 W
+post_pc200_mgda_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.83 W
+post_pc200_mgda_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.66 W
+post_pc200_mgda_lean_O3_p1,kolyoz58,load,0.12 0.71 0.87
+post_pc200_mgda_lean_O3_p1,kolyoz58,top,31.0,root,slurmstepd
+post_pc200_mgda_lean_O3_p1,kolyoz58,top,3.0,user,bash
+post_pc200_mgda_lean_O3_p1,kolyoz58,top,1.7,root,systemd
+post_pc200_mgda_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_0,19855201911,11877380570,927322575883,254950757650
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_1,261464723,211648565,148223693714,148383729417
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_4,263129779,215474890,150982367477,149394144802
+pre_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_5,260510143,209930684,147206876278,146993125058
+pre_pc200_372r_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 38, 74.60 W
+pre_pc200_372r_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.04 W
+pre_pc200_372r_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.40 W
+pre_pc200_372r_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 74.90 W
+pre_pc200_372r_lean_O3_p1,kolyoz59,load,0.31 0.75 0.89
+pre_pc200_372r_lean_O3_p1,kolyoz59,top,16.5,root,slurmstepd
+pre_pc200_372r_lean_O3_p1,kolyoz59,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p1,kolyoz59,top,1.4,root,systemd
+pre_pc200_372r_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p1,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_0,10966040691,18935031656,248901377148,914281798116
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_1,210273889,264262519,148285724838,148968858625
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_4,211724134,268486777,149170731802,150072777605
+pre_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_5,210149256,258212981,145141143142,146828862634
+pre_pc200_372r_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 74.90 W
+pre_pc200_372r_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.22 W
+pre_pc200_372r_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.78 W
+pre_pc200_372r_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.67 W
+pre_pc200_372r_lean_O3_p1,kolyoz58,load,0.19 0.72 0.87
+pre_pc200_372r_lean_O3_p1,kolyoz58,top,15.5,root,slurmstepd
+pre_pc200_372r_lean_O3_p1,kolyoz58,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p1,kolyoz58,top,1.1,root,systemd
+pre_pc200_372r_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_0,19855484951,11877668292,927327451613,254955703724
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_1,261464723,211648565,148223693714,148383729417
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_4,263129779,215474890,150982367477,149394144802
+post_pc200_372r_lean_O3_p1,kolyoz59,nic,mlx5_5,260510143,209930684,147206876278,146993125058
+post_pc200_372r_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.92 W
+post_pc200_372r_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.15 W
+post_pc200_372r_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.51 W
+post_pc200_372r_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.07 W
+post_pc200_372r_lean_O3_p1,kolyoz59,load,0.39 0.74 0.89
+post_pc200_372r_lean_O3_p1,kolyoz59,top,16.5,root,slurmstepd
+post_pc200_372r_lean_O3_p1,kolyoz59,top,1.5,user,bash
+post_pc200_372r_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p1,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p1,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_0,10966328370,18935314699,248906283982,914286703618
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_1,210273889,264262519,148285724838,148968858625
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_4,211724134,268486778,149170731802,150072777638
+post_pc200_372r_lean_O3_p1,kolyoz58,nic,mlx5_5,210149256,258212982,145141143142,146828862667
+post_pc200_372r_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 75.33 W
+post_pc200_372r_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 40, 77.55 W
+post_pc200_372r_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 40, 76.11 W
+post_pc200_372r_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 39, 75.91 W
+post_pc200_372r_lean_O3_p1,kolyoz58,load,0.29 0.71 0.87
+post_pc200_372r_lean_O3_p1,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_372r_lean_O3_p1,kolyoz58,top,1.5,user,bash
+post_pc200_372r_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p1,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_0,19855488114,11877671459,927327745543,254956025390
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_1,261464723,211648567,148223693714,148383729483
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_4,263129779,215474893,150982367477,149394144901
+pre_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_5,260510143,209930687,147206876278,146993125157
+pre_pc200_372i_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.85 W
+pre_pc200_372i_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 40, 75.35 W
+pre_pc200_372i_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.69 W
+pre_pc200_372i_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 40, 75.19 W
+pre_pc200_372i_lean_O3_p1,kolyoz59,load,0.39 0.74 0.89
+pre_pc200_372i_lean_O3_p1,kolyoz59,top,15.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p1,kolyoz59,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p1,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372i_lean_O3_p1,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_0,10966331532,18935317867,248906577835,914287025273
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_1,210273889,264262523,148285724838,148968858757
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_4,211724134,268486782,149170731802,150072777770
+pre_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_5,210149256,258212986,145141143142,146828862799
+pre_pc200_372i_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 75.37 W
+pre_pc200_372i_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 40, 77.64 W
+pre_pc200_372i_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 40, 76.26 W
+pre_pc200_372i_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 39, 76.05 W
+pre_pc200_372i_lean_O3_p1,kolyoz58,load,0.29 0.71 0.87
+pre_pc200_372i_lean_O3_p1,kolyoz58,top,15.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p1,kolyoz58,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_372i_lean_O3_p1,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_0,19855765745,11877952368,927332582504,254960915317
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_1,261464727,211648575,148223694002,148383729903
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_4,263129783,215474900,150982367765,149394145288
+post_pc200_372i_lean_O3_p1,kolyoz59,nic,mlx5_5,260510147,209930694,147206876566,146993125544
+post_pc200_372i_lean_O3_p1,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.38 W
+post_pc200_372i_lean_O3_p1,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.70 W
+post_pc200_372i_lean_O3_p1,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 75.14 W
+post_pc200_372i_lean_O3_p1,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.49 W
+post_pc200_372i_lean_O3_p1,kolyoz59,load,0.38 0.72 0.88
+post_pc200_372i_lean_O3_p1,kolyoz59,top,16.5,root,slurmstepd
+post_pc200_372i_lean_O3_p1,kolyoz59,top,1.5,user,bash
+post_pc200_372i_lean_O3_p1,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p1,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p1,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_0,10966612400,18935595504,248911436421,914291890831
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_1,210273893,264262529,148285725126,148968859111
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_4,211724138,268486787,149170732090,150072778091
+post_pc200_372i_lean_O3_p1,kolyoz58,nic,mlx5_5,210149260,258212991,145141143430,146828863120
+post_pc200_372i_lean_O3_p1,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.93 W
+post_pc200_372i_lean_O3_p1,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 78.01 W
+post_pc200_372i_lean_O3_p1,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.70 W
+post_pc200_372i_lean_O3_p1,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.42 W
+post_pc200_372i_lean_O3_p1,kolyoz58,load,0.37 0.71 0.87
+post_pc200_372i_lean_O3_p1,kolyoz58,top,16.0,root,slurmstepd
+post_pc200_372i_lean_O3_p1,kolyoz58,top,1.5,user,bash
+post_pc200_372i_lean_O3_p1,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p1,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p1,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_0,19855768938,11877955563,927332877919,254961238402
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_1,261464727,211648575,148223694002,148383729903
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_4,263129783,215474900,150982367765,149394145288
+pre_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_5,260510147,209930694,147206876566,146993125544
+pre_pc200_372i_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.30 W
+pre_pc200_372i_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.82 W
+pre_pc200_372i_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 75.17 W
+pre_pc200_372i_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.59 W
+pre_pc200_372i_lean_O3_p2,kolyoz59,load,0.35 0.71 0.87
+pre_pc200_372i_lean_O3_p2,kolyoz59,top,16.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p2,kolyoz59,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372i_lean_O3_p2,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_0,10966615607,18935598713,248911732529,914292214609
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_1,210273893,264262529,148285725126,148968859111
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_4,211724138,268486787,149170732090,150072778091
+pre_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_5,210149260,258212991,145141143430,146828863120
+pre_pc200_372i_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.97 W
+pre_pc200_372i_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 78.06 W
+pre_pc200_372i_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.74 W
+pre_pc200_372i_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.49 W
+pre_pc200_372i_lean_O3_p2,kolyoz58,load,0.34 0.70 0.86
+pre_pc200_372i_lean_O3_p2,kolyoz58,top,14.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p2,kolyoz58,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_372i_lean_O3_p2,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_0,19856046688,11878236333,927337715345,254966126891
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_1,261464727,211648575,148223694002,148383729903
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_4,263129783,215474900,150982367765,149394145288
+post_pc200_372i_lean_O3_p2,kolyoz59,nic,mlx5_5,260510147,209930694,147206876566,146993125544
+post_pc200_372i_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.45 W
+post_pc200_372i_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.82 W
+post_pc200_372i_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 42, 75.19 W
+post_pc200_372i_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.68 W
+post_pc200_372i_lean_O3_p2,kolyoz59,load,0.49 0.73 0.88
+post_pc200_372i_lean_O3_p2,kolyoz59,top,17.0,root,slurmstepd
+post_pc200_372i_lean_O3_p2,kolyoz59,top,8.5,root,systemd
+post_pc200_372i_lean_O3_p2,kolyoz59,top,1.5,user,bash
+post_pc200_372i_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_0,10966896343,18935876471,248916589759,914297081556
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_1,210273893,264262529,148285725126,148968859111
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_4,211724138,268486787,149170732090,150072778091
+post_pc200_372i_lean_O3_p2,kolyoz58,nic,mlx5_5,210149260,258212991,145141143430,146828863120
+post_pc200_372i_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.93 W
+post_pc200_372i_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 78.03 W
+post_pc200_372i_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.74 W
+post_pc200_372i_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.48 W
+post_pc200_372i_lean_O3_p2,kolyoz58,load,0.41 0.70 0.86
+post_pc200_372i_lean_O3_p2,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_372i_lean_O3_p2,kolyoz58,top,4.2,root,systemd
+post_pc200_372i_lean_O3_p2,kolyoz58,top,1.5,user,bash
+post_pc200_372i_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_0,19856049857,11878239504,927338009570,254966448788
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_1,261464727,211648575,148223694002,148383729903
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_4,263129783,215474900,150982367765,149394145288
+pre_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_5,260510147,209930694,147206876566,146993125544
+pre_pc200_372r_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.23 W
+pre_pc200_372r_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.71 W
+pre_pc200_372r_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 75.09 W
+pre_pc200_372r_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.56 W
+pre_pc200_372r_lean_O3_p2,kolyoz59,load,0.53 0.73 0.88
+pre_pc200_372r_lean_O3_p2,kolyoz59,top,16.5,root,slurmstepd
+pre_pc200_372r_lean_O3_p2,kolyoz59,top,2.8,root,systemd
+pre_pc200_372r_lean_O3_p2,kolyoz59,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_0,10966899504,18935879634,248916883588,914297403057
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_1,210273893,264262529,148285725126,148968859111
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_4,211724138,268486787,149170732090,150072778091
+pre_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_5,210149260,258212991,145141143430,146828863120
+pre_pc200_372r_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.76 W
+pre_pc200_372r_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 77.96 W
+pre_pc200_372r_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.63 W
+pre_pc200_372r_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.37 W
+pre_pc200_372r_lean_O3_p2,kolyoz58,load,0.62 0.74 0.87
+pre_pc200_372r_lean_O3_p2,kolyoz58,top,15.0,root,slurmstepd
+pre_pc200_372r_lean_O3_p2,kolyoz58,top,2.1,root,systemd
+pre_pc200_372r_lean_O3_p2,kolyoz58,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_0,19856332817,11878526815,927342883181,254971384595
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_1,261464727,211648612,148223694002,148383731124
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_4,263129783,215474937,150982367765,149394146509
+post_pc200_372r_lean_O3_p2,kolyoz59,nic,mlx5_5,260510147,209930731,147206876566,146993126765
+post_pc200_372r_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 40, 74.95 W
+post_pc200_372r_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 40, 75.38 W
+post_pc200_372r_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.75 W
+post_pc200_372r_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 40, 75.31 W
+post_pc200_372r_lean_O3_p2,kolyoz59,load,0.67 0.76 0.88
+post_pc200_372r_lean_O3_p2,kolyoz59,top,16.5,root,slurmstepd
+post_pc200_372r_lean_O3_p2,kolyoz59,top,1.5,user,bash
+post_pc200_372r_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p2,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_0,10967186758,18936162724,248921786890,914302310429
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_1,210273893,264262638,148285725126,148968862708
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_4,211724138,268486896,149170732090,150072781688
+post_pc200_372r_lean_O3_p2,kolyoz58,nic,mlx5_5,210149260,258213100,145141143430,146828866717
+post_pc200_372r_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 75.27 W
+post_pc200_372r_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 40, 77.54 W
+post_pc200_372r_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 40, 76.14 W
+post_pc200_372r_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 39, 75.96 W
+post_pc200_372r_lean_O3_p2,kolyoz58,load,0.67 0.74 0.87
+post_pc200_372r_lean_O3_p2,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_372r_lean_O3_p2,kolyoz58,top,1.5,user,bash
+post_pc200_372r_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p2,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_0,19856335988,11878530121,927343177507,254971710980
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_1,261464727,211648745,148223694002,148383735513
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_4,263129783,215475070,150982367765,149394150898
+pre_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_5,260510147,209930875,147206876566,146993131517
+pre_pc200_mgda_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.90 W
+pre_pc200_mgda_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.28 W
+pre_pc200_mgda_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.65 W
+pre_pc200_mgda_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.17 W
+pre_pc200_mgda_lean_O3_p2,kolyoz59,load,0.62 0.74 0.88
+pre_pc200_mgda_lean_O3_p2,kolyoz59,top,16.5,root,slurmstepd
+pre_pc200_mgda_lean_O3_p2,kolyoz59,top,1.5,user,bash
+pre_pc200_mgda_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p2,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_0,10967189920,18936165996,248922080743,914302635516
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_1,210273893,264262746,148285725126,148968866272
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_4,211724138,268487004,149170732090,150072785252
+pre_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_5,210149260,258213208,145141143430,146828870281
+pre_pc200_mgda_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 75.22 W
+pre_pc200_mgda_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.44 W
+pre_pc200_mgda_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 76.01 W
+pre_pc200_mgda_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 39, 75.91 W
+pre_pc200_mgda_lean_O3_p2,kolyoz58,load,0.62 0.73 0.87
+pre_pc200_mgda_lean_O3_p2,kolyoz58,top,15.5,root,slurmstepd
+pre_pc200_mgda_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p2,kolyoz58,top,1.0,user,bash
+pre_pc200_mgda_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p2,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_0,19856739478,11878933730,927348893562,254977462073
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_1,261464731,211648849,148223694290,148383739293
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_4,263129787,215475174,150982368053,149394154678
+post_pc200_mgda_lean_O3_p2,kolyoz59,nic,mlx5_5,260510151,209930968,147206876854,146993134934
+post_pc200_mgda_lean_O3_p2,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.71 W
+post_pc200_mgda_lean_O3_p2,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.07 W
+post_pc200_mgda_lean_O3_p2,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.45 W
+post_pc200_mgda_lean_O3_p2,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.01 W
+post_pc200_mgda_lean_O3_p2,kolyoz59,load,0.56 0.72 0.87
+post_pc200_mgda_lean_O3_p2,kolyoz59,top,17.0,root,slurmstepd
+post_pc200_mgda_lean_O3_p2,kolyoz59,top,1.5,user,bash
+post_pc200_mgda_lean_O3_p2,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p2,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_mgda_lean_O3_p2,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_0,10967593424,18936569575,248927797101,914308386134
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_1,210273897,264262803,148285725414,148968868501
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_4,211724142,268487061,149170732378,150072787481
+post_pc200_mgda_lean_O3_p2,kolyoz58,nic,mlx5_5,210149264,258213265,145141143718,146828872510
+post_pc200_mgda_lean_O3_p2,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 75.04 W
+post_pc200_mgda_lean_O3_p2,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.25 W
+post_pc200_mgda_lean_O3_p2,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.87 W
+post_pc200_mgda_lean_O3_p2,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.72 W
+post_pc200_mgda_lean_O3_p2,kolyoz58,load,0.55 0.71 0.86
+post_pc200_mgda_lean_O3_p2,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_mgda_lean_O3_p2,kolyoz58,top,1.5,user,bash
+post_pc200_mgda_lean_O3_p2,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p2,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_mgda_lean_O3_p2,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_0,19856742643,11878936897,927349187591,254977783772
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648849,148223694290,148383739293
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475174,150982368053,149394154678
+pre_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930968,147206876854,146993134934
+pre_pc200_372r_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.65 W
+pre_pc200_372r_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.08 W
+pre_pc200_372r_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.43 W
+pre_pc200_372r_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 74.98 W
+pre_pc200_372r_lean_O3_p3,kolyoz59,load,0.59 0.73 0.87
+pre_pc200_372r_lean_O3_p3,kolyoz59,top,16.0,root,slurmstepd
+pre_pc200_372r_lean_O3_p3,kolyoz59,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_0,10967596585,18936572738,248928090932,914308707635
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_1,210273897,264262803,148285725414,148968868501
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_4,211724142,268487061,149170732378,150072787481
+pre_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_5,210149264,258213265,145141143718,146828872639
+pre_pc200_372r_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 74.98 W
+pre_pc200_372r_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.30 W
+pre_pc200_372r_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.79 W
+pre_pc200_372r_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.70 W
+pre_pc200_372r_lean_O3_p3,kolyoz58,load,0.50 0.70 0.85
+pre_pc200_372r_lean_O3_p3,kolyoz58,top,15.5,root,slurmstepd
+pre_pc200_372r_lean_O3_p3,kolyoz58,top,1.5,user,bash
+pre_pc200_372r_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372r_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_372r_lean_O3_p3,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_0,19857025615,11879224380,927354060369,254982719039
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648850,148223694290,148383739422
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475175,150982368053,149394154807
+post_pc200_372r_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930969,147206876854,146993135063
+post_pc200_372r_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.72 W
+post_pc200_372r_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.10 W
+post_pc200_372r_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 39, 74.44 W
+post_pc200_372r_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 74.98 W
+post_pc200_372r_lean_O3_p3,kolyoz59,load,0.61 0.73 0.87
+post_pc200_372r_lean_O3_p3,kolyoz59,top,16.5,root,slurmstepd
+post_pc200_372r_lean_O3_p3,kolyoz59,top,1.5,user,bash
+post_pc200_372r_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_0,10967884019,18936855703,248932993368,914313609295
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_1,210273897,264262804,148285725414,148968868630
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_4,211724142,268487062,149170732378,150072787610
+post_pc200_372r_lean_O3_p3,kolyoz58,nic,mlx5_5,210149264,258213266,145141143718,146828872639
+post_pc200_372r_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 39, 75.04 W
+post_pc200_372r_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.35 W
+post_pc200_372r_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 39, 75.88 W
+post_pc200_372r_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 38, 75.75 W
+post_pc200_372r_lean_O3_p3,kolyoz58,load,0.54 0.70 0.85
+post_pc200_372r_lean_O3_p3,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_372r_lean_O3_p3,kolyoz58,top,1.5,user,bash
+post_pc200_372r_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372r_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372r_lean_O3_p3,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_0,19857028806,11879227573,927354355685,254983042025
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648850,148223694290,148383739422
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475175,150982368053,149394154807
+pre_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930969,147206876854,146993135192
+pre_pc200_372i_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 39, 74.69 W
+pre_pc200_372i_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 39, 75.12 W
+pre_pc200_372i_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 40, 74.49 W
+pre_pc200_372i_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 39, 75.07 W
+pre_pc200_372i_lean_O3_p3,kolyoz59,load,0.61 0.73 0.87
+pre_pc200_372i_lean_O3_p3,kolyoz59,top,16.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p3,kolyoz59,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_372i_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_0,10967887184,18936858871,248933287397,914313931123
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_1,210273897,264262805,148285725414,148968868759
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_4,211724142,268487063,149170732378,150072787739
+pre_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_5,210149264,258213267,145141143718,146828872768
+pre_pc200_372i_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 40, 75.16 W
+pre_pc200_372i_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 39, 77.43 W
+pre_pc200_372i_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 40, 76.02 W
+pre_pc200_372i_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 39, 75.88 W
+pre_pc200_372i_lean_O3_p3,kolyoz58,load,0.54 0.70 0.85
+pre_pc200_372i_lean_O3_p3,kolyoz58,top,16.0,root,slurmstepd
+pre_pc200_372i_lean_O3_p3,kolyoz58,top,8.5,root,systemd
+pre_pc200_372i_lean_O3_p3,kolyoz58,top,1.5,user,bash
+pre_pc200_372i_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_372i_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_0,19857306708,11879508719,927359194251,254987933506
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648857,148223694290,148383739749
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475182,150982368053,149394155134
+post_pc200_372i_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930976,147206876854,146993135390
+post_pc200_372i_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 40, 75.16 W
+post_pc200_372i_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 40, 75.65 W
+post_pc200_372i_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 75.00 W
+post_pc200_372i_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 40, 75.43 W
+post_pc200_372i_lean_O3_p3,kolyoz59,load,0.62 0.72 0.87
+post_pc200_372i_lean_O3_p3,kolyoz59,top,16.5,root,slurmstepd
+post_pc200_372i_lean_O3_p3,kolyoz59,top,1.5,user,bash
+post_pc200_372i_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_0,10968168330,18937136828,248938149402,914318801520
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_1,210273897,264262811,148285725414,148968868957
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_4,211724142,268487069,149170732378,150072787937
+post_pc200_372i_lean_O3_p3,kolyoz58,nic,mlx5_5,210149264,258213273,145141143718,146828872966
+post_pc200_372i_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.78 W
+post_pc200_372i_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 77.97 W
+post_pc200_372i_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.57 W
+post_pc200_372i_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.34 W
+post_pc200_372i_lean_O3_p3,kolyoz58,load,0.56 0.70 0.85
+post_pc200_372i_lean_O3_p3,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_372i_lean_O3_p3,kolyoz58,top,1.5,user,bash
+post_pc200_372i_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_372i_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_372i_lean_O3_p3,kolyoz58,top,0.4,root,NetworkManager
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_0,19857309877,11879511890,927359488478,254988255403
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648857,148223694290,148383739749
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475182,150982368053,149394155134
+pre_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930976,147206876854,146993135390
+pre_pc200_mgda_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.26 W
+pre_pc200_mgda_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.74 W
+pre_pc200_mgda_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 41, 75.09 W
+pre_pc200_mgda_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.55 W
+pre_pc200_mgda_lean_O3_p3,kolyoz59,load,0.57 0.71 0.86
+pre_pc200_mgda_lean_O3_p3,kolyoz59,top,16.0,root,slurmstepd
+pre_pc200_mgda_lean_O3_p3,kolyoz59,top,1.5,user,bash
+pre_pc200_mgda_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_0,10968171493,18937139993,248938443332,914319123120
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_1,210273897,264262811,148285725414,148968868957
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_4,211724144,268487070,149170732487,150072788009
+pre_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_5,210149264,258213273,145141143718,146828872966
+pre_pc200_mgda_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 41, 75.87 W
+pre_pc200_mgda_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 77.97 W
+pre_pc200_mgda_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.67 W
+pre_pc200_mgda_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.40 W
+pre_pc200_mgda_lean_O3_p3,kolyoz58,load,0.52 0.69 0.84
+pre_pc200_mgda_lean_O3_p3,kolyoz58,top,15.0,root,slurmstepd
+pre_pc200_mgda_lean_O3_p3,kolyoz58,top,1.5,user,bash
+pre_pc200_mgda_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+pre_pc200_mgda_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+pre_pc200_mgda_lean_O3_p3,kolyoz58,top,0.4,root,NetworkManager
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_0,19857713357,11879915386,927365204145,254994001596
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_1,261464731,211648857,148223694290,148383739749
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_4,263129787,215475182,150982368053,149394155134
+post_pc200_mgda_lean_O3_p3,kolyoz59,nic,mlx5_5,260510151,209930976,147206876854,146993135390
+post_pc200_mgda_lean_O3_p3,kolyoz59,gpu,0, 345 MHz, 0 %, 41, 75.22 W
+post_pc200_mgda_lean_O3_p3,kolyoz59,gpu,1, 345 MHz, 0 %, 41, 75.84 W
+post_pc200_mgda_lean_O3_p3,kolyoz59,gpu,2, 345 MHz, 0 %, 42, 75.19 W
+post_pc200_mgda_lean_O3_p3,kolyoz59,gpu,3, 345 MHz, 0 %, 41, 75.62 W
+post_pc200_mgda_lean_O3_p3,kolyoz59,load,0.66 0.72 0.86
+post_pc200_mgda_lean_O3_p3,kolyoz59,top,16.0,root,slurmstepd
+post_pc200_mgda_lean_O3_p3,kolyoz59,top,1.5,user,bash
+post_pc200_mgda_lean_O3_p3,kolyoz59,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p3,kolyoz59,top,0.6,prometh+,prometheus-node
+post_pc200_mgda_lean_O3_p3,kolyoz59,top,0.4,root,NetworkManager
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_0,10968574989,18937543514,248944159393,914324871469
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_1,210273901,264262815,148285725702,148968869245
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_2,0,0,0,0
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_3,0,0,0,0
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_4,211724148,268487074,149170732775,150072788297
+post_pc200_mgda_lean_O3_p3,kolyoz58,nic,mlx5_5,210149268,258213277,145141144006,146828873254
+post_pc200_mgda_lean_O3_p3,kolyoz58,gpu,0, 345 MHz, 0 %, 42, 75.93 W
+post_pc200_mgda_lean_O3_p3,kolyoz58,gpu,1, 345 MHz, 0 %, 41, 78.05 W
+post_pc200_mgda_lean_O3_p3,kolyoz58,gpu,2, 345 MHz, 0 %, 41, 76.71 W
+post_pc200_mgda_lean_O3_p3,kolyoz58,gpu,3, 345 MHz, 0 %, 40, 76.52 W
+post_pc200_mgda_lean_O3_p3,kolyoz58,load,0.55 0.68 0.84
+post_pc200_mgda_lean_O3_p3,kolyoz58,top,15.5,root,slurmstepd
+post_pc200_mgda_lean_O3_p3,kolyoz58,top,1.5,user,bash
+post_pc200_mgda_lean_O3_p3,kolyoz58,top,1.3,root,pmdalinux
+post_pc200_mgda_lean_O3_p3,kolyoz58,top,0.6,prometh+,prometheus-node
+post_pc200_mgda_lean_O3_p3,kolyoz58,top,0.4,root,NetworkManager

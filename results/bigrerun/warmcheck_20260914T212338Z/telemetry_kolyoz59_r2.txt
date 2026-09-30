@@ -1,0 +1,4 @@
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.1083 ON kolyoz59 CANCELLED AT 2026-09-15T00:56:43 ***
+1789423003.408481582 kolyoz59 gpu=32.0/x16 nic=32.0/x16 srun: error: kolyoz59: task 0: Killed

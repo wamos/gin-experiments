@@ -1,0 +1,62 @@
+{
+  "valid_cells": 384,
+  "complete_groups": 128,
+  "campaign_group_counts": {
+    "20260913-capacity": 12,
+    "20260913-capacity-gin-paper": 2,
+    "20260913-controls": 12,
+    "20260913-fifo": 12,
+    "20260913-load": 45,
+    "20260913-oneop-default": 27,
+    "20260913-scope": 18
+  },
+  "selections": {
+    "oneop": 27,
+    "capacity": 12,
+    "load": 45,
+    "payload": 0
+  },
+  "primary_gin_capacity": [
+    {
+      "workers": "1",
+      "discipline": "0",
+      "campaign": "20260913-capacity-gin-paper",
+      "completed_Mmsg_s": "3.434"
+    },
+    {
+      "workers": "4",
+      "discipline": "0",
+      "campaign": "20260913-capacity-gin-paper",
+      "completed_Mmsg_s": "11.8472"
+    }
+  ],
+  "output_hashes": {
+    "results/gb200/summary/README.md": "4766a1903e0f72021ec40645f43f68cf720c7e7f45fd7cec7bf1de46907dd432",
+    "results/gb200/summary/cells.csv": "b7b7b16d8a222c1fc262550e493508f68e0ad4af27106c59cab553d2d0d5addc",
+    "results/gb200/summary/groups.csv": "e9ee65a8351f7f107cc8b6e32c25db96c0d792eb6b2fda5720854b6b711c0544",
+    "results/gb200/summary/groups.json": "991404b1220f034362a980c0fdc26233fcf9ba53de6aaff60f3cffad7aeeec65",
+    "results/gb200/summary/load.png": "cbb963146eef5f1303a0114ee2f894e5b6a45e8d5af630d46a5ff057cc2581b9",
+    "results/gb200/summary/oneop.png": "0a9732f4827f21e468394ce3d6b399e5f9020e05a14e464e154103445594fbe1",
+    "results/gb200/paper-assets/README.md": "53ec84d56f141803765086baf8025143f690d89723d64e9e8f6bb60c59bb42d7",
+    "results/gb200/paper-assets/all_valid_groups.csv": "4afb9adf66c881a20cce89d746a27a0314e25d2ab8140689e422ca45efa4465b",
+    "results/gb200/paper-assets/capacity.csv": "67a816bb5cf793417695199e12af227d6b242b3a4e34f640b37efed493a11686",
+    "results/gb200/paper-assets/capacity.pdf": "1c66edfa8aee31eddcb5df071b67835f57abe2d7fc2e823945b881da4888582c",
+    "results/gb200/paper-assets/capacity.png": "d1f3627443e89c3ffee9ebcfda80ac1bdd0ea283e64d64853890a733deb113ce",
+    "results/gb200/paper-assets/capacity.tex": "ce43fc707328f1714dca01211c2e9a3cb62deb2d90a89ab649f9c5670b6f04fc",
+    "results/gb200/paper-assets/load.pdf": "9f04e1e8e4146fa841d9f9b478f176d0441b463c1bc94b2c10d95458a5526484",
+    "results/gb200/paper-assets/load.png": "8718b00f9aef69ee7f6b2358924220c717d586c4ee1b3007cf738fe5c3b7251b",
+    "results/gb200/paper-assets/load_rates.csv": "8f8c273e3ef3f934e8041999fccca09d95ee70f2b4828dcf4575451ffa53199b",
+    "results/gb200/paper-assets/load_rates.tex": "660c6204ae3434c27c4e4becb9253894ba0cb76d4fc1bfb35bdc637464533861",
+    "results/gb200/paper-assets/manifest.json": "64afff1cb4a2dfada49e927bf93feb6f34177341c0eae27e583caa3529a9319f",
+    "results/gb200/paper-assets/oneop.csv": "46361b9c970a4e0b6e6cf57529756d851d2f10e244675bc48512293e8187742a",
+    "results/gb200/paper-assets/oneop.pdf": "5a01f2b23b0c47c715c13a1b795536bc83e15ff487eb0be411e5048e5df651d8",
+    "results/gb200/paper-assets/oneop.png": "2d7ad16ac5238d28b8fd03dd06272c1776b04283a240453e809b48726246fa1c",
+    "results/gb200/paper-assets/oneop.tex": "ca26d18b524a1cb737293f43d9ba47aaa86b4e51e57aa8fd8339a1cb8fbb0557",
+    "results/gb200/paper-assets/payload.csv": "200bab8c02069bfd633ee95a8b747d70bb3b17b7548cdeaf58523183256980ee",
+    "results/gb200/paper-assets/payload.tex": "bb2a82ae6c8acd4f29dd670f11750c00653368afc1aacb5a66160e9b709d6bd6",
+    "results/gb200/paper-assets/skipped_groups.csv": "d9fb031533400d09b33f6a9cf3fa9b6797e2b4292514e2fc8c9a222f33fd43fc"
+  },
+  "visual_inspection": "Oneop, capacity, and load PNGs inspected; labels/legends and full ranges retained.",
+  "gpu_execution": false,
+  "source_edits": false
+}

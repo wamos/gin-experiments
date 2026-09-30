@@ -1,0 +1,27 @@
+--- a/Experiments/ucclep_bench.cu
++++ b/Experiments/ucclep_bench.cu
+@@ -35,7 +35,6 @@
+ #include <string>
+ #include <vector>
+ #include <algorithm>
+-#include <glob.h>
+ #include <unistd.h>
+ #include <dirent.h>
+ #include <cctype>
+@@ -345,9 +344,13 @@
+         if (!cfg.allow_oversub) { MPI_Finalize(); return 4; }
+     }
+ 
+-    /* stale local-barrier shm from crashed runs confuses proxy init */
+-    { glob_t g; if (!glob("/dev/shm/uccl_barrier_*", 0, nullptr, &g)) {
+-        for (size_t i = 0; i < g.gl_pathc; ++i) unlink(g.gl_pathv[i]); globfree(&g); } }
++#ifndef UCCL_BENCH_ISOLATED_BARRIERS
++#error This standalone GB200 candidate requires isolated library barriers.
++#endif
++    fprintf(stderr, "[bench] IPC local_barrier_namespace=per-process-pid pid=%ld cleanup=owned-only\n",
++            (long)getpid());
++    if (driver && is_latload)
++        fprintf(stderr, "[bench] BG_RATE_SEMANTICS=enqueued (not completed); exclude from matched completed-rate comparisons\n");
+ 
+     CUDACHECK(cudaSetDevice(0));
+ 

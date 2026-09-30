@@ -1,0 +1,25 @@
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(180): error: identifier "ncclGinGdakiGPUContext" is undefined
+      auto *gdaki=&((ncclGinGdakiGPUContext*)ctx.handle)[ctx.contextId];
+                     ^
+
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(180): error: expected an expression
+      auto *gdaki=&((ncclGinGdakiGPUContext*)ctx.handle)[ctx.contextId];
+                                            ^
+
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(180): error: expected a ")"
+      auto *gdaki=&((ncclGinGdakiGPUContext*)ctx.handle)[ctx.contextId];
+                                             ^
+
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(180): error: cannot deduce "auto" type
+      auto *gdaki=&((ncclGinGdakiGPUContext*)ctx.handle)[ctx.contextId];
+      ^
+
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(181): error: cannot deduce "auto" type
+      auto *qp=gdaki->gdqp+peer;
+      ^
+
+/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu(186): error: identifier "doca_gpu_dev_verbs_bswap32" is undefined
+      r[9]=doca_gpu_dev_verbs_bswap32(*qp->sq_dbrec);
+           ^
+
+6 errors detected in the compilation of "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914/gin_bench.cu".

@@ -1,0 +1,7 @@
+nvcc: Cuda compilation tools, release 13.0, V13.0.88
+deepep: v1.2.1-36-gdd758ca dd758caf451848bd150e1046af3d0a73e5fff38d version=__version__ = '2.1.0'
+nvshmem_inc: /home/user/Code/nvshmem-3.7.2/build/src/include
+nvidia_nccl_cu13-2.30.7.dist-info
+nvidia_nvshmem_cu13-3.4.5.dist-info
+torch-2.13.0+cu130.dist-info
+flags: -I/home/user/Code/DeepEP/deep_ep/include -I/home/user/Code/DeepEP/third-party/fmt/include  -I/arf/sw/lib/cuda/13.0/include/cccl -I/home/user/Code/nvshmem-3.7.2/build/src/include -I/home/user/Code/deepep-venv/lib/python3.12/site-packages/nvidia/nccl/include  -I/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/include -I/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/include/torch/csrc/api/include  -I/arf/sw/lib/cuda/13.0/include -I/home/user/Code/deepep-venv/include  -I/home/user/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/include/python3.12 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__  -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__  --expt-relaxed-constexpr --compiler-options -fPIC -O3 -Xcompiler -O3  --extended-lambda --diag-suppress=128,2417 -rdc=true  --ptxas-options=--register-usage-level=10 -DDISABLE_AGGRESSIVE_PTX_INSTRS  -DTORCH_API_INCLUDE_EXTENSION_H -DTORCH_EXTENSION_NAME=_C  -gencode=arch=compute_90,code=sm_90 -ccbin /arf/sw/comp/gcc/12.3/bin/gcc -std=c++20

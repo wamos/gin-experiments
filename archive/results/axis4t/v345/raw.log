@@ -1,0 +1,36 @@
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 1 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 2 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=4096 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=8192 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 8 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=16384 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 32 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=65536 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 1 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 2 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=4096 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=8192 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 8 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=16384 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 32 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=65536 mismatched=0
+### NVSHMEM_DUMMY=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0
+### NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode msgrate --bytes 8 --iters 1000 --ctas 1 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=2048 mismatched=0
+### NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=8192 mismatched=0
+### NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_REMOTE_TRANSPORT=ibrc NVSHMEM_IB_ENABLE_IBGDA=0 | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=131072 mismatched=0

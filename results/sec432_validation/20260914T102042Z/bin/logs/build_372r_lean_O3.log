@@ -1,0 +1,513 @@
+sec432/seamv2.cuh(589): warning #177-D: variable "nsl" was declared but never referenced
+      const size_t nthr = (size_t)H.grid * H.tpb, nsl = (size_t)H.grid * 16;
+                                                  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+regcost_bench.cu(286): warning #550-D: variable "g_seam_gin_nctx" was set but never used
+  static int g_seam_gin_nctx = 32;
+             ^
+
+ptxas info    : 2074 bytes gmem
+ptxas info    : Compiling entry function '_Z4k_pcILi8EEv6PcArgs7SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z4k_pcILi8EEv6PcArgs7SeamNet
+    104 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 0 barriers
+ptxas info    : Compile time = 64.474 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi2ELi2EEv5KArgs
+    416 bytes stack frame, 812 bytes spill stores, 1212 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 265.138 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi2ELi1EEv5KArgs
+    416 bytes stack frame, 812 bytes spill stores, 1212 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 271.872 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 240 registers, used 1 barriers
+ptxas info    : Compile time = 161.359 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi1ELi2EEv5KArgs
+    416 bytes stack frame, 812 bytes spill stores, 1212 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 248.932 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi1ELi1EEv5KArgs
+    416 bytes stack frame, 812 bytes spill stores, 1212 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 256.664 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 141.325 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi2ELi2EEv5KArgs
+    160 bytes stack frame, 300 bytes spill stores, 444 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 184.724 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi2ELi1EEv5KArgs
+    160 bytes stack frame, 300 bytes spill stores, 444 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 183.782 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 98.166 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi1ELi2EEv5KArgs
+    160 bytes stack frame, 300 bytes spill stores, 444 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 168.589 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi1ELi1EEv5KArgs
+    160 bytes stack frame, 300 bytes spill stores, 444 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 182.127 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 89.447 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi2ELi2EEv5KArgs
+    32 bytes stack frame, 44 bytes spill stores, 60 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 145.594 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi2ELi1EEv5KArgs
+    32 bytes stack frame, 44 bytes spill stores, 60 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 151.368 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 146 registers, used 1 barriers
+ptxas info    : Compile time = 73.538 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi1ELi2EEv5KArgs
+    32 bytes stack frame, 44 bytes spill stores, 60 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 135.751 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi1ELi1EEv5KArgs
+    32 bytes stack frame, 44 bytes spill stores, 60 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 140.073 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 64.080 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi2ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 114.862 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi2ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 117.992 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 114 registers, used 1 barriers
+ptxas info    : Compile time = 54.111 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi1ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 106.851 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi1ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 111.474 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 45.948 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi2ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 98.733 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi2ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 101.910 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 43.822 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi1ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 91.125 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi1ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 93.883 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 36.353 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi2ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi2ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 66 registers, used 1 barriers
+ptxas info    : Compile time = 72.816 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi2ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi2ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 66 registers, used 1 barriers
+ptxas info    : Compile time = 76.365 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi2ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi2ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers
+ptxas info    : Compile time = 20.096 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi1ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi1ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 66.388 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi1ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi1ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 69.616 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi1ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi1ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 1 barriers
+ptxas info    : Compile time = 13.733 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi0ELi3EEv5KArgs
+    416 bytes stack frame, 1212 bytes spill stores, 1612 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 394.934 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi0ELi2EEv5KArgs
+    416 bytes stack frame, 1212 bytes spill stores, 1612 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 390.167 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi0ELi1EEv5KArgs
+    416 bytes stack frame, 1212 bytes spill stores, 1612 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 393.197 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi224ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi224ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 164.478 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi192ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi192ELi0ELi3EEv5KArgs
+    288 bytes stack frame, 828 bytes spill stores, 1100 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 288.610 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi192ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi192ELi0ELi2EEv5KArgs
+    288 bytes stack frame, 828 bytes spill stores, 1100 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 287.937 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi192ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi192ELi0ELi1EEv5KArgs
+    288 bytes stack frame, 828 bytes spill stores, 1100 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 291.292 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi192ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi192ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 128.930 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi0ELi3EEv5KArgs
+    160 bytes stack frame, 444 bytes spill stores, 588 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 196.274 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi0ELi2EEv5KArgs
+    160 bytes stack frame, 444 bytes spill stores, 588 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 194.233 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi0ELi1EEv5KArgs
+    160 bytes stack frame, 444 bytes spill stores, 588 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 197.773 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi160ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi160ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 100.540 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi0ELi3EEv5KArgs
+    32 bytes stack frame, 60 bytes spill stores, 76 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 150.187 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi0ELi2EEv5KArgs
+    32 bytes stack frame, 60 bytes spill stores, 76 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 147.680 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi0ELi1EEv5KArgs
+    32 bytes stack frame, 60 bytes spill stores, 76 bytes spill loads
+ptxas info    : Used 255 registers, used 1 barriers
+ptxas info    : Compile time = 149.956 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi128ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi128ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 72.175 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 116.070 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 112.779 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 202 registers, used 1 barriers
+ptxas info    : Compile time = 115.962 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi96ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi96ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 50.722 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi80ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi80ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 170 registers, used 1 barriers
+ptxas info    : Compile time = 130.342 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi80ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi80ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 170 registers, used 1 barriers
+ptxas info    : Compile time = 127.294 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi80ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi80ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 170 registers, used 1 barriers
+ptxas info    : Compile time = 132.278 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi80ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi80ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 94 registers, used 1 barriers
+ptxas info    : Compile time = 64.896 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi64ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi64ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 138 registers, used 1 barriers
+ptxas info    : Compile time = 114.930 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi64ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi64ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 138 registers, used 1 barriers
+ptxas info    : Compile time = 112.671 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi64ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi64ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 138 registers, used 1 barriers
+ptxas info    : Compile time = 111.083 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi64ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi64ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 1 barriers
+ptxas info    : Compile time = 49.611 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 109.867 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 106.992 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 109.981 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi48ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi48ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers
+ptxas info    : Compile time = 51.093 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi32ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi32ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 86 registers, used 1 barriers
+ptxas info    : Compile time = 88.370 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi32ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi32ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 86 registers, used 1 barriers
+ptxas info    : Compile time = 86.875 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi32ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi32ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 86 registers, used 1 barriers
+ptxas info    : Compile time = 88.460 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi32ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi32ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers
+ptxas info    : Compile time = 32.057 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi24ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi24ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 1 barriers
+ptxas info    : Compile time = 72.188 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi24ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi24ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 1 barriers
+ptxas info    : Compile time = 52.609 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi24ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi24ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 1 barriers
+ptxas info    : Compile time = 49.239 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi24ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi24ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers
+ptxas info    : Compile time = 14.896 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 43.713 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 42.046 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers
+ptxas info    : Compile time = 43.851 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi16ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi16ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 1 barriers
+ptxas info    : Compile time = 10.079 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi8ELi0ELi3EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi8ELi0ELi3EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers
+ptxas info    : Compile time = 39.277 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi8ELi0ELi2EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi8ELi0ELi2EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers
+ptxas info    : Compile time = 37.756 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi8ELi0ELi1EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi8ELi0ELi1EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers
+ptxas info    : Compile time = 39.333 ms
+ptxas info    : Compiling entry function '_Z9k_regcostILi8ELi0ELi0EEv5KArgs' for 'sm_90'
+ptxas info    : Function properties for _Z9k_regcostILi8ELi0ELi0EEv5KArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, used 1 barriers
+ptxas info    : Compile time = 6.111 ms
+ptxas info    : Compiling entry function '_Z7k_stampPcih' for 'sm_90'
+ptxas info    : Function properties for _Z7k_stampPcih
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 8 registers, used 0 barriers
+ptxas info    : Compile time = 0.961 ms
+ptxas info    : Compiling entry function '_Z7k_drain7NetArgs' for 'sm_90'
+ptxas info    : Function properties for _Z7k_drain7NetArgs
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers
+ptxas info    : Compile time = 1.773 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 42 registers, used 1 barriers
+ptxas info    : Compile time = 15.519 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers
+ptxas info    : Compile time = 37.887 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers
+ptxas info    : Compile time = 14.245 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 66 registers, used 1 barriers
+ptxas info    : Compile time = 37.348 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 1 barriers
+ptxas info    : Compile time = 10.088 ms
+ptxas info    : Compiling entry function '_Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet' for 'sm_90'
+ptxas info    : Function properties for _Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers
+ptxas info    : Compile time = 31.632 ms
+ptxas info    : Compiling entry function '_Z16k_seam_drain_libv' for 'sm_90'
+ptxas info    : Function properties for _Z16k_seam_drain_libv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers
+ptxas info    : Compile time = 1.819 ms
+ptxas info    : Compiling entry function '_Z11k_seam2_clkPm' for 'sm_90'
+ptxas info    : Function properties for _Z11k_seam2_clkPm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 0.951 ms
+ptxas info    : Function properties for _Z14nvshmemi_fenceIL13threadgroup_t3EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 1.960 ms
+ptxas info    : Function properties for _Z14nvshmemi_fenceIL13threadgroup_t1EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 1.994 ms
+ptxas info    : Function properties for _Z14nvshmemi_fenceIL13threadgroup_t0EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 1.959 ms
+ptxas info    : Function properties for _Z14nvshmemi_flushIL13threadgroup_t3EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 2.376 ms
+ptxas info    : Function properties for _Z14nvshmemi_flushIL13threadgroup_t1EEviPii
+    16 bytes stack frame, 12 bytes spill stores, 12 bytes spill loads
+ptxas info    : Compile time = 2.526 ms
+ptxas info    : Function properties for _Z14nvshmemi_flushIL13threadgroup_t0EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 2.088 ms
+ptxas info    : Function properties for _Z14nvshmemi_quietIL13threadgroup_t3EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 2.414 ms
+ptxas info    : Function properties for _Z14nvshmemi_quietIL13threadgroup_t1EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 2.442 ms
+ptxas info    : Function properties for _Z14nvshmemi_quietIL13threadgroup_t0EEviPii
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Compile time = 2.089 ms

@@ -1,0 +1,56 @@
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+USDT:2026-09-14 19:52:46 45181:45181 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 44777:44777 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 44776:44776 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 44775:44775 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 45180:45180 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 45178:45178 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 44774:44774 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:46 45179:45179 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:49 44774:44774 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:49 44776:44776 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:49 44777:44777 SyncActivityProfilerHandler.cpp:59] profiler_stopUSDT:2026-09-14 19:52:49 44775:44775 SyncActivityProfilerHandler.cpp:59] profiler_stop
+
+USDT:2026-09-14 19:52:49 45179:45179 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:49 45180:45180 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:49 45181:45181 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:49 45178:45178 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:50 45179:45179 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:50 45180:45180 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:50 45181:45181 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:50 44775:44775 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:50 44776:44776 SyncActivityProfilerHandler.cpp:52] profiler_startUSDT:2026-09-14 19:52:50 44777:44777 SyncActivityProfilerHandler.cpp:52] profiler_start
+
+USDT:2026-09-14 19:52:50 44774:44774 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:51 45178:45178 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-09-14 19:52:51 44774:44774 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 45180:45180 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 45181:45181 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 44777:44777 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 45179:45179 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 44775:44775 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 44776:44776 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-09-14 19:52:51 45178:45178 SyncActivityProfilerHandler.cpp:59] profiler_stop
+[rank 3] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 6] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 7] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 5] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 2] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 1] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 4] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce
+[rank 0] done it=713 valid=True fails={'count_layout': 0, 'keys': 0, 'payload_fingerprint': 0, 'dispatch_tag': 0, 'combine_tag': 0, 'nonfinite': 0} C=985d49169c168835f76c0b79b5bd46ce

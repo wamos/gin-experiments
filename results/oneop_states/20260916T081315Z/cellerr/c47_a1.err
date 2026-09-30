@@ -1,0 +1,15 @@
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499901912
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499914050
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] gdrcopy 2.5 mapping va=0x14f042ff0000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[boost] mproxy BOOST_DONE ms=20000 sms=132
+[boost] mproxy BOOST_DONE ms=20000 sms=132
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0

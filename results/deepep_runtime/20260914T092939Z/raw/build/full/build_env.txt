@@ -1,0 +1,5 @@
+date 2026-09-14T09:40:33Z host kolyoz41
+commit dd758caf451848bd150e1046af3d0a73e5fff38d dirty:  M csrc/kernels/legacy/api.cuh  M csrc/kernels/legacy/compiled.cuh  M csrc/kernels/legacy/ibgda_device.cuh  M csrc/kernels/legacy/internode_ll.cu  M csrc/legacy/buffer.hpp 
+nvcc Cuda compilation tools, release 13.0, V13.0.88
+gcc g++ (GCC) 12.3.0
+TORCH_CUDA_ARCH_LIST=unset(9.0 default) DISABLE_AGGRESSIVE_PTX_INSTRS=unset(1 default)

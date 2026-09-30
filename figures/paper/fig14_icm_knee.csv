@@ -1,0 +1,191 @@
+panel,series,x,value,stamp,tag,rep,reference_tag
+a,Send only,1024,241.5359,k4pktpay_45825969,un_a1024_k4_p1,1,
+a,Send only,1280,242.1209,k4pktpay_45825969,un_a1280_k4_p1,1,
+a,Send only,1792,242.2446,k4pktpay_45825969,un_a1792_k4_p1,1,
+a,Send only,2048,242.9703,k4pktpay_45825969,un_a2048_k4_p1,1,
+a,Send only,2560,242.2628,k4pktpay_45825969,un_a2560_k4_p1,1,
+a,Send only,4096,242.2521,k4pktpay_45825969,un_a4096_k4_p1,1,
+a,Send only,1024,241.4408,k4pktpay_45825969,un_a1024_k4_p2,2,
+a,Send only,1280,242.0453,k4pktpay_45825969,un_a1280_k4_p2,2,
+a,Send only,1792,242.5443,k4pktpay_45825969,un_a1792_k4_p2,2,
+a,Send only,2048,242.6253,k4pktpay_45825969,un_a2048_k4_p2,2,
+a,Send only,2560,242.4262,k4pktpay_45825969,un_a2560_k4_p2,2,
+a,Send only,4096,242.8294,k4pktpay_45825969,un_a4096_k4_p2,2,
+a,Send only,1024,241.6847,k4pktpay_45825969,un_a1024_k4_p3,3,
+a,Send only,1280,242.4199,k4pktpay_45825969,un_a1280_k4_p3,3,
+a,Send only,1792,241.9473,k4pktpay_45825969,un_a1792_k4_p3,3,
+a,Send only,2048,242.7802,k4pktpay_45825969,un_a2048_k4_p3,3,
+a,Send only,2560,241.7434,k4pktpay_45825969,un_a2560_k4_p3,3,
+a,Send only,4096,242.001,k4pktpay_45825969,un_a4096_k4_p3,3,
+a,Send only,32768,239.7541,k4big2_45829667,un_a32768_k4_p1,1,
+a,Send + receive,1024,152.08415000000002,k4pktpay_45825969,al_a1024_k4_p1,1,
+a,Send + receive,1280,151.99205,k4pktpay_45825969,al_a1280_k4_p1,1,
+a,Send + receive,1792,139.71915,k4pktpay_45825969,al_a1792_k4_p1,1,
+a,Send + receive,2048,122.78524999999999,k4pktpay_45825969,al_a2048_k4_p1,1,
+a,Send + receive,2560,101.55275,k4pktpay_45825969,al_a2560_k4_p1,1,
+a,Send + receive,4096,75.8534,k4pktpay_45825969,al_a4096_k4_p1,1,
+a,Send + receive,1024,151.28195,k4pktpay_45825969,al_a1024_k4_p2,2,
+a,Send + receive,1280,152.07305,k4pktpay_45825969,al_a1280_k4_p2,2,
+a,Send + receive,1792,140.16375,k4pktpay_45825969,al_a1792_k4_p2,2,
+a,Send + receive,2048,123.80305,k4pktpay_45825969,al_a2048_k4_p2,2,
+a,Send + receive,2560,102.1614,k4pktpay_45825969,al_a2560_k4_p2,2,
+a,Send + receive,4096,72.30340000000001,k4pktpay_45825969,al_a4096_k4_p2,2,
+a,Send + receive,1024,152.0746,k4pktpay_45825969,al_a1024_k4_p3,3,
+a,Send + receive,1280,152.0925,k4pktpay_45825969,al_a1280_k4_p3,3,
+a,Send + receive,1792,140.92035,k4pktpay_45825969,al_a1792_k4_p3,3,
+a,Send + receive,2048,123.4576,k4pktpay_45825969,al_a2048_k4_p3,3,
+a,Send + receive,2560,101.1835,k4pktpay_45825969,al_a2560_k4_p3,3,
+a,Send + receive,4096,74.21010000000001,k4pktpay_45825969,al_a4096_k4_p3,3,
+a,Send + receive,32768,37.558499999999995,k4big2_45829667,al_a32768_k4_p1,1,
+a,Receive only (4 senders),4096,260.21249469438254,k4pktpay_45825969,tg_d4_a1024_p1,1,
+a,Receive only (4 senders),4096,260.2210703783323,k4pktpay_45825969,tg_d4_a1024_p2,2,
+a,Receive only (4 senders),16384,258.605883603479,k4big_45829667,tg_d4_a4096_p1,1,
+a,Receive only (4 senders),16384,258.2632333503838,k4big_45829667,tg_d4_a4096_p2,2,
+a,Receive only (4 senders),32768,182.3302724701904,k4big2_45829667,tg_d4_a8192_p1,1,
+a,Receive only (7 senders),7168,260.26048741655245,k4pktpay_45825969,tg_d7_a1024_p1,1,
+a,Receive only (7 senders),7168,260.288691951052,k4pktpay_45825969,tg_d7_a1024_p2,2,
+a,Receive only (7 senders),28672,136.08641905285808,k4big_45829667,tg_d7_a4096_p1,1,
+a,Receive only (7 senders),28672,136.54203382423862,k4big_45829667,tg_d7_a4096_p2,2,
+a,Receive only (7 senders),57344,89.00003891734053,k4big2_45829667,tg_d7_a8192_p1,1,
+a,"Send + receive, long reuse",1024,139.65345,k4pktpay_45825969,bs_al_q256_a1024_k4_p1,1,
+a,"Send + receive, long reuse",2048,144.32420000000002,k4pktpay_45825969,bs_al_q256_a2048_k4_p1,1,
+a,"Send + receive, long reuse",4096,140.43295,k4pktpay_45825969,bs_al_q256_a4096_k4_p1,1,
+a,"Send + receive, long reuse",1024,138.92005,k4pktpay_45825969,bs_al_q256_a1024_k4_p2,2,
+a,"Send + receive, long reuse",2048,141.59390000000002,k4pktpay_45825969,bs_al_q256_a2048_k4_p2,2,
+a,"Send + receive, long reuse",4096,137.60965,k4pktpay_45825969,bs_al_q256_a4096_k4_p2,2,
+b,Send only,8,1.9380168000000002,k4pktpay_45825969,un_a4096_k4_p1,1,
+b,Send only,8,1.9426352,k4pktpay_45825969,un_a4096_k4_p2,2,
+b,Send only,8,1.936008,k4pktpay_45825969,un_a4096_k4_p3,3,
+b,Send only,64,14.222278399999999,k4pktpay_45825969,py_un_b64_a4096_k4_p1,1,
+b,Send only,128,18.1163392,k4pktpay_45825969,py_un_b128_a4096_k4_p1,1,
+b,Send only,256,20.9984,k4pktpay_45825969,py_un_b256_a4096_k4_p1,1,
+b,Send only,512,22.8169216,k4pktpay_45825969,py_un_b512_a4096_k4_p1,1,
+b,Send only,1024,23.840768,k4pktpay_45825969,py_un_b1024_a4096_k4_p1,1,
+b,Send only,64,14.2238272,k4pktpay_45825969,py_un_b64_a4096_k4_p2,2,
+b,Send only,128,18.129664000000002,k4pktpay_45825969,py_un_b128_a4096_k4_p2,2,
+b,Send only,256,21.0047488,k4pktpay_45825969,py_un_b256_a4096_k4_p2,2,
+b,Send only,512,22.8196352,k4pktpay_45825969,py_un_b512_a4096_k4_p2,2,
+b,Send only,1024,23.8440448,k4pktpay_45825969,py_un_b1024_a4096_k4_p2,2,
+b,Send only,2048,24.4002816,k4pktpay_45828303,py_un_b2048_a4096_k4_p1,1,
+b,Send only,4096,24.6796288,k4pktpay_45828303,py_un_b4096_a4096_k4_p1,1,
+b,Send only,2048,24.400076799999997,k4pktpay_45828303,py_un_b2048_a4096_k4_p2,2,
+b,Send only,4096,24.6792192,k4pktpay_45828303,py_un_b4096_a4096_k4_p2,2,
+b,Send + receive,8,0.6068271999999999,k4pktpay_45825969,al_a4096_k4_p1,1,
+b,Send + receive,8,0.5784272,k4pktpay_45825969,al_a4096_k4_p2,2,
+b,Send + receive,8,0.5936808000000001,k4pktpay_45825969,al_a4096_k4_p3,3,
+b,Send + receive,64,4.5352448,k4pktpay_45825969,py_al_b64_a4096_k4_p1,1,
+b,Send + receive,128,10.090598400000001,k4pktpay_45825969,py_al_b128_a4096_k4_p1,1,
+b,Send + receive,256,20.660057600000002,k4pktpay_45825969,py_al_b256_a4096_k4_p1,1,
+b,Send + receive,512,22.446080000000002,k4pktpay_45825969,py_al_b512_a4096_k4_p1,1,
+b,Send + receive,1024,23.498035199999997,k4pktpay_45825969,py_al_b1024_a4096_k4_p1,1,
+b,Send + receive,64,4.3410432,k4pktpay_45825969,py_al_b64_a4096_k4_p2,2,
+b,Send + receive,128,9.7055552,k4pktpay_45825969,py_al_b128_a4096_k4_p2,2,
+b,Send + receive,256,20.6391936,k4pktpay_45825969,py_al_b256_a4096_k4_p2,2,
+b,Send + receive,512,22.469401599999998,k4pktpay_45825969,py_al_b512_a4096_k4_p2,2,
+b,Send + receive,1024,23.4929664,k4pktpay_45825969,py_al_b1024_a4096_k4_p2,2,
+b,Send + receive,2048,24.069632000000002,k4pktpay_45828303,py_al_b2048_a4096_k4_p1,1,
+b,Send + receive,4096,24.3451904,k4pktpay_45828303,py_al_b4096_a4096_k4_p1,1,
+b,Send + receive,2048,24.071168,k4pktpay_45828303,py_al_b2048_a4096_k4_p2,2,
+b,Send + receive,4096,24.3480576,k4pktpay_45828303,py_al_b4096_a4096_k4_p2,2,
+c,"RC, per-op cycling",496,1.0007731271141715,rcsweep_45383707,k_base_rc16_a_k31_p1,1,k_base_rc16_c_k2_p1
+c,"RC, per-op cycling",992,0.93980021227158,rcsweep_45383707,k_base_rc32_a_k31_p1,1,k_base_rc32_c_k2_p1
+c,"RC, per-op cycling",1488,0.947248965904778,rcsweep_45383707,k_base_rc48_a_k31_p1,1,k_base_rc48_c_k2_p1
+c,"RC, per-op cycling",1984,0.8192589019993338,rcsweep_45383707,k_base_rc64_a_k31_p1,1,k_base_rc64_c_k2_p1
+c,"RC, per-op cycling",2976,0.41231279533507115,rcsweep_45383707,k_base_rc96_a_k31_p1,1,k_base_rc96_c_k2_p1
+c,"RC, per-op cycling",3968,0.31478682994255325,rcsweep_45383707,k_base_rc128_a_k31_p1,1,k_base_rc128_c_k2_p1
+c,"RC, 256-write bursts",496,0.9801592420844598,rcsweep_45383707,k_base_b1_rc16_a_k31_p1,1,k_base_b1_rc16_c_k2_p1
+c,"RC, 256-write bursts",496,0.9785458170878923,rcsweep_45383707,k_base_b1_rc16_a_k31_p2,2,k_base_b1_rc16_c_k2_p2
+c,"RC, 256-write bursts",992,0.9288780247075139,rcsweep_45383707,k_base_b1_rc32_a_k31_p1,1,k_base_b1_rc32_c_k2_p1
+c,"RC, 256-write bursts",992,0.928640326054912,rcsweep_45383707,k_base_b1_rc32_a_k31_p2,2,k_base_b1_rc32_c_k2_p2
+c,"RC, 256-write bursts",1488,0.9397007267433836,rcsweep_45383707,k_base_b1_rc48_a_k31_p1,1,k_base_b1_rc48_c_k2_p1
+c,"RC, 256-write bursts",1488,0.9385262244358983,rcsweep_45383707,k_base_b1_rc48_a_k31_p2,2,k_base_b1_rc48_c_k2_p2
+c,"RC, 256-write bursts",1984,0.8804937940908037,rcsweep_45383707,k_base_b1_rc64_a_k31_p1,1,k_base_b1_rc64_c_k2_p1
+c,"RC, 256-write bursts",1984,0.8818663359980948,rcsweep_45383707,k_base_b1_rc64_a_k31_p2,2,k_base_b1_rc64_c_k2_p2
+c,"RC, 256-write bursts",2976,0.5338034569370084,rcsweep_45383707,k_base_b1_rc96_a_k31_p1,1,k_base_b1_rc96_c_k2_p1
+c,"RC, 256-write bursts",2976,0.587317876250692,rcsweep_45383707,k_base_b1_rc96_a_k31_p2,2,k_base_b1_rc96_c_k2_p2
+c,"RC, 256-write bursts",3968,0.3522132148871803,rcsweep_45383707,k_base_b1_rc128_a_k31_p1,1,k_base_b1_rc128_c_k2_p1
+c,"RC, 256-write bursts",3968,0.35546274974099396,rcsweep_45383707,k_base_b1_rc128_a_k31_p2,2,k_base_b1_rc128_c_k2_p2
+c,"DC, 256-write bursts",496,1.089568348556499,rcsweep_45383707,k_dc_b1_rc16_a_k31_p1,1,k_dc_b1_rc16_c_k2_p1
+c,"DC, 256-write bursts",496,1.0840397262855306,rcsweep_45383707,k_dc_b1_rc16_a_k31_p2,2,k_dc_b1_rc16_c_k2_p2
+c,"DC, 256-write bursts",992,0.9961623926956991,rcsweep_45383707,k_dc_b1_rc32_a_k31_p1,1,k_dc_b1_rc32_c_k2_p1
+c,"DC, 256-write bursts",992,0.9916339579353789,rcsweep_45383707,k_dc_b1_rc32_a_k31_p2,2,k_dc_b1_rc32_c_k2_p2
+c,"DC, 256-write bursts",1488,0.9626487003233835,rcsweep_45383707,k_dc_b1_rc48_a_k31_p1,1,k_dc_b1_rc48_c_k2_p1
+c,"DC, 256-write bursts",1488,0.960064606754765,rcsweep_45383707,k_dc_b1_rc48_a_k31_p2,2,k_dc_b1_rc48_c_k2_p2
+c,"DC, 256-write bursts",1984,0.9473554070925173,rcsweep_45383707,k_dc_b1_rc64_a_k31_p1,1,k_dc_b1_rc64_c_k2_p1
+c,"DC, 256-write bursts",1984,0.9496815418258401,rcsweep_45383707,k_dc_b1_rc64_a_k31_p2,2,k_dc_b1_rc64_c_k2_p2
+c,"DC, 256-write bursts",2976,0.2339824780313303,rcsweep_45383707,k_dc_b1_rc96_a_k31_p1,1,k_dc_b1_rc96_c_k2_p1
+c,"DC, 256-write bursts",2976,0.2282566509330626,rcsweep_45383707,k_dc_b1_rc96_a_k31_p2,2,k_dc_b1_rc96_c_k2_p2
+c,"DC, 256-write bursts",3968,0.20950485487613088,rcsweep_45383707,k_dc_b1_rc128_a_k31_p1,1,k_dc_b1_rc128_c_k2_p1
+c,"DC, 256-write bursts",3968,0.20999746776560194,rcsweep_45383707,k_dc_b1_rc128_a_k31_p2,2,k_dc_b1_rc128_c_k2_p2
+c,"RC, host queues",496,0.8440499790886957,rcsweep_45383707,k_hostmem_rc16_a_k31_p1,1,k_hostmem_rc16_c_k2_p1
+c,"RC, host queues",496,0.785178389936345,rcsweep_45383707,k_hostmem_rc16_a_k31_p2,2,k_hostmem_rc16_c_k2_p2
+c,"RC, host queues",992,0.8003059807918893,rcsweep_45383707,k_hostmem_rc32_a_k31_p1,1,k_hostmem_rc32_c_k2_p1
+c,"RC, host queues",992,0.9044765286276176,rcsweep_45383707,k_hostmem_rc32_a_k31_p2,2,k_hostmem_rc32_c_k2_p2
+c,"RC, host queues",1488,0.6115676561063211,rcsweep_45383707,k_hostmem_rc48_a_k31_p1,1,k_hostmem_rc48_c_k2_p1
+c,"RC, host queues",1488,0.7273319046781948,rcsweep_45383707,k_hostmem_rc48_a_k31_p2,2,k_hostmem_rc48_c_k2_p2
+c,"RC, host queues",1984,0.5122792970844462,rcsweep_45383707,k_hostmem_rc64_a_k31_p1,1,k_hostmem_rc64_c_k2_p1
+c,"RC, host queues",1984,0.4862500251198922,rcsweep_45383707,k_hostmem_rc64_a_k31_p2,2,k_hostmem_rc64_c_k2_p2
+c,"RC, host queues",2976,0.27357205653196126,rcsweep_45383707,k_hostmem_rc96_a_k31_p1,1,k_hostmem_rc96_c_k2_p1
+c,"RC, host queues",2976,0.3046601007816545,rcsweep_45383707,k_hostmem_rc96_a_k31_p2,2,k_hostmem_rc96_c_k2_p2
+c,"RC, host queues",3968,0.2868873557019306,rcsweep_45383707,k_hostmem_rc128_a_k31_p1,1,k_hostmem_rc128_c_k2_p1
+c,"RC, host queues",3968,0.2719441204022903,rcsweep_45383707,k_hostmem_rc128_a_k31_p2,2,k_hostmem_rc128_c_k2_p2
+c,"RC, dense 128-PE sweep",640,1.068995426325794,mn5s3_44420710,r3_a_k40_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",640,1.1038485373111364,mn5s3_44420710,r3_a_k40_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",640,1.0868757387993513,mn5s3_44420710,r3_a_k40_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",768,0.9852619597628568,mn5s3_44420710,r3_a_k48_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",768,0.9809841420331251,mn5s3_44420710,r3_a_k48_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",768,0.9964536749987332,mn5s3_44420710,r3_a_k48_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",896,0.99694647325914,mn5s3_44420710,r3_a_k56_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",896,0.9872882165701261,mn5s3_44420710,r3_a_k56_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",896,0.976804533415975,mn5s3_44420710,r3_a_k56_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",928,0.97488772915614,mn5s3_44420710,r3_a_k58_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",928,0.9906684838258544,mn5s3_44420710,r3_a_k58_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",928,0.9801245670156598,mn5s3_44420710,r3_a_k58_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",960,0.9787036524355079,mn5s3_44420710,r3_a_k60_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",960,0.9684671906895463,mn5s3_44420710,r3_a_k60_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",960,0.9775824549530535,mn5s3_44420710,r3_a_k60_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",976,0.9713196285011139,mn5s3_44420710,r3_a_k61_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",976,0.9659784516328419,mn5s3_44420710,r3_a_k61_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",976,0.9813316705818276,mn5s3_44420710,r3_a_k61_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",992,0.9830992322603783,mn5s3_44420710,r3_a_k62_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",992,0.9764743602187305,mn5s3_44420710,r3_a_k62_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",992,0.9809102489493049,mn5s3_44420710,r3_a_k62_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1008,0.9786230340720763,mn5s3_44420710,r3_a_k63_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1008,0.9734886965937039,mn5s3_44420710,r3_a_k63_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1008,0.9827492426485489,mn5s3_44420710,r3_a_k63_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1024,1.0045355902597457,mn5s3_44420710,r3_a_k64_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1024,0.9903709851655567,mn5s3_44420710,r3_a_k64_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1024,1.007193283401318,mn5s3_44420710,r3_a_k64_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1040,0.9822941313432085,mn5s3_44420710,r3_a_k65_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1040,0.985491535814336,mn5s3_44420710,r3_a_k65_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1040,0.9788068290205825,mn5s3_44420710,r3_a_k65_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1056,1.009322295359346,mn5s3_44420710,r3_a_k66_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1056,1.0156801149614256,mn5s3_44420710,r3_a_k66_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1056,1.0043435814436594,mn5s3_44420710,r3_a_k66_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1088,1.1017671593105227,mn5s3_44420710,r3_a_k68_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1088,1.0509574042938985,mn5s3_44420710,r3_a_k68_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1088,0.9738532665601873,mn5s3_44420710,r3_a_k68_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1120,0.9887421588931731,mn5s3_44420710,r3_a_k70_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1120,1.0018575001903987,mn5s3_44420710,r3_a_k70_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1120,1.0740787819221127,mn5s3_44420710,r3_a_k70_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1152,0.9964459431935578,mn5s3_44420710,r3_a_k72_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1152,0.9966656521086739,mn5s3_44420710,r3_a_k72_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1152,0.9945755268574453,mn5s3_44420710,r3_a_k72_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1216,0.9964138834352259,mn5s3_44420710,r3_a_k76_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1216,0.9925776660817849,mn5s3_44420710,r3_a_k76_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1216,0.9925672835036444,mn5s3_44420710,r3_a_k76_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1280,1.070843618202006,mn5s3_44420710,r3_a_k80_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1280,1.0615571546174882,mn5s3_44420710,r3_a_k80_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1280,1.0129596860363836,mn5s3_44420710,r3_a_k80_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1408,0.9939117366966859,mn5s3_44420710,r3_a_k88_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1408,0.9545415134337518,mn5s3_44420710,r3_a_k88_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1408,1.003957009215669,mn5s3_44420710,r3_a_k88_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1536,0.8515403615424206,mn5s3_44420710,r3_a_k96_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1536,0.8734564562604353,mn5s3_44420710,r3_a_k96_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1536,0.7964415189322868,mn5s3_44420710,r3_a_k96_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",1792,0.6518151173852975,mn5s3_44420710,r3_a_k112_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",1792,0.643893940231941,mn5s3_44420710,r3_a_k112_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",1792,0.6894254236998721,mn5s3_44420710,r3_a_k112_rc16_p3,3,r3_c_k2_rc16_p3
+c,"RC, dense 128-PE sweep",2032,0.630741614412345,mn5s3_44420710,r3_a_k127_rc16_p1,1,r3_c_k2_rc16_p1
+c,"RC, dense 128-PE sweep",2032,0.5618869451422965,mn5s3_44420710,r3_a_k127_rc16_p2,2,r3_c_k2_rc16_p2
+c,"RC, dense 128-PE sweep",2032,0.6618610804298515,mn5s3_44420710,r3_a_k127_rc16_p3,3,r3_c_k2_rc16_p3

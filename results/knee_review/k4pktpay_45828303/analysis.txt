@@ -1,0 +1,74 @@
+====================================================================================================
+=== k4pktpay_45828303: 127 rows, 8 hosts
+    engaged 127, rejected 0
+
+-- preflight (stage-1 ref 257.4; activeqp 1024:1 twin, k4_45816003: 241.6)
+   pf_old_rc16      n=4 min=257.1 med=257.3 max=257.4
+   pf_old_rc16b     n=4 min=257.2 med=257.2 max=257.3
+   pf_new_rc16      n=4 min=257.1 med=257.1 max=257.2
+   pf_new_aq1024    n=1 min=241.1 med=241.1 max=241.1
+
+   counters include the warm-up launch (100 iters per thread); messages below are scaled accordingly.
+   port_xmit_wait delta over all cells and hosts: min 0 max 16608489 (raw values span 0..120617113)
+   hw_counters/rx_write_requests per received message: max 0.000 over all NVSHMEM cells (the mlx5 per-port hw_counters do not see IBGDA's DEVX-created QPs; they count perftest's verbs QPs)
+
+-- wire sanity: xmit bytes per own message on each driver (expected data-only value in brackets; > +10 % flagged)
+   py_al_b2048_a1024_k4_p1      bytes=2048  exp[  2088] out/msg min= 2095.0 max= 2095.2 (pe0)
+   py_al_b2048_a1024_k4_p2      bytes=2048  exp[  2088] out/msg min= 2094.9 max= 2095.1 (pe0)
+   py_al_b2048_a2048_k4_p1      bytes=2048  exp[  2088] out/msg min= 2095.0 max= 2095.1 (pe0)
+   py_al_b2048_a2048_k4_p2      bytes=2048  exp[  2088] out/msg min= 2095.0 max= 2095.1 (pe0)
+   py_al_b2048_a4096_k4_p1      bytes=2048  exp[  2088] out/msg min= 2095.0 max= 2095.1 (pe0)
+   py_al_b2048_a4096_k4_p2      bytes=2048  exp[  2088] out/msg min= 2095.0 max= 2095.1 (pe0)
+   py_al_b4096_a1024_k4_p1      bytes=4096  exp[  4136] out/msg min= 4149.9 max= 4151.1 (pe0)
+   py_al_b4096_a1024_k4_p2      bytes=4096  exp[  4136] out/msg min= 4149.9 max= 4151.1 (pe0)
+   py_al_b4096_a2048_k4_p1      bytes=4096  exp[  4136] out/msg min= 4149.9 max= 4151.2 (pe0)
+   py_al_b4096_a2048_k4_p2      bytes=4096  exp[  4136] out/msg min= 4149.9 max= 4151.2 (pe0)
+   py_al_b4096_a4096_k4_p1      bytes=4096  exp[  4136] out/msg min= 4150.0 max= 4151.2 (pe0)
+   py_al_b4096_a4096_k4_p2      bytes=4096  exp[  4136] out/msg min= 4150.0 max= 4151.3 (pe0)
+   py_un_b2048_a1024_k4_p1      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b2048_a1024_k4_p2      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b2048_a2048_k4_p1      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b2048_a2048_k4_p2      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b2048_a4096_k4_p1      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b2048_a4096_k4_p2      bytes=2048  exp[  2088] out/msg min= 2088.1 max= 2088.1 (pe0)
+   py_un_b4096_a1024_k4_p1      bytes=4096  exp[  4136] out/msg min= 4137.2 max= 4137.2 (pe0)
+   py_un_b4096_a1024_k4_p2      bytes=4096  exp[  4136] out/msg min= 4137.2 max= 4137.2 (pe0)
+   py_un_b4096_a2048_k4_p1      bytes=4096  exp[  4136] out/msg min= 4141.2 max= 4141.2 (pe0)
+   py_un_b4096_a2048_k4_p2      bytes=4096  exp[  4136] out/msg min= 4137.2 max= 4137.2 (pe0)
+   py_un_b4096_a4096_k4_p1      bytes=4096  exp[  4136] out/msg min= 4137.2 max= 4137.2 (pe0)
+   py_un_b4096_a4096_k4_p2      bytes=4096  exp[  4136] out/msg min= 4137.2 max= 4137.2 (pe0)
+   py_un_b7168_a1024_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a1024_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a2048_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a2048_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a4096_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a4096_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+
+-- pkt: 8 B, uni vs all (medians over passes; acks/in = responder ACK packets per message received;
+   pkts/msg = (xmit+rcv packets)/(msgs out+in) on the port; xwait/ms = port_xmit_wait ticks per ms of cell)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+
+-- all arm, 8 B, per host: rate / acks per received msg / xmit_wait per ms / out_of_sequence (pass 1)
+
+-- pay: payload sweep, uni vs all (GB/s = goodput; 8 B rows are the pkt cells at the same set)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+    2048   1024     4 |      11.9  24.40     1.000    2.000         0 |     11.8 ( 11.8.. 11.8)  24.08   0.249    1.249      4605 |    0.99 2+2
+    2048   2048     4 |      11.9  24.40     1.000    2.000         0 |     11.8 ( 11.8.. 11.8)  24.08   0.250    1.250      4652 |    0.99 2+2
+    2048   4096     4 |      11.9  24.40     1.000    2.000         0 |     11.8 ( 11.8.. 11.8)  24.07   0.250    1.250      4900 |    0.99 2+2
+    4096   1024     4 |       6.0  24.68     1.000    2.000         0 |      5.9 (  5.9..  5.9)  24.35   0.496    1.496      5552 |    0.99 2+2
+    4096   2048     4 |       6.0  24.68     1.000    2.164         0 |      5.9 (  5.9..  5.9)  24.35   0.498    1.499      5694 |    0.99 2+2
+    4096   4096     4 |       6.0  24.68     1.000    2.000         0 |      5.9 (  5.9..  5.9)  24.35   0.499    1.499      7438 |    0.99 2+2
+    7168   1024     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+    7168   2048     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+    7168   4096     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+
+   all/uni ratio by size and set:
+   bytes    1024:4   2048:4   4096:4
+    2048      0.99     0.99     0.99
+    4096      0.99     0.99     0.99
+    7168        na       na       na
+   all-arm goodput, median PE, GB/s:
+   bytes    1024:4   2048:4   4096:4
+    2048     24.08    24.08    24.07
+    4096     24.35    24.35    24.35
+    7168        na       na       na

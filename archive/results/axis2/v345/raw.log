@@ -1,0 +1,46 @@
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=2 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=4 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=8 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=16 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=32 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=64 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=128 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:1193: NULL value Unable to create CQ.
+
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:2002: non-zero status: 7 ibgda_create_cq failed.
+
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:2996: non-zero status: 7 ibgda_create_dci failed on DCI #1.
+/home/user/Code/nvshmem-3.4.5/src/host/transport/transport.cpp:420: non-zero status: 7 connect EPS failed 
+
+/home/user/Code/nvshmem-3.4.5/src/host/init/init.cu:1046: non-zero status: 7 nvshmem setup connections failed 
+
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:1193: NULL value Unable to create CQ.
+
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:2002: non-zero status: 7 ibgda_create_cq failed.
+
+/home/user/Code/nvshmem-3.4.5/src/modules/transport/ibgda/ibgda.cpp:2996: non-zero status: 7 ibgda_create_dci failed on DCI #1.
+/home/user/Code/nvshmem-3.4.5/src/host/transport/transport.cpp:420: non-zero status: 7 connect EPS failed 
+
+/home/user/Code/nvshmem-3.4.5/src/host/init/init.cu:1046: non-zero status: 7 nvshmem setup connections failed 
+
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0

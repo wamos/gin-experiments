@@ -1,0 +1,13 @@
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz,transport,dcts,submitters,db_order,poll_order,gpu_bdf,nic,pair,cfg
+minigda,kolyoz41,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,109401856,19.169,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz41-kolyoz58,packed_q32_b1
+minigda,kolyoz41,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,64175232,32.679,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz41-kolyoz58,packed_q32_b16
+minigda,kolyoz41,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,109422528,19.166,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz41-kolyoz59,packed_q32_b1
+minigda,kolyoz41,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,64676992,32.425,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz41-kolyoz59,packed_q32_b16
+minigda,kolyoz58,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,109660064,19.124,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz58-kolyoz41,packed_q32_b1
+minigda,kolyoz58,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,63939616,32.799,1977.4,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz58-kolyoz41,packed_q32_b16
+minigda,kolyoz58,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,109724928,19.113,1980.0,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz58-kolyoz59,packed_q32_b1
+minigda,kolyoz58,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,64895840,32.316,1977.5,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz58-kolyoz59,packed_q32_b16
+minigda,kolyoz59,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,108797696,19.276,1979.8,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz59-kolyoz41,packed_q32_b1
+minigda,kolyoz59,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,64890784,32.318,1979.9,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz59-kolyoz41,packed_q32_b16
+minigda,kolyoz59,msgrate_packed,bf,2,gpu,1,8,32,2097152,1,109414848,19.167,1979.9,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz59-kolyoz58,packed_q32_b1
+minigda,kolyoz59,msgrate_packed,bf,2,gpu,1,8,32,2097152,16,63755904,32.893,1979.9,rc,0,1,5,2,0000:42:00.0,mlx5_0,kolyoz59-kolyoz58,packed_q32_b16

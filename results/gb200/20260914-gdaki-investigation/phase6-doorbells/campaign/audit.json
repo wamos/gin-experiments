@@ -1,0 +1,30 @@
+{
+  "audit_passed": 2,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase6-doorbells/campaign",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase6-doorbells/campaign/r01-gdaki-d2-w100",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase6-doorbells/campaign/r01-gdaki-d2-w1000",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 2,
+  "eligible_for_analysis": 2,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase6-doorbells/campaign/manifest.json",
+    "sha256": "3f7877f012f33a72e0e8dbe973cefdcf3e3fd093d6e56251bc1d39b212e85baf"
+  }
+}

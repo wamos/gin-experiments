@@ -1,0 +1,11 @@
+{
+  "audit_eligible": 24,
+  "summary": {
+    "cells": 24,
+    "valid": 24,
+    "groups": 8,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase2-warmup-threshold/summary",
+    "notes": []
+  }
+}

@@ -1,0 +1,4 @@
+kind,host,mode,words,iters,bg_ctas,quiet_every,stale,seen,ms
+hazard,kolyoz60,acquire,512,20000,0,1,0,10240000,509.4852
+hazard,kolyoz60,relaxed,512,20000,0,1,0,10240000,509.5605
+hazard,kolyoz60,signal_wait,512,20000,0,1,0,10240000,347.0034

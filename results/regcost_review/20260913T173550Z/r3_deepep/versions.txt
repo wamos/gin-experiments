@@ -1,0 +1,11 @@
+start 2026-09-13T17:36:35Z jobid 1559536 pairs 'kolyoz41,kolyoz58 kolyoz58,kolyoz59' repeats 3 modes 'nvl rdma'
+args --num-processes 4 --num-tokens 128 --hidden 7168 --num-topk 8 --num-experts 288
+deepep v1.2.1-36-gdd758ca dd758caf451848bd150e1046af3d0a73e5fff38d dirty='?? DEEPEP_FINDINGS.md ?? NODE_KNOWLEDGE.md ?? run_deepep.sh '
+_C.so 85347aa11011f6115cb93217a0fcf2c1  /home/user/Code/DeepEP/deep_ep/_C.cpython-312-x86_64-linux-gnu.so
+test_low_latency.py a7ac1554ce774c24070dd935a042fc07  /home/user/Code/DeepEP/tests/legacy/test_low_latency.py
+nvidia_nccl_cu13-2.30.7.dist-info
+nvidia_nvshmem_cu13-3.4.5.dist-info
+torch-2.13.0+cu130.dist-info
+nvidia driver 580.95.05
+mode nvl : allow_nvlink_for_low_latency_mode=True  -> NVSHMEM_DISABLE_P2P=0 (deep_ep/buffers/legacy.py)
+mode rdma: --disable-nvlink                         -> NVSHMEM_DISABLE_P2P=1; NVSHMEM_IBGDA_NUM_RC_PER_PE=36 (288/8), QP_DEPTH 1024

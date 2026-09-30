@@ -1,0 +1,447 @@
+             pair variant transport  tokens  rep  rank     host  valid  md5_expected_ok  full_validation_ok  record_overflow  errors
+kolyoz58_kolyoz59       A       nvl     128    1     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    1     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    2     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    3     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    4     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A       nvl     128    5     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    1     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    2     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    3     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    4     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       A      rdma     128    5     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    1     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    2     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    3     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    4     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I       nvl     128    5     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    1     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    2     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    3     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    4     7 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     0 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     1 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     2 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     3 kolyoz58   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     4 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     5 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     6 kolyoz59   True             True                True                0       0
+kolyoz58_kolyoz59       I      rdma     128    5     7 kolyoz59   True             True                True                0       0
+             pair variant transport  tokens mode rank     host  repeats  event_total_median_rep_median  event_dispatch_median_rep_median  event_combine_median_rep_median  kernel_dispatch_median_rep_median  kernel_combine_median_rep_median
+kolyoz58_kolyoz59       A       nvl     128    A    0 kolyoz58        5                     823.184013                        278.687999                       541.456014                           268.2085                          526.7055
+kolyoz58_kolyoz59       A       nvl     128    A    1 kolyoz58        5                     841.008008                        280.896008                       557.999998                           270.7035                          542.3030
+kolyoz58_kolyoz59       A       nvl     128    A    2 kolyoz58        5                     828.655988                        282.288000                       544.432014                           270.2725                          530.1120
+kolyoz58_kolyoz59       A       nvl     128    A    3 kolyoz58        5                     824.288011                        274.256006                       547.888011                           261.9060                          532.6740
+kolyoz58_kolyoz59       A       nvl     128    A    4 kolyoz59        5                     879.503995                        319.584012                       560.847998                           313.8090                          558.4335
+kolyoz58_kolyoz59       A       nvl     128    A    5 kolyoz59        5                     879.168004                        320.128009                       558.591992                           316.2720                          552.6890
+kolyoz58_kolyoz59       A       nvl     128    A    6 kolyoz59        5                     880.656004                        317.040011                       563.760012                           315.2650                          558.2250
+kolyoz58_kolyoz59       A       nvl     128    A    7 kolyoz59        5                     881.071985                        314.592004                       565.391988                           310.7215                          559.3940
+kolyoz58_kolyoz59       A       nvl     128    A  max                 5                     882.271975                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       A      rdma     128    A    0 kolyoz58        5                    1475.488007                        513.168007                       960.031986                           516.4165                          950.9765
+kolyoz58_kolyoz59       A      rdma     128    A    1 kolyoz58        5                    1462.832034                        507.503986                       953.119993                           499.6800                          945.3120
+kolyoz58_kolyoz59       A      rdma     128    A    2 kolyoz58        5                    1442.976058                        491.088003                       952.639997                           479.0570                          947.6190
+kolyoz58_kolyoz59       A      rdma     128    A    3 kolyoz58        5                    1449.904025                        491.328001                       959.472001                           483.7450                          954.0665
+kolyoz58_kolyoz59       A      rdma     128    A    4 kolyoz59        5                    1473.199964                        510.544002                       958.608001                           512.0805                          953.7450
+kolyoz58_kolyoz59       A      rdma     128    A    5 kolyoz59        5                    1449.727952                        491.007999                       958.463997                           489.3770                          952.3050
+kolyoz58_kolyoz59       A      rdma     128    A    6 kolyoz59        5                    1434.383988                        474.767998                       962.559998                           469.2805                          954.3210
+kolyoz58_kolyoz59       A      rdma     128    A    7 kolyoz59        5                    1435.360014                        473.920003                       960.927993                           469.0895                          954.9315
+kolyoz58_kolyoz59       A      rdma     128    A  max                 5                    1480.431974                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128    B    0 kolyoz58        5                     824.319988                        281.471997                       542.032003                           269.0090                          530.1460
+kolyoz58_kolyoz59       I       nvl     128    B    1 kolyoz58        5                     842.672020                        279.663995                       559.824020                           268.3355                          547.3120
+kolyoz58_kolyoz59       I       nvl     128    B    2 kolyoz58        5                     828.736007                        281.823993                       545.456022                           269.6490                          530.0830
+kolyoz58_kolyoz59       I       nvl     128    B    3 kolyoz58        5                     824.223995                        269.983992                       553.920001                           260.0810                          532.3380
+kolyoz58_kolyoz59       I       nvl     128    B    4 kolyoz59        5                     880.256027                        319.983989                       558.703989                           316.7380                          550.6430
+kolyoz58_kolyoz59       I       nvl     128    B    5 kolyoz59        5                     879.471987                        318.896011                       560.000002                           316.6080                          550.8030
+kolyoz58_kolyoz59       I       nvl     128    B    6 kolyoz59        5                     881.503999                        320.687994                       559.520006                           319.6325                          554.4965
+kolyoz58_kolyoz59       I       nvl     128    B    7 kolyoz59        5                     881.264001                        317.168012                       563.216001                           315.2175                          557.4745
+kolyoz58_kolyoz59       I       nvl     128    B  max                 5                     882.783979                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128    C    0 kolyoz58        5                     825.120002                        279.903993                       542.912006                           267.4080                          525.1680
+kolyoz58_kolyoz59       I       nvl     128    C    1 kolyoz58        5                     844.208002                        278.143987                       561.455995                           266.8000                          544.3040
+kolyoz58_kolyoz59       I       nvl     128    C    2 kolyoz58        5                     829.248011                        281.488001                       547.551990                           269.8730                          529.1540
+kolyoz58_kolyoz59       I       nvl     128    C    3 kolyoz58        5                     824.080020                        271.775991                       550.832003                           260.1140                          537.2175
+kolyoz58_kolyoz59       I       nvl     128    C    4 kolyoz59        5                     879.184008                        320.240006                       556.319982                           317.3600                          554.3045
+kolyoz58_kolyoz59       I       nvl     128    C    5 kolyoz59        5                     879.408002                        319.311991                       559.808016                           315.7620                          553.4250
+kolyoz58_kolyoz59       I       nvl     128    C    6 kolyoz59        5                     880.031973                        322.111994                       556.863993                           316.3525                          556.9470
+kolyoz58_kolyoz59       I       nvl     128    C    7 kolyoz59        5                     879.712015                        318.512008                       560.272008                           315.3610                          557.0900
+kolyoz58_kolyoz59       I       nvl     128    C  max                 5                     881.984025                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128  CD8    0 kolyoz58        5                     825.567991                        279.535994                       545.488000                           267.8250                          527.4725
+kolyoz58_kolyoz59       I       nvl     128  CD8    1 kolyoz58        5                     843.872011                        279.920012                       562.768012                           267.9840                          542.7840
+kolyoz58_kolyoz59       I       nvl     128  CD8    2 kolyoz58        5                     829.120010                        282.159999                       546.383977                           272.9290                          527.5715
+kolyoz58_kolyoz59       I       nvl     128  CD8    3 kolyoz58        5                     822.304010                        272.415996                       548.784018                           261.3130                          535.3780
+kolyoz58_kolyoz59       I       nvl     128  CD8    4 kolyoz59        5                     880.895972                        321.216002                       558.863997                           316.2255                          551.7925
+kolyoz58_kolyoz59       I       nvl     128  CD8    5 kolyoz59        5                     879.936010                        320.367992                       560.272008                           316.1925                          553.3125
+kolyoz58_kolyoz59       I       nvl     128  CD8    6 kolyoz59        5                     882.175982                        321.375996                       561.776012                           315.3765                          557.0590
+kolyoz58_kolyoz59       I       nvl     128  CD8    7 kolyoz59        5                     882.032007                        317.295998                       562.623978                           314.8335                          555.9860
+kolyoz58_kolyoz59       I       nvl     128  CD8  max                 5                     884.496003                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128  D32    0 kolyoz58        5                     825.183988                        278.960004                       548.112005                           267.6005                          528.5920
+kolyoz58_kolyoz59       I       nvl     128  D32    1 kolyoz58        5                     844.399989                        278.207988                       564.288020                           266.8485                          547.2015
+kolyoz58_kolyoz59       I       nvl     128  D32    2 kolyoz58        5                     829.440027                        281.792000                       545.616001                           271.0250                          526.6095
+kolyoz58_kolyoz59       I       nvl     128  D32    3 kolyoz58        5                     822.736025                        271.392003                       551.120013                           261.1850                          529.6650
+kolyoz58_kolyoz59       I       nvl     128  D32    4 kolyoz59        5                     880.063981                        318.976000                       560.335994                           318.0495                          552.6730
+kolyoz58_kolyoz59       I       nvl     128  D32    5 kolyoz59        5                     879.440010                        321.456000                       556.335986                           313.4085                          554.9285
+kolyoz58_kolyoz59       I       nvl     128  D32    6 kolyoz59        5                     880.847991                        320.511997                       559.136003                           317.2320                          554.7210
+kolyoz58_kolyoz59       I       nvl     128  D32    7 kolyoz59        5                     880.688012                        317.295998                       562.944025                           313.7295                          555.0285
+kolyoz58_kolyoz59       I       nvl     128  D32  max                 5                     881.999999                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128   D8    0 kolyoz58        5                     824.208021                        279.888004                       541.904002                           270.2885                          524.4335
+kolyoz58_kolyoz59       I       nvl     128   D8    1 kolyoz58        5                     843.840003                        279.552013                       564.799994                           267.4245                          544.7995
+kolyoz58_kolyoz59       I       nvl     128   D8    2 kolyoz58        5                     828.671992                        282.655999                       544.863999                           270.7040                          527.8250
+kolyoz58_kolyoz59       I       nvl     128   D8    3 kolyoz58        5                     824.079990                        272.448003                       551.087976                           261.5205                          531.7635
+kolyoz58_kolyoz59       I       nvl     128   D8    4 kolyoz59        5                     878.896028                        319.008008                       560.240000                           315.8245                          555.5230
+kolyoz58_kolyoz59       I       nvl     128   D8    5 kolyoz59        5                     879.456013                        320.079997                       559.664011                           315.9050                          555.9210
+kolyoz58_kolyoz59       I       nvl     128   D8    6 kolyoz59        5                     879.616022                        320.703998                       558.032006                           316.7685                          554.9605
+kolyoz58_kolyoz59       I       nvl     128   D8    7 kolyoz59        5                     879.631996                        316.816002                       562.496006                           312.8660                          558.9620
+kolyoz58_kolyoz59       I       nvl     128   D8  max                 5                     880.863994                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128  DE8    0 kolyoz58        5                     824.031979                        281.695992                       542.079985                           269.1685                          527.6800
+kolyoz58_kolyoz59       I       nvl     128  DE8    1 kolyoz58        5                     842.960000                        279.679999                       561.024010                           267.9200                          543.3600
+kolyoz58_kolyoz59       I       nvl     128  DE8    2 kolyoz58        5                     828.447998                        280.351996                       547.535986                           269.3940                          527.7620
+kolyoz58_kolyoz59       I       nvl     128  DE8    3 kolyoz58        5                     823.632002                        272.175997                       552.064002                           261.9540                          533.2490
+kolyoz58_kolyoz59       I       nvl     128  DE8    4 kolyoz59        5                     880.368024                        320.112005                       560.671985                           314.9925                          556.3685
+kolyoz58_kolyoz59       I       nvl     128  DE8    5 kolyoz59        5                     879.568011                        319.184005                       560.271978                           314.2400                          556.0810
+kolyoz58_kolyoz59       I       nvl     128  DE8    6 kolyoz59        5                     880.656004                        320.528001                       558.191985                           317.2490                          553.6325
+kolyoz58_kolyoz59       I       nvl     128  DE8    7 kolyoz59        5                     880.096018                        315.311998                       564.064026                           315.5050                          554.1960
+kolyoz58_kolyoz59       I       nvl     128  DE8  max                 5                     881.999999                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I       nvl     128    F    0 kolyoz58        5                     825.792015                        281.215996                       544.480026                           269.0720                          528.2890
+kolyoz58_kolyoz59       I       nvl     128    F    1 kolyoz58        5                     845.936000                        277.888000                       563.695997                           266.3670                          544.4020
+kolyoz58_kolyoz59       I       nvl     128    F    2 kolyoz58        5                     830.111980                        282.319993                       547.136009                           267.1370                          525.6500
+kolyoz58_kolyoz59       I       nvl     128    F    3 kolyoz58        5                     823.855996                        273.184001                       550.336003                           262.2405                          534.2575
+kolyoz58_kolyoz59       I       nvl     128    F    4 kolyoz59        5                     880.192012                        319.600001                       560.624003                           315.8560                          554.3690
+kolyoz58_kolyoz59       I       nvl     128    F    5 kolyoz59        5                     880.176008                        320.319995                       561.535984                           314.6580                          556.4805
+kolyoz58_kolyoz59       I       nvl     128    F    6 kolyoz59        5                     881.727993                        321.152002                       559.808016                           318.8005                          553.4565
+kolyoz58_kolyoz59       I       nvl     128    F    7 kolyoz59        5                     881.776005                        317.711994                       561.856002                           314.4975                          556.0345
+kolyoz58_kolyoz59       I       nvl     128    F  max                 5                     883.024007                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128    B    0 kolyoz58        5                    1464.896023                        509.312004                       955.520004                           504.6565                          947.7605
+kolyoz58_kolyoz59       I      rdma     128    B    1 kolyoz58        5                    1456.224024                        504.319996                       950.511992                           498.6075                          943.9040
+kolyoz58_kolyoz59       I      rdma     128    B    2 kolyoz58        5                    1438.143969                        481.551990                       948.240012                           475.5540                          944.6105
+kolyoz58_kolyoz59       I      rdma     128    B    3 kolyoz58        5                    1444.384038                        483.423993                       956.256002                           484.8340                          949.8745
+kolyoz58_kolyoz59       I      rdma     128    B    4 kolyoz59        5                    1465.375960                        512.992024                       957.231998                           507.2810                          949.6490
+kolyoz58_kolyoz59       I      rdma     128    B    5 kolyoz59        5                    1465.376019                        512.079984                       957.056016                           506.7045                          951.1690
+kolyoz58_kolyoz59       I      rdma     128    B    6 kolyoz59        5                    1454.384029                        496.544003                       958.848000                           490.8495                          952.4170
+kolyoz58_kolyoz59       I      rdma     128    B    7 kolyoz59        5                    1452.144027                        497.631997                       957.504004                           490.1300                          953.7320
+kolyoz58_kolyoz59       I      rdma     128    B  max                 5                    1473.967969                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128    C    0 kolyoz58        5                    1468.320012                        509.696007                       957.328022                           506.8480                          952.5130
+kolyoz58_kolyoz59       I      rdma     128    C    1 kolyoz58        5                    1461.935997                        505.023986                       953.776002                           499.7120                          949.9000
+kolyoz58_kolyoz59       I      rdma     128    C    2 kolyoz58        5                    1439.296007                        493.023992                       953.823984                           480.4670                          945.4900
+kolyoz58_kolyoz59       I      rdma     128    C    3 kolyoz58        5                    1444.543958                        492.624000                       958.399981                           483.2970                          951.5560
+kolyoz58_kolyoz59       I      rdma     128    C    4 kolyoz59        5                    1467.360020                        510.640025                       956.496000                           505.5050                          952.2570
+kolyoz58_kolyoz59       I      rdma     128    C    5 kolyoz59        5                    1467.184007                        510.288000                       960.911989                           504.9160                          951.2185
+kolyoz58_kolyoz59       I      rdma     128    C    6 kolyoz59        5                    1456.496000                        498.608008                       960.799992                           493.5550                          953.9860
+kolyoz58_kolyoz59       I      rdma     128    C    7 kolyoz59        5                    1454.400003                        497.728005                       963.551998                           494.0665                          952.8680
+kolyoz58_kolyoz59       I      rdma     128    C  max                 5                    1475.376010                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128  CD8    0 kolyoz58        5                    1468.784034                        507.232010                       959.408015                           503.8405                          953.0895
+kolyoz58_kolyoz59       I      rdma     128  CD8    1 kolyoz58        5                    1455.295980                        503.823996                       955.231994                           500.0805                          949.1995
+kolyoz58_kolyoz59       I      rdma     128  CD8    2 kolyoz58        5                    1439.055979                        483.040005                       955.103993                           487.9690                          946.6910
+kolyoz58_kolyoz59       I      rdma     128  CD8    3 kolyoz58        5                    1447.215974                        484.991997                       959.472001                           488.9775                          956.7250
+kolyoz58_kolyoz59       I      rdma     128  CD8    4 kolyoz59        5                    1468.303978                        511.119992                       958.207995                           504.1450                          953.5580
+kolyoz58_kolyoz59       I      rdma     128  CD8    5 kolyoz59        5                    1470.335960                        509.039998                       961.232007                           504.1450                          952.6575
+kolyoz58_kolyoz59       I      rdma     128  CD8    6 kolyoz59        5                    1460.512042                        499.088004                       962.431997                           491.3770                          954.5930
+kolyoz58_kolyoz59       I      rdma     128  CD8    7 kolyoz59        5                    1458.512008                        498.048007                       961.535990                           492.6260                          955.3155
+kolyoz58_kolyoz59       I      rdma     128  CD8  max                 5                    1478.400052                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128  D32    0 kolyoz58        5                    1471.520007                        509.599984                       958.463997                           503.1985                          953.4250
+kolyoz58_kolyoz59       I      rdma     128  D32    1 kolyoz58        5                    1453.808010                        504.431993                       952.895999                           495.6640                          947.9995
+kolyoz58_kolyoz59       I      rdma     128  D32    2 kolyoz58        5                    1440.640032                        489.984006                       953.216016                           480.2095                          948.6910
+kolyoz58_kolyoz59       I      rdma     128  D32    3 kolyoz58        5                    1446.767986                        490.224004                       958.431989                           485.0890                          955.7790
+kolyoz58_kolyoz59       I      rdma     128  D32    4 kolyoz59        5                    1470.016003                        511.200011                       960.575998                           504.1290                          954.0980
+kolyoz58_kolyoz59       I      rdma     128  D32    5 kolyoz59        5                    1469.151974                        510.511994                       959.567994                           505.3130                          955.2330
+kolyoz58_kolyoz59       I      rdma     128  D32    6 kolyoz59        5                    1453.055978                        497.199997                       961.408019                           493.2030                          958.0180
+kolyoz58_kolyoz59       I      rdma     128  D32    7 kolyoz59        5                    1453.103960                        497.024000                       962.191999                           493.6045                          956.4045
+kolyoz58_kolyoz59       I      rdma     128  D32  max                 5                    1479.312003                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128   D8    0 kolyoz58        5                    1470.111966                        510.288000                       959.968001                           506.4165                          950.1410
+kolyoz58_kolyoz59       I      rdma     128   D8    1 kolyoz58        5                    1458.959997                        503.503978                       954.640001                           500.1760                          948.5920
+kolyoz58_kolyoz59       I      rdma     128   D8    2 kolyoz58        5                    1440.336049                        493.152007                       953.168005                           474.1135                          944.2430
+kolyoz58_kolyoz59       I      rdma     128   D8    3 kolyoz58        5                    1448.320031                        493.423998                       959.936023                           486.2255                          954.8955
+kolyoz58_kolyoz59       I      rdma     128   D8    4 kolyoz59        5                    1466.911972                        508.415997                       959.856004                           505.4730                          953.3300
+kolyoz58_kolyoz59       I      rdma     128   D8    5 kolyoz59        5                    1470.048010                        508.783996                       960.832000                           506.0470                          953.5060
+kolyoz58_kolyoz59       I      rdma     128   D8    6 kolyoz59        5                    1454.751968                        496.319994                       963.136017                           491.8085                          953.7580
+kolyoz58_kolyoz59       I      rdma     128   D8    7 kolyoz59        5                    1453.263998                        495.087996                       961.360008                           491.4420                          953.0600
+kolyoz58_kolyoz59       I      rdma     128   D8  max                 5                    1476.879954                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128  DE8    0 kolyoz58        5                    1470.799983                        509.328008                       957.599998                           504.4640                          951.5690
+kolyoz58_kolyoz59       I      rdma     128  DE8    1 kolyoz58        5                    1461.856008                        503.968000                       955.504000                           501.2320                          949.6650
+kolyoz58_kolyoz59       I      rdma     128  DE8    2 kolyoz58        5                    1438.672006                        493.744001                       952.784002                           487.0250                          948.6905
+kolyoz58_kolyoz59       I      rdma     128  DE8    3 kolyoz58        5                    1448.207974                        492.576003                       958.256006                           489.9065                          952.1300
+kolyoz58_kolyoz59       I      rdma     128  DE8    4 kolyoz59        5                    1467.360020                        507.999986                       960.384011                           503.2490                          951.9505
+kolyoz58_kolyoz59       I      rdma     128  DE8    5 kolyoz59        5                    1470.191956                        508.399993                       960.095972                           503.3125                          952.9300
+kolyoz58_kolyoz59       I      rdma     128  DE8    6 kolyoz59        5                    1454.544008                        496.864006                       961.392015                           493.5210                          954.4945
+kolyoz58_kolyoz59       I      rdma     128  DE8    7 kolyoz59        5                    1452.495992                        496.032000                       960.592002                           492.0340                          953.5880
+kolyoz58_kolyoz59       I      rdma     128  DE8  max                 5                    1476.271987                               NaN                              NaN                                NaN                               NaN
+kolyoz58_kolyoz59       I      rdma     128    F    0 kolyoz58        5                    1469.184041                        510.767996                       958.543986                           505.8890                          954.2410
+kolyoz58_kolyoz59       I      rdma     128    F    1 kolyoz58        5                    1461.008012                        505.775988                       955.439985                           499.9015                          945.4880
+kolyoz58_kolyoz59       I      rdma     128    F    2 kolyoz58        5                    1440.144002                        494.768009                       953.631997                           484.6560                          945.4270
+kolyoz58_kolyoz59       I      rdma     128    F    3 kolyoz58        5                    1452.063978                        493.791997                       960.735977                           486.5435                          954.4045
+kolyoz58_kolyoz59       I      rdma     128    F    4 kolyoz59        5                    1466.416001                        508.608013                       958.240002                           503.0090                          954.8500
+kolyoz58_kolyoz59       I      rdma     128    F    5 kolyoz59        5                    1469.744027                        507.775992                       959.055990                           504.8645                          954.1140
+kolyoz58_kolyoz59       I      rdma     128    F    6 kolyoz59        5                    1454.047978                        495.536000                       960.864007                           489.4595                          957.6340
+kolyoz58_kolyoz59       I      rdma     128    F    7 kolyoz59        5                    1449.680030                        495.488003                       961.824000                           488.3550                          957.8760
+kolyoz58_kolyoz59       I      rdma     128    F  max                 5                    1478.944004                               NaN                              NaN                                NaN                               NaN
+             pair transport  tokens base variant_mode                 metric  repeats  ratio_rep_median  ratio_rep_min  ratio_rep_max  within_budget
+kolyoz58_kolyoz59       nvl     128    A            B     event_total_median        5          1.000093       0.999472       1.003641           True
+kolyoz58_kolyoz59       nvl     128    A            B        event_total_p95        5          0.999176       0.996463       1.002892           True
+kolyoz58_kolyoz59       nvl     128    A            B  event_dispatch_median        5          1.000540       0.998026       1.008791           True
+kolyoz58_kolyoz59       nvl     128    A            B     event_dispatch_p95        5          1.001036       0.992838       1.006270           True
+kolyoz58_kolyoz59       nvl     128    A            B   event_combine_median        5          1.001409       0.996993       1.004497           True
+kolyoz58_kolyoz59       nvl     128    A            B      event_combine_p95        5          0.997910       0.991007       1.003478           True
+kolyoz58_kolyoz59       nvl     128    A            B kernel_dispatch_median        5          0.998528       0.994012       1.002305           True
+kolyoz58_kolyoz59       nvl     128    A            B    kernel_dispatch_p95        5          0.993340       0.980993       1.015106           True
+kolyoz58_kolyoz59       nvl     128    A            B  kernel_combine_median        5          0.998323       0.994045       1.003007           True
+kolyoz58_kolyoz59       nvl     128    A            B     kernel_combine_p95        5          1.000129       0.994253       1.003928           True
+kolyoz58_kolyoz59       nvl     128    B            C     event_total_median        5          0.999884       0.998864       1.001070           True
+kolyoz58_kolyoz59       nvl     128    B            C        event_total_p95        5          1.003414       0.998566       1.004123           True
+kolyoz58_kolyoz59       nvl     128    B            C  event_dispatch_median        5          1.000563       0.999529       1.003788           True
+kolyoz58_kolyoz59       nvl     128    B            C     event_dispatch_p95        5          1.004999       0.990610       1.007520           True
+kolyoz58_kolyoz59       nvl     128    B            C   event_combine_median        5          0.998668       0.993388       1.000362           True
+kolyoz58_kolyoz59       nvl     128    B            C      event_combine_p95        5          1.003450       0.994367       1.007676           True
+kolyoz58_kolyoz59       nvl     128    B            C kernel_dispatch_median        5          0.998168       0.989888       1.001322           True
+kolyoz58_kolyoz59       nvl     128    B            C    kernel_dispatch_p95        5          0.998633       0.983317       1.004236           True
+kolyoz58_kolyoz59       nvl     128    B            C  kernel_combine_median        5          1.000467       0.999311       1.001479           True
+kolyoz58_kolyoz59       nvl     128    B            C     kernel_combine_p95        5          1.002058       0.999592       1.008323           True
+kolyoz58_kolyoz59       nvl     128    B          CD8     event_total_median        5          1.001372       0.999655       1.002074           True
+kolyoz58_kolyoz59       nvl     128    B          CD8        event_total_p95        5          1.001708       0.997402       1.005670           True
+kolyoz58_kolyoz59       nvl     128    B          CD8  event_dispatch_median        5          1.001709       0.999265       1.003991           True
+kolyoz58_kolyoz59       nvl     128    B          CD8     event_dispatch_p95        5          1.001742       0.997758       1.008782           True
+kolyoz58_kolyoz59       nvl     128    B          CD8   event_combine_median        5          1.000202       0.996819       1.002470           True
+kolyoz58_kolyoz59       nvl     128    B          CD8      event_combine_p95        5          1.002870       0.991967       1.007598           True
+kolyoz58_kolyoz59       nvl     128    B          CD8 kernel_dispatch_median        5          0.998094       0.996734       1.004968           True
+kolyoz58_kolyoz59       nvl     128    B          CD8    kernel_dispatch_p95        5          0.990495       0.989255       0.999965           True
+kolyoz58_kolyoz59       nvl     128    B          CD8  kernel_combine_median        5          0.999182       0.994512       1.003654           True
+kolyoz58_kolyoz59       nvl     128    B          CD8     kernel_combine_p95        5          0.996501       0.992685       1.007912           True
+kolyoz58_kolyoz59       nvl     128    B          D32     event_total_median        5          1.000512       0.999110       1.001300           True
+kolyoz58_kolyoz59       nvl     128    B          D32        event_total_p95        5          1.001223       0.998244       1.003049           True
+kolyoz58_kolyoz59       nvl     128    B          D32  event_dispatch_median        5          1.000272       0.996268       1.003126           True
+kolyoz58_kolyoz59       nvl     128    B          D32     event_dispatch_p95        5          1.002692       1.002385       1.010083           True
+kolyoz58_kolyoz59       nvl     128    B          D32   event_combine_median        5          1.000992       0.995293       1.003748           True
+kolyoz58_kolyoz59       nvl     128    B          D32      event_combine_p95        5          1.001231       0.998260       1.006771           True
+kolyoz58_kolyoz59       nvl     128    B          D32 kernel_dispatch_median        5          0.994198       0.991862       1.002457           True
+kolyoz58_kolyoz59       nvl     128    B          D32    kernel_dispatch_p95        5          0.988901       0.982261       1.001402           True
+kolyoz58_kolyoz59       nvl     128    B          D32  kernel_combine_median        5          0.998170       0.996224       1.009159           True
+kolyoz58_kolyoz59       nvl     128    B          D32     kernel_combine_p95        5          0.998220       0.988498       1.000356           True
+kolyoz58_kolyoz59       nvl     128    B           D8     event_total_median        5          1.000023       0.998667       1.000579           True
+kolyoz58_kolyoz59       nvl     128    B           D8        event_total_p95        5          1.002526       0.996740       1.003730           True
+kolyoz58_kolyoz59       nvl     128    B           D8  event_dispatch_median        5          1.001399       0.998790       1.006518           True
+kolyoz58_kolyoz59       nvl     128    B           D8     event_dispatch_p95        5          1.000115       0.992881       1.002575           True
+kolyoz58_kolyoz59       nvl     128    B           D8   event_combine_median        5          0.999389       0.996199       1.002404           True
+kolyoz58_kolyoz59       nvl     128    B           D8      event_combine_p95        5          1.002192       0.992248       1.005293           True
+kolyoz58_kolyoz59       nvl     128    B           D8 kernel_dispatch_median        5          0.995274       0.992968       1.002873           True
+kolyoz58_kolyoz59       nvl     128    B           D8    kernel_dispatch_p95        5          0.991543       0.981684       1.001156           True
+kolyoz58_kolyoz59       nvl     128    B           D8  kernel_combine_median        5          1.000108       0.996254       1.004082           True
+kolyoz58_kolyoz59       nvl     128    B           D8     kernel_combine_p95        5          0.999805       0.998716       1.002457           True
+kolyoz58_kolyoz59       nvl     128    B          DE8     event_total_median        5          0.999982       0.998796       1.002700           True
+kolyoz58_kolyoz59       nvl     128    B          DE8        event_total_p95        5          1.001371       0.997855       1.005544           True
+kolyoz58_kolyoz59       nvl     128    B          DE8  event_dispatch_median        5          0.998243       0.996190       0.999931           True
+kolyoz58_kolyoz59       nvl     128    B          DE8     event_dispatch_p95        5          1.000686       0.995393       1.008562           True
+kolyoz58_kolyoz59       nvl     128    B          DE8   event_combine_median        5          1.000354       0.997394       1.002903           True
+kolyoz58_kolyoz59       nvl     128    B          DE8      event_combine_p95        5          1.002853       0.999007       1.008351           True
+kolyoz58_kolyoz59       nvl     128    B          DE8 kernel_dispatch_median        5          0.994602       0.991987       1.004512           True
+kolyoz58_kolyoz59       nvl     128    B          DE8    kernel_dispatch_p95        5          0.989586       0.984150       0.994493           True
+kolyoz58_kolyoz59       nvl     128    B          DE8  kernel_combine_median        5          0.999349       0.998710       1.003085           True
+kolyoz58_kolyoz59       nvl     128    B          DE8     kernel_combine_p95        5          0.994129       0.991837       1.005175           True
+kolyoz58_kolyoz59       nvl     128    B            F     event_total_median        5          1.001138       1.000363       1.001920           True
+kolyoz58_kolyoz59       nvl     128    B            F        event_total_p95        5          1.002006       0.997905       1.003912           True
+kolyoz58_kolyoz59       nvl     128    B            F  event_dispatch_median        5          1.002306       0.998863       1.003744           True
+kolyoz58_kolyoz59       nvl     128    B            F     event_dispatch_p95        5          1.002965       0.995947       1.009433           True
+kolyoz58_kolyoz59       nvl     128    B            F   event_combine_median        5          1.000625       1.000260       1.004972           True
+kolyoz58_kolyoz59       nvl     128    B            F      event_combine_p95        5          1.001237       0.993213       1.005622           True
+kolyoz58_kolyoz59       nvl     128    B            F kernel_dispatch_median        5          1.001229       0.995001       1.002163           True
+kolyoz58_kolyoz59       nvl     128    B            F    kernel_dispatch_p95        5          0.990573       0.984128       1.005509           True
+kolyoz58_kolyoz59       nvl     128    B            F  kernel_combine_median        5          1.000325       0.993517       1.005974           True
+kolyoz58_kolyoz59       nvl     128    B            F     kernel_combine_p95        5          1.000970       0.996702       1.002117           True
+kolyoz58_kolyoz59      rdma     128    A            B     event_total_median        5          0.996626       0.996128       1.002206           True
+kolyoz58_kolyoz59      rdma     128    A            B        event_total_p95        5          1.002985       0.995360       1.006143           True
+kolyoz58_kolyoz59      rdma     128    A            B  event_dispatch_median        5          0.998602       0.996442       1.008321           True
+kolyoz58_kolyoz59      rdma     128    A            B     event_dispatch_p95        5          0.998504       0.994915       1.012997           True
+kolyoz58_kolyoz59      rdma     128    A            B   event_combine_median        5          0.997312       0.993000       0.999933           True
+kolyoz58_kolyoz59      rdma     128    A            B      event_combine_p95        5          0.997981       0.989353       1.006133           True
+kolyoz58_kolyoz59      rdma     128    A            B kernel_dispatch_median        5          0.999881       0.990656       1.014212           True
+kolyoz58_kolyoz59      rdma     128    A            B    kernel_dispatch_p95        5          1.009245       0.999407       1.020072           True
+kolyoz58_kolyoz59      rdma     128    A            B  kernel_combine_median        5          0.996998       0.995558       1.001796           True
+kolyoz58_kolyoz59      rdma     128    A            B     kernel_combine_p95        5          1.003870       0.985540       1.005663           True
+kolyoz58_kolyoz59      rdma     128    B            C     event_total_median        5          1.002066       0.996980       1.005728           True
+kolyoz58_kolyoz59      rdma     128    B            C        event_total_p95        5          0.998391       0.995990       1.003893           True
+kolyoz58_kolyoz59      rdma     128    B            C  event_dispatch_median        5          1.000569       0.995297       1.006207           True
+kolyoz58_kolyoz59      rdma     128    B            C     event_dispatch_p95        5          0.998872       0.994674       1.006393           True
+kolyoz58_kolyoz59      rdma     128    B            C   event_combine_median        5          1.002902       0.995081       1.005890           True
+kolyoz58_kolyoz59      rdma     128    B            C      event_combine_p95        5          0.998411       0.997648       1.009126           True
+kolyoz58_kolyoz59      rdma     128    B            C kernel_dispatch_median        5          1.002947       0.995014       1.008410           True
+kolyoz58_kolyoz59      rdma     128    B            C    kernel_dispatch_p95        5          0.999618       0.994803       1.004730           True
+kolyoz58_kolyoz59      rdma     128    B            C  kernel_combine_median        5          1.001777       0.997265       1.006002           True
+kolyoz58_kolyoz59      rdma     128    B            C     kernel_combine_p95        5          0.997949       0.988171       1.016878           True
+kolyoz58_kolyoz59      rdma     128    B          CD8     event_total_median        5          1.002160       1.000185       1.003520           True
+kolyoz58_kolyoz59      rdma     128    B          CD8        event_total_p95        5          1.001166       1.000341       1.002371           True
+kolyoz58_kolyoz59      rdma     128    B          CD8  event_dispatch_median        5          1.000064       0.992564       1.002080           True
+kolyoz58_kolyoz59      rdma     128    B          CD8     event_dispatch_p95        5          0.998366       0.992559       1.005896           True
+kolyoz58_kolyoz59      rdma     128    B          CD8   event_combine_median        5          1.003884       1.001493       1.007278           True
+kolyoz58_kolyoz59      rdma     128    B          CD8      event_combine_p95        5          1.003818       0.995616       1.006933           True
+kolyoz58_kolyoz59      rdma     128    B          CD8 kernel_dispatch_median        5          1.001388       0.993713       1.006633           True
+kolyoz58_kolyoz59      rdma     128    B          CD8    kernel_dispatch_p95        5          0.996015       0.985941       1.007262           True
+kolyoz58_kolyoz59      rdma     128    B          CD8  kernel_combine_median        5          1.004526       0.997628       1.005749           True
+kolyoz58_kolyoz59      rdma     128    B          CD8     kernel_combine_p95        5          1.003893       0.990380       1.010762           True
+kolyoz58_kolyoz59      rdma     128    B          D32     event_total_median        5          1.000952       0.999447       1.006921           True
+kolyoz58_kolyoz59      rdma     128    B          D32        event_total_p95        5          1.001891       0.999567       1.003365           True
+kolyoz58_kolyoz59      rdma     128    B          D32  event_dispatch_median        5          1.001134       0.995400       1.002285           True
+kolyoz58_kolyoz59      rdma     128    B          D32     event_dispatch_p95        5          0.995417       0.992654       1.009821           True
+kolyoz58_kolyoz59      rdma     128    B          D32   event_combine_median        5          1.002481       1.001409       1.008538           True
+kolyoz58_kolyoz59      rdma     128    B          D32      event_combine_p95        5          1.003409       1.001792       1.005796           True
+kolyoz58_kolyoz59      rdma     128    B          D32 kernel_dispatch_median        5          0.997424       0.990835       1.007143           True
+kolyoz58_kolyoz59      rdma     128    B          D32    kernel_dispatch_p95        5          0.993092       0.987765       1.006615           True
+kolyoz58_kolyoz59      rdma     128    B          D32  kernel_combine_median        5          1.005453       0.998235       1.007220           True
+kolyoz58_kolyoz59      rdma     128    B          D32     kernel_combine_p95        5          1.002892       0.995498       1.018008           True
+kolyoz58_kolyoz59      rdma     128    B           D8     event_total_median        5          1.002243       0.999251       1.002558           True
+kolyoz58_kolyoz59      rdma     128    B           D8        event_total_p95        5          0.999567       0.997612       1.000252           True
+kolyoz58_kolyoz59      rdma     128    B           D8  event_dispatch_median        5          0.994475       0.988033       1.003717           True
+kolyoz58_kolyoz59      rdma     128    B           D8     event_dispatch_p95        5          1.002693       0.991726       1.011850           True
+kolyoz58_kolyoz59      rdma     128    B           D8   event_combine_median        5          1.003887       1.001208       1.005587           True
+kolyoz58_kolyoz59      rdma     128    B           D8      event_combine_p95        5          1.002034       0.995538       1.003417           True
+kolyoz58_kolyoz59      rdma     128    B           D8 kernel_dispatch_median        5          0.998852       0.990895       1.010489           True
+kolyoz58_kolyoz59      rdma     128    B           D8    kernel_dispatch_p95        5          0.995287       0.985874       1.008629           True
+kolyoz58_kolyoz59      rdma     128    B           D8  kernel_combine_median        5          0.999824       0.997561       1.006199           True
+kolyoz58_kolyoz59      rdma     128    B           D8     kernel_combine_p95        5          1.002675       0.988673       1.017526           True
+kolyoz58_kolyoz59      rdma     128    B          DE8     event_total_median        5          1.001483       0.999900       1.004242           True
+kolyoz58_kolyoz59      rdma     128    B          DE8        event_total_p95        5          1.000958       0.997294       1.001996           True
+kolyoz58_kolyoz59      rdma     128    B          DE8  event_dispatch_median        5          0.998636       0.994838       1.004954           True
+kolyoz58_kolyoz59      rdma     128    B          DE8     event_dispatch_p95        5          1.000251       0.995019       1.007649           True
+kolyoz58_kolyoz59      rdma     128    B          DE8   event_combine_median        5          1.003072       1.002506       1.003458           True
+kolyoz58_kolyoz59      rdma     128    B          DE8      event_combine_p95        5          1.002340       1.000773       1.004981           True
+kolyoz58_kolyoz59      rdma     128    B          DE8 kernel_dispatch_median        5          1.003395       0.995097       1.006861           True
+kolyoz58_kolyoz59      rdma     128    B          DE8    kernel_dispatch_p95        5          0.997561       0.990811       1.000739           True
+kolyoz58_kolyoz59      rdma     128    B          DE8  kernel_combine_median        5          1.003373       0.998851       1.005684           True
+kolyoz58_kolyoz59      rdma     128    B          DE8     kernel_combine_p95        5          1.000148       0.985722       1.007143           True
+kolyoz58_kolyoz59      rdma     128    B            F     event_total_median        5          1.000372       0.997021       1.004478           True
+kolyoz58_kolyoz59      rdma     128    B            F        event_total_p95        5          1.001731       0.998434       1.005269           True
+kolyoz58_kolyoz59      rdma     128    B            F  event_dispatch_median        5          0.997277       0.994440       1.002246           True
+kolyoz58_kolyoz59      rdma     128    B            F     event_dispatch_p95        5          0.999117       0.990410       1.013948           True
+kolyoz58_kolyoz59      rdma     128    B            F   event_combine_median        5          1.001311       0.999432       1.006502           True
+kolyoz58_kolyoz59      rdma     128    B            F      event_combine_p95        5          1.005011       1.000859       1.005663           True
+kolyoz58_kolyoz59      rdma     128    B            F kernel_dispatch_median        5          0.998453       0.993238       1.002351           True
+kolyoz58_kolyoz59      rdma     128    B            F    kernel_dispatch_p95        5          1.003059       0.995822       1.006396           True
+kolyoz58_kolyoz59      rdma     128    B            F  kernel_combine_median        5          1.002997       0.996781       1.006971           True
+kolyoz58_kolyoz59      rdma     128    B            F     kernel_combine_p95        5          1.002089       0.986878       1.010033           True

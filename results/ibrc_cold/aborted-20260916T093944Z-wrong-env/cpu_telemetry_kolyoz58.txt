@@ -1,0 +1,2 @@
+bash: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/Experiments/validation/pibB/cpu_sampler.sh: No such file or directory
+srun: error: kolyoz58: task 0: Exited with exit code 127

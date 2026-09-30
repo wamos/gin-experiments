@@ -1,0 +1,235 @@
+[1,0]<stderr>:[gb200-rank] {"binary": "/tmp/gb200-gdaki-timeline/bin/gin_bench", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "GB200_DIAG_QUEUE_STATE": "1", "LD_LIBRARY_PATH": "/tmp/gb200-gdaki-timeline/deps/nvshmem/lib:/tmp/gb200-gdaki-timeline/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_RAS_ENABLE": "0", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/gb200-gdaki-timeline/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/gb200-gdaki-timeline/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"}, "host": "cmp-gpu-001a", "rank": "0", "sha256": "32f434da7e858ea2923bb74b09bc49e7a4328f9a8ec7275d90db73e481f161b6"}
+[1,1]<stderr>:[gb200-rank] {"binary": "/tmp/gb200-gdaki-timeline/bin/gin_bench", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "GB200_DIAG_QUEUE_STATE": "1", "LD_LIBRARY_PATH": "/tmp/gb200-gdaki-timeline/deps/nvshmem/lib:/tmp/gb200-gdaki-timeline/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_RAS_ENABLE": "0", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/gb200-gdaki-timeline/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/gb200-gdaki-timeline/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"}, "host": "cmp-gpu-001b", "rank": "1", "sha256": "32f434da7e858ea2923bb74b09bc49e7a4328f9a8ec7275d90db73e481f161b6"}
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Bootstrap: Using bond1:192.0.2.1<0>
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282647 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO cudaDriverVersion 13000
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL version 2.31.2+cuda13.3
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL git version unknown unknown
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO cudaDriverVersion 13000
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Bootstrap: Using bond1:192.0.2.2<0>
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL version 2.31.2+cuda13.3
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL git version unknown unknown
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_IB_HCA set to =ibp3s0:1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_IB_HCA set to =ibp3s0:1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NET/IB : Using [0]ibp3s0:1/IB [RO]; OOB bond1:192.0.2.1<0>
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Initialized NET plugin IB
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Assigned NET plugin IB to comm
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 3.
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO GIN/Plugin: Skipping plugin RMA_IB_PROXY index 2 type 2: NCCL_GIN_TYPE=3 requested
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Using network IB
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NET/IB : Using [0]ibp3s0:1/IB [RO]; OOB bond1:192.0.2.2<0>
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Initialized NET plugin IB
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Assigned NET plugin IB to comm
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 3.
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO GIN/Plugin: Skipping plugin RMA_IB_PROXY index 2 type 2: NCCL_GIN_TYPE=3 requested
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Using network IB
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO DMA-BUF is available on GPU device 0
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO [Rank 0] ncclCommInitRank comm 0xaf28bf8f5ae0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0x33d41ab5080b34a6 - Init START
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO DMA-BUF is available on GPU device 0
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO [Rank 1] ncclCommInitRank comm 0xb90e2371f180 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0x33d41ab5080b34a6 - Init START
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_RAS_ENABLE set by environment to 0.
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_RAS_ENABLE set by environment to 0.
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Bootstrap timings total 0.022851 (create 0.000049, send 0.000167, recv 0.022156, ring 0.000072, delay 0.000001)
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Bootstrap timings total 0.000887 (create 0.000061, send 0.000207, recv 0.000296, ring 0.000087, delay 0.000001)
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO MNNVL busId 0x801000 fabric UUID 9c45bafadd48f4a3.eddeebc3d0065d9a cliqueId 0x7ffe state 3 healthMask 0xaa
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO MNNVL busId 0x801000 fabric UUID 9c45bafadd48f4a3.eddeebc3d0065d9a cliqueId 0x7ffe state 3 healthMask 0xaa
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_MNNVL_ENABLE set by environment to 0.
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_MNNVL_ENABLE set by environment to 0.
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-31. (GPU affinity = 0-71 ; CPU affinity = 0-31).
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-31. (GPU affinity = 0-71 ; CPU affinity = 0-31).
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Rank 1: 1 Net devices
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Rank 1: 0 CollNet devices
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Rank 0: 1 Net devices
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Rank 0: 0 CollNet devices
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO comm 0xb90e2371f180 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] -1/-1/-1->1->0 [2] 0/-1/-1->1->-1 [3] 0/-1/-1->1->-1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO P2P Chunksize set to 262144
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[1,1]<stdout>:cmp-gpu-001b:463688:463695 [0] NCCL INFO [Proxy Service] Device 0 CPU core 4
+[1,1]<stdout>:cmp-gpu-001b:463688:463695 [0] NCCL INFO proxy listening socket at 192.0.2.2<47865>
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO comm 0xaf28bf8f5ae0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Channel 00/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Channel 01/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Channel 02/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Channel 03/04 : 0 1
+[1,1]<stdout>:cmp-gpu-001b:463688:463696 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 5
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] -1/-1/-1->0->1 [3] -1/-1/-1->0->1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO P2P Chunksize set to 262144
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282649 [0] NCCL INFO [Proxy Service] Device 0 CPU core 12
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282649 [0] NCCL INFO proxy listening socket at 192.0.2.1<36717>
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282650 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 13
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 4 p2p channels per peer
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 4 p2p channels per peer
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO ncclCommInitRank comm 0xb90e2371f180 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0x33d41ab5080b34a6 - Init COMPLETE
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Init timings - ncclCommInitRank: rank 1 nranks 2 total 0.31 (kernels 0.19, alloc 0.10, bootstrap 0.00, allgathers 0.00, topo 0.02, graphs 0.00, connections 0.00, rest 0.00)
+[1,1]<stderr>:[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Symmetric VA size=188GB
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO CC Off, workFifoBytes 1048576
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO ncclCommInitRank comm 0xaf28bf8f5ae0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0x33d41ab5080b34a6 - Init COMPLETE
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.31 (kernels 0.18, alloc 0.09, bootstrap 0.02, allgathers 0.00, topo 0.02, graphs 0.00, connections 0.00, rest 0.00)
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Symmetric VA size=188GB
+[1,0]<stderr>:[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_GIN_ENABLE set by environment to 1.
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO NCCL_GIN_PROXY_NTHREADS set by environment to 1.
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_GIN_ENABLE set by environment to 1.
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO NCCL_GIN_PROXY_NTHREADS set by environment to 1.
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Rank 0 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Rank 1 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO Rank 0: finished init RMA CE contexts, numRmaCeCtxs 1
+[1,0]<stdout>:cmp-gpu-001a:1282641:1282641 [0] NCCL INFO devCommCreate: creating 16 contexts: 1 GIN connections with 16 contexts each (16 contexts total requested)
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO Rank 1: finished init RMA CE contexts, numRmaCeCtxs 1
+[1,1]<stdout>:cmp-gpu-001b:463688:463688 [0] NCCL INFO devCommCreate: creating 16 contexts: 1 GIN connections with 16 contexts each (16 contexts total requested)
+[1,0]<stderr>:[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[1,0]<stderr>:[bench] GEOM producers_per_queue=32 queues=16 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[1,1]<stderr>:[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608277d0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608277f0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60830530128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60830550128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60830570128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60830590128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608305b0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608305d0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_re[1,0]<stderr>:served=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608305f0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60831130128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60831150128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60831170128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f60831190128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608311b0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608311d0128
+[1,0]<stderr>:[gb200-qp] phase=before-warmup rank=0 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f608311f0128
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077d0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077f0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410530000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410550000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410570000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410590000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105b0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105d0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105f0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411130000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411150000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411170000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411190000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111b0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111d0000
+[1,1]<stderr>:[gb200-qp] phase=before-warmup rank=1 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111f0000
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608277d0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608277f0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60830530128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60830550128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60830570128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60830590128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consu[1,0]<stderr>:med=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608305b0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608305d0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608305f0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60831130128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60831150128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60831170128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f60831190128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608311b0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608311d0128
+[1,0]<stderr>:[gb200-qp] phase=after-warmup rank=0 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=32000 ready=32000 posted=32000 consumed=32000 cq_reserved=0 nic_handler=2 sq_dbrec=32000 cq_dbrec=0 qp=f608311f0128
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077d0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077f0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410530000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410550000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410570000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410590000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105b0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105d0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105f0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411130000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411150000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411170000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411190000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111b0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111d0000
+[1,1]<stderr>:[gb200-qp] phase=after-warmup rank=1 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111f0000
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608277d0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608277f0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60830530128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60830550128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60830570128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60830590128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=3520[1,0]<stderr>:00 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608305b0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608305d0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608305f0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60831130128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60831150128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60831170128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f60831190128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608311b0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608311d0128
+[1,0]<stderr>:[gb200-qp] phase=after-measurement rank=0 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=352000 ready=352000 posted=352000 consumed=352000 cq_reserved=0 nic_handler=2 sq_dbrec=24320 cq_dbrec=0 qp=f608311f0128
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=0 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077d0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=1 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894077f0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=2 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410530000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=3 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410550000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=4 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410570000
+[1,0]<stderr>:[gb200-cta] cta=0 sm=148 start_ns=1789345875487514592 loop_ns=296803712 wait_ns=44768 checkpoints_ns=11203104,25216384,39979200,53297696,67735136,83509792,99283392,115060096,130831392,146604352,162380832,178143648,193915008,209683520,225451008,241196928,256940928,272686752,288432832
+[1,0]<stderr>:[gb200-cta] cta=1 sm=149 start_ns=1789345875487514592 loop_ns=226288448 wait_ns=32192 checkpoints_ns=8298304,19016032,30301376,40473664,51512288,63538976,75563872[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=5 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89410590000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=6 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105b0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=7 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105d0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=8 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894105f0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=9 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411130000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=10 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411150000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=11 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411170000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=12 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f89411190000
+[1,0]<stderr>:,87591840,99619040,111645984,123670944,135700224,147725792,159755680,171778400,183799712,195828704,207856320,219884640
+[1,0]<stderr>:[gb200-cta] cta=2 sm=150 start_ns=1789345875487514592 loop_ns=234187456 wait_ns=35168 checkpoints_ns=8616832,19686624,31372672,41885120,53295840,65742464,78189600,90640160,103087328,115534912,127985184,140435712,152883648,165336000,177778176,190227424,202674784,215121824,227571808
+[1,0]<stderr>:[gb200-cta] cta=3 sm=151 start_ns=1789345875487514592 loop_ns=221792768 wait_ns=31552 checkpoints_ns=8096928,18593760,29660992,39631712,50451040,62241792,74033184,85824224,97617664[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=13 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111b0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=14 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111d0000
+[1,1]<stderr>:[gb200-qp] phase=after-measurement rank=1 context=15 sq_size=8192 cq_size=8192 cq_type=0 reserved=0 ready=0 posted=0 consumed=0 cq_reserved=0 nic_handler=2 sq_dbrec=0 cq_dbrec=0 qp=f894111f0000
+[1,0]<stderr>:,109409472,121198880,132990816,144779808,156570272,168361088,180140416,191930976,203721632,215514272
+[1,0]<stderr>:[gb200-cta] cta=4 sm=0 start_ns=1789345875487514592 loop_ns=308600640 wait_ns=40352 checkpoints_ns=11715072,26286432,41629984,55468288,70476608,86878912,103279232,119672000,136074240,152467936,168861920,185253696,201648576,218046816,234434112,250801632,267170016,283539040,299908416
+[1,0]<stderr>:[gb200-cta] cta=5 sm=1 start_ns=1789345875487514592 loop_ns=226895616 wait_ns=32000 checkpoints_ns=8306272,19040768,30356576[1,1]<stderr>:[gin_bench] SIGSTATE pe=1 iters=10000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0[1,0]<stderr>:,40553920,51617920,63676768,75736672,87799968,99861120,111920000,123979680,136039936,148101760,160166240,172228160,184287424,196351424,208412096,220475040
+[1,0]<stderr>:[gb200-cta] cta=6 sm=2 start_ns=1789345875487514560 loop_ns=234842816 wait_ns=33760 checkpoints_ns=8680832,19809376,31534336,42088256,53547744,66020736,78497216,90973248,103447424,115924288,128399168,140877344,153351680,165829536,178295072,190773408,203249664,215725856,228204064
+[1,0]<stderr>:[gb200-cta] cta=7 sm=3 start_ns=1789345875487514560 loop_ns=224705216 wait_ns=32032 checkpoints_ns=[1,1]<stderr>: ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[1,0]<stderr>:8268896,18928000,30161088,40267424,51240192,63177728,75114432,87054368,98990496,110928864,122866176,134807104,146742944,158681568,170618528,182550432,194485760,206419488,218356224
+[1,0]<stderr>:[gb200-cta] cta=8 sm=4 start_ns=1789345875487514560 loop_ns=300411072 wait_ns=38048 checkpoints_ns=11392672,25586048,40520256,53994016,68615840[1,1]<stderr>:[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[1,0]<stderr>:,84570304,100527552,116482464,132436736,148392768,164349760,180297440,196252864,212206560,228163744,244107776,260048032,275991520,291935680
+[1,0]<stderr>:[gb200-cta] cta=9 sm=5 start_ns=1789345875487514560 loop_ns=308870752 wait_ns=40288 checkpoints_ns=11743424,26328064,41677632,55524800,70545376,86944032,103347616,119752768,136156352,152561088,168963008,185360288,201764704,218172992,234571072,250963584,267359488,283752736,300150400
+[1,0]<stderr>:[gb200-cta] cta=10 sm=6 start_ns=1789345875487514560 loop_ns=305919424 wait_ns=43808 checkpoints_ns=11614368[1,0]<stderr>:,26050816,41245088,54957952,69828960,86074368,102316576,118556320,134800576,151039520,167284096,183513824,199750432,215994624,232228416,248484992,264746176[1,0]<stderr>:,281008032,297273184
+[1,0]<stderr>:[gb200-cta] cta=11 sm=7 start_ns=1789345875487514592 loop_ns=229740224 wait_ns=33184 checkpoints_ns=8460448,19350560,30831328,41160832,52374496,64580864,76787936,88996480,101201568,113407392,125618400,137823776,150027104,162232704,174429440,186632608,198836256,211041504,223247360
+[1,0]<stderr>:[gb200-cta] cta=12 sm=8 start_ns=1789345875487514560 loop_ns=310037760 wait_ns=39200 checkpoints_ns=11778240,26426944,41836640,55744448,70824256,87291904,103760096,120227392,136699776,153163680,169634880,186102720,202568512,219035936,235496672,251943040,268391808,284841632,301291424
+[1,0]<stderr>:[gb200-cta] cta=13 sm=9 start_ns=1789345875487514560 loop_ns=230761344 wait_ns=32736 checkpoints_ns=8511040,19451200,30979456,41354176,52618432,64876544,77132096,89392448,101652192,113908960,126169152,138428544,150686080,162948672,175201408,187462336,199721344,211979968,224238272
+[1,0]<stderr>:[gb200-cta] cta=14 sm=10 start_ns=1789345875487514624 loop_ns=303940608 wait_ns=44384 checkpoints_ns=11519296,25871424,40967200,54606016,69391008,85544448,101691456,117843712,133996320,150142016,166294080,182436032,198579744,214728000,230858240,246980800,263108896,279235424,295363232
+[1,0]<stderr>:[gb200-cta] cta=15 sm=11 start_ns=1789345875487514624 loop_ns=225765184 wait_ns=32832 checkpoints_ns=8238848,18900672,30159104,40303424,51308800,63307136,75318272,87318912,99327392,111326880,123335168[1,0]<stderr>:,135336064,147343360,159344896,171350624,183348768,195360768,207363008,219375264
+[1,0]<stderr>:[gin_bench] SIGSTATE pe=0 iters=10000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0[1,0]<stderr>: ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0[1,0]<stderr>: ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[1,0]<stdout>:mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,bg_win_mmps,bg_peer_win_mmps,producers_per_queue,queues,queue_slots
+[1,0]<stdout>:gin_msgrate,cmp-gpu-001a,gin_gdaki,8,16,32,10000,5120000,310.4824,16.4905,0.1319,0,0,0,2062.1,0,0,0,0,0,0.0,0,0,0.0000,0.0000,0.0000,32,16,8192
+[1,0]<stderr>:[gin_bench] probe_scope=thread
+[1,0]<stderr>:[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15

@@ -1,0 +1,108 @@
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=1 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=2 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=2 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=2 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=8 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=8 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=8 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=16 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=16 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=16 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=32 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=32 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=32 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0

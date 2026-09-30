@@ -1,0 +1,28 @@
+sec62b -- warp check, redone with matched builds
+
+The README quoted "+1 %" by predicting a rate from o5p2's issue and
+comparing it against a rate E9 measured on the o2p1 (st.release.sys)
+build. Here both come from the SAME binary.
+
+build      issue us     32/issue  b1 measured   b1/bound  b16 measured   b16/bound
+o5p2          1.056      30.30 M      19.17 M      63.2%       32.40 M      106.9%
+o2p1          1.632      19.61 M      10.71 M      54.6%       30.03 M      153.1%
+
+"32/issue" is what a 32-thread warp would reach if its only cost were
+the issue cost of one put -- WQE write plus doorbell -- measured at
+batch 1 with one outstanding WQE. It is not an upper bound in either
+direction, and the two columns show why:
+
+  - batch 1 falls SHORT of it. k_mgda_msgrate_packed does more per
+    post than k_mgda_issue: it retires a CQE every MGDA_SIG_INTERVAL
+    posts and blocks when outstanding WQEs reach SQ_SLOTS/nbb - 2*SIG,
+    and 32 threads of one warp contend for the SM's store path and
+    for their UARs instead of running alone.
+  - batch 16 EXCEEDS it. The issue cost it is built from includes one
+    doorbell per post; ringing once per 16 posts removes 15 of every
+    16 doorbells, so the per-put cost drops below the number the
+    bound was computed from.
+
+The honest sentence is therefore about the gap, not about a match:
+a warp at batch 1 reaches ~55-63 % of its own issue-cost bound, and
+amortising the doorbell 16-deep takes it past that bound entirely.

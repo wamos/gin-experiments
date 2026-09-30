@@ -1,0 +1,406 @@
+### cell=1 rep=1 mproxy/stg_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=2 rep=1 mproxy/stg_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=3 rep=1 mproxy/stg_pl_id_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=4 rep=1 mproxy/stg_pl_id_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=5 rep=1 mproxy/stg_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14e2e4014000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=6 rep=1 mproxy/stg_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r1.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r1.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x153ae404f000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=7 rep=1 mproxy/shipped_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=8 rep=1 mproxy/floor_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14ca6c04d000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=9 rep=1 mproxy/T4_shipped_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=10 rep=1 mproxy/T4_floor_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14cc9bff0000 off=0 type=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=11 rep=1 mproxy/T4_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=12 rep=1 mproxy/T4_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x15292404f000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=13 rep=1 mproxy/T4_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.5330 ON kolyoz58 CANCELLED AT 2026-09-11T10:45:05 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 45s), retrying: /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=14 rep=1 mproxy/T4_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14c5b0939000 off=0 type=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=15 rep=2 mproxy/stg_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=16 rep=2 mproxy/stg_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=17 rep=2 mproxy/stg_pl_id_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=18 rep=2 mproxy/stg_pl_id_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=19 rep=2 mproxy/stg_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x1480f4000000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=20 rep=2 mproxy/stg_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r2.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r2.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14b338064000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=21 rep=2 mproxy/shipped_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=22 rep=2 mproxy/floor_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14f820033000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=23 rep=2 mproxy/T4_shipped_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=24 rep=2 mproxy/T4_floor_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14ca0c78e000 off=0 type=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=25 rep=2 mproxy/T4_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=26 rep=2 mproxy/T4_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x15515c05f000 off=0 type=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=27 rep=2 mproxy/T4_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=28 rep=2 mproxy/T4_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x154554023000 off=0 type=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=29 rep=3 mproxy/stg_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_shipped_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=30 rep=3 mproxy/stg_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_shipped_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=31 rep=3 mproxy/stg_pl_id_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_pl_id_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=32 rep=3 mproxy/stg_pl_id_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_pl_id_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=33 rep=3 mproxy/stg_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/putc_floor_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14a297ff0000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=34 rep=3 mproxy/stg_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --stages-file /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r3.csv --dump /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62b/20260911T074233Z/proxy_stages/rtt_floor_r3.samples.csv
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x145c7002f000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+### cell=35 rep=3 mproxy/shipped_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=36 rep=3 mproxy/floor_rtt_d50u | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single --resp-delay-ns 50000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14f480010000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+### cell=37 rep=3 mproxy/T4_shipped_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=0 checked=8 mismatched=0
+### cell=38 rep=3 mproxy/T4_floor_issue | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode issue --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x151118a24000 off=0 type=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=issue pe=1 inline=1 checked=1 mismatched=0
+### cell=39 rep=3 mproxy/T4_shipped_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=40 rep=3 mproxy/T4_floor_putc | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode putc --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x15419c064000 off=0 type=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=41 rep=3 mproxy/T4_shipped_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=0 checked=1 mismatched=0
+### cell=42 rep=3 mproxy/T4_floor_rtt | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode rtt --bytes 8 --iters 5000 --push plain --inline on --consumed-cache on --compl gpu --producer single
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] gdrcopy 2.5 mapping va=0x14c784005000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0

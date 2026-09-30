@@ -1,0 +1,61 @@
+{
+  "artifact_sha256": {
+    "after.json": "61d7ad3365f1d1858a295a1b9fbd84d055fbe50d35c22b200f908fb9948e460a",
+    "before.json": "9ba8bb0be2aaabc07ba5a28d74807c2b72ffabf73998a9fa4164936a2be2db6e",
+    "command.json": "d4e93aef024b734b9dbdc42ef520afe50526b65320022a6d8895e5808a308df3",
+    "command.txt": "7fa4110ec1bd5260db83402e0b79ae4d25524efba52734c34d460b940eff985e",
+    "samples.csv": "075dc9f91649dfbe746155e76996087ac74cd6c1163cc023993bcc580212fcdd",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "5d93e5d9e5c1fd0b899a2f2dd291c5102bef80577978fb70dc1ffe12722ec034"
+  },
+  "calibration": {
+    "cycles": "320430",
+    "effective_sm_mhz": "2062.500000",
+    "elapsed_ns": "155360",
+    "method": "clock64_over_globaltimer_measured_loop"
+  },
+  "device": {
+    "cc": "10.0",
+    "driver_version": "13000",
+    "logical": "0",
+    "name": "NVIDIA GB200",
+    "pci_bus_id": "0008:01:00.0",
+    "runtime_version": "13000",
+    "uuid": "9eb90b781c47f099113e580103c423b4"
+  },
+  "errors": [],
+  "expected_gpu_uuid": "9eb90b781c47f099113e580103c423b4",
+  "finished_ns": 1789341485639645120,
+  "invalid_raw_rows": [],
+  "launched": true,
+  "metrics_ns": {
+    "max": 32,
+    "mean": 0.928,
+    "min": 0,
+    "p10": 0,
+    "p50": 0,
+    "p90": 0,
+    "p99": 32,
+    "p999": 32,
+    "samples": 10000,
+    "zeros": 9710
+  },
+  "printed_statistics": {
+    "backwards": "0",
+    "max": "32",
+    "mean": "0.928000",
+    "min": "0",
+    "p10": "0",
+    "p50": "0",
+    "p90": "0",
+    "p99": "32",
+    "p999": "32",
+    "quantile": "nearest_rank",
+    "samples": "10000",
+    "zeros": "9710"
+  },
+  "raw_row_count": 10000,
+  "rc": 0,
+  "rep": 1,
+  "valid": true
+}

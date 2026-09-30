@@ -1,0 +1,8 @@
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.6358 ON kolyoz58 CANCELLED AT 2026-09-15T20:59:04 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed

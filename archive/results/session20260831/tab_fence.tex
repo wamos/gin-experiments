@@ -1,0 +1,8 @@
+none & --- & 5.82\,$\mu s$ (-29\%) & 0.51 \\
+\code{fence.acq_rel.gpu} + plain & --- (cheapest GPU-scope fence) & 6.88\,$\mu s$ (-16\%) & 1.41 \\
+\code{__threadfence()} + plain & NVSHMEM, default build & 6.88\,$\mu s$ (-16\%) & 1.41 \\
+\code{st.release.gpu.L1::no_allocate} & NVSHMEM (\code{GPUMEM_ONLY}); DeepEP & 6.46\,$\mu s$ (-21\%) & 1.02 \\
+\code{fence.release.gpu} + \code{st.mmio.relaxed} & DOCA GPUNetIO (GDAKI) & 6.46\,$\mu s$ (-21\%) & 0.99 \\
+\code{st.release.sys} & mini-gda & 8.19\,$\mu s$ (+0\%) & 1.63 \\
+\code{__threadfence_system()} + plain & NVSHMEM, rings in host memory & 8.61\,$\mu s$ (+5\%) & 2.05 \\
+\code{__threadfence_system()} + \code{st.mmio.relaxed} & --- & 8.61\,$\mu s$ (+5\%) & 2.05 \\

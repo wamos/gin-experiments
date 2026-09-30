@@ -1,0 +1,4 @@
+tag,sub,impl,flavor,opt,caller,nev,state,quantity,old,old_range,new_med,new_range
+smoke,,minigda,inst,O3,c8,4,dormant,thr_dormant_vs_absent,0.9992,,0.9943,0.9943..0.9943
+smoke,,minigda,inst,O3,c8,4,active,thr_active_vs_dormant,0.9920,,0.9874,0.9874..0.9874
+smoke,,minigda,inst,O3,c8,4,wait,thr_wait_vs_active,0.9895,,0.9945,0.9945..0.9945

@@ -1,0 +1,97 @@
+====================================================================================================
+=== k4pktpay_45829033: 118 rows, 8 hosts
+    engaged 118, rejected 0
+
+-- preflight (stage-1 ref 257.4; activeqp 1024:1 twin, k4_45816003: 241.6)
+   pf_old_rc16      n=4 min=257.1 med=257.4 max=257.5
+   pf_old_rc16b     n=4 min=257.1 med=257.3 max=257.4
+   pf_new_rc16      n=4 min=257.2 med=257.3 max=257.5
+   pf_new_aq1024    n=1 min=242.4 med=242.4 max=242.4
+
+   counters include the warm-up launch (100 iters per thread); messages below are scaled accordingly.
+   port_xmit_wait delta over all cells and hosts: min 0 max 0 (raw value 4294967295 on every node: the 32-bit counter is saturated, no information)
+   hw_counters/rx_write_requests per received message: max 0.009 over all NVSHMEM cells (the mlx5 per-port hw_counters do not see IBGDA's DEVX-created QPs; they count perftest's verbs QPs)
+
+-- wire sanity: xmit bytes per own message on each driver (expected data-only value in brackets; > +10 % flagged)
+   al_a1024_k1_p1               bytes=8     exp[    48] out/msg min=   48.6 max=   49.4 (pe2)
+   al_a1024_k2_p1               bytes=8     exp[    48] out/msg min=   48.2 max=   48.6 (pe0)
+   al_a1024_k4_p1               bytes=8     exp[    48] out/msg min=   48.2 max=   48.5 (pe0)
+   al_a1280_k4_p1               bytes=8     exp[    48] out/msg min=   48.2 max=   48.4 (pe0)
+   al_a1792_k4_p1               bytes=8     exp[    48] out/msg min=   48.3 max=   48.5 (pe6)
+   al_a2048_k2_p1               bytes=8     exp[    48] out/msg min=   49.9 max=   51.5 (pe0)
+   al_a2048_k4_p1               bytes=8     exp[    48] out/msg min=   48.4 max=   49.3 (pe0)
+   al_a2560_k4_p1               bytes=8     exp[    48] out/msg min=   48.8 max=   49.5 (pe0)
+   al_a3584_k7_p1               bytes=8     exp[    48] out/msg min=   48.2 max=   63.5 (pe0)
+   al_a4096_k4_p1               bytes=8     exp[    48] out/msg min=   48.9 max=   49.9 (pe3)
+   al_a7168_k7_p1               bytes=8     exp[    48] out/msg min=   48.3 max=   62.0 (pe1)
+   py_un_b7168_a1024_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a1024_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a2048_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a2048_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a4096_k4_p1      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   py_un_b7168_a4096_k4_p2      bytes=7168  exp[  7232] out/msg min= 7249.2 max= 7249.2 (pe0)
+   un_a1024_k1_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a1024_k2_p1               bytes=8     exp[    48] out/msg min=   48.3 max=   48.3 (pe0)
+   un_a1024_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a1280_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a1792_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a2048_k2_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a2048_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a2560_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a3584_k7_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a4096_k4_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+   un_a7168_k7_p1               bytes=8     exp[    48] out/msg min=   48.1 max=   48.1 (pe0)
+
+-- pkt: 8 B, uni vs all (medians over passes; acks/in = responder ACK packets per message received;
+   pkts/msg = (xmit+rcv packets)/(msgs out+in) on the port; xwait/ms = port_xmit_wait ticks per ms of cell)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+       8   1024     1 |     241.2   1.93     0.603    1.603         0 |    205.2 (202.2..208.5)   1.64   0.027    1.035         0 |    0.85 1+1
+       8   1024     2 |     242.2   1.94     0.713    1.713         0 |    203.0 (200.5..205.3)   1.62   0.014    1.013         0 |    0.84 1+1
+       8   1024     4 |     241.5   1.93     0.692    1.692         0 |    152.0 (151.5..152.5)   1.22   0.011    1.011         0 |    0.63 1+1
+       8   1280     4 |     241.6   1.93     0.691    1.691         0 |    152.5 (151.7..153.0)   1.22   0.011    1.011         0 |    0.63 1+1
+       8   1792     4 |     242.8   1.94     0.687    1.687         0 |    140.9 (139.6..141.9)   1.13   0.015    1.014         0 |    0.58 1+1
+       8   2048     2 |     242.0   1.94     0.711    1.711         0 |    118.5 (110.5..120.9)   0.95   0.087    1.083         0 |    0.49 1+1
+       8   2048     4 |     242.7   1.94     0.685    1.686         0 |    124.3 (122.5..124.9)   0.99   0.028    1.027         0 |    0.51 1+1
+       8   2560     4 |     242.6   1.94     0.683    1.683         0 |    101.8 (100.0..102.3)   0.81   0.044    1.042         0 |    0.42 1+1
+       8   3584     7 |     242.2   1.94     0.706    1.706         0 |     91.4 ( 91.1..103.0)   0.73   0.011    1.058         0 |    0.38 1+1
+       8   4096     4 |     242.8   1.94     0.672    1.671         0 |     76.2 ( 70.1.. 80.7)   0.61   0.056    1.052         0 |    0.31 1+1
+       8   7168     7 |     242.5   1.94     0.673    1.673         0 |     71.2 ( 66.6.. 92.1)   0.57   0.071    1.080         0 |    0.29 1+1
+
+-- all arm, 8 B, per host: rate / acks per received msg / xmit_wait per ms / out_of_sequence (pass 1)
+    1024:1  pe0 205.2/0.018/     0/  0  pe1 202.4/0.022/     0/  0  pe2 202.5/0.050/     0/  0  pe3 205.5/0.023/     0/  0  pe4 208.5/0.027/     0/  0  pe5 202.2/0.044/     0/  0  pe6 204.3/0.020/     0/  0  pe7 206.4/0.049/     0/  0
+    1024:2  pe0 203.0/0.015/     0/  0  pe1 201.6/0.010/     0/  0  pe2 202.6/0.011/     0/  0  pe3 205.3/0.018/     0/  0  pe4 204.5/0.014/     0/  0  pe5 203.9/0.012/     0/  0  pe6 200.5/0.009/     0/  0  pe7 202.8/0.014/     0/  0
+    1024:4  pe0 152.1/0.013/     0/  0  pe1 151.9/0.010/     0/  0  pe2 152.0/0.008/     0/  0  pe3 152.0/0.009/     0/  0  pe4 151.5/0.009/     0/  0  pe5 151.7/0.011/     0/  0  pe6 152.4/0.013/     0/  0  pe7 152.5/0.013/     0/  0
+    1280:4  pe0 152.5/0.011/     0/  0  pe1 153.0/0.015/     0/  0  pe2 152.0/0.010/     0/  0  pe3 151.7/0.009/     0/  0  pe4 151.9/0.010/     0/  0  pe5 152.6/0.012/     0/  0  pe6 152.1/0.011/     0/  0  pe7 152.9/0.011/     0/  0
+    1792:4  pe0 139.6/0.012/     0/  0  pe1 140.9/0.015/     0/  0  pe2 139.8/0.010/     0/  0  pe3 141.9/0.017/     0/  0  pe4 139.7/0.013/     0/  0  pe5 140.8/0.015/     0/  0  pe6 141.0/0.018/     0/  0  pe7 141.4/0.013/     0/  0
+    2048:2  pe0 111.1/0.110/     0/  0  pe1 110.5/0.096/     0/  0  pe2 112.6/0.114/     0/  0  pe3 116.6/0.082/     0/  0  pe4 118.5/0.066/     0/  0  pe5 120.9/0.087/     0/  0  pe6 120.4/0.067/     0/  0  pe7 118.5/0.067/     0/  0
+    2048:4  pe0 123.5/0.040/     0/  0  pe1 124.3/0.028/     0/  0  pe2 124.3/0.013/     0/  0  pe3 124.4/0.026/     0/  0  pe4 122.5/0.035/     0/  0  pe5 123.9/0.024/     0/  0  pe6 124.4/0.036/     0/  0  pe7 124.9/0.024/     0/  0
+    2560:4  pe0 102.3/0.048/     0/  0  pe1 101.8/0.042/     0/  0  pe2 100.7/0.044/     0/  0  pe3 102.0/0.050/     0/  0  pe4 100.0/0.033/     0/  0  pe5 101.8/0.042/     0/  0  pe6 100.4/0.044/     0/  0  pe7 102.3/0.028/     0/  0
+    3584:7  pe0 103.0/0.548/     0/  0  pe1  91.4/0.011/     0/  0  pe2  91.2/0.010/     0/  0  pe3  93.3/0.034/     0/  0  pe4  93.6/0.062/     0/  0  pe5  91.4/0.009/     0/  0  pe6  91.1/0.009/     0/  0  pe7  91.4/0.010/     0/  0
+    4096:4  pe0  76.2/0.056/     0/  0  pe1  80.7/0.059/     0/  0  pe2  78.5/0.061/     0/  0  pe3  79.2/0.067/     0/  0  pe4  75.8/0.049/     0/  0  pe5  71.0/0.046/     0/  0  pe6  70.1/0.045/     0/  0  pe7  71.6/0.032/     0/  0
+    7168:7  pe0  71.2/0.071/     0/  0  pe1  92.1/0.500/     0/  0  pe2  77.2/0.127/     0/  0  pe3  67.1/0.016/     0/  0  pe4  67.4/0.013/     0/  0  pe5  66.6/0.011/     0/  0  pe6  71.2/0.077/     0/  0  pe7  67.5/0.015/     0/  0
+
+-- pay: payload sweep, uni vs all (GB/s = goodput; 8 B rows are the pkt cells at the same set)
+   bytes active peers |   uni: PE0 rate  GB/s  acks/in(recv) pkts/msg  xwait/ms | all: med rate (min..max)  GB/s  acks/in  pkts/msg  xwait/ms | all/uni  n
+       8   1024     1 |     241.2   1.93     0.603    1.603         0 |    205.2 (202.2..208.5)   1.64   0.027    1.035         0 |    0.85 1+1
+       8   1024     2 |     242.2   1.94     0.713    1.713         0 |    203.0 (200.5..205.3)   1.62   0.014    1.013         0 |    0.84 1+1
+       8   1024     4 |     241.5   1.93     0.692    1.692         0 |    152.0 (151.5..152.5)   1.22   0.011    1.011         0 |    0.63 1+1
+       8   1280     4 |     241.6   1.93     0.691    1.691         0 |    152.5 (151.7..153.0)   1.22   0.011    1.011         0 |    0.63 1+1
+       8   1792     4 |     242.8   1.94     0.687    1.687         0 |    140.9 (139.6..141.9)   1.13   0.015    1.014         0 |    0.58 1+1
+       8   2048     2 |     242.0   1.94     0.711    1.711         0 |    118.5 (110.5..120.9)   0.95   0.087    1.083         0 |    0.49 1+1
+       8   2048     4 |     242.7   1.94     0.685    1.686         0 |    124.3 (122.5..124.9)   0.99   0.028    1.027         0 |    0.51 1+1
+       8   2560     4 |     242.6   1.94     0.683    1.683         0 |    101.8 (100.0..102.3)   0.81   0.044    1.042         0 |    0.42 1+1
+       8   3584     7 |     242.2   1.94     0.706    1.706         0 |     91.4 ( 91.1..103.0)   0.73   0.011    1.058         0 |    0.38 1+1
+       8   4096     4 |     242.8   1.94     0.672    1.671         0 |     76.2 ( 70.1.. 80.7)   0.61   0.056    1.052         0 |    0.31 1+1
+       8   7168     7 |     242.5   1.94     0.673    1.673         0 |     71.2 ( 66.6.. 92.1)   0.57   0.071    1.080         0 |    0.29 1+1
+    7168   1024     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+    7168   2048     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+    7168   4096     4 |       3.4  24.64     2.000    4.000         0 |       na (   na..   na)     na      na       na        na |      na 2+0
+
+   all/uni ratio by size and set:
+   bytes    1024:1   1024:2   1024:4   1280:4   1792:4   2048:2   2048:4   2560:4   3584:7   4096:4   7168:7
+       8      0.85     0.84     0.63     0.63     0.58     0.49     0.51     0.42     0.38     0.31     0.29
+    7168        na       na       na       na       na       na       na       na       na       na       na
+   all-arm goodput, median PE, GB/s:
+   bytes    1024:1   1024:2   1024:4   1280:4   1792:4   2048:2   2048:4   2560:4   3584:7   4096:4   7168:7
+       8      1.64     1.62     1.22     1.22     1.13     0.95     0.99     0.81     0.73     0.61     0.57
+    7168        na       na       na       na       na       na       na       na       na       na       na

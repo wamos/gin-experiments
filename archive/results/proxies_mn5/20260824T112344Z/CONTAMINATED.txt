@@ -1,0 +1,1 @@
+entire stamp ran concurrently with surviving first chain; discard

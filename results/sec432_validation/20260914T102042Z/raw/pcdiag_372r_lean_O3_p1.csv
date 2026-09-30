@@ -1,0 +1,123 @@
+kolyoz58:453751:453751 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+kolyoz58:453751:453751 [0] NVSHMEM INFO PE 1 (process) affinity to 128 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+    27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52
+    54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79
+    81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104
+    106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125
+    126 127 
+kolyoz58:453751:453751 [0] NVSHMEM INFO cudaDriverVersion 13000
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+kolyoz58:453751:453751 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x17a1c30
+kolyoz59:460771:460771 [0] NVSHMEM INFO PE distribution has been identified as NVSHMEMI_PE_DIST_ROUNDROBIN
+NVSHMEM configuration:
+  CUDA API                     13000
+  CUDA Runtime                 13000
+  CUDA Driver                  13000
+  Build Timestamp              Aug 31 2026 20:30:31
+  Build Variables             
+	NVSHMEM_ARTIFACT_VERSION=3.7.2 NVSHMEM_DEBUG=OFF NVSHMEM_DEVEL=OFF
+	NVSHMEM_DEFAULT_PMI2=OFF NVSHMEM_DEFAULT_PMIX=OFF NVSHMEM_DEFAULT_UCX=OFF
+	NVSHMEM_ENABLE_ALL_DEVICE_INLINING=OFF NVSHMEM_BUILD_P2P_ONLY=OFF
+	NVSHMEM_GPU_COLL_USE_LDST=OFF NVSHMEM_IBGDA_SUPPORT=ON
+	NVSHMEM_IBGDA_SUPPORT_GPUMEM_ONLY=OFF NVSHMEM_GPUNETIO_SUPPORT=OFF
+	NVSHMEM_IBDEVX_SUPPORT=OFF NVSHMEM_IBRC_SUPPORT=ON
+	NVSHMEM_MPI_SUPPORT=ON NVSHMEM_NVTX=ON NVSHMEM_PMIX_SUPPORT=OFF
+	NVSHMEM_SHMEM_SUPPORT=OFF NVSHMEM_TEST_STATIC_LIB=OFF
+	NVSHMEM_TIMEOUT_DEVICE_POLLING=OFF NVSHMEM_TRACE=OFF NVSHMEM_UCX_SUPPORT=OFF
+	NVSHMEM_USE_DLMALLOC=OFF NVSHMEM_USE_NCCL=OFF NVSHMEM_USE_GDRCOPY=ON
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] Created stream 0x3fb3030 for device 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO PE 1 pinned to NUMA node 0 (64 CPUs) for GPU 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVLS: disabled by user (NVSHMEM_DISABLE_NVLS)
+
+	NVSHMEM_USE_MLX5DV=ON NVSHMEM_ENABLE_CFT_HANDLES=OFF
+	NVSHMEM_PRIORITIZE_LOGICAL_ENDPOINT=OFF NVSHMEM_VERBOSE=OFF
+	CUDA_HOME=/arf/sw/lib/cuda/13.0 GDRCOPY_HOME=/usr/local/gdrdrv
+	LIBFABRIC_HOME=/usr/local/libfabric
+	MPI_HOME=/arf/sw/lib/openmpi/5.0.10-cuda-13.0 NCCL_HOME=/usr/local/nccl
+	NVSHMEM_PREFIX=/usr/local/nvshmem PMIX_HOME=/usr
+	SHMEM_HOME=/arf/sw/lib/openmpi/5.0.10-cuda-13.0 CUTLASS_HOME=
+	UCX_HOME=/usr/local/ucx
+
+kolyoz59:460771:460771 [0] NVSHMEM INFO PE 0 (process) affinity to 128 CPUs:
+     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+    27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52
+    54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79
+    81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104
+    106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125
+    126 127 
+kolyoz59:460771:460771 [0] NVSHMEM INFO cudaDriverVersion 13000
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEM symmetric heap kind = DEVICE selected
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] nvshmemi_get_cucontext->cuCtxSynchronize->CUDA_SUCCESS) my_stream (nil)
+kolyoz59:460771:460771 [0] NVSHMEM INFO in get_cucontext, queried and saved context for device: 0 context: 0x115ecc0
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] Created stream 0x3989670 for device 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO PE 0 pinned to NUMA node 0 (64 CPUs) for GPU 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVLS: disabled by user (NVSHMEM_DISABLE_NVLS)
+
+kolyoz58:453751:453751 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+kolyoz58:453751:453751 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+kolyoz58:453751:453751 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO team psync mem req 620546 bytes, team mem total req 635441384 bytes, max teams 128
+
+kolyoz59:460771:460771 [0] NVSHMEM INFO ALGO: FCOLLECT_ALGO set to 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO ALGO: BCAST_ALGO set to 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO ALGO: REDUCE_ALGO set to 0 (0 -> 1)
+kolyoz59:460771:460771 [0] NVSHMEM INFO ALGO: REDMAXLOC_ALGO set to 1
+kolyoz59:460771:460771 [0] NVSHMEM INFO ALGO: REDUCESCATTER_ALGO set to 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO team psync mem req 620546 bytes, team mem total req 635441384 bytes, max teams 128
+
+kolyoz58:453751:453751 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+kolyoz59:460771:460771 [0] NVSHMEM INFO Successfully initialized the transport: IBGDA. It will be used for device-side APIs over IB.
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVML library found. libnvidia-ml.so.1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEM_ENABLE_NIC_PE_MAPPING = 0, device 0 setting dev_id = 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] job_connectivity: 16
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] job_connectivity: 16
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEM TMA policy = 0
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] job_connectivity: 1
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] job_connectivity: 16
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] status 0 cudaErrorInvalidValue 1 cudaErrorInvalidSymbol 13 cudaErrorInvalidMemcpyDirection 21 cudaErrorNoKernelImageForDevice 209
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEM TMA policy = 0
+kolyoz58:453751:453751 [0] NVSHMEM INFO P2P connected list: 1 
+kolyoz59:460771:460771 [0] NVSHMEM INFO P2P connected list: 0 
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=0, stride=1, size=1
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEM_TEAM_MC_SHARED aliases NVSHMEM_TEAM_SHARED: start=0, stride=1, size=1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEM_TEAM_SHARED: start=1, stride=1, size=1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEM_TEAM_MC_SHARED aliases NVSHMEM_TEAM_SHARED: start=1, stride=1, size=1
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=0, stride=1, size=1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEMX_TEAM_NODE: start=1, stride=1, size=1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=2
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=1, stride=1, size=1
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEMX_TEAM_SAME_MYPE_NODE: start=0, stride=1, size=2
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEMI_TEAM_SAME_GPU: start=0, stride=1, size=1
+kolyoz58:453751:453751 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=2
+kolyoz59:460771:460771 [0] NVSHMEM INFO NVSHMEMI_TEAM_GPU_LEADERS: start=0, stride=1, size=2
+
+kolyoz58:453751:453751 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+kolyoz58:453751:453751 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+kolyoz58:453751:453751 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+
+kolyoz59:460771:460771 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+
+
+kolyoz59:460771:460771 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 2
+
+
+kolyoz59:460771:460771 [0] /home/user/Code/nvshmem-3.7.2/src/host/team/team_internal.cpp:790 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 4
+
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] job_connectivity: 16
+kolyoz58:453751:453751 [0] NVSHMEM INFO [1] job_connectivity: 16
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] job_connectivity: 1
+kolyoz59:460771:460771 [0] NVSHMEM INFO [0] job_connectivity: 16

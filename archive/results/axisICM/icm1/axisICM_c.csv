@@ -1,0 +1,8 @@
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz
+minigda,kolyoz41,msgrate,bf,2,gpu,0,8,16,65536,1,190437920,5.506,1980.0
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz
+minigda,kolyoz41,msgrate,bf,2,gpu,0,8,32,65536,1,181100576,11.580,1980.0
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz
+minigda,kolyoz41,msgrate,bf,2,gpu,0,8,48,65536,1,193386880,16.267,1980.0
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz
+minigda,kolyoz41,msgrate,bf,2,gpu,0,8,64,65536,1,196168320,21.381,1980.0

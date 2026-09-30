@@ -1,0 +1,13 @@
+stamp=20260916T081315Z pair=kolyoz58,kolyoz59 jobid=1561452 reps=3 legs=r4 nic=mlx5_0 bin=/home/user/w1bin
+git: 850b5ff9 dev dirty=1089
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+nvshmem: 3.7.2 (env/nvshmem372_env.sh); nccl: 2.31.2 (~/Code/nccl-2.31.2); uccl: a3d520e0; mscclpp: 6231b4f3 (+ const-ref patch in ~/Code/mscclpp-tuned); fabric-lib: pplx-garden 2446003
+spec: sec43-protocol 19f2fe744696
+-- binaries
+f27e5859781681bc0cca7820e52a134f  gin_bench_231s
+9f9f146bcd5b110e1941d33413bc0a9c  ibgda_bench_372s
+6d3d1c030b7504b46765367a33d47ced  mgda_bench_o5p2d
+658b3128ca3ac8895e1acd772421d848  mproxy_bench
+-- runner
+085dff2735a9e62bdc23d82d50337ade  Experiments/validation/pibB/run_r4_oneop.sh
+c43f8c4cdb444100bcd6b92c247b6f68  /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/validation/pibB/cpu_sampler.sh

@@ -1,0 +1,12 @@
+===== preflight  Thu Sep  3 16:27:20 UTC 2026
+-- k_base_c_k2_p0 (arm=base npes=128 nodes=32 tpn=4 rc=16 cycle=2 ctas=16 burst=0 depth=1024 ctx=32) 16:27:20
+   handler=CPU_with_gdrcopy nicbuf=GPU dci=1dci_shared1_excl0 validate_bad=0 rc=0 11s perPE[min=113.9(as06r2b27:15) p10=117.7 med=134.8 max=151.7]
+-- k_base_a_k40_p0 (arm=base npes=128 nodes=32 tpn=4 rc=16 cycle=40 ctas=16 burst=0 depth=1024 ctx=640) 16:28:29
+   handler=CPU_with_gdrcopy nicbuf=GPU dci=1dci_shared1_excl0 validate_bad=0 rc=0 11s perPE[min=32.9(as06r2b31:18) p10=33.1 med=34.0 max=37.8]
+-- k_baseold_a_k40_p0 (arm=base npes=128 nodes=32 tpn=4 rc=16 cycle=40 ctas=16 burst=0 depth=1024 ctx=640) 16:28:56
+   handler=none nicbuf=none dci=none validate_bad=na rc=2 0s perPE[]
+   !! rc=2 for k_baseold_a_k40_p0
+   preflight (stage-3 binary): K=40 / K=2 = na
+   preflight: K=40 / K=2 = 0.26 (stage 3: ~1.08)
+!! PREFLIGHT FAILED: cycling cell at 0.26 of the control -- degraded node/link in this allocation; see perPE min hosts above
+!! aborting (PREFLIGHT_ABORT=0 to continue anyway)

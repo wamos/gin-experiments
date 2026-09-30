@@ -1,0 +1,690 @@
+### cell=1 rep=1 side/ibrc/cold/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=2 rep=1 side/ibrc/sender_warm/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=3 rep=1 side/ibrc/target_warm/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=4 rep=1 side/ibrc/both_warm/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=5 rep=1 warm/ibrc/numa0_c16_cold/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=6 rep=1 warm/ibrc/numa0_c16_warm/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=7 rep=1 warm/ibgda/rc16_c16_cold/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IB_ENABLE_IBGDA=1 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=8 rep=1 warm/ibgda/rc16_c16_warm/msgrate b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IB_ENABLE_IBGDA=1 /home/user/bigbin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=9 rep=1 warm/gdaki/dbagg_ctx16_t32_cold/msgrate b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 32 --contexts 16 --disc 2 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[bench] GEOM producers_per_queue=32 queues=16 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### cell=10 rep=1 warm/gdaki/dbagg_ctx16_t32_warm/msgrate b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 32 --contexts 16 --disc 2 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[bench] GEOM producers_per_queue=32 queues=16 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### cell=11 rep=1 warm/ginproxy/nthr4_ctx4_cold/msgrate b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=2 NCCL_GIN_PROXY_NTHREADS=4 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --contexts 4 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=4
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=4
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=12 rep=1 warm/ginproxy/nthr4_ctx4_warm/msgrate b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=2 NCCL_GIN_PROXY_NTHREADS=4 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --contexts 4 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=4
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=4
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+### cell=13 rep=1 warm/mproxy/T4_R32_B16_cold/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499902370
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499890061
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### cell=14 rep=1 warm/mproxy/T4_R32_B16_warm/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499933955
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499907819
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### cell=15 rep=1 warm/ucclep/T8_C8_c16_cold/msgrate b=8 bg=0 | POSTENV=UCCL_IB_HCA=mlx5_0 /home/user/bigbin/ucclep_bench_T8 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=polling-word
+[bench] GEOM producers_per_queue=64 queues=64 queue_slots=2048 probe_queue=0 bg_map=per-thread
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x14d693e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x14a497e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14d693e00000, len=2097152, rkey=0x1829e8) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14a497e00000, len=2097152, rkey=0x180ac9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1ffcbb
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1ffbba
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1ff9b8
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1ff7b6
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1fe3a2
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17e5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1ff5b4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1fe5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14d698881000, len=81960, rkey=0x1fe1a0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17c081
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x179f5f
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17cb8b
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17d998
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17b675
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x179453
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a49c881000, len=81960, rkey=0x17ab6a
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1ffbba
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1ff7b6
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1ffcbb
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1ff9b8
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1fe5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1fe3a2
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1ff5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14d698881000, len=81960, rkey=0x1fe1a0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17e5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17c081
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17cb8b
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17d998
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x179453
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x179f5f
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17b675
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a49c881000, len=81960, rkey=0x17ab6a
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1fe5a4
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x1829e8)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1fe1a0
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1ffbba
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1ff5b4
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17e5a4
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1fe3a2
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1ff7b6
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1ffcbb
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x180ac9)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17c081
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14d698881000, len=81960, rkey=0x1ff9b8
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17cb8b
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17d998
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x179f5f
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17b675
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x179453
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14a49c881000, len=81960, rkey=0x17ab6a
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=128244 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=0 tid=128245 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=0 tid=128246 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=0 tid=128247 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=0 tid=128248 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=0 tid=128249 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=0 tid=128250 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=0 tid=128251 allowed=7
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=130046 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=1 tid=130047 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=1 tid=130048 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=1 tid=130049 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=1 tid=130050 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=1 tid=130051 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=1 tid=130052 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=1 tid=130053 allowed=7
+[ucclep] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=16 rep=1 warm/ucclep/T8_C8_c16_warm/msgrate b=8 bg=0 | POSTENV=UCCL_IB_HCA=mlx5_0 /home/user/bigbin/ucclep_bench_T8 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=polling-word
+[bench] GEOM producers_per_queue=64 queues=64 queue_slots=2048 probe_queue=0 bg_map=per-thread
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x14771fe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14771fe00000, len=2097152, rkey=0x180ac9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x14b9afe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14b9afe00000, len=2097152, rkey=0x1829e8) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17cb8b
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x179453
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17d998
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17b675
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17ab6a
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17c081
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x179f5f
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x147724881000, len=81960, rkey=0x17e5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ffab9
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ff3b2
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ff1b0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ffbba
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1fedac
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1fdd9c
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ff7b6
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b9b4881000, len=81960, rkey=0x1ff5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17cb8b
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17c081
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x179f5f
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17b675
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17ab6a
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x179453
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17d998
+[create_per_thread_qp] Populated atomic buffer info: addr=0x147724881000, len=81960, rkey=0x17e5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ff1b0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1fedac
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ffbba
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1fdd9c
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ff5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ff3b2
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ffab9
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b9b4881000, len=81960, rkey=0x1ff7b6
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1fedac
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x1829e8)
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x180ac9)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x179453
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ff1b0
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ffbba
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17ab6a
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1fdd9c
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ff3b2
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17d998
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ffab9
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ff5b4
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14b9b4881000, len=81960, rkey=0x1ff7b6
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17c081
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17b675
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x179f5f
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17e5a4
+[Proxy] Remote atomic buffer info for peer 0: addr=0x147724881000, len=81960, rkey=0x17cb8b
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=128545 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=0 tid=128546 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=0 tid=128547 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=0 tid=128548 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=0 tid=128549 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=0 tid=128550 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=0 tid=128551 allowed=6
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=130344 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=1 tid=130345 allowed=1
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=0 tid=128552 allowed=7
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=1 tid=130346 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=1 tid=130347 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=1 tid=130348 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=1 tid=130349 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=1 tid=130350 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=1 tid=130351 allowed=7
+[ucclep] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=17 rep=1 warm/mscclpp/svc4_c16_cold/msgrate b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench --services 4 --fifo-size 16384 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=16384 probe_queue=0 bg_map=per-thread
+[bench] AFFINITY numa=0 pe=0 services=4
+[bench] AFFINITY thread=0 cpu=66 numa=0 pe=0 tid=129023 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=67 numa=0 pe=0 tid=129024 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=4 numa=0 pe=0 tid=129025 allowed=0-31,64-95
+[bench] AFFINITY numa=0 pe=1 services=4
+[bench] AFFINITY thread=3 cpu=5 numa=0 pe=0 tid=129026 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=66 numa=0 pe=1 tid=130815 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=67 numa=0 pe=1 tid=130816 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=68 numa=0 pe=1 tid=130817 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=5 numa=0 pe=1 tid=130818 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=18 rep=1 warm/mscclpp/svc4_c16_warm/msgrate b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench --services 4 --fifo-size 16384 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=16384 probe_queue=0 bg_map=per-thread
+[bench] AFFINITY numa=0 pe=0 services=4
+[bench] AFFINITY numa=0 pe=1 services=4
+[bench] AFFINITY thread=0 cpu=3 numa=0 pe=0 tid=129325 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=5 numa=0 pe=0 tid=129326 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=70 numa=0 pe=0 tid=129327 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=71 numa=0 pe=0 tid=129328 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=88 numa=0 pe=1 tid=131126 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=25 numa=0 pe=1 tid=131127 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=90 numa=0 pe=1 tid=131128 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=27 numa=0 pe=1 tid=131129 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=19 rep=1 warm/mscclppt/svc4_c16_cold/msgrate b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench_tuned --services 4 --fifo-size 16384 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=16384 probe_queue=0 bg_map=per-thread
+[bench] AFFINITY numa=0 pe=0 services=4
+[bench] AFFINITY thread=0 cpu=71 numa=0 pe=0 tid=129784 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=9 numa=0 pe=0 tid=129785 allowed=0-31,64-95
+[bench] AFFINITY numa=0 pe=1 services=4
+[bench] AFFINITY thread=2 cpu=76 numa=0 pe=0 tid=129786 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=77 numa=0 pe=0 tid=129787 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=1 numa=0 pe=1 tid=131584 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=66 numa=0 pe=1 tid=131585 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=67 numa=0 pe=1 tid=131586 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=68 numa=0 pe=1 tid=131587 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=20 rep=1 warm/mscclppt/svc4_c16_warm/msgrate b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench_tuned --services 4 --fifo-size 16384 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1024 queues=4 queue_slots=16384 probe_queue=0 bg_map=per-thread
+[bench] AFFINITY numa=0 pe=1 services=4
+[bench] AFFINITY numa=0 pe=0 services=4
+[bench] AFFINITY thread=0 cpu=69 numa=0 pe=0 tid=130062 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=70 numa=0 pe=0 tid=130063 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=71 numa=0 pe=0 tid=130064 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=8 numa=0 pe=0 tid=130065 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=1 numa=0 pe=1 tid=131858 allowed=0-31,64-95
+[bench] AFFINITY thread=1 cpu=66 numa=0 pe=1 tid=131859 allowed=0-31,64-95
+[bench] AFFINITY thread=2 cpu=3 numa=0 pe=1 tid=131860 allowed=0-31,64-95
+[bench] AFFINITY thread=3 cpu=4 numa=0 pe=1 tid=131861 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=21 rep=1 warm/fabriclib/k512_cold/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/fabriclib_native_bin --mode msgrate --hosts kolyoz59,kolyoz58 --bytes 8 --pages 512 --iters 1000 --warmup 100 --outstanding 4
+--- attempt 1 rc=0 rows=1
+[fabriclib r1] START mode=msgrate pid=132263
+[fabriclib r0] START mode=msgrate pid=130460
+[fabriclib r1] SYNC tcp kolyoz59:47311 ok
+[fabriclib r0] SYNC tcp kolyoz59:47311 ok
+[fabriclib r1] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r1] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r1] CUDA buf=0x149d9c000000 size=67108864
+[fabriclib r0] CUDA buf=0x14d27c000000 size=67108864
+[fabriclib r1] MR registered; exchanging descriptor
+[fabriclib r0] MR registered; exchanging descriptor
+[fabriclib r0] MR local_ptr=0x14d27c000000 peer_ptr=0x149d9c000000 peer_domains=1
+[fabriclib r0] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r1] MR local_ptr=0x149d9c000000 peer_ptr=0x14d27c000000 peer_domains=1
+[fabriclib r1] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] GEOM pages_per_call=512 outstanding=4 wr_chain<=4 signalled=all
+[fabriclib r0] VALIDATE mode=msgrate pe=0 checked=0 mismatched=0
+[fabriclib r1] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+### cell=22 rep=1 warm/fabriclib/k512_warm/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/fabriclib_native_bin --mode msgrate --hosts kolyoz59,kolyoz58 --bytes 8 --pages 512 --iters 1000 --warmup 100 --outstanding 4
+--- attempt 1 rc=0 rows=1
+[fabriclib r0] START mode=msgrate pid=130689
+[fabriclib r1] START mode=msgrate pid=132506
+[fabriclib r0] SYNC tcp kolyoz59:47311 ok
+[fabriclib r1] SYNC tcp kolyoz59:47311 ok
+[fabriclib r1] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r1] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r0] CUDA buf=0x14d3c0000000 size=67108864
+[fabriclib r1] CUDA buf=0x14605c000000 size=67108864
+[fabriclib r0] MR registered; exchanging descriptor
+[fabriclib r1] MR registered; exchanging descriptor
+[fabriclib r1] MR local_ptr=0x14605c000000 peer_ptr=0x14d3c0000000 peer_domains=1
+[fabriclib r1] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] MR local_ptr=0x14d3c0000000 peer_ptr=0x14605c000000 peer_domains=1
+[fabriclib r0] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] GEOM pages_per_call=512 outstanding=4 wr_chain<=4 signalled=all
+[fabriclib r0] VALIDATE mode=msgrate pe=0 checked=0 mismatched=0
+[fabriclib r1] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+### cell=23 rep=1 warm/minigda/o5p2d_q16_b16_cold/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline off --posts 65536 --qps 16 --batch 16
+--- attempt 1 rc=0 rows=1
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=24 rep=1 warm/minigda/o5p2d_q16_b16_warm/msgrate b=8 bg=0 | POSTENV= /home/user/bigbin/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline off --posts 65536 --qps 16 --batch 16
+--- attempt 1 rc=0 rows=1
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=25 rep=1 warm/ibrc/numa0_put_lat_cold/put_lat b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode put_lat --bytes 8 --iters 5000 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=26 rep=1 warm/ibrc/numa0_put_lat_warm/put_lat b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IB_ENABLE_IBGDA=0 NVSHMEM_REMOTE_TRANSPORT=ibrc taskset -c 8-15 /home/user/bigbin/ibgda_bench_372s --mode put_lat --bytes 8 --iters 5000 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=27 rep=1 warm/ibgda/rc16_put_lat_cold/put_lat b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IB_ENABLE_IBGDA=1 /home/user/bigbin/ibgda_bench_372s --mode put_lat --bytes 8 --iters 5000 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=28 rep=1 warm/ibgda/rc16_put_lat_warm/put_lat b=8 bg=0 | POSTENV=NVSHMEM_HCA_LIST=mlx5_0:1 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IB_ENABLE_IBGDA=1 /home/user/bigbin/ibgda_bench_372s --mode put_lat --bytes 8 --iters 5000 --boost-ms 200
+--- attempt 1 rc=0 rows=1
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=29 rep=1 warm/gdaki/ctx1_ptr_putc_cold/putc b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode putc --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 1
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=30 rep=1 warm/gdaki/ctx1_ptr_putc_warm/putc b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode putc --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 1
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=31 rep=1 warm/ginproxy/nthr1_ctx1_putc_cold/putc b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=2 NCCL_GIN_PROXY_NTHREADS=1 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode putc --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 1
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=32 rep=1 warm/ginproxy/nthr1_ctx1_putc_warm/putc b=8 bg=0 | POSTENV=NCCL_GIN_TYPE=2 NCCL_GIN_PROXY_NTHREADS=1 OMPI_MCA_coll_hcoll_enable=0 NCCL_IB_HCA=mlx5_0 /home/user/bigbin/gin_bench_231s --mode putc --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 1
+--- attempt 1 rc=0 rows=1
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=33 rep=1 warm/mproxy/T1_R1_B1_putc_cold/putc b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499924494
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499906181
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=34 rep=1 warm/mproxy/T1_R1_B1_putc_warm/putc b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499944456
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499931545
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=putc pe=1 inline=0 checked=8 mismatched=0
+### cell=35 rep=1 warm/mproxy/T1_R1_B1_tuned_putc_cold/putc b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --push plain --inline on --consumed-cache on --producer single --compl gpu --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=137 rows=0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.1049 ON kolyoz58 CANCELLED AT 2026-09-15T00:50:23 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt (no output at all, timeout 600s), retrying
+--- attempt 2 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499887227
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499902796
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] gdrcopy 2.5 mapping va=0x149bfc008000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=36 rep=1 warm/mproxy/T1_R1_B1_tuned_putc_warm/putc b=8 bg=0 | POSTENV= /home/user/bigbin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 1 --chain 1 --push plain --inline on --consumed-cache on --producer single --compl gpu --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499937366
+[bench] GEOM producers_per_queue=1 queues=1 queue_slots=1024 probe_queue=0 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] CLOCK source=rdtscp calibrated_ticks_per_ns=2.499928963
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=0 ring_loc=pinned ack_loc=pinned
+[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=0 native_host_atomics=0 pageable=1 ring_loc=pinned ack_loc=pinned
+[mproxy] gdrcopy 2.5 mapping va=0x1505d00c5000 off=0 type=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=rdtscp
+[mproxy] VALIDATE mode=putc pe=1 inline=1 checked=1 mismatched=0
+### cell=37 rep=1 warm/ucclep/T8_C8_putc_cold/putc b=8 bg=0 | POSTENV=UCCL_IB_HCA=mlx5_0 /home/user/bigbin/ucclep_bench_T8 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=polling-word
+[bench] GEOM producers_per_queue=1 queues=0 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x154b5be00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x14e917e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14e917e00000, len=2097152, rkey=0x1829e8) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x178d4d
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x178241
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x17b372
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x17a765
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x17e2a1
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x17c988
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x1806c5
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14e91c881000, len=81960, rkey=0x17d692
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x178d4d
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x17d692
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x17c988
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x178241
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x17b372
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x17a765
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x1806c5
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14e91c881000, len=81960, rkey=0x17e2a1
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x154b5be00000, len=2097152, rkey=0x180ac9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x17b675
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x179f5f
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x182ceb
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x17cb8b
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x17ab6a
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x17e5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x1826e4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x154b60881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x17b675
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x182ceb
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x179f5f
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x17ab6a
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x17e5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x1826e4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x154b60881000, len=81960, rkey=0x17cb8b
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x17a765
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x1806c5
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x17e2a1
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x17b372
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x17b675
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x182ceb
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x179f5f
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x17c988
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x1829e8)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x178d4d
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x178241
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x1831f0
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14e91c881000, len=81960, rkey=0x17d692
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x17ab6a
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x180ac9)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x1826e4
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x17e5a4
+[Proxy] Remote atomic buffer info for peer 0: addr=0x154b60881000, len=81960, rkey=0x17cb8b
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=138688 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=1 tid=138689 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=1 tid=138690 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=1 tid=138691 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=1 tid=138692 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=1 tid=138693 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=1 tid=138694 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=1 tid=138695 allowed=7
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=136893 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=0 tid=136894 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=0 tid=136895 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=0 tid=136896 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=0 tid=136897 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=0 tid=136898 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=0 tid=136899 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=0 tid=136900 allowed=7
+[ucclep] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=38 rep=1 warm/ucclep/T8_C8_putc_warm/putc b=8 bg=0 | POSTENV=UCCL_IB_HCA=mlx5_0 /home/user/bigbin/ucclep_bench_T8 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=polling-word
+[bench] GEOM producers_per_queue=1 queues=0 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x14b165e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14b165e00000, len=2097152, rkey=0x180ac9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x17d998
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x179f5f
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x17e5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x17ab6a
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x182ceb
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x1831f0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x17cb8b
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14b16a881000, len=81960, rkey=0x17b675
+[RDMA] DMA-BUF: gpu_buf=0x14a3a3e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14a3a3e00000, len=2097152, rkey=0x1829e8) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x17c988
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x178241
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x1806c5
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x17b372
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x17a765
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x17d692
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x178d4d
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14a3a8881000, len=81960, rkey=0x17bd7d
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x182ceb
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x179f5f
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x17d998
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x17e5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x17ab6a
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x17cb8b
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14b16a881000, len=81960, rkey=0x17b675
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x17c988
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x178241
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x1806c5
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x17d692
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x178d4d
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x17b372
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x17bd7d
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14a3a8881000, len=81960, rkey=0x17a765
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x178241
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x1829e8)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x17c988
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x180ac9)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x17e5a4
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x17ab6a
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x1806c5
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x17d692
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x17cb8b
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x17b372
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x1831f0
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x178d4d
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x17bd7d
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14a3a8881000, len=81960, rkey=0x17a765
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x17b675
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x17d998
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x182ceb
+[Proxy] Remote atomic buffer info for peer 0: addr=0x14b16a881000, len=81960, rkey=0x179f5f
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=137222 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=0 tid=137223 allowed=1
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=139016 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=1 tid=139017 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=0 tid=137224 allowed=2
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=1 tid=139019 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=0 tid=137225 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=0 tid=137226 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=0 tid=137227 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=0 tid=137228 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=0 tid=137229 allowed=7
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=1 tid=139020 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=1 tid=139021 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=1 tid=139022 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=1 tid=139023 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=1 tid=139024 allowed=7
+[ucclep] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=39 rep=1 warm/mscclpp/svc1_putc_cold/putc b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench --services 1 --fifo-size 2048 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=137 rows=0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1561452.1066 ON kolyoz58 CANCELLED AT 2026-09-15T00:54:44 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt (no output at all, timeout 600s), retrying
+--- attempt 2 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1 queues=0 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[bench] AFFINITY numa=0 pe=1 services=1
+[bench] AFFINITY numa=0 pe=0 services=1
+[bench] AFFINITY thread=0 cpu=67 numa=0 pe=0 tid=138416 allowed=0-31,64-95
+[bench] AFFINITY thread=0 cpu=1 numa=0 pe=1 tid=140177 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=40 rep=1 warm/mscclpp/svc1_putc_warm/putc b=8 bg=0 | POSTENV=MSCCLPP_DEBUG=WARN /home/user/bigbin/mscclpp_bench --services 1 --fifo-size 2048 --mode putc --bytes 8 --iters 5000 --warmup 500
+--- attempt 1 rc=0 rows=1
+[bench] PROTO rtt=signal-wait-flush
+[bench] GEOM producers_per_queue=1 queues=0 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[bench] AFFINITY numa=0 pe=0 services=1
+[bench] AFFINITY thread=0 cpu=2 numa=0 pe=0 tid=139383 allowed=0-31,64-95
+[bench] AFFINITY numa=0 pe=1 services=1
+[bench] AFFINITY thread=0 cpu=18 numa=0 pe=1 tid=141133 allowed=0-31,64-95
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=41 rep=1 warm/minigda/o5p2d_lat_cold/lat b=8 bg=0 | POSTENV= /home/user/bigbin/mgda_bench_o5p2d --dev auto --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on
+--- attempt 1 rc=0 rows=20000
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=42 rep=1 warm/minigda/o5p2d_lat_warm/lat b=8 bg=0 | POSTENV= /home/user/bigbin/mgda_bench_o5p2d --dev auto --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on
+--- attempt 1 rc=0 rows=20000
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.5
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000

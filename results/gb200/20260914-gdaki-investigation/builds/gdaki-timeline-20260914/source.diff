@@ -1,0 +1,59 @@
+--- /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-state-20260914-v2/gin_bench.cu	2026-09-14 00:26:09.078645440 +0000
++++ /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-timeline-20260914/gin_bench.cu	2026-09-14 00:28:54.838000000 +0000
+@@ -331,6 +331,7 @@
+  * slots are per (driver, thread) so any number of drivers can target one
+  * rank. disc is forced to 1 (credit-checked puts, one flush per peer at the
+  * end) because the double-buffered flush windows are per peer. */
++__device__ unsigned long long gb200_cta_timeline[128][25];
+ __global__ void k_msgrate(struct ncclDevComm dc, ncclWindow_t win, int peer,
+                           int bytes, int iters, int use_pv, int nctx,
+                           size_t stride, size_t src_off, uint64_t *clk,
+@@ -366,7 +367,14 @@
+      *         and the final flush ring for the batch -- GDAKI's db batching. */
+     ncclGinRequest_t reqs2[2]; int rp = 0, nflush = 0;
+     if (!gtid) clk_begin(clk);
++    if (threadIdx.x==0) {
++        unsigned smid; asm volatile("mov.u32 %0, %%smid;" : "=r"(smid));
++        gb200_cta_timeline[blockIdx.x][24]=smid;
++        gb200_cta_timeline[blockIdx.x][0]=gtime_ns();
++    }
+     for (int i = 0; i < iters; ++i) {
++        if (threadIdx.x==0 && i>0 && i%512==0 && i/512<22)
++            gb200_cta_timeline[blockIdx.x][i/512]=gtime_ns();
+         uint32_t fl = (disc == 2 && ((i + 1) % 16 != 0) && (i + 1 != iters))
+                           ? ncclGinOptFlagsAggregateRequests : ncclGinOptFlagsDefault;
+         int p = cycle > 0 ? (mype + 1 + (i + gtid) % cycle) % npes : peer;
+@@ -383,6 +391,7 @@
+             rp ^= 1;
+         }
+     }
++    if (threadIdx.x==0) gb200_cta_timeline[blockIdx.x][22]=gtime_ns();
+     if (cycle > 0) {
+         for (int j = 1; j <= cycle; ++j) {
+             ncclGinRequest_t req;
+@@ -396,6 +405,7 @@
+         gin.wait(req, ncclCoopThread{});
+     }
+     if (nflush >= 1) gin.wait(reqs2[rp ^ 1], ncclCoopThread{});
++    if (threadIdx.x==0) gb200_cta_timeline[blockIdx.x][23]=gtime_ns();
+     if (!gtid) clk_end(clk);
+ }
+ 
+@@ -846,6 +856,17 @@
+ 
+     if (is_msgrate) gb200_queue_state(devComm,nctx,peer,rank,"after-measurement");
+ 
++    if (is_msgrate && driver) {
++        unsigned long long h[128][25];
++        CUDACHECK(cudaMemcpyFromSymbol(h,gb200_cta_timeline,sizeof(h)));
++        for (int b=0;b<ctas;b++) {
++            fprintf(stderr,"[gb200-cta] cta=%d sm=%llu start_ns=%llu loop_ns=%llu wait_ns=%llu checkpoints_ns=",
++                b,h[b][24],h[b][0],h[b][22]-h[b][0],h[b][23]-h[b][22]);
++            for(int j=1;j<22 && j*512<iters;j++) fprintf(stderr,"%s%llu",j==1?"":",",h[b][j]-h[b][0]);
++            fprintf(stderr,"\n");
++        }
++    }
++
+     /* Post-run state audit: per-context signal +
+      * counter values and both kernels' wall time. For rtt/latload the probe
+      * ctx signal must be exactly `iters` on both ranks; higher = stale

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-09-14T00:27:14.507690+00:00",
+  "driver_sha256": "c44757300ba4d3f9f24f594c95599c4e5b8daffd107430075d9055a413f74fde",
+  "plan_sha256": "1d9966070f9aa87612065c0d9ea311142adc0b66fbd4359aa0b6531fc162bb2c",
+  "telemetry_interval_ms": 100,
+  "options": {
+    "suite": "capacity",
+    "repeats": 3,
+    "seed": 20260914,
+    "peer": "user@192.0.2.2",
+    "interface": "bond1",
+    "nic": "ibp3s0",
+    "gpu": 0,
+    "cpu_base": 8,
+    "cpu_mask": "0-31",
+    "runtime": "/tmp/dissecting-gin-gb200-gdaki-state",
+    "nccl_ras_enable": null,
+    "timeout": 90,
+    "iters": null,
+    "warmup": null,
+    "out": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase3-queue-state/campaign",
+    "keep_going": false,
+    "resume": false,
+    "only": ""
+  }
+}

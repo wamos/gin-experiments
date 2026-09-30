@@ -1,0 +1,72 @@
+===== preflight: K2 anchor (2 ranks, 1024 QPs, deep, T=8)  Sun Sep 13 13:36:40 UTC 2026
+   anchor: 168.784 M msg/s (k2_45374218 deep cq_per_thread T=8 @1024: 162.9)
+   PREFLIGHT OK
+===== uni pass 1  Sun Sep 13 13:36:47 UTC 2026
+-- un_q1024_k1_p1 (arm=uni Q=1024 K=1 drivers=1 T=8 rep=1) 13:36:47
+   min=170.5 med=170.5 max=170.5 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k2_p1 (arm=uni Q=512 K=2 drivers=1 T=8 rep=1) 13:37:11
+   min=102.5 med=102.5 max=102.5 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q256_k4_p1 (arm=uni Q=256 K=4 drivers=1 T=8 rep=1) 13:37:32
+   min=102.6 med=102.6 max=102.6 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k2_p1 (arm=uni Q=1024 K=2 drivers=1 T=8 rep=1) 13:37:44
+   min=102.0 med=102.0 max=102.0 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k4_p1 (arm=uni Q=512 K=4 drivers=1 T=8 rep=1) 13:38:00
+   min=102.4 med=102.4 max=102.4 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k7_p1 (arm=uni Q=512 K=7 drivers=1 T=8 rep=1) 13:38:14
+   min=99.7 med=99.7 max=99.7 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k4_p1 (arm=uni Q=1024 K=4 drivers=1 T=8 rep=1) 13:38:32
+   min=151.6 med=151.6 max=151.6 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k7_p1 (arm=uni Q=1024 K=7 drivers=1 T=8 rep=1) 13:38:51
+   min=133.4 med=133.4 max=133.4 n=1 validate_bad=0 rc=0 err=[0]
+===== uni pass 2  Sun Sep 13 13:39:17 UTC 2026
+-- un_q1024_k1_p2 (arm=uni Q=1024 K=1 drivers=1 T=8 rep=2) 13:39:17
+   min=169.2 med=169.2 max=169.2 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k2_p2 (arm=uni Q=512 K=2 drivers=1 T=8 rep=2) 13:39:29
+   min=170.8 med=170.8 max=170.8 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q256_k4_p2 (arm=uni Q=256 K=4 drivers=1 T=8 rep=2) 13:39:41
+   min=162.5 med=162.5 max=162.5 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k2_p2 (arm=uni Q=1024 K=2 drivers=1 T=8 rep=2) 13:39:53
+   min=102.3 med=102.3 max=102.3 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k4_p2 (arm=uni Q=512 K=4 drivers=1 T=8 rep=2) 13:40:08
+   min=101.9 med=101.9 max=101.9 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q512_k7_p2 (arm=uni Q=512 K=7 drivers=1 T=8 rep=2) 13:40:22
+   min=100.1 med=100.1 max=100.1 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k4_p2 (arm=uni Q=1024 K=4 drivers=1 T=8 rep=2) 13:40:40
+   min=146.3 med=146.3 max=146.3 n=1 validate_bad=0 rc=0 err=[0]
+-- un_q1024_k7_p2 (arm=uni Q=1024 K=7 drivers=1 T=8 rep=2) 13:40:59
+   min=92.3 med=92.3 max=92.3 n=1 validate_bad=0 rc=0 err=[0]
+===== all pass 1  Sun Sep 13 13:41:25 UTC 2026
+-- al_q1024_k1_p1 (arm=all Q=1024 K=1 drivers=0 T=8 rep=1) 13:41:25
+   min=76.0 med=81.9 max=135.5 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k2_p1 (arm=all Q=512 K=2 drivers=0 T=8 rep=1) 13:41:37
+   min=80.3 med=103.1 max=135.0 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q256_k4_p1 (arm=all Q=256 K=4 drivers=0 T=8 rep=1) 13:41:49
+   min=78.2 med=103.7 max=125.3 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k2_p1 (arm=all Q=1024 K=2 drivers=0 T=8 rep=1) 13:42:19
+   min=16.3 med=37.9 max=78.4 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k4_p1 (arm=all Q=512 K=4 drivers=0 T=8 rep=1) 13:42:33
+   min=1.8 med=2.3 max=63.0 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k7_p1 (arm=all Q=512 K=7 drivers=0 T=8 rep=1) 13:42:51
+   min=0.7 med=0.8 max=31.6 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k4_p1 (arm=all Q=1024 K=4 drivers=0 T=8 rep=1) 13:43:13
+   min=0.3 med=0.6 max=54.2 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k7_p1 (arm=all Q=1024 K=7 drivers=0 T=8 rep=1) 13:43:36
+   min=0.3 med=0.9 max=51.5 n=8 validate_bad=0 rc=0 err=[0]
+===== all pass 2  Sun Sep 13 13:44:06 UTC 2026
+-- al_q1024_k1_p2 (arm=all Q=1024 K=1 drivers=0 T=8 rep=2) 13:44:06
+   min=74.0 med=125.0 max=172.6 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k2_p2 (arm=all Q=512 K=2 drivers=0 T=8 rep=2) 13:44:22
+   min=48.3 med=103.7 max=156.4 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q256_k4_p2 (arm=all Q=256 K=4 drivers=0 T=8 rep=2) 13:44:41
+   min=67.3 med=94.6 max=126.4 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k2_p2 (arm=all Q=1024 K=2 drivers=0 T=8 rep=2) 13:44:53
+   min=29.8 med=39.6 max=51.9 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k4_p2 (arm=all Q=512 K=4 drivers=0 T=8 rep=2) 13:45:08
+   min=3.3 med=5.9 max=153.0 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q512_k7_p2 (arm=all Q=512 K=7 drivers=0 T=8 rep=2) 13:45:26
+   min=7.3 med=7.4 max=45.3 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k4_p2 (arm=all Q=1024 K=4 drivers=0 T=8 rep=2) 13:45:44
+   min=24.1 med=31.4 max=49.5 n=8 validate_bad=0 rc=0 err=[0]
+-- al_q1024_k7_p2 (arm=all Q=1024 K=7 drivers=0 T=8 rep=2) 13:46:03
+   min=3.1 med=3.2 max=23.6 n=8 validate_bad=0 rc=0 err=[0]
+===== k2a2a done -> /home/user/Code/Dissecting-IBGDA-Experiments/results/knee_review/k2a2a_45819747  Sun Sep 13 13:46:29 UTC 2026

@@ -1,0 +1,25 @@
+== 17:36:36 pair kolyoz41,kolyoz58 repeat 1 mode nvl
+   17:40:58 legacy_nvl_r1 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:41:00 pair kolyoz41,kolyoz58 repeat 1 mode rdma
+   17:41:45 legacy_rdma_r1 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:41:47 pair kolyoz41,kolyoz58 repeat 2 mode nvl
+   17:42:27 legacy_nvl_r2 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:42:29 pair kolyoz41,kolyoz58 repeat 2 mode rdma
+   17:43:11 legacy_rdma_r2 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:43:13 pair kolyoz41,kolyoz58 repeat 3 mode nvl
+   17:43:54 legacy_nvl_r3 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:43:57 pair kolyoz41,kolyoz58 repeat 3 mode rdma
+   17:44:38 legacy_rdma_r3 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:44:40 pair kolyoz58,kolyoz59 repeat 1 mode nvl
+   17:47:40 legacy_nvl_r1 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:47:42 pair kolyoz58,kolyoz59 repeat 1 mode rdma
+   17:48:25 legacy_rdma_r1 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:48:28 pair kolyoz58,kolyoz59 repeat 2 mode nvl
+   17:49:08 legacy_nvl_r2 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:49:10 pair kolyoz58,kolyoz59 repeat 2 mode rdma
+   17:49:50 legacy_rdma_r2 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:49:53 pair kolyoz58,kolyoz59 repeat 3 mode nvl
+   17:50:34 legacy_nvl_r3 rc=0 lines: wall=8 kernel=8 phase=8
+== 17:50:36 pair kolyoz58,kolyoz59 repeat 3 mode rdma
+   17:51:16 legacy_rdma_r3 rc=0 lines: wall=8 kernel=8 phase=8
+done 2026-09-13T17:51:19Z -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/regcost_review/20260913T173550Z/r3_deepep

@@ -1,0 +1,57 @@
+
+Fatbin elf code:
+================
+arch = sm_90
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_90
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:2064 CONSTANT[4]:24
+ Function _Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet:
+  REG:39 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet:
+  REG:48 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:704 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z15k_seam_drain_mpP13mproxy_ring_t9mp_opts_tm:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z11k_seam2_clkPm:
+  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:536 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z8k_mp_ackP13mproxy_ring_t9mp_opts_tiimPm:
+  REG:29 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:584 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z11k_mp_bgloadP13mproxy_ring_t9mp_opts_tiimPViPyPjS4_j:
+  REG:34 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:612 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z12k_mp_msgrateP13mproxy_ring_t9mp_opts_tiiim:
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:576 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z8k_mp_rttP13mproxy_ring_t9mp_opts_tiPVmPmmiimS4_:
+  REG:30 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:608 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z8k_mp_latP13mproxy_ring_t9mp_opts_tiiiPm:
+  REG:24 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:576 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_90
+code version = [9,0]
+host = linux
+compile_size = 64bit
+compressed
+ptxasOptions = -v  

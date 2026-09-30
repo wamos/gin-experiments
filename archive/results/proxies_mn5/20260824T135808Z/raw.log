@@ -1,0 +1,156 @@
+### rep=1 mproxy T16_R32_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 16 --rings 32 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579891.632191] [as01r3b15:81848:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T16_R32_B16,8,1,1,1000,1000,174.1075,0.0057,0.0000,164576,262784,0,1995.0,86880,115264,212448,6382624,6382624,173841.2,0,64,93.0975
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787579891.635352] [as01r3b16:166517:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T16_R32_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 16 --rings 32 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579896.077709] [as01r3b15:81942:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T16_R32_B16,8,1,1,1000,1000,129.6837,0.0077,0.0001,127168,188544,0,1995.0,84800,106464,155200,231552,231552,129400.5,0,64,113.0512
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787579896.078900] [as01r3b16:166587:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T16_R32_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 16 --rings 32 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579900.515772] [as01r3b15:82031:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T16_R32_B16,8,1,1,1000,1000,114.8869,0.0087,0.0001,112608,151168,0,1980.0,79488,97760,134912,193568,193568,114740.7,0,64,57.2928
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787579900.517846] [as01r3b16:166658:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T16_R32_B16 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 16 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579904.888377] [as01r3b15:82123:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T16_R32_B16,8,16,256,1000,4096000,139.6191,29.3370,0.2347,0,0,0,1994.8,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787579904.889256] [as01r3b16:166728:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T16_R32_B16 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 16 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 64 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579909.398558] [as01r3b15:82213:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T16_R32_B16,8,64,256,1000,16384000,729.5344,22.4582,0.1797,0,0,0,1995.0,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=131072 mismatched=0
+[1787579909.399855] [as01r3b16:166799:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T32_R64_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 32 --rings 64 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579914.538896] [as01r3b15:82305:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T32_R64_B16,8,1,1,1000,1000,118.0824,0.0085,0.0001,105088,243552,0,1994.0,64512,83680,174848,306112,306112,117772.1,0,64,89.8891
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787579914.537251] [as01r3b16:166868:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T32_R64_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 32 --rings 64 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579918.983685] [as01r3b15:82412:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T32_R64_B16,8,1,1,1000,1000,136.4516,0.0073,0.0001,132768,236640,0,1995.0,64352,82784,198240,276448,276448,136148.8,0,64,93.2338
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[1787579918.982665] [as01r3b16:166954:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T32_R64_B16_other | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 32 --rings 64 --chain 16 --cpu-base 8 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring other
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579923.408232] [as01r3b15:82519:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_latload,as01r3b15,mproxy_T32_R64_B16,8,1,1,1000,1000,80.0693,0.0125,0.0001,79008,115328,0,1995.1,48192,66112,94688,138464,138464,79945.5,0,64,57.7373
+[mproxy] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[1787579923.409940] [as01r3b16:167040:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T32_R64_B16 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 32 --rings 64 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579927.868475] [as01r3b15:82624:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T32_R64_B16,8,16,256,1000,4096000,95.4946,42.8925,0.3431,0,0,0,1995.0,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787579927.870587] [as01r3b16:167125:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T32_R64_B16 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 32 --rings 64 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 64 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579932.307031] [as01r3b15:82730:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T32_R64_B16,8,64,256,1000,16384000,375.6001,43.6209,0.3490,0,0,0,1995.0,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=131072 mismatched=0
+[1787579932.309336] [as01r3b16:167210:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579937.070717] [as01r3b15:82838:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,41.8021,0.1196,0.0010,8288,8512,0,1993.0,7072,8160,8384,9792,12096,8288.3,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579937.069693] [as01r3b16:167297:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579941.337832] [as01r3b15:82916:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,75.0683,0.0666,0.0005,14944,15456,0,1994.2,14592,14784,15072,17920,21792,14958.0,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[1787579941.338438] [as01r3b16:167356:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579945.673395] [as01r3b15:83059:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,44.0329,0.1136,0.0009,8736,8928,0,1995.0,7456,8640,8800,10112,12672,8734.4,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579945.673734] [as01r3b16:167479:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579949.949824] [as01r3b15:83136:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,74.6088,0.0670,0.0005,14880,16032,0,1995.0,14560,14720,15008,17280,19456,14866.5,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[1787579949.949502] [as01r3b16:167536:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579954.310092] [as01r3b15:83216:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,43.3241,0.1154,0.0009,8576,8832,0,1995.0,7296,8448,8672,10016,25568,8592.3,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579954.311161] [as01r3b16:167593:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579958.604622] [as01r3b15:83293:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,74.9686,0.0667,0.0005,14912,15296,0,1980.0,14560,14752,15072,17920,20352,14937.7,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[1787579958.604333] [as01r3b16:167651:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579962.878641] [as01r3b15:83372:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T4_R32_B16,8,16,256,1000,4096000,124.8843,32.7984,0.2624,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787579962.879711] [as01r3b16:167710:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579967.334474] [as01r3b15:83451:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,39.6391,0.1261,0.0010,7840,8032,0,1995.0,7648,7776,7904,10208,11392,7855.7,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579967.333653] [as01r3b16:167769:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579971.619223] [as01r3b15:83531:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,75.3693,0.0663,0.0005,14976,15360,0,1995.0,14752,14912,15136,19072,28352,15018.5,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787579971.621238] [as01r3b16:167828:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579975.912342] [as01r3b15:83609:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,42.9823,0.1163,0.0009,8512,8736,0,1995.0,7264,8448,8608,9888,11104,8524.2,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579975.911579] [as01r3b16:167887:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579980.217451] [as01r3b15:83687:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,73.9784,0.0676,0.0005,14752,15200,0,1995.0,14432,14592,14880,17984,21088,14740.0,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787579980.216495] [as01r3b16:167944:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579984.572556] [as01r3b15:83765:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_putc,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,43.4839,0.1150,0.0009,8608,8832,0,1995.0,7360,8512,8704,9920,54752,8624.7,0,0,0.0000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787579984.572809] [as01r3b16:168002:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=3 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579988.934254] [as01r3b15:83890:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_rtt,as01r3b15,mproxy_T4_R32_B16,8,1,1,5000,5000,75.1479,0.0665,0.0005,14944,15296,0,1995.0,14624,14816,15104,18816,27680,14974.2,0,0,0.0000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787579988.936646] [as01r3b16:168106:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mproxy T4_R32_B16_cb20 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mproxy_bench_mn5 --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 20 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787579993.316852] [as01r3b15:83973:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mproxy_msgrate,as01r3b15,mproxy_T4_R32_B16,8,16,256,1000,4096000,129.4525,31.6410,0.2531,0,0,0,1995.0,0,0,0,0,0,0.0,0,0,0.0000
+[mproxy] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787579993.317627] [as01r3b16:168164:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)

@@ -1,0 +1,16 @@
+== night chain start 21:49:41
+== BUILD FAILED - stopping 21:53:41
+== relaunch after false BUILD FAILED (strings|grep -q SIGPIPE); staging redone 21:55:02
+== night chain start 21:55:02
+== build ok 21:55:02
+== warm check stopped after rep 1 (stamp 20260914T212338Z) 21:56:48
+== boost calibration: IBRC M msg/s boost0=2.3627 5s=2.127 10s=2.8808 20s=3.9426 -> BENCH_BOOST_MS=20000; smoke invalid=0 boost_done=16 22:07:35
+== step1 start stamp=20260914T220735Z 22:07:36
+== step1 done:    INVALID c132 r3 ibrc/ibrc/numa0/put_lat b=7168 bg=0 rc=124 rows=0 TIMEOUT 00:53:20
+== sec41 start stamp=20260915T005320Z 00:53:20
+== sec41 done 09:50:29
+== sec42 start stamp=20260915T095029Z 09:50:29
+== sec42 done:    INVALID c960 r3 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3 19:28:34
+== rate_ctas start stamp=20260915T192834Z 19:28:34
+== rate_ctas done 21:08:33
+== night chain ALL DONE 21:08:33

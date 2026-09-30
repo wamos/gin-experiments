@@ -1,0 +1,12 @@
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/occ_bench_345 --n 16777216 --iters 20 | timeout=900s
+taskset: failed to execute /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/occ_bench_345: No such file or directory
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-fal-b200-1047356@1,0]
+   Exit code:    127
+--------------------------------------------------------------------------
+### rc=127 (124 = timeout)
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/occ_bench_372 --n 16777216 --iters 20 | timeout=900s
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/occ_bench_372 --n 16777216 --iters 20 | timeout=900s

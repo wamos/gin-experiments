@@ -1,0 +1,80 @@
+pre_mgda_r1,kolyoz59,mlx5_0,1083453482790,1036703702158,825404067937942
+pre_mgda_r1,kolyoz59,mlx5_1,949484648814,969629203909,818319713006754
+pre_mgda_r1,kolyoz59,mlx5_2,0,0,0
+pre_mgda_r1,kolyoz59,mlx5_3,0,0,0
+pre_mgda_r1,kolyoz59,mlx5_4,948155090256,968523898969,817394322984574
+pre_mgda_r1,kolyoz59,mlx5_5,935942600475,955896931075,811923231489357
+pre_mgda_r1,kolyoz59,clk,0, 345 MHz
+pre_mgda_r1,kolyoz59,clk,1, 345 MHz
+pre_mgda_r1,kolyoz59,clk,2, 345 MHz
+pre_mgda_r1,kolyoz59,clk,3, 345 MHz
+pre_mgda_r1,kolyoz58,mlx5_0,272011263343,343146860020,90058003547171
+pre_mgda_r1,kolyoz58,mlx5_1,150892823528,151188810185,88779356894655
+pre_mgda_r1,kolyoz58,mlx5_2,0,0,0
+pre_mgda_r1,kolyoz58,mlx5_3,0,0,0
+pre_mgda_r1,kolyoz58,mlx5_4,150775896718,150808250752,88700937007869
+pre_mgda_r1,kolyoz58,mlx5_5,149079681728,149007940129,87627665898750
+pre_mgda_r1,kolyoz58,clk,0, 345 MHz
+pre_mgda_r1,kolyoz58,clk,1, 345 MHz
+pre_mgda_r1,kolyoz58,clk,2, 345 MHz
+pre_mgda_r1,kolyoz58,clk,3, 345 MHz
+post_mgda_r1,kolyoz59,mlx5_0,1083453664038,1036703882847,825404175921919
+post_mgda_r1,kolyoz59,mlx5_1,949484648814,969629204133,818319713006754
+post_mgda_r1,kolyoz59,mlx5_2,0,0,0
+post_mgda_r1,kolyoz59,mlx5_3,0,0,0
+post_mgda_r1,kolyoz59,mlx5_4,948155090256,968523899193,817394322984574
+post_mgda_r1,kolyoz59,mlx5_5,935942600475,955896931299,811923231489357
+post_mgda_r1,kolyoz59,clk,0, 405 MHz
+post_mgda_r1,kolyoz59,clk,1, 345 MHz
+post_mgda_r1,kolyoz59,clk,2, 345 MHz
+post_mgda_r1,kolyoz59,clk,3, 345 MHz
+post_mgda_r1,kolyoz58,mlx5_0,272011443569,343147041476,90058005132707
+post_mgda_r1,kolyoz58,mlx5_1,150892823528,151188810357,88779356894655
+post_mgda_r1,kolyoz58,mlx5_2,0,0,0
+post_mgda_r1,kolyoz58,mlx5_3,0,0,0
+post_mgda_r1,kolyoz58,mlx5_4,150775896718,150808250925,88700937007869
+post_mgda_r1,kolyoz58,mlx5_5,149079681728,149007940302,87627665898750
+post_mgda_r1,kolyoz58,clk,0, 345 MHz
+post_mgda_r1,kolyoz58,clk,1, 345 MHz
+post_mgda_r1,kolyoz58,clk,2, 345 MHz
+post_mgda_r1,kolyoz58,clk,3, 345 MHz
+pre_mproxy_r1,kolyoz59,mlx5_0,1083453666964,1036703885776,825404176193703
+pre_mproxy_r1,kolyoz59,mlx5_1,949484648814,969629204134,818319713006754
+pre_mproxy_r1,kolyoz59,mlx5_2,0,0,0
+pre_mproxy_r1,kolyoz59,mlx5_3,0,0,0
+pre_mproxy_r1,kolyoz59,mlx5_4,948155090256,968523899194,817394322984574
+pre_mproxy_r1,kolyoz59,mlx5_5,935942600475,955896931300,811923231489357
+pre_mproxy_r1,kolyoz59,clk,0, 345 MHz
+pre_mproxy_r1,kolyoz59,clk,1, 345 MHz
+pre_mproxy_r1,kolyoz59,clk,2, 345 MHz
+pre_mproxy_r1,kolyoz59,clk,3, 345 MHz
+pre_mproxy_r1,kolyoz58,mlx5_0,272011446495,343147044405,90058005404488
+pre_mproxy_r1,kolyoz58,mlx5_1,150892823528,151188810358,88779356894655
+pre_mproxy_r1,kolyoz58,mlx5_2,0,0,0
+pre_mproxy_r1,kolyoz58,mlx5_3,0,0,0
+pre_mproxy_r1,kolyoz58,mlx5_4,150775896718,150808250925,88700937007869
+pre_mproxy_r1,kolyoz58,mlx5_5,149079681728,149007940302,87627665898750
+pre_mproxy_r1,kolyoz58,clk,0, 345 MHz
+pre_mproxy_r1,kolyoz58,clk,1, 345 MHz
+pre_mproxy_r1,kolyoz58,clk,2, 345 MHz
+pre_mproxy_r1,kolyoz58,clk,3, 345 MHz
+post_mproxy_r1,kolyoz59,mlx5_0,1083453849393,1036703989805,825404284181660
+post_mproxy_r1,kolyoz59,mlx5_1,949484648814,969629204134,818319713006754
+post_mproxy_r1,kolyoz59,mlx5_2,0,0,0
+post_mproxy_r1,kolyoz59,mlx5_3,0,0,0
+post_mproxy_r1,kolyoz59,mlx5_4,948155090256,968523899194,817394322984574
+post_mproxy_r1,kolyoz59,mlx5_5,935942600475,955896931300,811923231489357
+post_mproxy_r1,kolyoz59,clk,0, 465 MHz
+post_mproxy_r1,kolyoz59,clk,1, 345 MHz
+post_mproxy_r1,kolyoz59,clk,2, 345 MHz
+post_mproxy_r1,kolyoz59,clk,3, 345 MHz
+post_mproxy_r1,kolyoz58,mlx5_0,272011550427,343147226925,90058006449709
+post_mproxy_r1,kolyoz58,mlx5_1,150892823528,151188810358,88779356894655
+post_mproxy_r1,kolyoz58,mlx5_2,0,0,0
+post_mproxy_r1,kolyoz58,mlx5_3,0,0,0
+post_mproxy_r1,kolyoz58,mlx5_4,150775896718,150808250925,88700937007869
+post_mproxy_r1,kolyoz58,mlx5_5,149079681728,149007940302,87627665898750
+post_mproxy_r1,kolyoz58,clk,0, 345 MHz
+post_mproxy_r1,kolyoz58,clk,1, 345 MHz
+post_mproxy_r1,kolyoz58,clk,2, 345 MHz
+post_mproxy_r1,kolyoz58,clk,3, 345 MHz

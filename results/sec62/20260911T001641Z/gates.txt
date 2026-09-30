@@ -1,0 +1,24 @@
+gates; a cell is quotable only if its gate passes
+
+G1 placement / pair agreement -- o2p1 inline put+CQE:
+    kolyoz58-kolyoz59      p50=  6.05 us  (rep spread 0.06, n=3)
+    v2 reference (kolyoz59->60, mgda_bench_f2): 6.27 us
+
+G2 none-row -- o0p0 inline put+CQE (stamp gate is in raw.log):
+    kolyoz58-kolyoz59      p50=  3.42 us   v2 reference 3.65 us
+
+G3 rtt validity -- p50 must move by +50.00 us under --resp-delay-ns 50000:
+    kolyoz58-kolyoz59 o5p2: 7.01 -> 57.02 (+50.02) PASS
+    kolyoz58-kolyoz59 o2p1: 8.16 -> 58.18 (+50.02) PASS
+    kolyoz58-kolyoz59 gdaki: 10.50 -> 60.51 (+50.02) PASS
+
+G4 SASS: see sass_gate.txt
+
+G6 hygiene -- VALIDATE lines in raw.log (counted per stamp):
+    20260911T001641Z: 237 VALIDATE lines, 171 stamped mini-gda cells, 0 with mismatched>0  PASS
+
+G5 floor vs GDAKI (matched idiom and payload path):
+    kolyoz58-kolyoz59 inline / putValue issue: mini-gda 0.80 vs GDAKI 1.60 PASS
+    kolyoz58-kolyoz59 inline / putValue put+compl: mini-gda 4.35 vs GDAKI 6.02 PASS
+    kolyoz58-kolyoz59 pointer / put issue: mini-gda 0.83 vs GDAKI 1.82 PASS
+    kolyoz58-kolyoz59 pointer / put put+compl: mini-gda 4.96 vs GDAKI 6.85 PASS

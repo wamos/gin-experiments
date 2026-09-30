@@ -1,0 +1,6 @@
+mgda_bench_seam md5 8c4963ce953d: 12 kernels parsed, 12 expected, 0 FAIL, 0 PASS-DIFF
+mproxy_bench_seam md5 94c227c9663d: 12 kernels parsed, 12 expected, 0 FAIL, 0 PASS-DIFF
+regcost_372r md5 937a8ce95c1a: 96 kernels parsed, 16 expected, 0 FAIL, 6 PASS-DIFF
+regcost_372i md5 c5eee3a771cd: 96 kernels parsed, 16 expected, 0 FAIL, 3 PASS-DIFF
+regcost_gin231 md5 70ce0ebae70b: 96 kernels parsed, 12 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 76 kernels, 76 gate rows, 0 FAIL

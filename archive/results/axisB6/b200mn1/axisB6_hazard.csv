@@ -1,0 +1,9 @@
+kind,host,mode,words,iters,bg_ctas,quiet_every,stale,seen,ms,ro,rc
+hazard,fal-b200-b,acquire,512,20000,0,1,0,10240000,1230.9891,1,0
+hazard,fal-b200-b,relaxed,512,20000,0,1,0,10240000,1232.9561,1,0
+hazard,fal-b200-b,signal_wait,512,20000,0,1,0,10240000,725.2897,1,0
+hazard,fal-b200-b,acquire,512,20000,0,1,0,10240000,1255.2954,0,0
+hazard,fal-b200-b,relaxed,512,20000,0,1,0,10240000,1253.4343,0,0
+hazard,fal-b200-b,signal_wait,512,20000,0,1,0,10240000,752.8397,0,0
+hazard,-,relaxed,512,-,1,0,-,-,-,1,1
+hazard,-,relaxed,512,-,1,0,-,-,-,0,1

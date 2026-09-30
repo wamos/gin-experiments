@@ -1,0 +1,443 @@
+{
+  "argv": [
+    "Experiments/gb200/run.py",
+    "--suite",
+    "oneop",
+    "--repeats",
+    "3",
+    "--out",
+    "results/gb200/20260913-oneop-default",
+    "--keep-going"
+  ],
+  "host": "cmp-gpu-001a",
+  "cells": [
+    {
+      "name": "mgda-on-issue",
+      "family": "mgda",
+      "mode": "issue",
+      "binary": "mgda_o5p2d",
+      "args": [
+        "--inline",
+        "on",
+        "--stamp",
+        "on"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "mgda-off-issue",
+      "family": "mgda",
+      "mode": "issue",
+      "binary": "mgda_o5p2d",
+      "args": [
+        "--inline",
+        "off",
+        "--stamp",
+        "on"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "mgda-on-lat",
+      "family": "mgda",
+      "mode": "lat",
+      "binary": "mgda_o5p2d",
+      "args": [
+        "--inline",
+        "on",
+        "--stamp",
+        "on"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "mgda-off-lat",
+      "family": "mgda",
+      "mode": "lat",
+      "binary": "mgda_o5p2d",
+      "args": [
+        "--inline",
+        "off",
+        "--stamp",
+        "on"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "mgda-on-rtt",
+      "family": "mgda",
+      "mode": "rtt",
+      "binary": "mgda_o5p2d",
+      "args": [
+        "--inline",
+        "on"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gdaki-inline-issue",
+      "family": "gin",
+      "mode": "issue",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1",
+        "--putvalue"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "3"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gdaki-pointer-issue",
+      "family": "gin",
+      "mode": "issue",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "3"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gdaki-inline-putc",
+      "family": "gin",
+      "mode": "putc",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1",
+        "--putvalue"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "3"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gdaki-pointer-putc",
+      "family": "gin",
+      "mode": "putc",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "3"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gdaki-inline-rtt",
+      "family": "gin",
+      "mode": "rtt",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "3"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gin-proxy-pointer-issue",
+      "family": "gin",
+      "mode": "issue",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "2"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gin-proxy-pointer-putc",
+      "family": "gin",
+      "mode": "putc",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "2"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "gin-proxy-pointer-rtt",
+      "family": "gin",
+      "mode": "rtt",
+      "binary": "gin_bench",
+      "args": [
+        "--contexts",
+        "1"
+      ],
+      "env": {
+        "NCCL_GIN_TYPE": "2"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-public-wqecost",
+      "family": "ibgda",
+      "mode": "wqecost",
+      "binary": "ibgda_bench",
+      "args": [
+        "--inflight",
+        "1"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-public-put_lat",
+      "family": "ibgda",
+      "mode": "put_lat",
+      "binary": "ibgda_bench",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-public-rtt",
+      "family": "ibgda",
+      "mode": "rtt",
+      "binary": "ibgda_bench",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-internal-internal_cost",
+      "family": "ibgda",
+      "mode": "internal_cost",
+      "binary": "ibgda_bench_int",
+      "args": [
+        "--inflight",
+        "1"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-internal-internal_lat",
+      "family": "ibgda",
+      "mode": "internal_lat",
+      "binary": "ibgda_bench_int",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-ibrc-wqecost",
+      "family": "ibgda",
+      "mode": "wqecost",
+      "binary": "ibgda_bench",
+      "args": [
+        "--inflight",
+        "1"
+      ],
+      "env": {
+        "NVSHMEM_IB_ENABLE_IBGDA": "0",
+        "NVSHMEM_REMOTE_TRANSPORT": "ibrc"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-ibrc-put_lat",
+      "family": "ibgda",
+      "mode": "put_lat",
+      "binary": "ibgda_bench",
+      "args": [],
+      "env": {
+        "NVSHMEM_IB_ENABLE_IBGDA": "0",
+        "NVSHMEM_REMOTE_TRANSPORT": "ibrc"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "nv-ibrc-rtt",
+      "family": "ibgda",
+      "mode": "rtt",
+      "binary": "ibgda_bench",
+      "args": [],
+      "env": {
+        "NVSHMEM_IB_ENABLE_IBGDA": "0",
+        "NVSHMEM_REMOTE_TRANSPORT": "ibrc"
+      },
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-base-issue",
+      "family": "mproxy",
+      "mode": "issue",
+      "binary": "mproxy_bench",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-base-putc",
+      "family": "mproxy",
+      "mode": "putc",
+      "binary": "mproxy_bench",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-base-rtt",
+      "family": "mproxy",
+      "mode": "rtt",
+      "binary": "mproxy_bench",
+      "args": [],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-tuned-hostack-issue",
+      "family": "mproxy",
+      "mode": "issue",
+      "binary": "mproxy_bench",
+      "args": [
+        "--push",
+        "plain",
+        "--inline",
+        "on",
+        "--consumed-cache",
+        "on",
+        "--producer",
+        "single"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-tuned-hostack-putc",
+      "family": "mproxy",
+      "mode": "putc",
+      "binary": "mproxy_bench",
+      "args": [
+        "--push",
+        "plain",
+        "--inline",
+        "on",
+        "--consumed-cache",
+        "on",
+        "--producer",
+        "single"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    },
+    {
+      "name": "proxy-tuned-hostack-rtt",
+      "family": "mproxy",
+      "mode": "rtt",
+      "binary": "mproxy_bench",
+      "args": [
+        "--push",
+        "plain",
+        "--inline",
+        "on",
+        "--consumed-cache",
+        "on",
+        "--producer",
+        "single"
+      ],
+      "env": {},
+      "local": false,
+      "iters": 5000,
+      "warmup": 500
+    }
+  ],
+  "git_head": "9e832a5a7144e711bb6067e75d0173bbd8d2590b",
+  "repeats": 3,
+  "options": {
+    "suite": "oneop",
+    "repeats": 3,
+    "seed": 20260913,
+    "only": "",
+    "peer": "user@192.0.2.2",
+    "interface": "bond1",
+    "nic": "ibp3s0",
+    "gpu": 0,
+    "cpu_base": 8,
+    "cpu_mask": "0-31",
+    "runtime": "/tmp/dissecting-gin-gb200",
+    "timeout": 90,
+    "iters": null,
+    "warmup": null,
+    "out": "results/gb200/20260913-oneop-default",
+    "dry_run": false,
+    "keep_going": true
+  }
+}

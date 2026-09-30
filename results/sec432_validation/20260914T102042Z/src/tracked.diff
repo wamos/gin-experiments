@@ -1,0 +1,440 @@
+diff --git a/Experiments/mgda_host.cpp b/Experiments/mgda_host.cpp
+index 709b304e..23587723 100644
+--- a/Experiments/mgda_host.cpp
++++ b/Experiments/mgda_host.cpp
+@@ -64,6 +64,54 @@
+ #include "mlx5_defs.h"
+ #include "mgda_device.cuh"
+ 
++#ifdef SEAM_V2
++/* ---------------- sec432 seam (--mode seam, -DSEAM_V2) ----------------------
++ * The regseam arm below with slot-addressed posts (sec432/seamv2.cuh): one RC
++ * QP per CTA, one signaled pointer-form RDMA WRITE + doorbell per post from
++ * lane 0, wait = spin on that WQE's CQE.                                   */
++struct SeamNet {
++    mgda_qp_t* qps;
++    uint64_t   src_off;
++    int        bytes;
++    uint32_t   stride;
++    __device__ __forceinline__ void post(int cta, uint64_t slot, uint32_t& spins, uint64_t&) const
++    {
++        mgda_qp_t* qp = &qps[cta];
++        const uint32_t idx = qp->sq_pi;
++        const uint64_t off = slot * stride;
++        mgda_write_wqe(qp, idx, (uint32_t)bytes, src_off + off, off, true);
++        mgda_ring(qp, idx + 1);
++        qp->sq_pi = idx + 1;
++        (void)spins;
++    }
++    __device__ __forceinline__ void wait(int cta, uint64_t) const
++    {
++        mgda_qp_t* qp = &qps[cta];
++        mgda_wait_cqe(qp, qp->sq_pi - 1);
++    }
++};
++#include "sec432/seamv2.cuh"
++__global__ void k_seam_drain_mgda(mgda_qp_t* qps, int* err)
++{
++    mgda_qp_t* qp = &qps[blockIdx.x];
++    if (qp->sq_pi == 0) return;
++    const int rc = mgda_wait_cqe(qp, qp->sq_pi - 1, 20000000000ull);
++    if (rc) atomicExch(err, rc);
++}
++/* accounting: valid / error CQEs over [from[q], sq_pi) of each QP (CQ index ==
++ * SQ index: every seam WQE is signaled). Untimed, after a drain.           */
++__global__ void k_seam2_audit_mgda(mgda_qp_t* qps, const uint32_t* from, uint64_t* res)
++{
++    mgda_qp_t* qp = &qps[blockIdx.x];
++    uint64_t ok = 0, bad = 0;
++    for (uint32_t ci = from[blockIdx.x]; ci != qp->sq_pi; ++ci) {
++        const int rc = mgda_poll_cq_once(qp, ci);
++        if (rc == 0) ++ok; else if (rc > 0) ++bad;
++    }
++    res[2 * blockIdx.x] = ok;
++    res[2 * blockIdx.x + 1] = bad;
++}
++#else
+ /* ---------------- regseam (--mode seam): the in-kernel submission arm ------
+  * One RC QP per CTA (qps[cta]); every post is one pointer-form RDMA WRITE
+  * WQE (signaled) + doorbell from the CTA's thread 0, ring positions kept in
+@@ -99,8 +147,9 @@ __global__ void k_seam_drain_mgda(mgda_qp_t* qps, int* err)
+     const int rc = mgda_wait_cqe(qp, qp->sq_pi - 1, 20000000000ull);
+     if (rc) atomicExch(err, rc);
+ }
++#endif /* SEAM_V2 */
+ 
+-#define CHECK(x)                                                              \
++#define CHECK(x)                                                            \
+     do {                                                                      \
+         if (!(x)) {                                                           \
+             fprintf(stderr, "[mgda] FAIL %s:%d: %s (errno=%d %s)\n",          \
+@@ -926,6 +975,77 @@ int main(int argc, char** argv)
+     snprintf(tail, sizeof tail, "%s,%d,%d,%d,%d", cfg.transport.c_str(),
+              dc ? (int)dcw.ndct : 0, cfg.submitters, (int)MGDA_DB_ORDER, (int)MGDA_POLL_ORDER);
+ 
++#ifdef SEAM_V2
++    /* --- seam: sec432-validation (sec432/seamv2.cuh) --- */
++    if (cfg.mode == "seam") {
++        CHECK(!dc);
++        static char btag[64];
++#ifdef MGDA_DBREC_PLAIN
++        snprintf(btag, sizeof btag, "o%dp%dd-%s", (int)MGDA_DB_ORDER, (int)MGDA_POLL_ORDER, SEAM_OPT_TAG);
++#else
++        snprintf(btag, sizeof btag, "o%dp%d-%s", (int)MGDA_DB_ORDER, (int)MGDA_POLL_ORDER, SEAM_OPT_TAG);
++#endif
++        H.impl = "minigda"; H.build = btag; H.driver = is_init ? 1 : 0;
++        H.notes = "qp_per_cta;signaled_every_wqe;uar=" + cfg.uar + ";sqloc=" + cfg.sqloc +
++                  ";nic=" + nic + ";gpu=" + gpu_bdf;
++        const size_t region = seam_region_bytes_host(H);
++        CHECK(2 * region <= C.data_sz);
++        CUCHECK(cuMemsetD8(C.data, 0, C.data_sz));         /* both ranks: clean slots */
++        SeamNet net{}; net.qps = dqp; net.src_off = region; net.bytes = 8; net.stride = 64;
++        H.barrier = [&]() { CUDACHECK(cudaDeviceSynchronize()); MPI_Barrier(MPI_COMM_WORLD); };
++        H.allreduce_min = [&](int v) { int o = v; MPI_Allreduce(&v, &o, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD); return o; };
++        H.allgather_u64 = [&](const uint64_t* in, uint64_t* o, int n) {
++            MPI_Allgather(in, n, MPI_UINT64_T, o, n, MPI_UINT64_T, MPI_COMM_WORLD);
++        };
++        H.set_cell = [&](int, int) {};
++        auto drain_check = [&]() {
++            int herr = 0; CUDACHECK(cudaMemcpy(&herr, derr, sizeof(int), cudaMemcpyDeviceToHost));
++            if (herr) { fprintf(stderr, "[mgda] seam drain error rc=%d\n", herr); MPI_Abort(MPI_COMM_WORLD, 4); }
++        };
++        H.drain_launch = [&]() { k_seam_drain_mgda<<<H.grid, 1>>>(dqp, derr); };
++        H.drain_finish = [&]() { CUDACHECK(cudaDeviceSynchronize()); CUDACHECK(cudaGetLastError()); drain_check(); };
++        H.stamp_src = [&](uint32_t s, int bytes, int reps, int nev) {
++            seam2_fill_src((void*)(C.data + region), H.grid, bytes, reps, nev, s);
++        };
++        H.check_dst = [&](uint32_t s, int bytes, int reps, int nev, long long* b, long long* p, long long* c) {
++            seam2_check_dst((void*)C.data, H.grid, bytes, reps, nev, s, b, p, c);
++        };
++        H.iters_bound = [&](int nev, int) { return nev ? (int)(MGDA_SQ_SLOTS / 2 / nev) : H.iters; };
++        std::vector<uint32_t> pi_prev(H.grid, 0);
++        std::vector<mgda_qp_t> hq(H.grid);
++        std::vector<uint64_t> hres(2 * H.grid);
++        uint32_t* d_from; CUDACHECK(cudaMalloc(&d_from, sizeof(uint32_t) * H.grid));
++        uint64_t* d_res;  CUDACHECK(cudaMalloc(&d_res, sizeof(uint64_t) * 2 * H.grid));
++        long long posted_cum = 0, ok_cum = 0, bad_cum = 0;
++        H.acct = [&]() {
++            CUDACHECK(cudaDeviceSynchronize());
++            CUDACHECK(cudaMemcpy(d_from, pi_prev.data(), sizeof(uint32_t) * H.grid, cudaMemcpyHostToDevice));
++            k_seam2_audit_mgda<<<H.grid, 1>>>(dqp, d_from, d_res);
++            CUDACHECK(cudaDeviceSynchronize());
++            CUDACHECK(cudaMemcpy(hq.data(), dqp, sizeof(mgda_qp_t) * H.grid, cudaMemcpyDeviceToHost));
++            CUDACHECK(cudaMemcpy(hres.data(), d_res, sizeof(uint64_t) * 2 * H.grid, cudaMemcpyDeviceToHost));
++            for (int q = 0; q < H.grid; ++q) {
++                posted_cum += (uint32_t)(hq[q].sq_pi - pi_prev[q]);
++                ok_cum += (long long)hres[2 * q];
++                bad_cum += (long long)hres[2 * q + 1];
++                pi_prev[q] = hq[q].sq_pi;
++            }
++            SeamAcct A; A.posted = posted_cum; A.completed = ok_cum; A.errors = bad_cum;
++            return A;
++        };
++        if (H.pc) {
++            H.pc_src = (uint64_t*)(C.data + region); H.pc_dst = (uint64_t*)C.data;
++            H.pc_drain = [&]() {
++                k_seam_drain_mgda<<<H.grid, 1>>>(dqp, derr);
++                CUDACHECK(cudaDeviceSynchronize()); CUDACHECK(cudaGetLastError()); drain_check();
++            };
++            seam2_pc_run<8>(H, net, rank, stdout);
++        } else {
++            std::vector<SeamKern2> K = SEAM2_KERNS;
++            seam2_run(H, K, net, stdout);
++        }
++    }
++#else
+     /* --- seam: R2 of regcost-deepep-review (regseam.cuh) --- */
+     if (cfg.mode == "seam") {
+         CHECK(!dc);
+@@ -961,7 +1081,9 @@ int main(int argc, char** argv)
+         H.iters_bound = [&](int nev, int) { return nev ? (int)(MGDA_SQ_SLOTS / 2 / nev) : H.iters; };
+         std::vector<SeamKern> K = SEAM_ALL_KERNS;
+         seam_run(H, K, net, stdout);
+-    } else if (cfg.mode == "rtt") {
++    }
++#endif /* SEAM_V2 */
++    else if (cfg.mode == "rtt") {
+         CHECK(!dc);                       /* the responder needs its own QP   */
+         char host[64]; gethostname(host, sizeof host);
+         const int total = cfg.warmup + cfg.iters;
+diff --git a/Experiments/mini_proxy/mproxy_host.cpp b/Experiments/mini_proxy/mproxy_host.cpp
+index 23fdfc77..f108ab3a 100644
+--- a/Experiments/mini_proxy/mproxy_host.cpp
++++ b/Experiments/mini_proxy/mproxy_host.cpp
+@@ -78,6 +78,43 @@
+ 
+ #include "mproxy_device.cuh"
+ 
++#ifdef SEAM_V2
++/* ---------------- sec432 seam (--mode seam, -DSEAM_V2) ----------------------
++ * The regseam hand-off arm below with slot-addressed posts. signal_all is set
++ * per state: active and wait signal every descriptor (matched signaling), the
++ * active_sig64 state keeps the original policy (worker --sig-every).      */
++struct SeamNet {
++    mproxy_ring_t* rings;
++    int            nrings;
++    mp_opts_t      o;
++    int            bytes;
++    uint32_t       stride;
++    int            signal_all;
++    uint64_t*      last_slot;    /* [grid] ring slot of the CTA's last push */
++    __device__ __forceinline__ void post(int cta, uint64_t slot, uint32_t& spins, uint64_t& cache) const
++    {
++        mproxy_ring_t* r = &rings[cta % nrings];
++        const uint64_t off = slot * stride;
++        uint64_t ctr = 0;
++        const uint64_t s = mp_push_ex2(r, o, (uint32_t)bytes, off,
++                                       signal_all ? MPROXY_FLAG_SIGNAL : 0u, 0ull,
++                                       &ctr, &cache, &spins);
++        last_slot[cta] = s;
++    }
++    __device__ __forceinline__ void wait(int cta, uint64_t) const
++    {
++        mp_wait_completed_ex(&rings[cta % nrings], o, last_slot[cta]);
++    }
++};
++#include "sec432/seamv2.cuh"
++__global__ void k_seam_drain_mp(mproxy_ring_t* rings, mp_opts_t o, uint64_t scratch_off)
++{
++    mproxy_ring_t* r = &rings[blockIdx.x];
++    uint64_t ctr = 0, cache = 0; uint32_t sp = 0;
++    const uint64_t slot = mp_push_ex2(r, o, 8u, scratch_off, MPROXY_FLAG_SIGNAL, 0ull, &ctr, &cache, &sp);
++    mp_wait_completed_ex(r, o, slot);
++}
++#else
+ /* ---------------- regseam (--mode seam): the proxy hand-off arm -----------
+  * CTA b pushes into ring b % R (shared ring: atomic head); a post is one 16 B
+  * pointer descriptor (bytes, off) the host worker turns into an RDMA WRITE
+@@ -117,6 +154,7 @@ __global__ void k_seam_drain_mp(mproxy_ring_t* rings, mp_opts_t o, uint64_t scra
+     const uint64_t slot = mp_push_ex2(r, o, 8u, scratch_off, MPROXY_FLAG_SIGNAL, 0ull, &ctr, &cache, &sp);
+     mp_wait_completed_ex(r, o, slot);
+ }
++#endif /* SEAM_V2 */
+ 
+ #if MPROXY_HAVE_GDR
+ #include <gdrapi.h>
+@@ -987,6 +1025,57 @@ int main(int argc, char** argv)
+                      cfg.cpu_base, cfg.sig_every, S.cpu[0], S.numa[0]);
+             H.notes = nb;
+         }
++#ifdef SEAM_V2
++        {
++            char tb2[300]; snprintf(tb2, sizeof tb2, "%s-%s", btag, SEAM_OPT_TAG);
++            snprintf(btag, sizeof btag, "%s", tb2);
++        }
++        const size_t region = seam_region_bytes_host(H);
++        CHECK(region <= src_off);
++        CUCHECK(cuMemsetD8(buf, 0, buf_sz));                /* both ranks: clean slots */
++        uint64_t* d_last; CUDACHECK(cudaMalloc(&d_last, sizeof(uint64_t) * H.grid));
++        CUDACHECK(cudaMemset(d_last, 0, sizeof(uint64_t) * H.grid));
++        SeamNet net{}; net.rings = d_rings; net.nrings = cfg.rings; net.o = opts;
++        net.o.single_prod = 0;                              /* shared ring: atomic head */
++        net.bytes = 8; net.stride = 64; net.signal_all = 1; net.last_slot = d_last;
++        const uint64_t scratch_off = seam2_scratch_off(H.grid, seam_max_bytes(H), H.iters);
++        H.drain_posts = cfg.rings;                          /* one signaled descriptor per ring */
++        H.barrier = [&]() { CUDACHECK(cudaDeviceSynchronize()); mp_barrier(); };
++        H.allreduce_min = [&](int v) { int o = v; MPI_Allreduce(&v, &o, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD); return o; };
++        H.allgather_u64 = [&](const uint64_t* in, uint64_t* o, int n) {
++            MPI_Allgather(in, n, MPI_UINT64_T, o, n, MPI_UINT64_T, MPI_COMM_WORLD);
++        };
++        H.set_cell = [&](int, int state) { net.signal_all = (state == S2_ACTIVE_SIG64) ? 0 : 1; };
++        H.drain_launch = [&]() { k_seam_drain_mp<<<cfg.rings, 1>>>(d_rings, net.o, scratch_off); };
++        H.drain_finish = [&]() {
++            CUDACHECK(cudaDeviceSynchronize()); CUDACHECK(cudaGetLastError());
++            if (S.stop.load() == 2) { fprintf(stderr, "[mproxy] seam: worker error during drain\n"); mp_abort(4); }
++        };
++        H.stamp_src = [&](uint32_t s, int bytes, int reps, int nev) {
++            seam2_fill_src((void*)(buf + src_off), H.grid, bytes, reps, nev, s);
++        };
++        H.check_dst = [&](uint32_t s, int bytes, int reps, int nev, long long* b, long long* p, long long* c) {
++            seam2_check_dst((void*)buf, H.grid, bytes, reps, nev, s, b, p, c);
++        };
++        H.iters_bound = nullptr;                            /* the push waits for ring space itself */
++        H.acct = [&]() {
++            SeamAcct A; long long hsum = 0, csum = 0;
++            for (int r = 0; r < cfg.rings; ++r) {
++                uint64_t hv = 0, cv = 0;
++                CUDACHECK(cudaMemcpy(&hv, rings[r].head_dev, 8, cudaMemcpyDeviceToHost));
++                if (rings[r].compl_bar) memcpy(&cv, rings[r].compl_bar, 8); else cv = *rings[r].completed;
++                hsum += (long long)hv; csum += (long long)cv;
++            }
++            uint64_t wp, wc; wsum(wp, wc);
++            A.posted = hsum; A.completed = csum; A.errors = S.stop.load() == 2 ? 1 : 0;
++            A.aux1 = (long long)wp; A.aux2 = (long long)wc;
++            return A;
++        };
++        std::vector<SeamKern2> K = SEAM2_KERNS;
++        const double t_seam0 = now_ns_static();
++        uint64_t wp0, wc0; wsum(wp0, wc0);
++        seam2_run(H, K, net, stdout);
++#else
+         const size_t region = seam_region_bytes(H.grid, seam_max_bytes(H));
+         CHECK(region <= src_off);
+         CUCHECK(cuMemsetD8(buf, 0, buf_sz));                /* both ranks: clean slots */
+@@ -1015,6 +1104,7 @@ int main(int argc, char** argv)
+         const double t_seam0 = now_ns_static();
+         uint64_t wp0, wc0; wsum(wp0, wc0);
+         seam_run(H, K, net, stdout);
++#endif /* SEAM_V2 */
+         uint64_t wp1, wc1; wsum(wp1, wc1);
+         const double t_seam1 = now_ns_static();
+         fprintf(stderr, "[mproxy] SEAMWORKER pe=%d threads=%d rings=%d chain=%d cpu0=%d numa0=%d posted=%llu cqe=%llu "
+diff --git a/Experiments/regcost_bench.cu b/Experiments/regcost_bench.cu
+index 68407e5a..57a65a0d 100644
+--- a/Experiments/regcost_bench.cu
++++ b/Experiments/regcost_bench.cu
+@@ -157,7 +157,7 @@ __device__ __forceinline__ void net_post(const NetArgs &na)
+  * chosen by the library from NVSHMEM_IBGDA_NUM_RC_PER_PE), wait = PE-wide
+  * quiet. GDAKI: put + flushAsync per post on context cta % SEAM_GIN_NCTX
+  * (GPU sharing), wait = gin.wait on that flush request. */
+-#if !defined(IMPL_MGDA)
++#if !defined(IMPL_MGDA) && !defined(SEAM_V2)
+ #define SEAM_GIN_NCTX 32     /* default; --seam-gin-nctx overrides at runtime */
+ static int g_seam_gin_nctx = SEAM_GIN_NCTX;
+ struct SeamNet {
+@@ -276,6 +276,145 @@ static void seam_mode(SeamHost& H, int peer, int driver
+ }
+ #endif /* !IMPL_MGDA */
+ 
++/* ---------------- sec432 seam (--mode seam, -DSEAM_V2): library arms --------
++ * The regseam library arms above with slot-addressed posts (sec432/seamv2.cuh).
++ * NVSHMEM put_nbi, wait = PE-wide quiet; GDAKI put + flushAsync on context
++ * cta % nctx, wait = gin.wait on that flush request (the flush request stays
++ * in both sending states). Producer/consumer case: NVSHMEM only.          */
++#if !defined(IMPL_MGDA) && defined(SEAM_V2)
++#define SEAM_GIN_NCTX 32
++static int g_seam_gin_nctx = SEAM_GIN_NCTX;
++struct SeamNet {
++    char* rdst; char* rsrc;
++    int bytes; uint32_t stride; int peer;
++#if defined(IMPL_GIN)
++    ncclDevComm dc; ncclWindow_t win; int nctx; uint64_t src_off; ncclGinRequest_t* reqs;
++#endif
++    __device__ __forceinline__ void post(int cta, uint64_t slot, uint32_t& spins, uint64_t&) const
++    {
++        const size_t off = (size_t)slot * stride;
++#if defined(IMPL_NVSHMEM)
++        nvshmem_putmem_nbi(rdst + off, rsrc + off, (size_t)bytes, peer);
++#else
++        ncclGin gin{dc, cta % nctx, NCCL_GIN_RESOURCE_SHARING_GPU};
++        ncclTeam world = ncclTeamWorld(dc);
++        gin.put(world, peer, win, off, win, src_off + off, (size_t)bytes,
++                ncclGin_None{}, ncclGin_None{}, ncclCoopThread{});
++        ncclGinRequest_t req;
++        gin.flushAsync(world, peer, &req, ncclCoopThread{});
++        reqs[cta] = req;
++#endif
++        (void)spins;
++    }
++    __device__ __forceinline__ void wait(int cta, uint64_t) const
++    {
++#if defined(IMPL_NVSHMEM)
++        nvshmem_quiet();
++#else
++        ncclGin gin{dc, cta % nctx, NCCL_GIN_RESOURCE_SHARING_GPU};
++        gin.wait(reqs[cta], ncclCoopThread{});
++#endif
++    }
++};
++#include "sec432/seamv2.cuh"
++#if defined(IMPL_NVSHMEM)
++__global__ void k_seam_drain_lib() { nvshmem_quiet(); }
++#else
++__global__ void k_seam_drain_lib(ncclDevComm dc, int peer)
++{
++    ncclGin gin{dc, (int)blockIdx.x, NCCL_GIN_RESOURCE_SHARING_GPU};
++    ncclTeam world = ncclTeamWorld(dc);
++    ncclGinRequest_t req;
++    gin.flushAsync(world, peer, &req, ncclCoopThread{});
++    gin.wait(req, ncclCoopThread{});
++}
++#endif
++
++static void seam_mode(SeamHost& H, int peer, int driver
++#if defined(IMPL_GIN)
++                      , ncclDevComm dc, ncclWindow_t win, void* gin_buf
++#endif
++                      )
++{
++    const int rank = driver ? 0 : 1;
++    const size_t region = seam_region_bytes_host(H);
++    SeamNet net{};
++    net.bytes = 8; net.stride = 64; net.peer = peer;
++    void *dst_local, *src_local;
++#if defined(IMPL_NVSHMEM)
++    char* rdst = (char*)nvshmem_malloc(region);
++    char* rsrc = (char*)nvshmem_malloc(region);
++    if (!rdst || !rsrc) { fprintf(stderr, "[seam2] nvshmem_malloc(%zu) failed\n", region); nvshmem_global_exit(1); }
++    CUDACHECK(cudaMemset(rdst, 0, region));
++    CUDACHECK(cudaMemset(rsrc, 0, region));
++    net.rdst = rdst; net.rsrc = rsrc;
++    dst_local = rdst; src_local = rsrc;
++    H.impl = "nvshmem";
++    H.notes = std::string("put_nbi;wait=quiet(PE-wide);rc_per_pe=") +
++              (getenv("NVSHMEM_IBGDA_NUM_RC_PER_PE") ? getenv("NVSHMEM_IBGDA_NUM_RC_PER_PE") : "default");
++#else
++    ncclGinRequest_t* d_reqs;
++    CUDACHECK(cudaMalloc(&d_reqs, sizeof(ncclGinRequest_t) * H.grid));
++    CUDACHECK(cudaMemset(d_reqs, 0, sizeof(ncclGinRequest_t) * H.grid));
++    CUDACHECK(cudaMemset(gin_buf, 0, 2 * region));
++    net.dc = dc; net.win = win; net.nctx = g_seam_gin_nctx; net.src_off = region; net.reqs = d_reqs;
++    dst_local = gin_buf; src_local = (char*)gin_buf + region;
++    H.impl = "gin";
++    H.notes = "gdaki put+flushAsync per post;wait=gin.wait(flush);ctx=cta%" + std::to_string(g_seam_gin_nctx) + ";gpu_sharing;qdepth=8192";
++#endif
++    static char btag[64];
++    snprintf(btag, sizeof btag, "%s-%s", BUILD_TAG, SEAM_OPT_TAG);
++    H.build = btag; H.driver = driver;
++    H.barrier = [&]() { CUDACHECK(cudaDeviceSynchronize()); MPI_Barrier(MPI_COMM_WORLD); };
++    H.allreduce_min = [&](int v) { int o = v; MPI_Allreduce(&v, &o, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD); return o; };
++    H.allgather_u64 = [&](const uint64_t* in, uint64_t* o, int n) {
++        MPI_Allgather(in, n, MPI_UINT64_T, o, n, MPI_UINT64_T, MPI_COMM_WORLD);
++    };
++    H.set_cell = [&](int, int) {};
++    H.drain_launch = [&]() {
++#if defined(IMPL_NVSHMEM)
++        k_seam_drain_lib<<<1, 1>>>();
++#else
++        k_seam_drain_lib<<<g_seam_gin_nctx, 1>>>(dc, peer);
++#endif
++    };
++    H.drain_finish = [&]() { CUDACHECK(cudaDeviceSynchronize()); CUDACHECK(cudaGetLastError()); };
++    H.stamp_src = [&](uint32_t s, int bytes, int reps, int nev) { seam2_fill_src(src_local, H.grid, bytes, reps, nev, s); };
++    H.check_dst = [&](uint32_t s, int bytes, int reps, int nev, long long* b, long long* p, long long* c) {
++        seam2_check_dst(dst_local, H.grid, bytes, reps, nev, s, b, p, c);
++    };
++#if defined(IMPL_NVSHMEM)
++    H.iters_bound = nullptr;   /* put_nbi waits for SQ space itself */
++#else
++    /* GDAKI never checks SQ space: keep iters*grid/nctx*nev under half the
++     * 8192-deep queue per context (drained before every batch). */
++    H.iters_bound = [&](int nev, int) {
++        return nev ? (int)(4096ull * g_seam_gin_nctx / ((uint64_t)H.grid * nev)) : H.iters;
++    };
++#endif
++    if (H.pc) {
++#if defined(IMPL_NVSHMEM)
++        H.pc_src = (uint64_t*)rsrc; H.pc_dst = (uint64_t*)rdst;
++        H.pc_drain = [&]() { k_seam_drain_lib<<<1, 1>>>(); CUDACHECK(cudaDeviceSynchronize()); CUDACHECK(cudaGetLastError()); };
++        seam2_pc_run<8>(H, net, rank, stdout);
++#else
++        fprintf(stderr, "[seam2] producer/consumer case is offered for NVSHMEM and mini-gda only\n");
++        exit(2);
++#endif
++    } else {
++        std::vector<SeamKern2> K = SEAM2_KERNS;
++        seam2_run(H, K, net, stdout);
++    }
++#if defined(IMPL_NVSHMEM)
++    nvshmem_barrier_all();
++    nvshmem_free(rdst);
++    nvshmem_free(rsrc);
++#else
++    CUDACHECK(cudaFree(d_reqs));
++#endif
++}
++#endif /* SEAM_V2 */
++
+ /* ---------------- pressure generator ---------------- */
+ template <int NLIVE> struct Pressure {
+     float acc[NLIVE];

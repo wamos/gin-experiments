@@ -1,0 +1,8 @@
+===== preflight  Thu Sep  3 15:56:47 UTC 2026
+-- k_base_c_k2_p0 (arm=base npes=128 nodes=32 tpn=4 rc=16 cycle=2 ctas=16 burst=0 depth=1024 ctx=32) 15:56:47
+   handler=CPU_with_gdrcopy nicbuf=GPU dci=1dci_shared1_excl0 validate_bad=0 rc=0 17s perPE[min=8.5(as07r3b16:42) p10=19.3 med=134.9 max=184.3]
+-- k_base_a_k40_p0 (arm=base npes=128 nodes=32 tpn=4 rc=16 cycle=40 ctas=16 burst=0 depth=1024 ctx=640) 15:57:23
+   handler=CPU_with_gdrcopy nicbuf=GPU dci=1dci_shared1_excl0 validate_bad=0 rc=0 12s perPE[min=11.4(as07r5b27:26) p10=12.0 med=13.4 max=44.9]
+   preflight: K=40 / K=2 = 0.15 (stage 3: ~1.08)
+!! PREFLIGHT FAILED: cycling cell at 0.15 of the control -- degraded node/link in this allocation; see perPE min hosts above
+!! aborting (PREFLIGHT_ABORT=0 to continue anyway)

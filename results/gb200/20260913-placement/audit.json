@@ -1,0 +1,100 @@
+{
+  "audit_passed": 12,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r01-placement-o2p1-gpu-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r01-placement-o2p1-gpu-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r01-placement-o2p1-host-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r01-placement-o2p1-host-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r02-placement-o2p1-gpu-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r02-placement-o2p1-gpu-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r02-placement-o2p1-host-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r02-placement-o2p1-host-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r03-placement-o2p1-gpu-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r03-placement-o2p1-gpu-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r03-placement-o2p1-host-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/r03-placement-o2p1-host-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 12,
+  "eligible_for_analysis": 12,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-placement/manifest.json",
+    "sha256": "9dd6d04382f5e47f7d601980ac27113174769951e7850fbd58b2aa2eb59f661f"
+  }
+}

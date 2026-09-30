@@ -1,0 +1,19 @@
+placement and direction (sec62 asked whether the ~2 us
+offset between the two pairs is GPU-NIC placement; these rows answer it)
+
+kolyoz58-kolyoz59 o5p2 cross-switch:
+    issue        0.93 ->   0.93 us (delta +0.00)
+    put+compl    4.26 ->   5.79 us (delta +1.54)
+    rtt          7.30 ->   9.34 us (delta +2.05)
+kolyoz58-kolyoz59 o5p2 reverse direction:
+    issue        0.93 ->   0.96 us (delta +0.03)
+    put+compl    4.26 ->   5.28 us (delta +1.02)
+    rtt          7.30 ->   7.30 us (delta +0.00)
+kolyoz58-kolyoz59 o2p1 cross-switch:
+    issue        2.37 ->   2.37 us (delta +0.00)
+    put+compl    5.66 ->   7.17 us (delta +1.50)
+    rtt         10.02 ->  12.03 us (delta +2.02)
+kolyoz58-kolyoz59 o2p1 reverse direction:
+    issue        2.37 ->   2.21 us (delta -0.16)
+    put+compl    5.66 ->   6.53 us (delta +0.86)
+    rtt         10.02 ->  10.02 us (delta +0.00)

@@ -1,0 +1,997 @@
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode issue --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7fb881e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7f6601e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fb881e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f6601e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fb886881000, len=81960, rkey=0x1d8544
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f6606881000, len=81960, rkey=0x1729e9
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fb886881000, len=81960, rkey=0x1d8544
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f6606881000, len=81960, rkey=0x1729e9
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f6606881000, len=81960, rkey=0x1729e9
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fb886881000, len=81960, rkey=0x1d8544
+[1787578476.563495] [as01r3b15:68851:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 6950, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_issue,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,34.5310,0.1448,0.0012,1920,2080,0,1980.0,1856,1888,1952,2112,3360,1922.5,0,0,0.0000
+[ucclep] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[1787578476.565669] [as01r3b16:156468:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 6996, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f02c5e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f02c5e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7fa4b5e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fa4b5e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f02ca881000, len=81960, rkey=0x182bea
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fa4ba881000, len=81960, rkey=0x17c282
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f02ca881000, len=81960, rkey=0x182bea
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fa4ba881000, len=81960, rkey=0x17c282
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fa4ba881000, len=81960, rkey=0x17c282
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f02ca881000, len=81960, rkey=0x182bea
+[1787578483.948018] [as01r3b15:68929:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7014, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_putc,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,36.3091,0.1377,0.0011,7200,7424,0,1980.0,6016,7136,7264,8576,9472,7180.7,0,0,0.0000
+[ucclep] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787578483.949519] [as01r3b16:156525:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7060, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f714de00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7fe061e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fe061e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f714de00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fe066881000, len=81960, rkey=0x16cf8e
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f7152881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fe066881000, len=81960, rkey=0x16cf8e
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f7152881000, len=81960, rkey=0x1831f0
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fe066881000, len=81960, rkey=0x16cf8e
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f7152881000, len=81960, rkey=0x1831f0
+[1787578491.270318] [as01r3b15:69004:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7078, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_rtt,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,65.7184,0.0761,0.0006,13088,13696,0,1980.0,12736,12928,13216,17120,19936,13088.5,0,0,0.0000
+[ucclep] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[ucclep] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787578491.272336] [as01r3b16:156583:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7124, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=2 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode issue --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f03ade00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7fce31e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f03ade00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fce31e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fce36881000, len=81960, rkey=0x184706
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f03b2881000, len=81960, rkey=0x17f5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fce36881000, len=81960, rkey=0x184706
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f03b2881000, len=81960, rkey=0x17f5b4
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f03b2881000, len=81960, rkey=0x17f5b4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fce36881000, len=81960, rkey=0x184706
+[1787578498.661427] [as01r3b15:69081:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7142, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_issue,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,35.4969,0.1409,0.0011,1920,2080,0,1980.0,1856,1888,1952,2112,2272,1930.8,0,0,0.0000
+[ucclep] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[1787578498.662694] [as01r3b16:156639:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7188, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=2 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7fc9a9e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7efa79e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7efa79e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fc9a9e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7efa7e881000, len=81960, rkey=0x1fe5a4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fc9ae881000, len=81960, rkey=0x1803c2
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7efa7e881000, len=81960, rkey=0x1fe5a4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fc9ae881000, len=81960, rkey=0x1803c2
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7efa7e881000, len=81960, rkey=0x1fe5a4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fc9ae881000, len=81960, rkey=0x1803c2
+[1787578506.081470] [as01r3b15:69226:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7204, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_putc,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,36.1139,0.1385,0.0011,7168,7392,0,1980.0,5984,7072,7232,9440,12928,7141.2,0,0,0.0000
+[ucclep] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787578506.084101] [as01r3b16:156718:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7250, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=2 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f637fe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f637fe00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7fd4b7e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fd4b7e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f6384881000, len=81960, rkey=0x184706
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fd4bc881000, len=81960, rkey=0x1815d4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f6384881000, len=81960, rkey=0x184706
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fd4bc881000, len=81960, rkey=0x1815d4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f6384881000, len=81960, rkey=0x184706
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fd4bc881000, len=81960, rkey=0x1815d4
+[1787578513.361577] [as01r3b15:69302:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7268, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_rtt,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,65.9377,0.0758,0.0006,13088,13632,0,1980.0,12768,13024,13216,17024,25248,13132.8,0,0,0.0000
+[ucclep] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[ucclep] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787578513.363744] [as01r3b16:156818:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7314, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=3 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode issue --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f8b89e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7f9aabe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f8b89e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f9aabe00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f9ab0881000, len=81960, rkey=0x184403
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f8b8e881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f8b8e881000, len=81960, rkey=0x1831f0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f9ab0881000, len=81960, rkey=0x184403
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f8b8e881000, len=81960, rkey=0x1831f0
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f9ab0881000, len=81960, rkey=0x184403
+[1787578520.712924] [as01r3b15:69379:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7332, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_issue,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,32.6193,0.1533,0.0012,1888,2080,0,1980.0,1856,1888,1920,2112,3936,1904.3,0,0,0.0000
+[ucclep] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[1787578520.714460] [as01r3b16:156879:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7378, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=3 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7fef7be00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fef7be00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7ff62de00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7ff62de00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fef80881000, len=81960, rkey=0x17a766
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7ff632881000, len=81960, rkey=0x17c282
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fef80881000, len=81960, rkey=0x17a766
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7ff632881000, len=81960, rkey=0x17c282
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7ff632881000, len=81960, rkey=0x17c282
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fef80881000, len=81960, rkey=0x17a766
+[1787578528.077255] [as01r3b15:69458:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7396, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_putc,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,36.1049,0.1385,0.0011,7232,7456,0,1980.0,6016,6304,7296,8544,11040,7139.9,0,0,0.0000
+[ucclep] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787578528.078421] [as01r3b16:156936:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7442, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=3 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f9a19e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7f3065e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f9a19e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f3065e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f306a881000, len=81960, rkey=0x1815d4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f9a1e881000, len=81960, rkey=0x16cf8e
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f306a881000, len=81960, rkey=0x1815d4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f9a1e881000, len=81960, rkey=0x16cf8e
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f306a881000, len=81960, rkey=0x1815d4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f9a1e881000, len=81960, rkey=0x16cf8e
+[1787578535.393637] [as01r3b15:69534:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7460, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_rtt,as01r3b15,ucclep_T1_C8,8,1,1,5000,5000,65.9996,0.0758,0.0006,13088,14208,0,1980.0,12736,12928,13312,16512,18624,13144.6,0,0,0.0000
+[ucclep] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[ucclep] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787578535.394772] [as01r3b16:156993:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7506, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode msgrate --bytes 8 --iters 1000 --ctas 1 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f9521e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f9521e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7f8b65e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f8b65e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f9526881000, len=81960, rkey=0x17f5b4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f8b6a881000, len=81960, rkey=0x16944e
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f9526881000, len=81960, rkey=0x17f5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f8b6a881000, len=81960, rkey=0x16944e
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f9526881000, len=81960, rkey=0x17f5b4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f8b6a881000, len=81960, rkey=0x16944e
+[1787578542.744469] [as01r3b15:69611:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7519, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_msgrate,as01r3b15,ucclep_T1_C8,8,1,256,1000,256000,34.9954,7.3153,0.0585,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[ucclep] VALIDATE mode=msgrate pe=1 checked=2048 mismatched=0
+[1787578542.746757] [as01r3b16:157050:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7565, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode msgrate --bytes 8 --iters 1000 --ctas 4 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f7957e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f7957e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7f73dde00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f73dde00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f795c881000, len=81960, rkey=0x16d897
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f73e2881000, len=81960, rkey=0x1721e0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f795c881000, len=81960, rkey=0x16d897
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f73e2881000, len=81960, rkey=0x1721e0
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f795c881000, len=81960, rkey=0x16d897
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f73e2881000, len=81960, rkey=0x1721e0
+[1787578550.156895] [as01r3b15:69687:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7583, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_msgrate,as01r3b15,ucclep_T1_C8,8,4,256,1000,1024000,137.8540,7.4281,0.0594,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[ucclep] VALIDATE mode=msgrate pe=1 checked=8192 mismatched=0
+[1787578550.157638] [as01r3b16:157106:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7629, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7fcee5e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fcee5e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7f8bbde00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f8bbde00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fceea881000, len=81960, rkey=0x1803c2
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f8bc2881000, len=81960, rkey=0x17c282
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fceea881000, len=81960, rkey=0x1803c2
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f8bc2881000, len=81960, rkey=0x17c282
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f8bc2881000, len=81960, rkey=0x17c282
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7fceea881000, len=81960, rkey=0x1803c2
+[1787578557.556779] [as01r3b15:69764:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7647, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_msgrate,as01r3b15,ucclep_T1_C8,8,16,256,1000,4096000,557.1740,7.3514,0.0588,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[ucclep] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787578557.558793] [as01r3b16:157162:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7693, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode msgrate --bytes 8 --iters 1000 --ctas 64 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f3f05e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f3f05e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7f8369e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f8369e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f3f0a881000, len=81960, rkey=0x17f5b4
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f836e881000, len=81960, rkey=0x1721e0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f3f0a881000, len=81960, rkey=0x17f5b4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f836e881000, len=81960, rkey=0x1721e0
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f3f0a881000, len=81960, rkey=0x17f5b4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f836e881000, len=81960, rkey=0x1721e0
+[1787578565.470048] [as01r3b15:69843:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7711, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_msgrate,as01r3b15,ucclep_T1_C8,8,64,256,1000,16384000,2215.6418,7.3947,0.0592,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[ucclep] VALIDATE mode=msgrate pe=1 checked=131072 mismatched=0
+[1787578565.473156] [as01r3b16:157219:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7757, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_same | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 1 --probe-ring same
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f743de00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f743de00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7fc34de00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fc34de00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f7442881000, len=81960, rkey=0x1721e0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fc352881000, len=81960, rkey=0x1815d4
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f7442881000, len=81960, rkey=0x1721e0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fc352881000, len=81960, rkey=0x1815d4
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fc352881000, len=81960, rkey=0x1815d4
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f7442881000, len=81960, rkey=0x1721e0
+[1787578575.380444] [as01r3b15:69983:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7775, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,2673.6025,0.0004,0.0000,2679392,3424576,0,1980.0,819040,2278848,3065952,3775872,3775872,2673538.6,0,1,1.6509
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578575.384489] [as01r3b16:157342:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7821, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_thread | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 1 --probe-ring thread
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f4467e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7fbeafe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f4467e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fbeafe00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f446c881000, len=81960, rkey=0x1ff2b1
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fbeb4881000, len=81960, rkey=0x1710cf
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f446c881000, len=81960, rkey=0x1ff2b1
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fbeb4881000, len=81960, rkey=0x1710cf
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f446c881000, len=81960, rkey=0x1ff2b1
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fbeb4881000, len=81960, rkey=0x1710cf
+[1787578585.314902] [as01r3b15:70061:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7839, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,54.8693,0.0182,0.0001,54560,65856,0,1980.0,33216,48832,60992,68416,68416,54804.4,0,1,2.2167
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578585.316114] [as01r3b16:157398:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7884, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_same | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 16 --probe-ring same
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7faf09e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7fd039e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fd039e00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7faf09e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7faf0e881000, len=81960, rkey=0x1721e0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fd03e881000, len=81960, rkey=0x1826e5
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fd03e881000, len=81960, rkey=0x1826e5
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7faf0e881000, len=81960, rkey=0x1721e0
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fd03e881000, len=81960, rkey=0x1826e5
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7faf0e881000, len=81960, rkey=0x1721e0
+[1787578592.692082] [as01r3b15:70139:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7901, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,5338.8755,0.0002,0.0000,5326624,5810336,0,1980.0,5232480,5285504,5370560,8187456,8187456,5338770.0,0,16,7.5667
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578592.693636] [as01r3b16:157455:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 7947, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_thread | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 16 --probe-ring thread
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f3621e00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f3621e00000, len=2097152, rkey=0x174d0c) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7f438fe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f438fe00000, len=2097152, rkey=0x178343) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f3626881000, len=81960, rkey=0x183efd
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f4394881000, len=81960, rkey=0x1729e9
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f3626881000, len=81960, rkey=0x183efd
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f4394881000, len=81960, rkey=0x1729e9
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x178343)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f4394881000, len=81960, rkey=0x1729e9
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x174d0c)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f3626881000, len=81960, rkey=0x183efd
+[1787578605.446247] [as01r3b15:70216:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 7960, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,131.8553,0.0076,0.0001,133024,154080,0,1980.0,110656,120864,143712,164416,164416,131667.2,0,16,7.3657
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578605.448789] [as01r3b16:157512:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 8006, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_same | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring same
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f9d76800000 bytes=2105344 export_size=4194304 (0.0 GiB)
+[RDMA] DMA-BUF: gpu_buf=0x7f6316800000 bytes=2105344 export_size=4194304 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f9d76800000, len=2105344, rkey=0x1731f1) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f6316800000, len=2105344, rkey=0x174702) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f9d71e81000, len=81960, rkey=0x1d8342
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f6311e81000, len=81960, rkey=0x2348f6
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f9d71e81000, len=81960, rkey=0x1d8342
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f6311e81000, len=81960, rkey=0x2348f6
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x1731f1)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f9d71e81000, len=81960, rkey=0x1d8342
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x174702)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7f6311e81000, len=81960, rkey=0x2348f6
+[1787578612.949600] [as01r3b15:70292:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 8024, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,8481.2227,0.0001,0.0000,8457888,9199936,0,1980.0,8188992,8356256,8580192,12668320,12668320,8480846.0,0,64,7.5902
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578612.953098] [as01r3b16:157567:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 8070, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+### rep=1 ucclep T1_C8_thread | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ucclep_bench_T1_mn5 --dev mlx5_0 --mode latload --bytes 8 --iters 1000 --bg-ctas 64 --probe-ring thread
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x7f51b2800000 bytes=2105344 export_size=4194304 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7f51b2800000, len=2105344, rkey=0x1731f1) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x7fe38c800000 bytes=2105344 export_size=4194304 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x7fe38c800000, len=2105344, rkey=0x174702) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7f51ade81000, len=81960, rkey=0x1721e0
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x7fe387e81000, len=81960, rkey=0x180fce
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7f51ade81000, len=81960, rkey=0x1721e0
+[create_per_thread_qp] Populated atomic buffer info: addr=0x7fe387e81000, len=81960, rkey=0x180fce
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x174702)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x7fe387e81000, len=81960, rkey=0x180fce
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x1731f1)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x7f51ade81000, len=81960, rkey=0x1721e0
+[1787578628.851523] [as01r3b15:70435:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x204c, QPN: 8088, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x1f29
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state
+ucclep_latload,as01r3b15,ucclep_T1_C8,8,1,1,1000,1000,410.7411,0.0024,0.0000,404064,510496,0,1994.7,338496,369600,462016,530464,530464,410200.2,0,64,7.2169
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[1787578628.852036] [as01r3b16:157690:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+[RDMA] Selected NIC mlx5_0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+QP modified to INIT state
+InfiniBand detected
+Remote LID: 0x1f29, QPN: 8134, PSN: 0
+Verifying port state:
+  link_layer: InfiniBand
+  port_state: ACTIVE
+  max_mtu: 5
+  active_mtu: 5
+  lid: 0x204c
+QP modified to RTR state
+ACK-QP modified to RTR state
+QP modified to RTS state
+ACK-QP modified to RTS state

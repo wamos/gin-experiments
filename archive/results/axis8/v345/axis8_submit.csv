@@ -1,0 +1,16 @@
+mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,submit_path
+msgrate,kolyoz41,ibgda,8,8,256,500,1024000,24.8029,41.2855,0.3303,0,0,0,ibgda_gpu
+msgrate,kolyoz41,ibgda,64,8,256,500,1024000,24.2738,42.1855,2.6999,0,0,0,ibgda_gpu
+msgrate,kolyoz41,ibgda,512,8,256,500,1024000,28.4142,36.0383,18.4516,0,0,0,ibgda_gpu
+msgrate,kolyoz41,ibgda,4096,8,256,500,1024000,170.3735,6.0103,24.6183,0,0,0,ibgda_gpu
+msgrate,kolyoz41,ibgda,32768,8,256,500,1024000,1365.4927,0.7499,24.5731,0,0,0,ibgda_gpu
+msgrate,kolyoz41,ibgda,8,8,256,500,1024000,24.8538,41.2010,0.3296,0,0,0,ibgda_cpu
+msgrate,kolyoz41,ibgda,64,8,256,500,1024000,24.6878,41.4780,2.6546,0,0,0,ibgda_cpu
+msgrate,kolyoz41,ibgda,512,8,256,500,1024000,28.0234,36.5409,18.7089,0,0,0,ibgda_cpu
+msgrate,kolyoz41,ibgda,4096,8,256,500,1024000,170.1046,6.0198,24.6572,0,0,0,ibgda_cpu
+msgrate,kolyoz41,ibgda,32768,8,256,500,1024000,1369.5919,0.7477,24.4996,0,0,0,ibgda_cpu
+msgrate,kolyoz41,ibrc,8,8,256,500,1024000,591.2586,1.7319,0.0139,0,0,0,ibrc_gpu
+msgrate,kolyoz41,ibrc,64,8,256,500,1024000,583.5789,1.7547,0.1123,0,0,0,ibrc_gpu
+msgrate,kolyoz41,ibrc,512,8,256,500,1024000,590.1973,1.7350,0.8883,0,0,0,ibrc_gpu
+msgrate,kolyoz41,ibrc,4096,8,256,500,1024000,561.7055,1.8230,7.4671,0,0,0,ibrc_gpu
+msgrate,kolyoz41,ibrc,32768,8,256,500,1024000,1358.1721,0.7540,24.7056,0,0,0,ibrc_gpu

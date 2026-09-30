@@ -1,0 +1,10 @@
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=4
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=4
+[bench] GEOM producers_per_queue=256 queues=1 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=1 iters=100 warmup=10 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] SIGSTATE pe=0 iters=100 warmup=10 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=33554432 mismatched=0

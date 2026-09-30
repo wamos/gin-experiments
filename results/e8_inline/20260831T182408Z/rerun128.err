@@ -1,0 +1,4 @@
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=128 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] VALIDATE mode=msgrate slots=64 bytes=128 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] VALIDATE mode=msgrate slots=64 bytes=128 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5

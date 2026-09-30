@@ -1,0 +1,30 @@
+### 08:46:12 pair=kolyoz41-kolyoz58 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on 
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### 08:46:20 pair=kolyoz41-kolyoz59 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on 
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### 08:46:27 pair=kolyoz58-kolyoz41 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on --roles swap
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### 08:46:32 pair=kolyoz58-kolyoz59 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on 
+[mgda] host=kolyoz58 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1977.9
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### 08:46:38 pair=kolyoz59-kolyoz41 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on --roles swap
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000
+### 08:46:43 pair=kolyoz59-kolyoz58 cfg=inline8 try=1 | --mode lat --bytes 8 --inline on --iters 10000 --warmup 1000 --stamp on --roles swap
+[mgda] host=kolyoz58 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000002000

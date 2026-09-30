@@ -1,0 +1,2 @@
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0

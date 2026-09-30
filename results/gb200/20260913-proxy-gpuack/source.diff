@@ -1,0 +1,45 @@
+diff --git a/Experiments/gb200/run.py b/Experiments/gb200/run.py
+index 0d4b887d..be384630 100644
+--- a/Experiments/gb200/run.py
++++ b/Experiments/gb200/run.py
+@@ -76,6 +76,10 @@ def matrix(suite):
+                       'proxy-base-putc', 'proxy-tuned-hostack-putc'}
+             cells = [c for c in cells if c['name'] in wanted]
+             for c in cells: c.update(iters=1000, warmup=100)
++    elif suite == 'proxy-gpuack':
++        for mode in ('issue', 'putc', 'rtt'):
++            cells.append(cell(f'proxy-tuned-gpuack-{mode}', 'mproxy', mode,
++                              [*TUNED, '--compl', 'gpu']))
+     elif suite == 'ucclep':
+         for mode in ('issue', 'putc', 'rtt', 'msgrate'):
+             args = ['--probe-ring', 'same']
+@@ -485,7 +489,7 @@ def run_campaign(o, cells):
+ 
+ def main():
+     p = argparse.ArgumentParser(description=__doc__)
+-    p.add_argument('--suite', choices=['smoke','oneop','fifo','load','capacity','controls','scope','ordering','placement','ucclep','payload'], required=True)
++    p.add_argument('--suite', choices=['smoke','oneop','fifo','load','capacity','controls','scope','ordering','placement','ucclep','payload','proxy-gpuack'], required=True)
+     p.add_argument('--repeats', type=int, default=3)
+     p.add_argument('--seed', type=int, default=20260913)
+     p.add_argument('--only', default='')
+diff --git a/Experiments/gb200/stage.py b/Experiments/gb200/stage.py
+index 65857c45..8dbd368b 100644
+--- a/Experiments/gb200/stage.py
++++ b/Experiments/gb200/stage.py
+@@ -23,6 +23,7 @@ def main():
+     p = argparse.ArgumentParser(description=__doc__)
+     p.add_argument('--minimal-build', type=Path, default=REPO/'build/gb200')
+     p.add_argument('--library-build', type=Path, default=REPO/'build/gb200')
++    p.add_argument('--gdrcopy', type=Path, help='Optional GDRCopy installation prefix')
+     p.add_argument('--ucclep', type=Path, help='Optional isolated UCCL-EP benchmark binary')
+     p.add_argument('--nccl', type=Path, default=Path('/tmp/erinyes-profiles/nccl-2.31.2/nvidia/nccl'))
+     p.add_argument('--nvshmem', type=Path, default=Path('/tmp/erinyes-profiles/nvshmem-3.7.2/nvidia/nvshmem'))
+@@ -43,6 +44,8 @@ def main():
+     for root, name in ((o.nccl,'nccl'), (o.nvshmem,'nvshmem')):
+         for source in (root/'lib').glob('*.so.*'):
+             files[source] = Path('deps')/name/'lib'/source.name
++    if o.gdrcopy:
++        files[o.gdrcopy/'lib/libgdrapi.so.2'] = Path('deps/gdrcopy/lib/libgdrapi.so.2')
+     required = (o.nccl/'lib/libnccl.so.2', o.nvshmem/'lib/libnvshmem_host.so.3',
+                 o.nvshmem/'lib/nvshmem_bootstrap_mpi.so.3')
+     for source in [*files, *required]:

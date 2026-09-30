@@ -1,0 +1,128 @@
+### --bg-ctas 1 --bg-pace-ns 0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.650 ON kolyoz41 CANCELLED AT 2026-08-06T20:13:07 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 1 --bg-pace-ns 1000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.651 ON kolyoz41 CANCELLED AT 2026-08-06T20:14:07 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 1 --bg-pace-ns 4000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.652 ON kolyoz41 CANCELLED AT 2026-08-06T20:15:08 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 1 --bg-pace-ns 16000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.653 ON kolyoz41 CANCELLED AT 2026-08-06T20:16:08 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 4 --bg-pace-ns 0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.654 ON kolyoz41 CANCELLED AT 2026-08-06T20:17:08 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 4 --bg-pace-ns 1000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.655 ON kolyoz41 CANCELLED AT 2026-08-06T20:18:09 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 4 --bg-pace-ns 4000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.656 ON kolyoz41 CANCELLED AT 2026-08-06T20:19:09 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 4 --bg-pace-ns 16000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.657 ON kolyoz41 CANCELLED AT 2026-08-06T20:20:10 ***
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### --bg-ctas 16 --bg-pace-ns 0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.658 ON kolyoz41 CANCELLED AT 2026-08-06T20:21:10 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 16 --bg-pace-ns 1000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.659 ON kolyoz41 CANCELLED AT 2026-08-06T20:22:11 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 16 --bg-pace-ns 4000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.660 ON kolyoz41 CANCELLED AT 2026-08-06T20:23:11 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 16 --bg-pace-ns 16000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.661 ON kolyoz41 CANCELLED AT 2026-08-06T20:24:12 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 64 --bg-pace-ns 0
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.662 ON kolyoz41 CANCELLED AT 2026-08-06T20:25:12 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 64 --bg-pace-ns 1000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.663 ON kolyoz41 CANCELLED AT 2026-08-06T20:26:13 ***
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### --bg-ctas 64 --bg-pace-ns 4000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.664 ON kolyoz41 CANCELLED AT 2026-08-06T20:27:13 ***
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### --bg-ctas 64 --bg-pace-ns 16000
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.665 ON kolyoz41 CANCELLED AT 2026-08-06T20:28:14 ***
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### --bg-ctas 64 --bg-pace-ns 0 --bg-pace2-ns 16000 --pace-switch-s 15
+[hazard] pace switch 0 -> 16000 ns at 15.0 s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.666 ON kolyoz41 CANCELLED AT 2026-08-06T20:30:17 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed
+### --bg-ctas 64 --bg-pace-ns 16000 --bg-pace2-ns 0 --pace-switch-s 15
+[hazard] pace switch 16000 -> 0 ns at 15.0 s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1458332.667 ON kolyoz41 CANCELLED AT 2026-08-06T20:32:17 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz41: task 0: Killed

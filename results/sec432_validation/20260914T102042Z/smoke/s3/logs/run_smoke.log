@@ -1,0 +1,55 @@
+### run_sec432 2026-09-14T10:52:37Z TAG=smoke JOBID=1559536 INIT=kolyoz59 TGT=kolyoz58 PASSES='1'
+### LEGS='mproxy_inst_O3 372r_inst_O3 372i_lean_O3 gin231_inst_O3'
+### SEAM='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-warm-min 5 --seam-warm-max 10 --seam-rounds 60000 --seam-callers c8 --seam-bytes 8 --seam-nev 0,4 --seam-states absent,dormant,empty,active,wait --seam-splits 2' O2_NEV='--seam-nev 16'
+### PROXY_FLAGS='--threads 4 --rings 32 --chain 16 --cpu-base 8 --push plain --inline off --consumed-cache on --producer atomic --compl gpu --sig-every 64' RC_PER_PE=16 GIN_NCTX=32
+### bin d0a85e4f3a54d41f500db23c9dbe2bbd 2026-09-14 13:35:23 seam2_mproxy_inst_O3
+### bin f4bf7ee9958415ecc29a4476601a6dcf 2026-09-14 13:35:49 seam2_372r_inst_O3
+### bin 87ddd85fc4b2a0fe9d41c13bb108a74d 2026-09-14 13:36:27 seam2_372i_lean_O3
+### bin 796327273d1e7173ff8823833fc7cd6c 2026-09-14 13:36:05 seam2_gin231_inst_O3
+### src 6de675a64e3ae80395a84b4d564051c2 sec432/seamv2.cuh;c91fe7070f5188f175a25030cbff9849 mgda_host.cpp;16c8abb15574aea5c4114e4c48713715 mgda_device.cuh;4e1108916438773bfc67bd730db108c2 mini_proxy/mproxy_host.cpp;10271ba30059f5332a48e14944db7c49 mini_proxy/mproxy_device.cuh;6a455ccce606115cd8e7ca196d6b0424 regcost_bench.cu;
+### git 37281874 dirty=39
+seam2_mproxy_inst_O3 md5 d0a85e4f3a54: 6 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_gin231_inst_O3 md5 796327273d1e: 90 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 26 kernels, 26 gate rows, 0 FAIL
+### 10:53:19 leg=mproxy_inst_O3 pass=1 args='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-warm-min 5 --seam-warm-max 10 --seam-rounds 60000 --seam-callers c8 --seam-bytes 8 --seam-nev 0,4 --seam-states absent,dormant,empty,active,wait,active_sig64 --seam-splits 2 --seam-pass 1'
+### rc=0 rows=14
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] SEAMWORKER pe=1 threads=4 rings=32 chain=16 cpu0=8 numa0=0 posted=0 cqe=0 elapsed_ms=741.7 (workers spin 100% of it)
+[mproxy] SEAMWORKER pe=0 threads=4 rings=32 chain=16 cpu0=8 numa0=0 posted=83072 cqe=83072 elapsed_ms=741.7 (workers spin 100% of it)
+### 10:53:32 leg=372r_inst_O3 pass=1 args='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-warm-min 5 --seam-warm-max 10 --seam-rounds 60000 --seam-callers c8 --seam-bytes 8 --seam-nev 0,4 --seam-states absent,dormant,empty,active,wait --seam-splits 2 --seam-pass 1'
+### rc=0 rows=12
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_reset_if_to: kolyoz58 [0]: pmixp_coll_ring.c:741: 0x14d1e80816b0: collective timeout seq=1
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_log: kolyoz58 [0]: pmixp_coll.c:286: Dumping collective state
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:759: 0x14d1e80816b0: COLL_FENCE_RING state seq=1
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:762: my peerid: 0:kolyoz41
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:769: neighbor id: next 1:kolyoz58, prev 1:kolyoz58
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_reset_if_to: kolyoz59 [1]: pmixp_coll_ring.c:741: 0x14dc6c03bd60: collective timeout seq=1
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_log: kolyoz59 [1]: pmixp_coll.c:286: Dumping collective state
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz59 [1]: pmixp_coll_ring.c:759: 0x14dc6c03bd60: COLL_FENCE_RING state seq=1
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz59 [1]: pmixp_coll_ring.c:762: my peerid: 1:kolyoz58
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz59 [1]: pmixp_coll_ring.c:769: neighbor id: next 0:kolyoz41, prev 0:kolyoz41
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:778: Context ptr=0x14d1e8081728, #0, in-use=0
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:778: Context ptr=0x14d1e8081760, #1, in-use=0
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:778: Context ptr=0x14d1e8081798, #2, in-use=1
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:787: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:791: 	 neighbor contribs [2]:
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:824: 		 done contrib: -
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:826: 		 wait contrib: kolyoz58
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:828: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz58 [0]: pmixp_coll_ring.c:831: 	 buf (offset/size): 994/5007
+slurmstepd: error:  mpi/pmix_v3: pmixp_coll_ring_log: kolyoz59 [1]: pmixp_coll_ring.c:778: Context ptr=0x14dc6c03bdd8, #0, in-use=0
+### 10:58:48 leg=372i_lean_O3 pass=1 args='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-warm-min 5 --seam-warm-max 10 --seam-rounds 60000 --seam-callers c8 --seam-bytes 8 --seam-nev 0,4 --seam-states absent,dormant,empty,active,wait --seam-splits 2 --seam-pass 1'
+### rc=0 rows=12
+### 10:59:04 leg=gin231_inst_O3 pass=1 args='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-warm-min 5 --seam-warm-max 10 --seam-rounds 60000 --seam-callers c8 --seam-bytes 8 --seam-nev 0,4 --seam-states absent,dormant,empty,active,wait --seam-splits 2 --seam-pass 1'
+### rc=0 rows=12
+[regcost] rank 1 ginType=3 deviceApi=1
+[regcost] rank 0 ginType=3 deviceApi=1

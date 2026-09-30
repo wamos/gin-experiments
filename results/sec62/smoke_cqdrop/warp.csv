@@ -1,0 +1,2 @@
+impl,host,mode,uar,fence,sqloc,inline,bytes,qps,posts,batch,elapsed_ns,mops,sm_mhz,transport,dcts,submitters,db_order,poll_order,gpu_bdf,nic
+minigda,kolyoz59,msgrate_warp,bf,2,gpu,1,8,16,67108864,32,258213408,259.897,1980.0,rc,0,256,5,2,0000:42:00.0,mlx5_0

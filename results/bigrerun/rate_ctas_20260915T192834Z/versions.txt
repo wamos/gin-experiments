@@ -1,0 +1,4 @@
+stamp=20260915T192834Z pair=kolyoz58,kolyoz59 init=kolyoz59 jobid=1561452 reps=3 nic=mlx5_0
+ibgda_bench_372s: f8279aac7dbc
+gin_bench_231s: f27e58597816
+gin_bench_231s: f27e58597816

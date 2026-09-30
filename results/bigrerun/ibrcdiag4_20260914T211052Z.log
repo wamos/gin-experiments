@@ -1,0 +1,25 @@
+== sec43 pair=kolyoz58,kolyoz59 reps=2 legs=seq -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/ibrcdiag4_20260914T211052Z
+===== REP 1/2 21:10:58 =====
+== c1 r1 seq ibrc after_idle60 msgrate b=8 bg=0 21:11:58
+== c2 r1 seq ibrc after_short msgrate b=8 bg=0 21:12:09
+== c3 r1 seq ibrc long_a msgrate b=8 bg=0 21:12:20
+== c4 r1 seq ibrc after_long_1 msgrate b=8 bg=0 21:12:56
+== c5 r1 seq ibrc after_long_2 msgrate b=8 bg=0 21:13:05
+== c6 r1 seq ibrc after_long_3 msgrate b=8 bg=0 21:13:14
+== c7 r1 seq ibrc after_idle60_b msgrate b=8 bg=0 21:14:23
+== c8 r1 seq ibrc warm2000 msgrate b=8 bg=0 21:14:34
+== c9 r1 seq ibrc warm10000 msgrate b=8 bg=0 21:14:49
+== c10 r1 seq ibrc boost20s msgrate b=8 bg=0 21:16:13
+===== REP 2/2 21:16:43 =====
+== c11 r2 seq ibrc after_idle60 msgrate b=8 bg=0 21:17:43
+== c12 r2 seq ibrc after_short msgrate b=8 bg=0 21:17:54
+== c13 r2 seq ibrc long_a msgrate b=8 bg=0 21:18:04
+== c14 r2 seq ibrc after_long_1 msgrate b=8 bg=0 21:18:35
+== c15 r2 seq ibrc after_long_2 msgrate b=8 bg=0 21:18:44
+== c16 r2 seq ibrc after_long_3 msgrate b=8 bg=0 21:18:55
+== c17 r2 seq ibrc after_idle60_b msgrate b=8 bg=0 21:20:04
+== c18 r2 seq ibrc warm2000 msgrate b=8 bg=0 21:20:14
+== c19 r2 seq ibrc warm10000 msgrate b=8 bg=0 21:20:29
+== c20 r2 seq ibrc boost20s msgrate b=8 bg=0 21:21:52
+===== sec43 done 21:22:21 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/ibrcdiag4_20260914T211052Z
+-- cells: 20 total, 0 invalid/empty

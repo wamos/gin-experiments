@@ -1,0 +1,18 @@
+### run_regseam 2026-09-13T18:17:44Z JOBID=1559536 INIT=kolyoz59 TGT=kolyoz58 REPEATS=1 LEGS='372r gin231'
+### SEAM='--seam-grid 528 --seam-tpb 256 --seam-iters 3 --seam-rounds 20000 --seam-nlive 8 --seam-bytes 8,7168 --seam-nev 0,4 --seam-variants 0,1,2,3 --seam-stagger 0'
+### PROXY_FLAGS='--threads 4 --rings 32 --chain 16 --cpu-base 8 --push plain --inline off --consumed-cache on --producer atomic --compl gpu --sig-every 64' RC_PER_PE=16
+### bin 991e36a4440a 2026-09-13 21:05:23 mgda_bench_seam
+### bin 50cb17caee6b 2026-09-13 21:05:30 mproxy_bench_seam
+### bin f77960f2b3e8 2026-09-13 21:14:59 regcost_372r
+### bin e08c5c8dc296 2026-09-13 21:16:23 regcost_372i
+### bin 8c10966c8221 2026-09-13 21:17:21 regcost_gin231
+### src 8aef127c6de6e65d4724e759a6e16404 /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/regseam.cuh;d15864d1a5dc5a3ffefdd9a3ea246b4a /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_host.cpp;16c8abb15574aea5c4114e4c48713715 /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_device.cuh;fbc6898b59f1c62d43e3c9588c410c9f /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mini_proxy/mproxy_host.cpp;8de238b387dc38ec974031d04eea9cb9 /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mini_proxy/mproxy_device.cuh;72baeffd1126adc6a31a9a8430877dd1 /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/regcost_bench.cu;
+### git df0304d dirty=31
+[seam-static] 30 kernels, 15 gates, 0 FAIL
+### 18:18:29 leg=372r rep=1
+### rc=0 rows=17 invalid=0
+### 18:18:43 leg=gin231 rep=1
+### rc=0 rows=17 invalid=0
+[regcost] rank 1 ginType=3 deviceApi=1
+[regcost] rank 0 ginType=3 deviceApi=1
+### done 2026-09-13T18:18:58Z

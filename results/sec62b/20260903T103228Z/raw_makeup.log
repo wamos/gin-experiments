@@ -1,0 +1,9 @@
+[mproxy] gdrcopy 2.5 mapping va=0x148d5000f000 off=0 type=1
+[mproxy] OPTS push=plain inline=on consumed-cache=on producer=single compl=gpu resp_delay_ns=50000 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999
+[mproxy] VALIDATE mode=rtt pe=1 inline=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 inline=1 checked=1 mismatched=0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz60 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz59 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz60 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8

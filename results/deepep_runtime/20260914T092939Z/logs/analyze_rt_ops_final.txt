@@ -1,0 +1,1 @@
+operations rows 29378, interval rows 66560, record rows 128130784

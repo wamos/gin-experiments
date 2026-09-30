@@ -1,0 +1,71 @@
+{
+  "primary_campaigns": {
+    "20260913-oneop-default": 81,
+    "20260913-fifo": 36,
+    "20260913-capacity": 36,
+    "20260913-load": 135,
+    "20260913-controls": 36,
+    "20260913-capacity-gin-paper": 6,
+    "20260913-scope": 54,
+    "20260913-ordering": 42,
+    "20260913-placement": 12,
+    "20260913-proxy-gpuack": 9,
+    "20260914-payload-ras-off": 48,
+    "20260914-ucclep": 12
+  },
+  "separate_campaigns": {
+    "20260914-capacity-stability": 12,
+    "20260914-ucclep-smoke": 1
+  },
+  "20260914-payload-ras-off": {
+    "cells": 48,
+    "valid": 48,
+    "groups": 16,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-payload-ras-off-summary",
+    "notes": []
+  },
+  "20260914-ucclep": {
+    "cells": 12,
+    "valid": 12,
+    "groups": 4,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-ucclep-summary",
+    "notes": []
+  },
+  "20260914-capacity-stability": {
+    "cells": 12,
+    "valid": 12,
+    "groups": 4,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-capacity-stability-summary",
+    "notes": []
+  },
+  "primary_summary": {
+    "cells": 507,
+    "valid": 507,
+    "groups": 169,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/summary-complete",
+    "notes": []
+  },
+  "exports": {
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/paper-assets-complete",
+    "eligible_groups": 169,
+    "skipped_groups": 0,
+    "oneop_rows": 12,
+    "capacity_rows": 13,
+    "load_rows": 45,
+    "payload_rows": 16,
+    "figures": [
+      "oneop.pdf",
+      "oneop.png",
+      "capacity.pdf",
+      "capacity.png",
+      "load.pdf",
+      "load.png",
+      "payload.pdf",
+      "payload.png"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+stamp=20260910T225741Z pair=kolyoz59-kolyoz58 (initiator=kolyoz59 rank0 via hostfile) jobid=1554337 reps=3 nic=mlx5_0 only=^(C4|A5)$ main=o5p2d
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+ff73ea99a9c54634a027c0d4fbf78ffd  mgda_bench_o5p2
+c23a69ba3c8125e0d6230d232492c318  mgda_bench_o0p0
+88ccb21766796fb7f54fc35bc6048b25  mgda_bench_o2p1
+6fd2636b6741585edb115f06ee84144c  mgda_bench_o5p2d
+c4e4f8c071b4d2db349c0ad96dd1a719  gin_bench_231
+ab3da90d56a3da4a5017b67113185760  ibgda_bench_372s
+nvshmem env: /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/env/nvshmem372_env.sh
+export NVSHMEM_HOME=/home/user/Code/nvshmem-3.7.2/build
+export LD_LIBRARY_PATH=$NVSHMEM_HOME/src/lib:$LD_LIBRARY_PATH

@@ -1,0 +1,1168 @@
+===== k_seam2<8,0,0>  (void k_seam2<8, 0, 0>(SeamArgs2, SeamNet))  REG 29 STACK 0 instructions 392
+--- loop 0x03d0..0x05f0 kind=work_fma leaf=1 len=35
+    0x03d0        IADD3                      R9, R9, -0x4, RZ
+    0x03e0        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x03f0        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0400        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x0410        ISETP.NE.AND               P0, PT, R9, RZ, PT
+    0x0420        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x0430        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x0440        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x0450        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x0460        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x0470        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0480        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0490        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x04a0        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x04b0        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x04c0        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x04d0        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x04e0        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x04f0        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0500        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0510        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x0520        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x0530        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x0540        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x0550        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x0560        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x0570        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0580        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0590        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x05a0        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x05b0        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x05c0        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x05d0        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x05e0        FFMA                       R0, R0, R4, R5
+    0x05f0 @P0    BRA                        0x3d0
+--- loop 0x0610..0x06b0 kind=work_fma leaf=1 len=11
+    0x0610        IADD3                      R11, R11, -0x1, RZ
+    0x0620        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0630        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0640        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0650        ISETP.NE.AND               P0, PT, R11, RZ, PT
+    0x0660        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0670        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0680        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0690        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x06a0        FFMA                       R0, R0, R2, R3
+    0x06b0 @P0    BRA                        0x610
+--- loop 0x0930..0x0db0 kind=outer+work leaf=0 len=73
+--- loop 0x09a0..0x0bc0 kind=work_fma leaf=1 len=35
+    0x09a0        IADD3                      R4, R4, -0x4, RZ
+    0x09b0        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x09c0        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x09d0        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x09e0        ISETP.NE.AND               P2, PT, R4, RZ, PT
+    0x09f0        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0a00        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0a10        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0a20        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0a30        FFMA                       R0, R0, R2.reuse, R3.reuse
+    0x0a40        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0a50        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0a60        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0a70        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0a80        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0a90        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0aa0        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0ab0        FFMA                       R0, R0, R2.reuse, R3.reuse
+    0x0ac0        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0ad0        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0ae0        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0af0        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0b00        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0b10        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0b20        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0b30        FFMA                       R0, R0, R2.reuse, R3.reuse
+    0x0b40        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0b50        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0b60        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0b70        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0b80        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0b90        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0ba0        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0bb0        FFMA                       R0, R0, R2, R3
+    0x0bc0 @P2    BRA                        0x9a0
+--- loop 0x0ea0..0x10c0 kind=work_fma leaf=1 len=35
+    0x0ea0        IADD3                      R11, R11, -0x4, RZ
+    0x0eb0        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0ec0        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0ed0        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x0ee0        ISETP.NE.AND               P0, PT, R11, RZ, PT
+    0x0ef0        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x0f00        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x0f10        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x0f20        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x0f30        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x0f40        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0f50        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0f60        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x0f70        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x0f80        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x0f90        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x0fa0        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x0fb0        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x0fc0        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x0fd0        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x0fe0        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x0ff0        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x1000        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x1010        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x1020        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x1030        FFMA                       R0, R0, R4.reuse, R5.reuse
+    0x1040        FFMA                       R18, R18, R4.reuse, R5.reuse
+    0x1050        FFMA                       R16, R16, R4.reuse, R5.reuse
+    0x1060        FFMA                       R14, R14, R4.reuse, R5.reuse
+    0x1070        FFMA                       R12, R12, R4.reuse, R5.reuse
+    0x1080        FFMA                       R10, R10, R4.reuse, R5.reuse
+    0x1090        FFMA                       R8, R8, R4.reuse, R5.reuse
+    0x10a0        FFMA                       R6, R6, R4.reuse, R5.reuse
+    0x10b0        FFMA                       R0, R0, R4, R5
+    0x10c0 @P0    BRA                        0xea0
+--- loop 0x10e0..0x1180 kind=work_fma leaf=1 len=11
+    0x10e0        IADD3                      R9, R9, -0x1, RZ
+    0x10f0        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x1100        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x1110        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x1120        ISETP.NE.AND               P0, PT, R9, RZ, PT
+    0x1130        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x1140        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x1150        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x1160        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x1170        FFMA                       R0, R0, R2, R3
+    0x1180 @P0    BRA                        0x10e0
+--- communication / timer / call instructions (region):
+    0x00f0        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0760        CALL.REL.NOINC             0x1320  [straight]
+    0x11b0        LDG.E.STRONG.SYS           R5, desc[UR6][R4.64]  [straight]
+    0x1300        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none
+===== k_seam2<8,0,1>  (void k_seam2<8, 0, 1>(SeamArgs2, SeamNet))  REG 34 STACK 0 instructions 620
+--- loop 0x03d0..0x05f0 kind=work_fma leaf=1 len=35
+    0x03d0        IADD3                      R0, R0, -0x4, RZ
+    0x03e0        FFMA                       R12, R19, R8.reuse, R9.reuse
+    0x03f0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0400        FFMA                       R16, R15, R8.reuse, R9.reuse
+    0x0410        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x0420        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0430        FFMA                       R20, R7, R8.reuse, R9.reuse
+    0x0440        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0450        FFMA                       R22, R5, R8.reuse, R9.reuse
+    0x0460        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0470        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0480        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0490        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x04a0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x04b0        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x04c0        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x04d0        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x04e0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x04f0        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0500        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0510        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x0520        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0530        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x0540        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0550        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0560        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0570        FFMA                       R19, R12, R8.reuse, R9.reuse
+    0x0580        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0590        FFMA                       R15, R16, R8.reuse, R9.reuse
+    0x05a0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x05b0        FFMA                       R7, R20, R8.reuse, R9.reuse
+    0x05c0        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x05d0        FFMA                       R5, R22, R8.reuse, R9.reuse
+    0x05e0        FFMA                       R4, R4, R8, R9
+    0x05f0 @P0    BRA                        0x3d0
+--- loop 0x0610..0x06b0 kind=work_fma leaf=1 len=11
+    0x0610        IADD3                      R10, R10, -0x1, RZ
+    0x0620        FFMA                       R19, R19, R2.reuse, R3.reuse
+    0x0630        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0640        FFMA                       R15, R15, R2.reuse, R3.reuse
+    0x0650        ISETP.NE.AND               P0, PT, R10, RZ, PT
+    0x0660        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0670        FFMA                       R7, R7, R2.reuse, R3.reuse
+    0x0680        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0690        FFMA                       R5, R5, R2.reuse, R3.reuse
+    0x06a0        FFMA                       R4, R4, R2, R3
+    0x06b0 @P0    BRA                        0x610
+--- loop 0x0b90..0x1af0 kind=outer+comm+work leaf=0 len=247
+--- loop 0x0c40..0x0e60 kind=work_fma leaf=1 len=35
+    0x0c40        IADD3                      R11, R11, -0x4, RZ
+    0x0c50        FFMA                       R10, R19, R8.reuse, R9.reuse
+    0x0c60        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0c70        FFMA                       R12, R15, R8.reuse, R9.reuse
+    0x0c80        ISETP.NE.AND               P0, PT, R11, RZ, PT
+    0x0c90        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0ca0        FFMA                       R22, R7, R8.reuse, R9.reuse
+    0x0cb0        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0cc0        FFMA                       R24, R5, R8.reuse, R9.reuse
+    0x0cd0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0ce0        FFMA                       R10, R10, R8.reuse, R9.reuse
+    0x0cf0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0d00        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0d10        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0d20        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0d30        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0d40        FFMA                       R24, R24, R8.reuse, R9.reuse
+    0x0d50        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0d60        FFMA                       R10, R10, R8.reuse, R9.reuse
+    0x0d70        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0d80        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0d90        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0da0        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0db0        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0dc0        FFMA                       R24, R24, R8.reuse, R9.reuse
+    0x0dd0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0de0        FFMA                       R19, R10, R8.reuse, R9.reuse
+    0x0df0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0e00        FFMA                       R15, R12, R8.reuse, R9.reuse
+    0x0e10        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0e20        FFMA                       R7, R22, R8.reuse, R9.reuse
+    0x0e30        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0e40        FFMA                       R5, R24, R8.reuse, R9.reuse
+    0x0e50        FFMA                       R4, R4, R8, R9
+    0x0e60 @P0    BRA                        0xc40
+--- loop 0x1310..0x1370 kind=comm leaf=1 len=7
+    0x1310        LDS.64                     R8, [R16]
+    0x1320        IADD3                      R10, P0, R8, R30, RZ
+    0x1330        IADD3.X                    R11, R9, R23, RZ, P0, !PT
+    0x1340        ATOMS.CAST.SPIN.64         R10, [R16], R8, R10
+    0x1350        ISETP.EQ.U32.AND           P0, PT, R10, 0x1, PT
+    0x1360        ISETP.EQ.U32.AND.EX        P0, PT, R11, RZ, PT, P0
+    0x1370 @!P0   BRA                        0x1310
+--- loop 0x1530..0x15b0 kind=comm leaf=1 len=9
+    0x1530        LDG.E.64                   R8, desc[UR14][R12.64+0x10]
+    0x1540        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x1550        CCTL.IVALL                 
+    0x1560        YIELD                      
+    0x1570        IADD3                      R10, P1, -R8, R22, RZ
+    0x1580        ISETP.GT.U32.AND           P0, PT, R10, 0x3ff, PT
+    0x1590        IADD3.X                    R10, ~R9, R23, RZ, P1, !PT
+    0x15a0        ISETP.GT.U32.AND.EX        P0, PT, R10, RZ, PT, P0
+    0x15b0 @P0    BRA                        0x1530
+--- loop 0x1600..0x1680 kind=comm leaf=1 len=9
+    0x1600        LDG.E.64                   R8, desc[UR14][R12.64+0x10]
+    0x1610        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x1620        CCTL.IVALL                 
+    0x1630        YIELD                      
+    0x1640        IADD3                      R10, P0, -R8, R22, RZ
+    0x1650        IADD3.X                    R11, ~R9, R23, RZ, P0, !PT
+    0x1660        ISETP.GT.U32.AND           P0, PT, R10, 0x3ff, PT
+    0x1670        ISETP.GT.U32.AND.EX        P0, PT, R11, RZ, PT, P0
+    0x1680 @P0    BRA                        0x1600
+--- loop 0x19f0..0x1a30 kind=comm leaf=1 len=5
+    0x19f0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R12.64]
+    0x1a00        YIELD                      
+    0x1a10        ISETP.GE.U32.AND           P0, PT, R8, R11, PT
+    0x1a20        ISETP.GE.U32.AND.EX        P0, PT, R9, R23, PT, P0
+    0x1a30 @!P0   BRA                        0x19f0
+--- loop 0x1a50..0x1ab0 kind=comm leaf=1 len=7
+    0x1a50        LDG.E.64                   R8, desc[UR14][R12.64+0x8]
+    0x1a60        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x1a70        CCTL.IVALL                 
+    0x1a80        YIELD                      
+    0x1a90        ISETP.GE.U32.AND           P0, PT, R8, R11, PT
+    0x1aa0        ISETP.GE.U32.AND.EX        P0, PT, R9, R23, PT, P0
+    0x1ab0 @!P0   BRA                        0x1a50
+--- loop 0x1c20..0x1e40 kind=work_fma leaf=1 len=35
+    0x1c20        IADD3                      R10, R10, -0x4, RZ
+    0x1c30        FFMA                       R12, R19, R8.reuse, R9.reuse
+    0x1c40        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x1c50        FFMA                       R16, R15, R8.reuse, R9.reuse
+    0x1c60        ISETP.NE.AND               P0, PT, R10, RZ, PT
+    0x1c70        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1c80        FFMA                       R20, R7, R8.reuse, R9.reuse
+    0x1c90        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1ca0        FFMA                       R22, R5, R8.reuse, R9.reuse
+    0x1cb0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x1cc0        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x1cd0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x1ce0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x1cf0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1d00        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x1d10        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1d20        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x1d30        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x1d40        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x1d50        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x1d60        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x1d70        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1d80        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x1d90        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1da0        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x1db0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x1dc0        FFMA                       R19, R12, R8.reuse, R9.reuse
+    0x1dd0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x1de0        FFMA                       R15, R16, R8.reuse, R9.reuse
+    0x1df0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1e00        FFMA                       R7, R20, R8.reuse, R9.reuse
+    0x1e10        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1e20        FFMA                       R5, R22, R8.reuse, R9.reuse
+    0x1e30        FFMA                       R4, R4, R8, R9
+    0x1e40 @P0    BRA                        0x1c20
+--- loop 0x1e70..0x1f10 kind=work_fma leaf=1 len=11
+    0x1e70        IADD3                      R0, R0, -0x1, RZ
+    0x1e80        FFMA                       R19, R19, R2.reuse, R3.reuse
+    0x1e90        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x1ea0        FFMA                       R15, R15, R2.reuse, R3.reuse
+    0x1eb0        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x1ec0        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x1ed0        FFMA                       R7, R7, R2.reuse, R3.reuse
+    0x1ee0        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x1ef0        FFMA                       R5, R5, R2.reuse, R3.reuse
+    0x1f00        FFMA                       R4, R4, R2, R3
+    0x1f10 @P0    BRA                        0x1e70
+--- communication / timer / call instructions (region):
+    0x00f0        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0760        CALL.REL.NOINC             0x2130  [straight]
+    0x12b0        ATOM.E.ADD.64.STRONG.GPU   P0, R16, desc[UR14][R8.64], R22  [outer_body]
+    0x1340        ATOMS.CAST.SPIN.64         R10, [R16], R8, R10  [comm]
+    0x1540        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x1610        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x18d0        MEMBAR.ALL.SYS               [outer_body]
+    0x1900        STG.E.128.STRONG.SYS       desc[UR14][R24.64], R8  [outer_body]
+    0x19f0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R12.64]  [comm]
+    0x1a60        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x1f80        LDG.E.STRONG.SYS           R0, desc[UR14][R2.64]  [straight]
+    0x2110        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none
+===== k_seam2<16,0,0>  (void k_seam2<16, 0, 0>(SeamArgs2, SeamNet))  REG 28 STACK 0 instructions 612
+--- loop 0x0640..0x0a60 kind=work_fma leaf=1 len=67
+    0x0640        IADD3                      R17, R17, -0x4, RZ
+    0x0650        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x0660        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x0670        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x0680        ISETP.NE.AND               P0, PT, R17, RZ, PT
+    0x0690        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x06a0        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x06b0        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x06c0        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x06d0        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x06e0        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x06f0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x0700        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x0710        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x0720        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x0730        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x0740        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x0750        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x0760        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x0770        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x0780        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x0790        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x07a0        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x07b0        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x07c0        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x07d0        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x07e0        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x07f0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x0800        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x0810        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x0820        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x0830        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x0840        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x0850        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x0860        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x0870        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x0880        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x0890        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x08a0        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x08b0        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x08c0        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x08d0        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x08e0        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x08f0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x0900        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x0910        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x0920        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x0930        FFMA                       R0, R0, R14.reuse, R15.reuse
+    ...
+--- loop 0x0aa0..0x0bc0 kind=work_fma leaf=1 len=19
+    0x0aa0        IADD3                      R16, R16, -0x1, RZ
+    0x0ab0        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x0ac0        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x0ad0        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x0ae0        ISETP.NE.AND               P0, PT, R16, RZ, PT
+    0x0af0        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x0b00        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x0b10        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x0b20        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x0b30        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x0b40        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x0b50        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x0b60        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x0b70        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x0b80        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x0b90        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x0ba0        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x0bb0        FFMA                       R20, R20, R14, R15
+    0x0bc0 @P0    BRA                        0xaa0
+--- loop 0x0e60..0x16b0 kind=outer+work leaf=0 len=134
+--- loop 0x0ef0..0x1310 kind=work_fma leaf=1 len=67
+    0x0ef0        UIADD3                     UR6, UR6, -0x4, URZ
+    0x0f00        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x0f10        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x0f20        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x0f30        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x0f40        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x0f50        ISETP.NE.AND               P0, PT, RZ, UR6, PT
+    0x0f60        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x0f70        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x0f80        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x0f90        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x0fa0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x0fb0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x0fc0        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x0fd0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x0fe0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x0ff0        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x1000        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x1010        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x1020        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x1030        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x1040        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x1050        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x1060        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x1070        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x1080        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x1090        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x10a0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x10b0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x10c0        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x10d0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x10e0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x10f0        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x1100        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x1110        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x1120        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x1130        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x1140        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x1150        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x1160        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x1170        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x1180        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x1190        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x11a0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x11b0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x11c0        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x11d0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x11e0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    ...
+--- loop 0x17c0..0x1be0 kind=work_fma leaf=1 len=67
+    0x17c0        UIADD3                     UR4, UR4, -0x4, URZ
+    0x17d0        FFMA                       R18, R18, R16.reuse, R17.reuse
+    0x17e0        FFMA                       R13, R13, R16.reuse, R17.reuse
+    0x17f0        FFMA                       R12, R12, R16.reuse, R17.reuse
+    0x1800        FFMA                       R11, R11, R16.reuse, R17.reuse
+    0x1810        FFMA                       R10, R10, R16.reuse, R17.reuse
+    0x1820        ISETP.NE.AND               P0, PT, RZ, UR4, PT
+    0x1830        FFMA                       R9, R9, R16.reuse, R17.reuse
+    0x1840        FFMA                       R8, R8, R16.reuse, R17.reuse
+    0x1850        FFMA                       R7, R7, R16.reuse, R17.reuse
+    0x1860        FFMA                       R6, R6, R16.reuse, R17.reuse
+    0x1870        FFMA                       R5, R5, R16.reuse, R17.reuse
+    0x1880        FFMA                       R4, R4, R16.reuse, R17.reuse
+    0x1890        FFMA                       R3, R3, R16.reuse, R17.reuse
+    0x18a0        FFMA                       R2, R2, R16.reuse, R17.reuse
+    0x18b0        FFMA                       R0, R0, R16.reuse, R17.reuse
+    0x18c0        FFMA                       R19, R19, R16.reuse, R17.reuse
+    0x18d0        FFMA                       R20, R20, R16.reuse, R17.reuse
+    0x18e0        FFMA                       R18, R18, R16.reuse, R17.reuse
+    0x18f0        FFMA                       R13, R13, R16.reuse, R17.reuse
+    0x1900        FFMA                       R12, R12, R16.reuse, R17.reuse
+    0x1910        FFMA                       R11, R11, R16.reuse, R17.reuse
+    0x1920        FFMA                       R10, R10, R16.reuse, R17.reuse
+    0x1930        FFMA                       R9, R9, R16.reuse, R17.reuse
+    0x1940        FFMA                       R8, R8, R16.reuse, R17.reuse
+    0x1950        FFMA                       R7, R7, R16.reuse, R17.reuse
+    0x1960        FFMA                       R6, R6, R16.reuse, R17.reuse
+    0x1970        FFMA                       R5, R5, R16.reuse, R17.reuse
+    0x1980        FFMA                       R4, R4, R16.reuse, R17.reuse
+    0x1990        FFMA                       R3, R3, R16.reuse, R17.reuse
+    0x19a0        FFMA                       R2, R2, R16.reuse, R17.reuse
+    0x19b0        FFMA                       R0, R0, R16.reuse, R17.reuse
+    0x19c0        FFMA                       R19, R19, R16.reuse, R17.reuse
+    0x19d0        FFMA                       R20, R20, R16.reuse, R17.reuse
+    0x19e0        FFMA                       R18, R18, R16.reuse, R17.reuse
+    0x19f0        FFMA                       R13, R13, R16.reuse, R17.reuse
+    0x1a00        FFMA                       R12, R12, R16.reuse, R17.reuse
+    0x1a10        FFMA                       R11, R11, R16.reuse, R17.reuse
+    0x1a20        FFMA                       R10, R10, R16.reuse, R17.reuse
+    0x1a30        FFMA                       R9, R9, R16.reuse, R17.reuse
+    0x1a40        FFMA                       R8, R8, R16.reuse, R17.reuse
+    0x1a50        FFMA                       R7, R7, R16.reuse, R17.reuse
+    0x1a60        FFMA                       R6, R6, R16.reuse, R17.reuse
+    0x1a70        FFMA                       R5, R5, R16.reuse, R17.reuse
+    0x1a80        FFMA                       R4, R4, R16.reuse, R17.reuse
+    0x1a90        FFMA                       R3, R3, R16.reuse, R17.reuse
+    0x1aa0        FFMA                       R2, R2, R16.reuse, R17.reuse
+    0x1ab0        FFMA                       R0, R0, R16.reuse, R17.reuse
+    ...
+--- loop 0x1c00..0x1d20 kind=work_fma leaf=1 len=19
+    0x1c00        UIADD3                     UR5, UR5, -0x1, URZ
+    0x1c10        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x1c20        FFMA                       R13, R13, R14.reuse, R15.reuse
+    0x1c30        FFMA                       R12, R12, R14.reuse, R15.reuse
+    0x1c40        FFMA                       R11, R11, R14.reuse, R15.reuse
+    0x1c50        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x1c60        ISETP.NE.AND               P0, PT, RZ, UR5, PT
+    0x1c70        FFMA                       R9, R9, R14.reuse, R15.reuse
+    0x1c80        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x1c90        FFMA                       R7, R7, R14.reuse, R15.reuse
+    0x1ca0        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x1cb0        FFMA                       R5, R5, R14.reuse, R15.reuse
+    0x1cc0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x1cd0        FFMA                       R3, R3, R14.reuse, R15.reuse
+    0x1ce0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x1cf0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x1d00        FFMA                       R19, R19, R14.reuse, R15.reuse
+    0x1d10        FFMA                       R20, R20, R14, R15
+    0x1d20 @P0    BRA                        0x1c00
+--- communication / timer / call instructions (region):
+    0x0150        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0c70        CALL.REL.NOINC             0x2020  [straight]
+    0x1d50        LDG.E.STRONG.SYS           R15, desc[UR14][R14.64]  [straight]
+    0x2000        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none
+===== k_seam2<16,0,1>  (void k_seam2<16, 0, 1>(SeamArgs2, SeamNet))  REG 42 STACK 0 instructions 812
+--- loop 0x0640..0x0a60 kind=work_fma leaf=1 len=67
+    0x0640        IADD3                      R2, R2, -0x4, RZ
+    0x0650        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0660        FFMA                       R10, R21, R8.reuse, R9.reuse
+    0x0670        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x0680        ISETP.NE.AND               P0, PT, R2, RZ, PT
+    0x0690        FFMA                       R24, R19, R8.reuse, R9.reuse
+    0x06a0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x06b0        FFMA                       R26, R17, R8.reuse, R9.reuse
+    0x06c0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x06d0        FFMA                       R28, R15, R8.reuse, R9.reuse
+    0x06e0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x06f0        FFMA                       R30, R13, R8.reuse, R9.reuse
+    0x0700        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0710        FFMA                       R32, R7, R8.reuse, R9.reuse
+    0x0720        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0730        FFMA                       R34, R5, R8.reuse, R9.reuse
+    0x0740        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0750        FFMA                       R36, R3, R8.reuse, R9.reuse
+    0x0760        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0770        FFMA                       R10, R10, R8.reuse, R9.reuse
+    0x0780        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x0790        FFMA                       R24, R24, R8.reuse, R9.reuse
+    0x07a0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x07b0        FFMA                       R26, R26, R8.reuse, R9.reuse
+    0x07c0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x07d0        FFMA                       R28, R28, R8.reuse, R9.reuse
+    0x07e0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x07f0        FFMA                       R30, R30, R8.reuse, R9.reuse
+    0x0800        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0810        FFMA                       R32, R32, R8.reuse, R9.reuse
+    0x0820        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0830        FFMA                       R34, R34, R8.reuse, R9.reuse
+    0x0840        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0850        FFMA                       R36, R36, R8.reuse, R9.reuse
+    0x0860        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0870        FFMA                       R10, R10, R8.reuse, R9.reuse
+    0x0880        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x0890        FFMA                       R24, R24, R8.reuse, R9.reuse
+    0x08a0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x08b0        FFMA                       R26, R26, R8.reuse, R9.reuse
+    0x08c0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x08d0        FFMA                       R28, R28, R8.reuse, R9.reuse
+    0x08e0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x08f0        FFMA                       R30, R30, R8.reuse, R9.reuse
+    0x0900        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0910        FFMA                       R32, R32, R8.reuse, R9.reuse
+    0x0920        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0930        FFMA                       R34, R34, R8.reuse, R9.reuse
+    ...
+--- loop 0x0aa0..0x0bc0 kind=work_fma leaf=1 len=19
+    0x0aa0        IADD3                      R0, R0, -0x1, RZ
+    0x0ab0        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x0ac0        FFMA                       R21, R21, R8.reuse, R9.reuse
+    0x0ad0        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x0ae0        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x0af0        FFMA                       R19, R19, R8.reuse, R9.reuse
+    0x0b00        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x0b10        FFMA                       R17, R17, R8.reuse, R9.reuse
+    0x0b20        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x0b30        FFMA                       R15, R15, R8.reuse, R9.reuse
+    0x0b40        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x0b50        FFMA                       R13, R13, R8.reuse, R9.reuse
+    0x0b60        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x0b70        FFMA                       R7, R7, R8.reuse, R9.reuse
+    0x0b80        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x0b90        FFMA                       R5, R5, R8.reuse, R9.reuse
+    0x0ba0        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x0bb0        FFMA                       R3, R3, R8, R9
+    0x0bc0 @P0    BRA                        0xaa0
+--- loop 0x10a0..0x2380 kind=outer+comm+work leaf=0 len=303
+--- loop 0x1140..0x1570 kind=work_fma leaf=1 len=68
+    0x1140        LDC.64                     R8, c[0x0][0x220]
+    0x1150        IADD3                      R11, R11, -0x4, RZ
+    0x1160        ISETP.NE.AND               P0, PT, R11, RZ, PT
+    0x1170        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x1180        FFMA                       R21, R21, R8.reuse, R9.reuse
+    0x1190        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x11a0        FFMA                       R19, R19, R8.reuse, R9.reuse
+    0x11b0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x11c0        FFMA                       R17, R17, R8.reuse, R9.reuse
+    0x11d0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x11e0        FFMA                       R15, R15, R8.reuse, R9.reuse
+    0x11f0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1200        FFMA                       R13, R13, R8.reuse, R9.reuse
+    0x1210        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x1220        FFMA                       R7, R7, R8.reuse, R9.reuse
+    0x1230        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1240        FFMA                       R5, R5, R8.reuse, R9.reuse
+    0x1250        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x1260        FFMA                       R3, R3, R8.reuse, R9.reuse
+    0x1270        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x1280        FFMA                       R21, R21, R8.reuse, R9.reuse
+    0x1290        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x12a0        FFMA                       R19, R19, R8.reuse, R9.reuse
+    0x12b0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x12c0        FFMA                       R17, R17, R8.reuse, R9.reuse
+    0x12d0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x12e0        FFMA                       R15, R15, R8.reuse, R9.reuse
+    0x12f0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1300        FFMA                       R13, R13, R8.reuse, R9.reuse
+    0x1310        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x1320        FFMA                       R7, R7, R8.reuse, R9.reuse
+    0x1330        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x1340        FFMA                       R5, R5, R8.reuse, R9.reuse
+    0x1350        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x1360        FFMA                       R3, R3, R8.reuse, R9.reuse
+    0x1370        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x1380        FFMA                       R21, R21, R8.reuse, R9.reuse
+    0x1390        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x13a0        FFMA                       R19, R19, R8.reuse, R9.reuse
+    0x13b0        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x13c0        FFMA                       R17, R17, R8.reuse, R9.reuse
+    0x13d0        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x13e0        FFMA                       R15, R15, R8.reuse, R9.reuse
+    0x13f0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x1400        FFMA                       R13, R13, R8.reuse, R9.reuse
+    0x1410        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x1420        FFMA                       R7, R7, R8.reuse, R9.reuse
+    0x1430        FFMA                       R6, R6, R8.reuse, R9.reuse
+    ...
+--- loop 0x1ba0..0x1c00 kind=comm leaf=1 len=7
+    0x1ba0        LDS.64                     R8, [R26]
+    0x1bb0        IADD3                      R10, P0, R8, R38, RZ
+    0x1bc0        IADD3.X                    R11, R9, R31, RZ, P0, !PT
+    0x1bd0        ATOMS.CAST.SPIN.64         R10, [R26], R8, R10
+    0x1be0        ISETP.EQ.U32.AND           P0, PT, R10, 0x1, PT
+    0x1bf0        ISETP.EQ.U32.AND.EX        P0, PT, R11, RZ, PT, P0
+    0x1c00 @!P0   BRA                        0x1ba0
+--- loop 0x1dc0..0x1e40 kind=comm leaf=1 len=9
+    0x1dc0        LDG.E.64                   R8, desc[UR14][R28.64+0x10]
+    0x1dd0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x1de0        CCTL.IVALL                 
+    0x1df0        YIELD                      
+    0x1e00        IADD3                      R10, P1, -R8, R30, RZ
+    0x1e10        ISETP.GT.U32.AND           P0, PT, R10, 0x3ff, PT
+    0x1e20        IADD3.X                    R10, ~R9, R31, RZ, P1, !PT
+    0x1e30        ISETP.GT.U32.AND.EX        P0, PT, R10, RZ, PT, P0
+    0x1e40 @P0    BRA                        0x1dc0
+--- loop 0x1e90..0x1f10 kind=comm leaf=1 len=9
+    0x1e90        LDG.E.64                   R8, desc[UR14][R28.64+0x10]
+    0x1ea0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x1eb0        CCTL.IVALL                 
+    0x1ec0        YIELD                      
+    0x1ed0        IADD3                      R10, P0, -R8, R30, RZ
+    0x1ee0        IADD3.X                    R11, ~R9, R31, RZ, P0, !PT
+    0x1ef0        ISETP.GT.U32.AND           P0, PT, R10, 0x3ff, PT
+    0x1f00        ISETP.GT.U32.AND.EX        P0, PT, R11, RZ, PT, P0
+    0x1f10 @P0    BRA                        0x1e90
+--- loop 0x2280..0x22c0 kind=comm leaf=1 len=5
+    0x2280        LDG.E.64.STRONG.SYS        R8, desc[UR14][R28.64]
+    0x2290        YIELD                      
+    0x22a0        ISETP.GE.U32.AND           P0, PT, R8, R11, PT
+    0x22b0        ISETP.GE.U32.AND.EX        P0, PT, R9, R31, PT, P0
+    0x22c0 @!P0   BRA                        0x2280
+--- loop 0x22e0..0x2340 kind=comm leaf=1 len=7
+    0x22e0        LDG.E.64                   R8, desc[UR14][R28.64+0x8]
+    0x22f0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]
+    0x2300        CCTL.IVALL                 
+    0x2310        YIELD                      
+    0x2320        ISETP.GE.U32.AND           P0, PT, R8, R11, PT
+    0x2330        ISETP.GE.U32.AND.EX        P0, PT, R9, R31, PT, P0
+    0x2340 @!P0   BRA                        0x22e0
+--- loop 0x24b0..0x28d0 kind=work_fma leaf=1 len=67
+    0x24b0        IADD3                      R2, R2, -0x4, RZ
+    0x24c0        FFMA                       R22, R22, R10.reuse, R11.reuse
+    0x24d0        FFMA                       R24, R21, R10.reuse, R11.reuse
+    0x24e0        FFMA                       R20, R20, R10.reuse, R11.reuse
+    0x24f0        ISETP.NE.AND               P0, PT, R2, RZ, PT
+    0x2500        FFMA                       R26, R19, R10.reuse, R11.reuse
+    0x2510        FFMA                       R18, R18, R10.reuse, R11.reuse
+    0x2520        FFMA                       R28, R17, R10.reuse, R11.reuse
+    0x2530        FFMA                       R16, R16, R10.reuse, R11.reuse
+    0x2540        FFMA                       R30, R15, R10.reuse, R11.reuse
+    0x2550        FFMA                       R14, R14, R10.reuse, R11.reuse
+    0x2560        FFMA                       R32, R13, R10.reuse, R11.reuse
+    0x2570        FFMA                       R12, R12, R10.reuse, R11.reuse
+    0x2580        FFMA                       R34, R7, R10.reuse, R11.reuse
+    0x2590        FFMA                       R6, R6, R10.reuse, R11.reuse
+    0x25a0        FFMA                       R36, R5, R10.reuse, R11.reuse
+    0x25b0        FFMA                       R4, R4, R10.reuse, R11.reuse
+    0x25c0        FFMA                       R38, R3, R10.reuse, R11.reuse
+    0x25d0        FFMA                       R22, R22, R10.reuse, R11.reuse
+    0x25e0        FFMA                       R24, R24, R10.reuse, R11.reuse
+    0x25f0        FFMA                       R20, R20, R10.reuse, R11.reuse
+    0x2600        FFMA                       R26, R26, R10.reuse, R11.reuse
+    0x2610        FFMA                       R18, R18, R10.reuse, R11.reuse
+    0x2620        FFMA                       R28, R28, R10.reuse, R11.reuse
+    0x2630        FFMA                       R16, R16, R10.reuse, R11.reuse
+    0x2640        FFMA                       R30, R30, R10.reuse, R11.reuse
+    0x2650        FFMA                       R14, R14, R10.reuse, R11.reuse
+    0x2660        FFMA                       R32, R32, R10.reuse, R11.reuse
+    0x2670        FFMA                       R12, R12, R10.reuse, R11.reuse
+    0x2680        FFMA                       R34, R34, R10.reuse, R11.reuse
+    0x2690        FFMA                       R6, R6, R10.reuse, R11.reuse
+    0x26a0        FFMA                       R36, R36, R10.reuse, R11.reuse
+    0x26b0        FFMA                       R4, R4, R10.reuse, R11.reuse
+    0x26c0        FFMA                       R38, R38, R10.reuse, R11.reuse
+    0x26d0        FFMA                       R22, R22, R10.reuse, R11.reuse
+    0x26e0        FFMA                       R24, R24, R10.reuse, R11.reuse
+    0x26f0        FFMA                       R20, R20, R10.reuse, R11.reuse
+    0x2700        FFMA                       R26, R26, R10.reuse, R11.reuse
+    0x2710        FFMA                       R18, R18, R10.reuse, R11.reuse
+    0x2720        FFMA                       R28, R28, R10.reuse, R11.reuse
+    0x2730        FFMA                       R16, R16, R10.reuse, R11.reuse
+    0x2740        FFMA                       R30, R30, R10.reuse, R11.reuse
+    0x2750        FFMA                       R14, R14, R10.reuse, R11.reuse
+    0x2760        FFMA                       R32, R32, R10.reuse, R11.reuse
+    0x2770        FFMA                       R12, R12, R10.reuse, R11.reuse
+    0x2780        FFMA                       R34, R34, R10.reuse, R11.reuse
+    0x2790        FFMA                       R6, R6, R10.reuse, R11.reuse
+    0x27a0        FFMA                       R36, R36, R10.reuse, R11.reuse
+    ...
+--- loop 0x2900..0x2a20 kind=work_fma leaf=1 len=19
+    0x2900        IADD3                      R0, R0, -0x1, RZ
+    0x2910        FFMA                       R22, R22, R8.reuse, R9.reuse
+    0x2920        FFMA                       R21, R21, R8.reuse, R9.reuse
+    0x2930        FFMA                       R20, R20, R8.reuse, R9.reuse
+    0x2940        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x2950        FFMA                       R19, R19, R8.reuse, R9.reuse
+    0x2960        FFMA                       R18, R18, R8.reuse, R9.reuse
+    0x2970        FFMA                       R17, R17, R8.reuse, R9.reuse
+    0x2980        FFMA                       R16, R16, R8.reuse, R9.reuse
+    0x2990        FFMA                       R15, R15, R8.reuse, R9.reuse
+    0x29a0        FFMA                       R14, R14, R8.reuse, R9.reuse
+    0x29b0        FFMA                       R13, R13, R8.reuse, R9.reuse
+    0x29c0        FFMA                       R12, R12, R8.reuse, R9.reuse
+    0x29d0        FFMA                       R7, R7, R8.reuse, R9.reuse
+    0x29e0        FFMA                       R6, R6, R8.reuse, R9.reuse
+    0x29f0        FFMA                       R5, R5, R8.reuse, R9.reuse
+    0x2a00        FFMA                       R4, R4, R8.reuse, R9.reuse
+    0x2a10        FFMA                       R3, R3, R8, R9
+    0x2a20 @P0    BRA                        0x2900
+--- communication / timer / call instructions (region):
+    0x0150        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0c70        CALL.REL.NOINC             0x2d40  [straight]
+    0x1b40        ATOM.E.ADD.64.STRONG.GPU   P0, R26, desc[UR14][R8.64], R30  [outer_body]
+    0x1bd0        ATOMS.CAST.SPIN.64         R10, [R26], R8, R10  [comm]
+    0x1dd0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x1ea0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x2160        MEMBAR.ALL.SYS               [outer_body]
+    0x2190        STG.E.128.STRONG.SYS       desc[UR14][R32.64], R8  [outer_body]
+    0x2280        LDG.E.64.STRONG.SYS        R8, desc[UR14][R28.64]  [comm]
+    0x22f0        LDG.E.64.STRONG.SYS        R8, desc[UR14][R8.64]  [comm]
+    0x2a90        LDG.E.STRONG.SYS           R0, desc[UR14][R8.64]  [straight]
+    0x2d20        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none
+===== k_seam2<16,1,0>  (void k_seam2<16, 1, 0>(SeamArgs2, SeamNet))  REG 38 STACK 0 instructions 624
+--- loop 0x0650..0x0a70 kind=work_fma leaf=1 len=67
+    0x0650        IADD3                      R20, R20, -0x4, RZ
+    0x0660        FFMA                       R5, R5, R18.reuse, R19.reuse
+    0x0670        FFMA                       R6, R6, R18.reuse, R19.reuse
+    0x0680        FFMA                       R23, R23, R18.reuse, R19.reuse
+    0x0690        ISETP.NE.AND               P0, PT, R20, RZ, PT
+    0x06a0        FFMA                       R22, R22, R18.reuse, R19.reuse
+    0x06b0        FFMA                       R17, R17, R18.reuse, R19.reuse
+    0x06c0        FFMA                       R16, R16, R18.reuse, R19.reuse
+    0x06d0        FFMA                       R15, R15, R18.reuse, R19.reuse
+    0x06e0        FFMA                       R14, R14, R18.reuse, R19.reuse
+    0x06f0        FFMA                       R13, R13, R18.reuse, R19.reuse
+    0x0700        FFMA                       R12, R12, R18.reuse, R19.reuse
+    0x0710        FFMA                       R11, R11, R18.reuse, R19.reuse
+    0x0720        FFMA                       R10, R10, R18.reuse, R19.reuse
+    0x0730        FFMA                       R9, R9, R18.reuse, R19.reuse
+    0x0740        FFMA                       R8, R8, R18.reuse, R19.reuse
+    0x0750        FFMA                       R7, R7, R18.reuse, R19.reuse
+    0x0760        FFMA                       R4, R4, R18.reuse, R19.reuse
+    0x0770        FFMA                       R5, R5, R18.reuse, R19.reuse
+    0x0780        FFMA                       R6, R6, R18.reuse, R19.reuse
+    0x0790        FFMA                       R23, R23, R18.reuse, R19.reuse
+    0x07a0        FFMA                       R22, R22, R18.reuse, R19.reuse
+    0x07b0        FFMA                       R17, R17, R18.reuse, R19.reuse
+    0x07c0        FFMA                       R16, R16, R18.reuse, R19.reuse
+    0x07d0        FFMA                       R15, R15, R18.reuse, R19.reuse
+    0x07e0        FFMA                       R14, R14, R18.reuse, R19.reuse
+    0x07f0        FFMA                       R13, R13, R18.reuse, R19.reuse
+    0x0800        FFMA                       R12, R12, R18.reuse, R19.reuse
+    0x0810        FFMA                       R11, R11, R18.reuse, R19.reuse
+    0x0820        FFMA                       R10, R10, R18.reuse, R19.reuse
+    0x0830        FFMA                       R9, R9, R18.reuse, R19.reuse
+    0x0840        FFMA                       R8, R8, R18.reuse, R19.reuse
+    0x0850        FFMA                       R7, R7, R18.reuse, R19.reuse
+    0x0860        FFMA                       R4, R4, R18.reuse, R19.reuse
+    0x0870        FFMA                       R5, R5, R18.reuse, R19.reuse
+    0x0880        FFMA                       R6, R6, R18.reuse, R19.reuse
+    0x0890        FFMA                       R23, R23, R18.reuse, R19.reuse
+    0x08a0        FFMA                       R22, R22, R18.reuse, R19.reuse
+    0x08b0        FFMA                       R17, R17, R18.reuse, R19.reuse
+    0x08c0        FFMA                       R16, R16, R18.reuse, R19.reuse
+    0x08d0        FFMA                       R15, R15, R18.reuse, R19.reuse
+    0x08e0        FFMA                       R14, R14, R18.reuse, R19.reuse
+    0x08f0        FFMA                       R13, R13, R18.reuse, R19.reuse
+    0x0900        FFMA                       R12, R12, R18.reuse, R19.reuse
+    0x0910        FFMA                       R11, R11, R18.reuse, R19.reuse
+    0x0920        FFMA                       R10, R10, R18.reuse, R19.reuse
+    0x0930        FFMA                       R9, R9, R18.reuse, R19.reuse
+    0x0940        FFMA                       R8, R8, R18.reuse, R19.reuse
+    ...
+--- loop 0x0a90..0x0bb0 kind=work_fma leaf=1 len=19
+    0x0a90        IADD3                      R21, R21, -0x1, RZ
+    0x0aa0        FFMA                       R5, R5, R2.reuse, R3.reuse
+    0x0ab0        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0ac0        FFMA                       R23, R23, R2.reuse, R3.reuse
+    0x0ad0        ISETP.NE.AND               P0, PT, R21, RZ, PT
+    0x0ae0        FFMA                       R22, R22, R2.reuse, R3.reuse
+    0x0af0        FFMA                       R17, R17, R2.reuse, R3.reuse
+    0x0b00        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0b10        FFMA                       R15, R15, R2.reuse, R3.reuse
+    0x0b20        FFMA                       R14, R14, R2.reuse, R3.reuse
+    0x0b30        FFMA                       R13, R13, R2.reuse, R3.reuse
+    0x0b40        FFMA                       R12, R12, R2.reuse, R3.reuse
+    0x0b50        FFMA                       R11, R11, R2.reuse, R3.reuse
+    0x0b60        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0b70        FFMA                       R9, R9, R2.reuse, R3.reuse
+    0x0b80        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0b90        FFMA                       R7, R7, R2.reuse, R3.reuse
+    0x0ba0        FFMA                       R4, R4, R2, R3
+    0x0bb0 @P0    BRA                        0xa90
+--- loop 0x1040..0x1340 kind=outer+work leaf=0 len=49
+--- loop 0x1130..0x1330 kind=outer+work leaf=0 len=33
+--- loop 0x1200..0x1310 kind=work_fma leaf=1 len=18
+    0x1200        SHF.L.U32                  R34, R30.reuse, 0x2, RZ
+    0x1210        SHF.L.U64.HI               R33, R30, 0x2, R31
+    0x1220        IADD3                      R26, P0, R34, UR12, RZ
+    0x1230        IADD3.X                    R27, R33, UR13, RZ, P0, !PT
+    0x1240        LDG.E                      R32, desc[UR10][R26.64]
+    0x1250        IADD3                      R26, P0, R34, UR14, RZ
+    0x1260        IADD3.X                    R27, R33, UR15, RZ, P0, !PT
+    0x1270        LDG.E                      R35, desc[UR10][R26.64]
+    0x1280        IADD3                      R26, P0, R34, UR16, RZ
+    0x1290        IADD3.X                    R27, R33, UR17, RZ, P0, !PT
+    0x12a0        IADD3                      R30, P0, R30, UR6, RZ
+    0x12b0        IADD3.X                    R31, R31, UR8, RZ, P0, !PT
+    0x12c0        ISETP.GE.U32.AND           P0, PT, R30, R24, PT
+    0x12d0        ISETP.GE.U32.AND.EX        P0, PT, R31, R0, PT, P0
+    0x12e0        FFMA                       R35, R32, UR9, R35
+    0x12f0        FADD                       R2, R35, R2
+    0x1300        STG.E                      desc[UR10][R26.64], R35
+    0x1310 @!P0   BRA                        0x1200
+--- loop 0x1450..0x1870 kind=work_fma leaf=1 len=67
+    0x1450        IADD3                      R0, R0, -0x4, RZ
+    0x1460        FFMA                       R5, R5, R20.reuse, R21.reuse
+    0x1470        FFMA                       R6, R6, R20.reuse, R21.reuse
+    0x1480        FFMA                       R23, R23, R20.reuse, R21.reuse
+    0x1490        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x14a0        FFMA                       R22, R22, R20.reuse, R21.reuse
+    0x14b0        FFMA                       R17, R17, R20.reuse, R21.reuse
+    0x14c0        FFMA                       R16, R16, R20.reuse, R21.reuse
+    0x14d0        FFMA                       R15, R15, R20.reuse, R21.reuse
+    0x14e0        FFMA                       R14, R14, R20.reuse, R21.reuse
+    0x14f0        FFMA                       R13, R13, R20.reuse, R21.reuse
+    0x1500        FFMA                       R12, R12, R20.reuse, R21.reuse
+    0x1510        FFMA                       R11, R11, R20.reuse, R21.reuse
+    0x1520        FFMA                       R10, R10, R20.reuse, R21.reuse
+    0x1530        FFMA                       R9, R9, R20.reuse, R21.reuse
+    0x1540        FFMA                       R8, R8, R20.reuse, R21.reuse
+    0x1550        FFMA                       R7, R7, R20.reuse, R21.reuse
+    0x1560        FFMA                       R4, R4, R20.reuse, R21.reuse
+    0x1570        FFMA                       R5, R5, R20.reuse, R21.reuse
+    0x1580        FFMA                       R6, R6, R20.reuse, R21.reuse
+    0x1590        FFMA                       R23, R23, R20.reuse, R21.reuse
+    0x15a0        FFMA                       R22, R22, R20.reuse, R21.reuse
+    0x15b0        FFMA                       R17, R17, R20.reuse, R21.reuse
+    0x15c0        FFMA                       R16, R16, R20.reuse, R21.reuse
+    0x15d0        FFMA                       R15, R15, R20.reuse, R21.reuse
+    0x15e0        FFMA                       R14, R14, R20.reuse, R21.reuse
+    0x15f0        FFMA                       R13, R13, R20.reuse, R21.reuse
+    0x1600        FFMA                       R12, R12, R20.reuse, R21.reuse
+    0x1610        FFMA                       R11, R11, R20.reuse, R21.reuse
+    0x1620        FFMA                       R10, R10, R20.reuse, R21.reuse
+    0x1630        FFMA                       R9, R9, R20.reuse, R21.reuse
+    0x1640        FFMA                       R8, R8, R20.reuse, R21.reuse
+    0x1650        FFMA                       R7, R7, R20.reuse, R21.reuse
+    0x1660        FFMA                       R4, R4, R20.reuse, R21.reuse
+    0x1670        FFMA                       R5, R5, R20.reuse, R21.reuse
+    0x1680        FFMA                       R6, R6, R20.reuse, R21.reuse
+    0x1690        FFMA                       R23, R23, R20.reuse, R21.reuse
+    0x16a0        FFMA                       R22, R22, R20.reuse, R21.reuse
+    0x16b0        FFMA                       R17, R17, R20.reuse, R21.reuse
+    0x16c0        FFMA                       R16, R16, R20.reuse, R21.reuse
+    0x16d0        FFMA                       R15, R15, R20.reuse, R21.reuse
+    0x16e0        FFMA                       R14, R14, R20.reuse, R21.reuse
+    0x16f0        FFMA                       R13, R13, R20.reuse, R21.reuse
+    0x1700        FFMA                       R12, R12, R20.reuse, R21.reuse
+    0x1710        FFMA                       R11, R11, R20.reuse, R21.reuse
+    0x1720        FFMA                       R10, R10, R20.reuse, R21.reuse
+    0x1730        FFMA                       R9, R9, R20.reuse, R21.reuse
+    0x1740        FFMA                       R8, R8, R20.reuse, R21.reuse
+    ...
+--- loop 0x1890..0x19b0 kind=work_fma leaf=1 len=19
+    0x1890        IADD3                      R3, R3, -0x1, RZ
+    0x18a0        FFMA                       R5, R5, R18.reuse, R19.reuse
+    0x18b0        FFMA                       R6, R6, R18.reuse, R19.reuse
+    0x18c0        FFMA                       R23, R23, R18.reuse, R19.reuse
+    0x18d0        ISETP.NE.AND               P0, PT, R3, RZ, PT
+    0x18e0        FFMA                       R22, R22, R18.reuse, R19.reuse
+    0x18f0        FFMA                       R17, R17, R18.reuse, R19.reuse
+    0x1900        FFMA                       R16, R16, R18.reuse, R19.reuse
+    0x1910        FFMA                       R15, R15, R18.reuse, R19.reuse
+    0x1920        FFMA                       R14, R14, R18.reuse, R19.reuse
+    0x1930        FFMA                       R13, R13, R18.reuse, R19.reuse
+    0x1940        FFMA                       R12, R12, R18.reuse, R19.reuse
+    0x1950        FFMA                       R11, R11, R18.reuse, R19.reuse
+    0x1960        FFMA                       R10, R10, R18.reuse, R19.reuse
+    0x1970        FFMA                       R9, R9, R18.reuse, R19.reuse
+    0x1980        FFMA                       R8, R8, R18.reuse, R19.reuse
+    0x1990        FFMA                       R7, R7, R18.reuse, R19.reuse
+    0x19a0        FFMA                       R4, R4, R18, R19
+    0x19b0 @P0    BRA                        0x1890
+--- communication / timer / call instructions (region):
+    0x00f0        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0c40        CALL.REL.NOINC             0x1cb0  [straight]
+    0x0ed0        CALL.REL.NOINC             0x21f0  [straight]
+    0x19e0        LDG.E.STRONG.SYS           R0, desc[UR10][R18.64]  [straight]
+    0x1c90        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none
+===== k_seam2<16,1,1>  (void k_seam2<16, 1, 1>(SeamArgs2, SeamNet))  REG 43 STACK 0 instructions 852
+--- loop 0x0650..0x0a70 kind=work_fma leaf=1 len=67
+    0x0650        IADD3                      R0, R0, -0x4, RZ
+    0x0660        FFMA                       R20, R31, R12.reuse, R13.reuse
+    0x0670        FFMA                       R30, R30, R12.reuse, R13.reuse
+    0x0680        FFMA                       R22, R27, R12.reuse, R13.reuse
+    0x0690        ISETP.NE.AND               P0, PT, R0, RZ, PT
+    0x06a0        FFMA                       R26, R26, R12.reuse, R13.reuse
+    0x06b0        FFMA                       R24, R19, R12.reuse, R13.reuse
+    0x06c0        FFMA                       R18, R18, R12.reuse, R13.reuse
+    0x06d0        FFMA                       R28, R17, R12.reuse, R13.reuse
+    0x06e0        FFMA                       R16, R16, R12.reuse, R13.reuse
+    0x06f0        FFMA                       R34, R11, R12.reuse, R13.reuse
+    0x0700        FFMA                       R10, R10, R12.reuse, R13.reuse
+    0x0710        FFMA                       R36, R9, R12.reuse, R13.reuse
+    0x0720        FFMA                       R8, R8, R12.reuse, R13.reuse
+    0x0730        FFMA                       R38, R7, R12.reuse, R13.reuse
+    0x0740        FFMA                       R6, R6, R12.reuse, R13.reuse
+    0x0750        FFMA                       R40, R5, R12.reuse, R13.reuse
+    0x0760        FFMA                       R4, R4, R12.reuse, R13.reuse
+    0x0770        FFMA                       R20, R20, R12.reuse, R13.reuse
+    0x0780        FFMA                       R30, R30, R12.reuse, R13.reuse
+    0x0790        FFMA                       R22, R22, R12.reuse, R13.reuse
+    0x07a0        FFMA                       R26, R26, R12.reuse, R13.reuse
+    0x07b0        FFMA                       R24, R24, R12.reuse, R13.reuse
+    0x07c0        FFMA                       R18, R18, R12.reuse, R13.reuse
+    0x07d0        FFMA                       R28, R28, R12.reuse, R13.reuse
+    0x07e0        FFMA                       R16, R16, R12.reuse, R13.reuse
+    0x07f0        FFMA                       R34, R34, R12.reuse, R13.reuse
+    0x0800        FFMA                       R10, R10, R12.reuse, R13.reuse
+    0x0810        FFMA                       R36, R36, R12.reuse, R13.reuse
+    0x0820        FFMA                       R8, R8, R12.reuse, R13.reuse
+    0x0830        FFMA                       R38, R38, R12.reuse, R13.reuse
+    0x0840        FFMA                       R6, R6, R12.reuse, R13.reuse
+    0x0850        FFMA                       R40, R40, R12.reuse, R13.reuse
+    0x0860        FFMA                       R4, R4, R12.reuse, R13.reuse
+    0x0870        FFMA                       R20, R20, R12.reuse, R13.reuse
+    0x0880        FFMA                       R30, R30, R12.reuse, R13.reuse
+    0x0890        FFMA                       R22, R22, R12.reuse, R13.reuse
+    0x08a0        FFMA                       R26, R26, R12.reuse, R13.reuse
+    0x08b0        FFMA                       R24, R24, R12.reuse, R13.reuse
+    0x08c0        FFMA                       R18, R18, R12.reuse, R13.reuse
+    0x08d0        FFMA                       R28, R28, R12.reuse, R13.reuse
+    0x08e0        FFMA                       R16, R16, R12.reuse, R13.reuse
+    0x08f0        FFMA                       R34, R34, R12.reuse, R13.reuse
+    0x0900        FFMA                       R10, R10, R12.reuse, R13.reuse
+    0x0910        FFMA                       R36, R36, R12.reuse, R13.reuse
+    0x0920        FFMA                       R8, R8, R12.reuse, R13.reuse
+    0x0930        FFMA                       R38, R38, R12.reuse, R13.reuse
+    0x0940        FFMA                       R6, R6, R12.reuse, R13.reuse
+    ...
+--- loop 0x0a90..0x0bb0 kind=work_fma leaf=1 len=19
+    0x0a90        VIADD                      R14, R14, 0xffffffff
+    0x0aa0        FFMA                       R31, R31, R2.reuse, R3.reuse
+    0x0ab0        FFMA                       R30, R30, R2.reuse, R3.reuse
+    0x0ac0        FFMA                       R27, R27, R2.reuse, R3.reuse
+    0x0ad0        FFMA                       R26, R26, R2.reuse, R3.reuse
+    0x0ae0        ISETP.NE.AND               P0, PT, R14, RZ, PT
+    0x0af0        FFMA                       R19, R19, R2.reuse, R3.reuse
+    0x0b00        FFMA                       R18, R18, R2.reuse, R3.reuse
+    0x0b10        FFMA                       R17, R17, R2.reuse, R3.reuse
+    0x0b20        FFMA                       R16, R16, R2.reuse, R3.reuse
+    0x0b30        FFMA                       R11, R11, R2.reuse, R3.reuse
+    0x0b40        FFMA                       R10, R10, R2.reuse, R3.reuse
+    0x0b50        FFMA                       R9, R9, R2.reuse, R3.reuse
+    0x0b60        FFMA                       R8, R8, R2.reuse, R3.reuse
+    0x0b70        FFMA                       R7, R7, R2.reuse, R3.reuse
+    0x0b80        FFMA                       R6, R6, R2.reuse, R3.reuse
+    0x0b90        FFMA                       R5, R5, R2.reuse, R3.reuse
+    0x0ba0        FFMA                       R4, R4, R2, R3
+    0x0bb0 @P0    BRA                        0xa90
+--- loop 0x10b0..0x2150 kind=outer+comm+work leaf=0 len=267
+--- loop 0x13e0..0x15e0 kind=outer+work leaf=0 len=33
+--- loop 0x1470..0x15c0 kind=work_fma leaf=1 len=22
+    0x1470        IMAD.SHL.U32               R35, R37.reuse, 0x4, RZ
+    0x1480        ULDC.64                    UR14, c[0x0][0x260]
+    0x1490        ULDC.64                    UR16, c[0x0][0x258]
+    0x14a0        SHF.L.U64.HI               R40, R37, 0x2, R36
+    0x14b0        ULDC                       UR6, c[0x0][0x220]
+    0x14c0        IADD3                      R24, P0, R35.reuse, UR14, RZ
+    0x14d0        IADD3                      R20, P2, R35, UR16, RZ
+    0x14e0        IADD3.X                    R25, R40.reuse, UR15, RZ, P0, !PT
+    0x14f0        ULDC.64                    UR14, c[0x0][0x250]
+    0x1500        IADD3.X                    R21, R40, UR17, RZ, P2, !PT
+    0x1510        LDG.E                      R24, desc[UR18][R24.64]
+    0x1520        LDG.E                      R29, desc[UR18][R20.64]
+    0x1530        IADD3                      R20, P0, R35, UR14, RZ
+    0x1540        IADD3.X                    R21, R40, UR15, RZ, P0, !PT
+    0x1550        IADD3                      R37, P0, R37, UR8, RZ
+    0x1560        IADD3.X                    R36, R36, UR7, RZ, P0, !PT
+    0x1570        ISETP.GE.U32.AND           P0, PT, R37, R14, PT
+    0x1580        ISETP.GE.U32.AND.EX        P0, PT, R36, R28, PT, P0
+    0x1590        FFMA                       R29, R24, UR6, R29
+    0x15a0        FADD                       R3, R29, R3
+    0x15b0        STG.E                      desc[UR18][R20.64], R29
+    0x15c0 @!P0   BRA                        0x1470
+--- loop 0x1950..0x19b0 kind=comm leaf=1 len=7
+    0x1950        LDS.64                     R12, [R23]
+    0x1960        IADD3                      R14, P0, R12, R36, RZ
+    0x1970        IADD3.X                    R15, R13, R25, RZ, P0, !PT
+    0x1980        ATOMS.CAST.SPIN.64         R14, [R23], R12, R14
+    0x1990        ISETP.EQ.U32.AND           P0, PT, R14, 0x1, PT
+    0x19a0        ISETP.EQ.U32.AND.EX        P0, PT, R15, RZ, PT, P0
+    0x19b0 @!P0   BRA                        0x1950
+--- loop 0x1b70..0x1bf0 kind=comm leaf=1 len=9
+    0x1b70        LDG.E.64                   R12, desc[UR18][R20.64+0x10]
+    0x1b80        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]
+    0x1b90        CCTL.IVALL                 
+    0x1ba0        YIELD                      
+    0x1bb0        IADD3                      R14, P1, -R12, R36, RZ
+    0x1bc0        ISETP.GT.U32.AND           P0, PT, R14, 0x3ff, PT
+    0x1bd0        IADD3.X                    R14, ~R13, R37, RZ, P1, !PT
+    0x1be0        ISETP.GT.U32.AND.EX        P0, PT, R14, RZ, PT, P0
+    0x1bf0 @P0    BRA                        0x1b70
+--- loop 0x1c40..0x1cc0 kind=comm leaf=1 len=9
+    0x1c40        LDG.E.64                   R12, desc[UR18][R20.64+0x10]
+    0x1c50        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]
+    0x1c60        CCTL.IVALL                 
+    0x1c70        YIELD                      
+    0x1c80        IADD3                      R14, P0, -R12, R36, RZ
+    0x1c90        IADD3.X                    R15, ~R13, R37, RZ, P0, !PT
+    0x1ca0        ISETP.GT.U32.AND           P0, PT, R14, 0x3ff, PT
+    0x1cb0        ISETP.GT.U32.AND.EX        P0, PT, R15, RZ, PT, P0
+    0x1cc0 @P0    BRA                        0x1c40
+--- loop 0x2040..0x2080 kind=comm leaf=1 len=5
+    0x2040        LDG.E.64.STRONG.SYS        R12, desc[UR18][R20.64]
+    0x2050        YIELD                      
+    0x2060        ISETP.GE.U32.AND           P0, PT, R12, R15, PT
+    0x2070        ISETP.GE.U32.AND.EX        P0, PT, R13, R37, PT, P0
+    0x2080 @!P0   BRA                        0x2040
+--- loop 0x20a0..0x2100 kind=comm leaf=1 len=7
+    0x20a0        LDG.E.64                   R12, desc[UR18][R20.64+0x8]
+    0x20b0        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]
+    0x20c0        CCTL.IVALL                 
+    0x20d0        YIELD                      
+    0x20e0        ISETP.GE.U32.AND           P0, PT, R12, R15, PT
+    0x20f0        ISETP.GE.U32.AND.EX        P0, PT, R13, R37, PT, P0
+    0x2100 @!P0   BRA                        0x20a0
+--- loop 0x22a0..0x26c0 kind=work_fma leaf=1 len=67
+    0x22a0        IADD3                      R23, R23, -0x4, RZ
+    0x22b0        FFMA                       R0, R31, R14.reuse, R15.reuse
+    0x22c0        FFMA                       R30, R30, R14.reuse, R15.reuse
+    0x22d0        FFMA                       R2, R27, R14.reuse, R15.reuse
+    0x22e0        ISETP.NE.AND               P0, PT, R23, RZ, PT
+    0x22f0        FFMA                       R26, R26, R14.reuse, R15.reuse
+    0x2300        FFMA                       R20, R19, R14.reuse, R15.reuse
+    0x2310        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x2320        FFMA                       R22, R17, R14.reuse, R15.reuse
+    0x2330        FFMA                       R16, R16, R14.reuse, R15.reuse
+    0x2340        FFMA                       R24, R11, R14.reuse, R15.reuse
+    0x2350        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x2360        FFMA                       R28, R9, R14.reuse, R15.reuse
+    0x2370        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x2380        FFMA                       R34, R7, R14.reuse, R15.reuse
+    0x2390        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x23a0        FFMA                       R36, R5, R14.reuse, R15.reuse
+    0x23b0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x23c0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x23d0        FFMA                       R30, R30, R14.reuse, R15.reuse
+    0x23e0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x23f0        FFMA                       R26, R26, R14.reuse, R15.reuse
+    0x2400        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x2410        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x2420        FFMA                       R22, R22, R14.reuse, R15.reuse
+    0x2430        FFMA                       R16, R16, R14.reuse, R15.reuse
+    0x2440        FFMA                       R24, R24, R14.reuse, R15.reuse
+    0x2450        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x2460        FFMA                       R28, R28, R14.reuse, R15.reuse
+    0x2470        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x2480        FFMA                       R34, R34, R14.reuse, R15.reuse
+    0x2490        FFMA                       R6, R6, R14.reuse, R15.reuse
+    0x24a0        FFMA                       R36, R36, R14.reuse, R15.reuse
+    0x24b0        FFMA                       R4, R4, R14.reuse, R15.reuse
+    0x24c0        FFMA                       R0, R0, R14.reuse, R15.reuse
+    0x24d0        FFMA                       R30, R30, R14.reuse, R15.reuse
+    0x24e0        FFMA                       R2, R2, R14.reuse, R15.reuse
+    0x24f0        FFMA                       R26, R26, R14.reuse, R15.reuse
+    0x2500        FFMA                       R20, R20, R14.reuse, R15.reuse
+    0x2510        FFMA                       R18, R18, R14.reuse, R15.reuse
+    0x2520        FFMA                       R22, R22, R14.reuse, R15.reuse
+    0x2530        FFMA                       R16, R16, R14.reuse, R15.reuse
+    0x2540        FFMA                       R24, R24, R14.reuse, R15.reuse
+    0x2550        FFMA                       R10, R10, R14.reuse, R15.reuse
+    0x2560        FFMA                       R28, R28, R14.reuse, R15.reuse
+    0x2570        FFMA                       R8, R8, R14.reuse, R15.reuse
+    0x2580        FFMA                       R34, R34, R14.reuse, R15.reuse
+    0x2590        FFMA                       R6, R6, R14.reuse, R15.reuse
+    ...
+--- loop 0x2700..0x2820 kind=work_fma leaf=1 len=19
+    0x2700        IADD3                      R21, R21, -0x1, RZ
+    0x2710        FFMA                       R31, R31, R12.reuse, R13.reuse
+    0x2720        FFMA                       R30, R30, R12.reuse, R13.reuse
+    0x2730        FFMA                       R27, R27, R12.reuse, R13.reuse
+    0x2740        ISETP.NE.AND               P0, PT, R21, RZ, PT
+    0x2750        FFMA                       R26, R26, R12.reuse, R13.reuse
+    0x2760        FFMA                       R19, R19, R12.reuse, R13.reuse
+    0x2770        FFMA                       R18, R18, R12.reuse, R13.reuse
+    0x2780        FFMA                       R17, R17, R12.reuse, R13.reuse
+    0x2790        FFMA                       R16, R16, R12.reuse, R13.reuse
+    0x27a0        FFMA                       R11, R11, R12.reuse, R13.reuse
+    0x27b0        FFMA                       R10, R10, R12.reuse, R13.reuse
+    0x27c0        FFMA                       R9, R9, R12.reuse, R13.reuse
+    0x27d0        FFMA                       R8, R8, R12.reuse, R13.reuse
+    0x27e0        FFMA                       R7, R7, R12.reuse, R13.reuse
+    0x27f0        FFMA                       R6, R6, R12.reuse, R13.reuse
+    0x2800        FFMA                       R5, R5, R12.reuse, R13.reuse
+    0x2810        FFMA                       R4, R4, R12, R13
+    0x2820 @P0    BRA                        0x2700
+--- communication / timer / call instructions (region):
+    0x0120        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+    0x0c40        CALL.REL.NOINC             0x2ae0  [straight]
+    0x11f0        CALL.REL.NOINC             0x3080  [outer_body]
+    0x1900        ATOM.E.ADD.64.STRONG.GPU   P0, R22, desc[UR18][R12.64], R24  [outer_body]
+    0x1980        ATOMS.CAST.SPIN.64         R14, [R23], R12, R14  [comm]
+    0x1b80        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]  [comm]
+    0x1c50        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]  [comm]
+    0x1f20        MEMBAR.ALL.SYS               [outer_body]
+    0x1f50        STG.E.128.STRONG.SYS       desc[UR18][R24.64], R12  [outer_body]
+    0x2040        LDG.E.64.STRONG.SYS        R12, desc[UR18][R20.64]  [comm]
+    0x20b0        LDG.E.64.STRONG.SYS        R12, desc[UR18][R12.64]  [comm]
+    0x2860        LDG.E.STRONG.SYS           R0, desc[UR18][R12.64]  [straight]
+    0x2ac0        BAR.SYNC.DEFER_BLOCKING    0x0  [straight]
+--- spills: none

@@ -1,0 +1,13 @@
+seam2_mgda_inst_O3 md5 306578cd03b1: 7 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_mgda_lean_O3 md5 a64be12bbaf3: 7 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_mproxy_inst_O3 md5 d0a85e4f3a54: 6 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_mproxy_lean_O3 md5 6fcb5073970d: 6 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_inst_O3 md5 17f3a3cf5ad2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_gin231_inst_O3 md5 796327273d1e: 90 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_gin231_lean_O3 md5 a2547a27d231: 90 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_mgda_inst_O2 md5 060577bfa63e: 7 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_mproxy_inst_O2 md5 b3962b5251f6: 6 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 79 kernels, 79 gate rows, 0 FAIL

@@ -1,0 +1,128 @@
+### rep=1 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 4,PIX,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 4,PIX,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=2 4,PIX,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=1 4,PIX,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=2 4,PIX,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=4 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=1 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 6,NODE,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 6,NODE,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=2 6,NODE,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=1 6,NODE,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=2 6,NODE,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=6 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=1 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 0,SYS,numa1,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 0,SYS,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=2 0,SYS,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=1 0,SYS,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=2 0,SYS,numa1,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=1 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode wqecost --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=2 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=3 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode rtt --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+### rep=1 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=2 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=3 0,SYS,numa0,default | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 | --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### rep=1 0,SYS,numa0,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=2 0,SYS,numa0,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### rep=1 0,SYS,numa0,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0
+### rep=2 0,SYS,numa0,rc16 | NVSHMEM_ENABLE_NIC_PE_MAPPING=1 NVSHMEM_HCA_LIST=0 NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 32768 --iters 500 --ctas 8 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=67108864 mismatched=0

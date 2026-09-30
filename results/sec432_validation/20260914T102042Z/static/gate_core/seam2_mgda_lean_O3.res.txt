@@ -1,0 +1,69 @@
+
+Fatbin elf code:
+================
+arch = sm_90
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_90
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:32 CONSTANT[4]:32
+ Function _Z4k_pcILi8EEv6PcArgs7SeamNet:
+  REG:48 STACK:104 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi0ELi0EEv9SeamArgs27SeamNet:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi0ELi1EEv9SeamArgs27SeamNet:
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi1ELi0EEv9SeamArgs27SeamNet:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi16ELi1ELi1EEv9SeamArgs27SeamNet:
+  REG:48 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi8ELi0ELi0EEv9SeamArgs27SeamNet:
+  REG:29 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z7k_seam2ILi8ELi0ELi1EEv9SeamArgs27SeamNet:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:656 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z18k_seam2_audit_mgdaP9mgda_qp_tPKjPm:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:552 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z17k_seam_drain_mgdaP9mgda_qp_tPi:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:544 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z11k_seam2_clkPm:
+  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:536 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z15k_mgda_rtt_respP9mgda_qp_timPmPi:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z15k_mgda_rtt_initP9mgda_qp_tiiP11mgda_samplePmPi:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z19k_mgda_msgrate_warpP9mgda_qp_tiiiiPmPi:
+  REG:36 STACK:24 SHARED:1052 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z20k_mgda_msgrate_multiP9mgda_qp_tiiiiPmPi:
+  REG:32 STACK:24 SHARED:1048 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z17k_mgda_msgrate_rrP9mgda_qp_tiiiiPmPi:
+  REG:39 STACK:544 SHARED:0 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z14k_mgda_msgrateP9mgda_qp_tiiiiPmPi:
+  REG:48 STACK:24 SHARED:0 LOCAL:0 CONSTANT[0]:568 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z21k_mgda_msgrate_packedP9mgda_qp_tiiiiiPmPi:
+  REG:48 STACK:24 SHARED:0 LOCAL:0 CONSTANT[0]:576 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z12k_mgda_issueP9mgda_qp_tiiiP11mgda_samplePii:
+  REG:46 STACK:24 SHARED:0 LOCAL:0 CONSTANT[0]:572 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10k_mgda_latP9mgda_qp_tiiiP11mgda_samplePmPii:
+  REG:42 STACK:24 SHARED:0 LOCAL:0 CONSTANT[0]:580 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_90
+code version = [9,0]
+host = linux
+compile_size = 64bit
+compressed
+ptxasOptions = -v  

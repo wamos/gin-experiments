@@ -1,0 +1,25 @@
+== sec43 pair=kolyoz58,kolyoz59 reps=2 legs=bcal smoke -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/bcal_20260914T215718Z
+===== REP 1/2 21:57:24 =====
+== c1 r1 bcal ibrc boost0 msgrate b=8 bg=0 21:58:04
+== c2 r1 bcal ibrc boost5000 msgrate b=8 bg=0 21:58:54
+== c3 r1 bcal ibrc boost10000 msgrate b=8 bg=0 21:59:49
+== c4 r1 bcal ibrc boost20000 msgrate b=8 bg=0 22:00:48
+== c5 r1 smoke ibgda rc16 put_lat b=8 bg=0 22:01:17
+== c6 r1 smoke gdaki ctx1 putc b=8 bg=0 22:01:30
+== c7 r1 smoke minigda o5p2d lat b=8 bg=0 22:01:41
+== c8 r1 smoke mproxy T1_R1_B1_tuned putc b=8 bg=0 22:01:52
+== c9 r1 smoke ucclep T8_C8 putc b=8 bg=0 22:02:04
+== c10 r1 smoke mscclpp svc1 putc b=8 bg=0 22:02:19
+===== REP 2/2 22:02:30 =====
+== c11 r2 bcal ibrc boost0 msgrate b=8 bg=0 22:03:10
+== c12 r2 bcal ibrc boost5000 msgrate b=8 bg=0 22:03:59
+== c13 r2 bcal ibrc boost10000 msgrate b=8 bg=0 22:04:54
+== c14 r2 bcal ibrc boost20000 msgrate b=8 bg=0 22:05:53
+== c15 r2 smoke ibgda rc16 put_lat b=8 bg=0 22:06:22
+== c16 r2 smoke gdaki ctx1 putc b=8 bg=0 22:06:36
+== c17 r2 smoke minigda o5p2d lat b=8 bg=0 22:06:47
+== c18 r2 smoke mproxy T1_R1_B1_tuned putc b=8 bg=0 22:06:58
+== c19 r2 smoke ucclep T8_C8 putc b=8 bg=0 22:07:09
+== c20 r2 smoke mscclpp svc1 putc b=8 bg=0 22:07:24
+===== sec43 done 22:07:35 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/bcal_20260914T215718Z
+-- cells: 20 total, 0 invalid/empty

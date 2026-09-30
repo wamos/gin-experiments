@@ -1,0 +1,50 @@
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=1 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=2 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=4 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=32 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=1 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=2 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=4 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=8 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=16 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=32 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=64 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=0 NVSHMEM_IBGDA_NUM_DCI=128 | --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp:2385: NULL value IBGDA QP create failed: type DCI qp_idx 1 device mlx5_0 port 1 link_layer InfiniBand lid 2084 qp_depth 1024 qpc_st 5 rq_type 1 log_sq_size 10 log_rq_size 0 pdn 29 srqn 57008 scqn 1431 rcqn 1427 wq_umem_id 30 dbr_umem_id 31 wq_offset 65536 dbr_offset 8 devx_status 0x3 syndrome 0x357275 errno 121 (Remote I/O error)
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp:2385: NULL value IBGDA QP create failed: type DCI qp_idx 1 device mlx5_0 port 1 link_layer InfiniBand lid 2050 qp_depth 1024 qpc_st 5 rq_type 1 log_sq_size 10 log_rq_size 0 pdn 29 srqn 73425 scqn 1484 rcqn 1480 wq_umem_id 30 dbr_umem_id 31 wq_offset 65536 dbr_offset 8 devx_status 0x3 syndrome 0x357275 errno 121 (Remote I/O error)
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp:3093: error status: 7 (NVSHMEMX_ERROR_INTERNAL) ibgda_create_dci failed on DCI #1.
+/home/user/Code/nvshmem/src/host/transport/transport.cpp:560: error status: 7 (NVSHMEMX_ERROR_INTERNAL) connect EPS failed 
+
+/home/user/Code/nvshmem/src/host/topo/topo.cpp:705: [GPU 1] Peer GPU 0 is not accessible, exiting ... 
+/home/user/Code/nvshmem/src/host/init/init.cu:1239: error status: 3 (NVSHMEMX_ERROR_NOT_SUPPORTED) building transport map failed 
+
+/home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp:3093: error status: 7 (NVSHMEMX_ERROR_INTERNAL) ibgda_create_dci failed on DCI #1.
+/home/user/Code/nvshmem/src/host/transport/transport.cpp:560: error status: 7 (NVSHMEMX_ERROR_INTERNAL) connect EPS failed 
+
+/home/user/Code/nvshmem/src/host/topo/topo.cpp:705: [GPU 0] Peer GPU 1 is not accessible, exiting ... 
+/home/user/Code/nvshmem/src/host/init/init.cu:1239: error status: 3 (NVSHMEMX_ERROR_NOT_SUPPORTED) building transport map failed 
+
+nvshmem_malloc failed (528384 B)
+nvshmem_malloc failed (528384 B)
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.120 ON kolyoz41 CANCELLED AT 2026-08-01T13:07:26 ***
+slurmstepd: error: *** STEP 1445298.120 ON kolyoz41 CANCELLED AT 2026-08-01T13:07:26 ***
+srun: error: kolyoz58: task 1: Exited with exit code 1
+srun: error: kolyoz41: task 0: Exited with exit code 1

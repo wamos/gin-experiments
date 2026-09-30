@@ -1,0 +1,11 @@
+{
+  "audit_eligible": 18,
+  "summary": {
+    "cells": 18,
+    "valid": 18,
+    "groups": 6,
+    "incomplete": 0,
+    "output": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260914-gdaki-investigation/phase5-batching/summary",
+    "notes": []
+  }
+}

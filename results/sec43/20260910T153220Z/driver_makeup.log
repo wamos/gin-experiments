@@ -1,0 +1,105 @@
+== sec43 pair=kolyoz41,kolyoz59 reps=3 legs=r1 r2 r4 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec43/20260910T153220Z
+===== REP 1/3 18:14:40 =====
+== c1213 r1 r1 ibgda rc2 wqecost b=8 bg=0 18:14:40
+== c1214 r1 r1 ibgda rc2 put_lat b=8 bg=0 18:14:47
+== c1215 r1 r1 ibgda rc2 rtt b=8 bg=0 18:14:58
+== c1216 r1 r1 mproxy T4_R4_B16 issue b=8 bg=0 18:15:05
+== c1217 r1 r1 mproxy T4_R4_B16 putc b=8 bg=0 18:15:12
+== c1218 r1 r1 mproxy T4_R4_B16 rtt b=8 bg=0 18:15:18
+== c1219 r1 r2 mproxy T4_R4_B16_same latload b=8 bg=0 18:15:25
+== c1220 r1 r2 mproxy T4_R4_B16_same latload b=8 bg=1 18:15:31
+== c1221 r1 r2 mproxy T4_R4_B16_same latload b=8 bg=4 18:15:38
+== c1222 r1 r2 mproxy T4_R4_B16_same latload b=8 bg=16 18:15:44
+== c1223 r1 r2 mproxy T4_R4_B16_same latload b=8 bg=64 18:15:52
+== c1224 r1 r2 fabriclib bg512x2 latload b=8 bg=1 18:16:04
+== c1225 r1 r2 fabriclib bg512x2_p100us latload b=8 bg=1 18:16:07
+== c1226 r1 r2 fabriclib bg512x2_p500us latload b=8 bg=1 18:16:10
+== c1227 r1 r4 mproxy T1_R8_B1_other latload b=8 bg=64 18:16:13
+== c1228 r1 r4 mproxy T1_R8_B16_other latload b=8 bg=64 18:16:20
+== c1229 r1 r4 mproxy T1_R8_B1_other_p4ms latload b=8 bg=64 18:16:27
+== c1230 r1 r4 mproxy T1_R8_B16_other_p4ms latload b=8 bg=64 18:16:34
+===== REP 2/3 18:16:41 =====
+== c1231 r2 r1 ibgda rc2 wqecost b=8 bg=0 18:16:41
+== c1232 r2 r1 ibgda rc2 put_lat b=8 bg=0 18:16:48
+== c1233 r2 r1 ibgda rc2 rtt b=8 bg=0 18:16:55
+== c1234 r2 r1 mproxy T4_R4_B16 issue b=8 bg=0 18:17:02
+== c1235 r2 r1 mproxy T4_R4_B16 putc b=8 bg=0 18:17:09
+== c1236 r2 r1 mproxy T4_R4_B16 rtt b=8 bg=0 18:17:15
+== c1237 r2 r2 mproxy T4_R4_B16_same latload b=8 bg=0 18:17:22
+== c1238 r2 r2 mproxy T4_R4_B16_same latload b=8 bg=1 18:17:28
+== c1239 r2 r2 mproxy T4_R4_B16_same latload b=8 bg=4 18:17:35
+== c1240 r2 r2 mproxy T4_R4_B16_same latload b=8 bg=16 18:17:42
+== c1241 r2 r2 mproxy T4_R4_B16_same latload b=8 bg=64 18:17:49
+== c1242 r2 r2 fabriclib bg512x2 latload b=8 bg=1 18:18:01
+== c1243 r2 r2 fabriclib bg512x2_p100us latload b=8 bg=1 18:18:04
+== c1244 r2 r2 fabriclib bg512x2_p500us latload b=8 bg=1 18:18:07
+== c1245 r2 r4 mproxy T1_R8_B1_other latload b=8 bg=64 18:18:10
+== c1246 r2 r4 mproxy T1_R8_B16_other latload b=8 bg=64 18:18:17
+== c1247 r2 r4 mproxy T1_R8_B1_other_p4ms latload b=8 bg=64 18:18:24
+== c1248 r2 r4 mproxy T1_R8_B16_other_p4ms latload b=8 bg=64 18:18:31
+===== REP 3/3 18:18:38 =====
+== c1249 r3 r1 ibgda rc2 wqecost b=8 bg=0 18:18:38
+== c1250 r3 r1 ibgda rc2 put_lat b=8 bg=0 18:18:45
+== c1251 r3 r1 ibgda rc2 rtt b=8 bg=0 18:18:53
+== c1252 r3 r1 mproxy T4_R4_B16 issue b=8 bg=0 18:19:00
+== c1253 r3 r1 mproxy T4_R4_B16 putc b=8 bg=0 18:19:06
+== c1254 r3 r1 mproxy T4_R4_B16 rtt b=8 bg=0 18:19:12
+== c1255 r3 r2 mproxy T4_R4_B16_same latload b=8 bg=0 18:19:19
+== c1256 r3 r2 mproxy T4_R4_B16_same latload b=8 bg=1 18:19:25
+== c1257 r3 r2 mproxy T4_R4_B16_same latload b=8 bg=4 18:19:32
+== c1258 r3 r2 mproxy T4_R4_B16_same latload b=8 bg=16 18:19:39
+== c1259 r3 r2 mproxy T4_R4_B16_same latload b=8 bg=64 18:19:46
+== c1260 r3 r2 fabriclib bg512x2 latload b=8 bg=1 18:19:58
+== c1261 r3 r2 fabriclib bg512x2_p100us latload b=8 bg=1 18:20:01
+== c1262 r3 r2 fabriclib bg512x2_p500us latload b=8 bg=1 18:20:04
+== c1263 r3 r4 mproxy T1_R8_B1_other latload b=8 bg=64 18:20:07
+== c1264 r3 r4 mproxy T1_R8_B16_other latload b=8 bg=64 18:20:15
+== c1265 r3 r4 mproxy T1_R8_B1_other_p4ms latload b=8 bg=64 18:20:21
+== c1266 r3 r4 mproxy T1_R8_B16_other_p4ms latload b=8 bg=64 18:20:29
+===== sec43 done 18:20:36 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec43/20260910T153220Z
+-- cells: 1265 total, 45 invalid/empty
+   INVALID c26 r1 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c27 r1 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c28 r1 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c93 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c108 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c123 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c138 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c153 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c161 r1 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c162 r1 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c163 r1 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c218 r1 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c219 r1 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c220 r1 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c221 r1 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c433 r2 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c434 r2 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c435 r2 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c498 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c512 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c526 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c540 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c554 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c562 r2 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c563 r2 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c564 r2 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c619 r2 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c620 r2 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c621 r2 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c622 r2 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c834 r3 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c835 r3 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c836 r3 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c899 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c913 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c927 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c941 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c955 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c963 r3 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c964 r3 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c965 r3 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c1020 r3 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1021 r3 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1022 r3 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1023 r3 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5

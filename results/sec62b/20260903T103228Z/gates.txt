@@ -1,0 +1,37 @@
+sec62b -- gates
+
+G-repro: mini-proxy as shipped reproduces sec62 kolyoz59-kolyoz60 (20260903T103228Z) (issue 2.34 / putc 7.84 / rtt 15.01)
+  ref      issue    2.14 (spread 0.03, n=3)  delta vs sec62 -0.19
+  ref      putc     7.58 (spread 0.16, n=3)  delta vs sec62 -0.26
+  ref      rtt     15.01 (spread 0.06, n=3)  delta vs sec62 +0.00
+  shipped  issue    2.24 (spread 0.13, n=3)  delta vs sec62 -0.10
+  shipped  putc     8.26 (spread 0.74, n=3)  delta vs sec62 +0.42
+  shipped  rtt     14.88 (spread 0.13, n=3)  delta vs sec62 -0.13
+  new binary vs pre-SEC62B binary, same session: issue +0.10 (tol 0.30), putc +0.67 (tol 0.74), rtt -0.13 (tol 0.30)  PASS
+
+G3: a 50 us responder hold must move the round trip by +50 us
+  shipped           +49.89 us over 3 repeats (per rep: +49.89, +49.89, +49.79)
+  pl_id_cc_cg_sp    +49.70 us over 3 repeats (per rep: +49.73, +49.70, +49.70)
+  NOTE: mini-gda moves by +49.98..+50.02 with the same responder hold.
+  A proxy that lands slightly under +50 is not a broken probe: during
+  the hold the responder's proxy thread drains work that otherwise
+  sits on the critical path. Quote the measured number.
+
+G-valid: every mini-proxy cell ended with the target holding what it should
+  mproxy   313 clean / 0 mismatched   PASS
+  minigda  174 clean / 0 mismatched   PASS
+  rtt final flags: 34 runs, 0 with err != 0   PASS
+
+G-wire: xmit delta per mini-proxy cell (iters=5000, warmup=200)
+  71 proxy cfgs bracketed (sender-side xmit delta, median over repeats); expected >= iters = 5000
+  0 cfgs below 4000 packets
+  PASS
+
+G-dep: MGDA_STAGE_DEP must not touch the no-stages lat cell
+  o0p0   dep0 3744  dep1 3744  dep2 3744  dep3 3712  spread 32 ns  PASS
+  o5p2   dep0 4672  dep1 4704  dep2 4704  dep3 4672  spread 32 ns  PASS
+  o2p1   dep0 6336  dep1 6336  dep2 6336  dep3 6304  spread 32 ns  PASS
+  o1p1   dep0 6688  dep1 6720  dep2 6720  dep3 6720  spread 32 ns  PASS
+
+G4b: see sass_gate_dep.txt (one extra strong load per dep build,
+     at the scope its name claims, and nothing else changed).

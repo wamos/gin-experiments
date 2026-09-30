@@ -1,0 +1,997 @@
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b03)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b03)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b15)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b15)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b05)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b15)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r2b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r3b29)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r5b21)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r5b24)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b06)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b01)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b19)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b17)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b09)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b02)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b01)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b21)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b12)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r2b32)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b09)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b29)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r1b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b24)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b04)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b07)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b04)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b06)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b02)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b32)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r4b30)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r2b20)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b06)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b01)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b32)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b13)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b17)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b06)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b15)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b11)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r1b32)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b02)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b04)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b29)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b08)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r5b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r1b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b17)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r4b23)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r1b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b14)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r2b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b09)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r4b20)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b05)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r5b23)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r2b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r5b20)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r4b19)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r2b08)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b09)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r4b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r2b08)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r3b14)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r4b25)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r3b14)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r3b30)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r3b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r4b21)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b10)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b28)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r4b21)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b05)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r3b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r3b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b30)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b05)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r3b11)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r3b27)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b30)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r3b26)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b12)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as02r3b11)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as01r5b18)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r2b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r3b12)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r2b16)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as03r5b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as04r5b20)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as06r2b22)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (1 PEs on as07r3b30)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b11)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b11)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b12)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+/home/user/Code/nvshmem/src/host/init/init.cu:385: non-zero status: 7 NVSHMEM requires the same number of PEs on all nodes (2 PEs on as04r1b12)
+
+/home/user/Code/nvshmem/src/host/init/init.cu:1188: non-zero status: 7 nvshmem_bootstrap failed 
+
+/home/user/Code/nvshmem/src/device/init/init_device.cu:145: non-zero status: 7 nvshmem_internal_init_thread failed 
+
+/home/user/Code/nvshmem-install/include/host/nvshmem_api.h:56: non-zero status: 7: No such file or directory, exiting... aborting due to error in nvshmemi_init_thread 
+srun: error: as01r3b15: tasks 1,101: Exited with exit code 255
+srun: Terminating StepId=44359937.88
+srun: error: as01r3b03: tasks 0,100: Exited with exit code 255
+srun: error: as04r2b08: tasks 24,124: Exited with exit code 255
+srun: error: as01r5b28: tasks 8,108: Exited with exit code 255
+srun: error: as01r5b26: tasks 6,106: Exited with exit code 255
+srun: error: as01r3b28: tasks 4,104: Exited with exit code 255
+srun: error: as03r3b10: tasks 14,114: Exited with exit code 255
+srun: error: as02r4b25: tasks 12,112: Exited with exit code 255
+srun: error: as04r1b09: tasks 20,120: Exited with exit code 255
+srun: error: as01r5b27: tasks 7,107: Exited with exit code 255
+srun: error: as03r3b16: tasks 16,116: Exited with exit code 255
+srun: error: as02r3b14: tasks 10,110: Exited with exit code 255
+srun: error: as03r3b05: tasks 13,113: Exited with exit code 255
+srun: error: as04r1b10: tasks 21,121: Exited with exit code 255
+srun: error: as03r5b30: tasks 19,119: Exited with exit code 255
+srun: error: as01r3b18: tasks 2,102: Exited with exit code 255
+srun: error: as01r3b26: tasks 3,103: Exited with exit code 255
+srun: error: as02r4b21: tasks 11,111: Exited with exit code 255
+srun: error: as02r3b11: tasks 9,109: Exited with exit code 255
+srun: error: as04r2b16: tasks 25,125: Exited with exit code 255
+srun: error: as03r5b28: tasks 18,118: Exited with exit code 255
+srun: error: as01r5b18: tasks 5,105: Exited with exit code 255
+srun: error: as03r5b22: tasks 17,117: Exited with exit code 255
+srun: error: as03r3b12: tasks 15,115: Exited with exit code 255
+srun: error: as04r3b26: tasks 26,126: Exited with exit code 255
+srun: error: as04r3b27: tasks 27,127: Exited with exit code 255
+srun: error: as04r1b11: tasks 22,122: Exited with exit code 255
+srun: error: as04r1b12: tasks 23,123: Exited with exit code 255
+srun: error: as06r4b26: task 64: Exited with exit code 255
+srun: error: as07r2b07: task 74: Exited with exit code 255
+srun: error: as06r4b29: task 67: Exited with exit code 255
+srun: error: as06r1b22: task 43: Exited with exit code 255
+srun: error: as04r5b21: task 31: Exited with exit code 255
+srun: error: as07r5b05: task 92: Exited with exit code 255
+srun: error: as06r4b21: task 59: Exited with exit code 255
+srun: error: as07r3b32: task 85: Exited with exit code 255
+srun: error: as07r5b25: task 99: Exited with exit code 255
+srun: error: as07r2b05: task 72: Exited with exit code 255
+srun: error: as07r5b06: task 93: Exited with exit code 255
+srun: error: as07r4b30: task 88: Exited with exit code 255
+srun: error: as06r1b26: task 44: Exited with exit code 255
+srun: error: as07r5b02: task 90: Exited with exit code 255
+srun: error: as07r3b02: task 79: Exited with exit code 255
+srun: error: as07r3b29: task 83: Exited with exit code 255
+srun: error: as04r5b24: task 33: Exited with exit code 255
+srun: error: as07r5b17: task 97: Exited with exit code 255
+srun: error: as07r2b04: task 71: Exited with exit code 255
+srun: error: as06r2b26: task 51: Exited with exit code 255
+srun: error: as07r3b27: task 82: Exited with exit code 255
+srun: error: as06r1b15: task 38: Exited with exit code 255
+srun: error: as06r1b27: task 45: Exited with exit code 255
+srun: error: as07r2b06: task 73: Exited with exit code 255
+srun: error: as07r1b18: task 68: Exited with exit code 255
+srun: error: as07r5b15: task 96: Exited with exit code 255
+srun: error: as06r4b09: task 55: Exited with exit code 255
+srun: error: as07r5b01: task 89: Exited with exit code 255
+srun: error: as06r4b22: task 60: Exited with exit code 255
+srun: error: as06r1b09: task 37: Exited with exit code 255
+srun: error: as06r1b18: task 41: Exited with exit code 255
+srun: error: as06r1b06: task 36: Exited with exit code 255
+srun: error: as06r1b28: task 46: Exited with exit code 255
+srun: error: as06r4b24: task 62: Exited with exit code 255
+srun: error: as06r4b12: task 57: Exited with exit code 255
+srun: error: as07r5b10: task 94: Exited with exit code 255
+srun: error: as07r5b20: task 98: Exited with exit code 255
+srun: error: as07r3b06: task 81: Exited with exit code 255
+srun: error: as04r5b25: task 34: Exited with exit code 255
+srun: error: as07r4b19: task 86: Exited with exit code 255
+srun: error: as06r4b25: task 63: Exited with exit code 255
+srun: error: as04r3b29: task 28: Exited with exit code 255
+srun: error: as04r3b30: task 29: Exited with exit code 255
+srun: error: as06r4b28: task 66: Exited with exit code 255
+srun: error: as07r1b32: task 70: Exited with exit code 255
+srun: error: as06r4b11: task 56: Exited with exit code 255
+srun: error: as06r1b16: task 39: Exited with exit code 255
+srun: error: as06r4b23: task 61: Exited with exit code 255
+srun: error: as06r1b32: task 47: Exited with exit code 255
+srun: error: as06r4b02: task 54: Exited with exit code 255
+srun: error: as07r5b04: task 91: Exited with exit code 255
+srun: error: as07r2b14: task 77: Exited with exit code 255
+srun: error: as06r2b20: task 48: Exited with exit code 255
+srun: error: as06r2b32: task 52: Exited with exit code 255
+srun: error: as06r4b27: task 65: Exited with exit code 255
+srun: error: as07r2b16: task 78: Exited with exit code 255
+srun: error: as07r2b10: task 76: Exited with exit code 255
+srun: error: as04r5b23: task 32: Exited with exit code 255
+srun: error: as07r4b20: task 87: Exited with exit code 255
+srun: error: as06r4b17: task 58: Exited with exit code 255
+srun: error: as06r1b01: task 35: Exited with exit code 255
+srun: error: as07r2b08: task 75: Exited with exit code 255
+srun: error: as07r5b13: task 95: Exited with exit code 255
+srun: error: as07r1b22: task 69: Exited with exit code 255
+srun: error: as06r1b17: task 40: Exited with exit code 255
+srun: error: as06r4b01: task 53: Exited with exit code 255
+srun: error: as06r1b19: task 42: Exited with exit code 255
+srun: error: as07r3b04: task 80: Exited with exit code 255
+srun: error: as06r2b25: task 50: Exited with exit code 255
+srun: error: as06r2b22: task 49: Exited with exit code 255
+srun: error: as07r3b30: task 84: Exited with exit code 255
+srun: error: as04r5b20: task 30: Exited with exit code 255

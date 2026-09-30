@@ -1,0 +1,11 @@
+binary,kernel,gate,detail
+seam2_mgda_inst_O3,k_pc<8>,PASS,present
+seam2_mgda_inst_O3,"k_seam2<8,0,0>",FAIL,absent kernel has calls=1 mmio=0
+seam2_mgda_inst_O3,"k_seam2<8,0,0>",FAIL,instrumented absent kernel lacks occupancy atomics (1)
+seam2_mgda_inst_O3,"k_seam2<8,0,1>",PASS,"comm ops +8; work loops DIFFER (present [('work_fma', 11), ('work_fma', 11), ('work_fma', 35), ('work_fma', 35), ('work_fma', 35)] vs absent [('work_fma', 11), ('work_fma', 11), ('work_fma', 35), ('work_fma', 35), ('work_fma', 35), ('work_fma', 73)]); timer_reads 2"
+seam2_mgda_inst_O3,"k_seam2<16,0,0>",FAIL,absent kernel has calls=1 mmio=0
+seam2_mgda_inst_O3,"k_seam2<16,0,0>",FAIL,instrumented absent kernel lacks occupancy atomics (1)
+seam2_mgda_inst_O3,"k_seam2<16,0,1>",PASS,"comm ops +8; work loops DIFFER (present [('work_fma', 19), ('work_fma', 19), ('work_fma', 67), ('work_fma', 67), ('work_fma', 68)] vs absent [('work_fma', 19), ('work_fma', 19), ('work_fma', 67), ('work_fma', 67), ('work_fma', 68), ('work_fma', 129)]); timer_reads 2"
+seam2_mgda_inst_O3,"k_seam2<16,1,0>",FAIL,absent kernel has calls=2 mmio=0
+seam2_mgda_inst_O3,"k_seam2<16,1,0>",FAIL,instrumented absent kernel lacks occupancy atomics (1)
+seam2_mgda_inst_O3,"k_seam2<16,1,1>",PASS,"comm ops +8; work loops DIFFER (present [('work_fma', 19), ('work_fma', 19), ('work_fma', 22), ('work_fma', 33), ('work_fma', 67), ('work_fma', 68)] vs absent [('work_fma', 18), ('work_fma', 19), ('work_fma', 19), ('work_fma', 33), ('work_fma', 48), ('work_fma', 67), ('work_fma', 67)]); timer_reads 2"

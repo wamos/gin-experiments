@@ -1,0 +1,7 @@
+== sec62b extra pair=kolyoz58,kolyoz59 reps=3 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/sec41_20260915T005320Z/sec62b
+===== REP 1/3 09:27:36 =====
+===== REP 2/3 09:38:24 =====
+===== REP 3/3 09:43:20 =====
+===== sec62b extra done 09:50:23 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/sec41_20260915T005320Z/sec62b
+     11 mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+     12 mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000

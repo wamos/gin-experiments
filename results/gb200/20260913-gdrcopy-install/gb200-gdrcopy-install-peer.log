@@ -1,0 +1,19 @@
+insmod /lib/modules/6.17.0-1026-nvidia-64k/kernel/nvidia-580srv-open/nvidia.ko NVreg_CoherentGPUMemoryMode=driver NVreg_EnableUserNUMAManagement=0 NVreg_CreateImexChannel0=1 
+insmod /lib/modules/6.17.0-1026-nvidia-64k/extra/gdrdrv.ko 
+Created symlink /etc/systemd/system/multi-user.target.wants/gdrcopy.service → /etc/systemd/system/gdrcopy.service.
+active
+crw-rw-rw- 1 root root 498, 0 Sep 13 23:54 /dev/gdrdrv
+filename:       /lib/modules/6.17.0-1026-nvidia-64k/extra/gdrdrv.ko
+version:        2.5
+description:    GDRCopy kernel-mode driver built for opensource NVIDIA driver
+license:        Dual MIT/GPL
+author:         drossetti@nvidia.com
+srcversion:     0569F3F2055D013BAAB59FD
+depends:        nv-p2p-dummy
+name:           gdrdrv
+vermagic:       6.17.0-1026-nvidia-64k SMP preempt mod_unload modversions aarch64
+parm:           dbg_enabled:enable debug tracing (int)
+parm:           info_enabled:enable info tracing (int)
+parm:           use_persistent_mapping:use persistent mapping instead of traditional (non-persistent) mapping (int)
+	libgdrapi.so.2 (libc6,AArch64) => /usr/local/gdrcopy-2.5.2/lib/libgdrapi.so.2
+	libgdrapi.so (libc6,AArch64) => /usr/local/gdrcopy-2.5.2/lib/libgdrapi.so

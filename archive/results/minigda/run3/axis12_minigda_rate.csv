@@ -1,0 +1,6 @@
+impl,uar,fence,bytes,qps,batch,mops
+minigda,bf,2,8,1,1,0.436
+minigda,bf,2,8,2,1,0.867
+minigda,bf,2,8,4,1,1.363
+minigda,bf,2,8,8,1,3.152
+minigda,bf,2,8,16,1,5.530

@@ -1,0 +1,39 @@
+R1 idle latency, 8 B, one outstanding op -- p50 us, median over reps [max-min spread/n]
+stack cfg                                             issue          put+compl                rtt
+fabriclib dom1                                1.88 [0.79/3]      7.42 [0.12/3]     11.60 [0.28/3]
+fabriclib dom1_cb                                      --        9.75 [0.49/3]     13.13 [0.13/3]
+gdaki ctx1                                             --                 --       10.88 [0.10/3]
+gdaki ctx65                                            --                 --       10.91 [0.00/3]
+gdaki ctx65 (ptr)                             1.79 [0.00/3]      8.80 [0.00/3]               --  
+gdaki ctx65 (pv)                              1.57 [0.00/3]      7.97 [0.00/3]               --  
+ginproxy nthr1_ctx1                           2.53 [0.16/3]     10.46 [1.09/3]     17.41 [0.22/3]
+ginproxy nthr1_ctx1 (ctr)                              --       10.02 [0.58/3]               --  
+ginproxy nthr1_ctx2                                    --                 --       17.44 [0.10/3]
+ibgda rc16                                    5.22 [0.00/3]     21.89 [0.00/3]     20.80 [0.00/3]
+ibgda rc2                                     5.44 [0.00/3]     13.12 [0.06/3]     21.38 [0.00/3]
+ibrc default                                  0.99 [0.00/3]      8.48 [0.99/3]     12.06 [0.00/3]
+minigda o5p2                                  1.06 [0.00/3]      6.56 [0.00/3]      8.13 [0.00/3]
+mproxy T1_R1_B1                               2.34 [0.03/3]     10.53 [0.19/3]     16.29 [0.13/3]
+mproxy T1_R1_B1_tuned                         0.13 [0.00/3]      6.53 [0.03/3]      7.94 [0.00/3]
+mproxy T1_R8_B1                               2.40 [0.06/3]     10.46 [1.15/3]     16.22 [0.19/3]
+mproxy T1_R8_B16                              2.30 [0.06/3]     10.34 [0.70/3]     16.29 [0.19/3]
+mproxy T4_R32_B16                             2.27 [0.03/3]      9.79 [0.80/3]     16.35 [0.06/3]
+mproxy T4_R4_B16                              2.37 [0.13/3]     10.34 [0.90/3]     16.35 [0.13/3]
+mproxy T8_R32_B16                             2.40 [0.16/3]     10.56 [1.02/3]     16.51 [0.16/3]
+mscclpp svc1                                  1.44 [0.00/3]      8.96 [0.35/3]     19.33 [0.19/3]
+mscclpp svc2                                  1.41 [0.00/3]      8.58 [0.35/3]     19.46 [0.13/3]
+mscclpp svc4                                  1.41 [0.00/3]      8.96 [0.93/3]     19.39 [0.19/3]
+mscclpp svc8                                  1.44 [0.00/3]      9.28 [0.29/3]     19.42 [0.10/3]
+mscclppt svc1                                 1.44 [0.00/3]      8.32 [0.48/3]     19.33 [0.10/3]
+mscclppt svc2                                 1.41 [0.00/3]      8.22 [0.38/3]     19.30 [0.22/3]
+mscclppt svc4                                 1.41 [0.00/3]      8.29 [0.90/3]     19.33 [0.26/3]
+mscclppt svc8                                 1.44 [0.00/3]      8.26 [0.03/3]     19.36 [0.10/3]
+ucclep T1_C8                                  1.15 [0.00/3]      8.54 [0.03/3]     14.46 [0.03/3]
+ucclep T2_C8                                  1.15 [0.00/3]      8.64 [0.80/3]     14.46 [0.03/3]
+ucclep T4_C8                                  1.15 [0.00/3]      8.61 [0.77/3]     14.50 [0.00/3]
+ucclep T8_C8                                  1.15 [0.00/3]      8.67 [0.70/3]     14.43 [0.06/3]
+
+protocol notes: NVSHMEM put+compl = put_lat (put + nvshmem_quiet over the whole RC pool; rc16 walks 16 QPs);
+  GIN putc = flushAsync+wait, (ctr) = counter completion, (pv) = putValue inline, (ptr) = pointer put;
+  mini-proxy/UCCL/MSCCL++ putc = completion counter/semaphore observed on the GPU; fabric-lib = CPU-side, no GPU enqueue;
+  rtt: NVSHMEM signal wait, GIN signal wait, UCCL polling word, MSCCL++ putWithSignal+wait+flush, fabric-lib write_imm/imm counter.

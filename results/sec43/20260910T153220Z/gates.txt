@@ -1,0 +1,53 @@
+gates
+cells: 1265 total, 45 invalid/empty, 0 needed a retry
+   INVALID c26 r1 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c27 r1 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c28 r1 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c93 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c108 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c123 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c138 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c153 r1 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c161 r1 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c162 r1 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c163 r1 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c218 r1 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c219 r1 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c220 r1 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c221 r1 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c433 r2 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c434 r2 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c435 r2 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c498 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c512 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c526 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c540 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c554 r2 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c562 r2 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c563 r2 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c564 r2 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c619 r2 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c620 r2 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c621 r2 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c622 r2 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c834 r3 r1/mproxy/T4_R1_B16/issue b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c835 r3 r1/mproxy/T4_R1_B16/putc b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c836 r3 r1/mproxy/T4_R1_B16/rtt b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c899 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=0 rc=1 rows=0 RC1
+   INVALID c913 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=1 rc=1 rows=0 RC1
+   INVALID c927 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=4 rc=1 rows=0 RC1
+   INVALID c941 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=16 rc=1 rows=0 RC1
+   INVALID c955 r3 r2/mproxy/T4_R1_B16_same/latload b=8 bg=64 rc=1 rows=0 RC1
+   INVALID c963 r3 r2/fabriclib/bg512x2/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c964 r3 r2/fabriclib/bg512x2_p100us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c965 r3 r2/fabriclib/bg512x2_p500us/latload b=8 bg=1 rc=3 rows=1 VALIDATE_FAIL RC3
+   INVALID c1020 r3 r4/mproxy/T1_R8_B1_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1021 r3 r4/mproxy/T1_R8_B16_other/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1022 r3 r4/mproxy/T1_R8_B1_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+   INVALID c1023 r3 r4/mproxy/T1_R8_B16_other_p4ms/latload b=8 bg=64 rc=5 rows=0 OVERSUB RC5
+valid cells with <3 reps: 8 of 388
+G3 responder-delay gate (p50 rtt_d50u - rtt, rep 1; must be +50.00 +- 0.1 us):
+   fabriclib  dom1           11.70 ->   61.57  delta +49.87
+   gdaki      ctx65          10.91 ->   60.93  delta +50.02
+   minigda    o5p2            8.13 ->   58.14  delta +50.02
+   mproxy     T1_R1_B1       16.35 ->   66.21  delta +49.86

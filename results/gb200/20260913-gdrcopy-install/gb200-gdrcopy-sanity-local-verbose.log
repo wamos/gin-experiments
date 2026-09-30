@@ -1,0 +1,4 @@
+Total: 36, Passed: 35, Failed: 0, Waived: 1
+
+List of waived tests:
+    basic_with_tokens

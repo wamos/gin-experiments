@@ -1,0 +1,4 @@
+date 2026-09-14T16:25:51Z jobid 1561452 nodes kolyoz58,kolyoz59 variant A mode nvl tokens 128 rep 4 port 29681
+PYTHONPATH=
+python /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/deepep_runtime/ll_runtime.py --num-processes 4 --num-tokens 128 --hidden 7168 --num-topk 8 --num-experts 288  --routes /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/deepep_runtime/20260914T092939Z/raw/routes --out /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/deepep_runtime/20260914T092939Z/raw/runs/kolyoz58_kolyoz59/A_nvl_t128/r4 --sample-offset 4 --modes A --warmup 50 --timed 60 --block 10 --kineto-per-mode 30 --census 20 --validate 2 --settle 8
+rc 0 elapsed_s 61

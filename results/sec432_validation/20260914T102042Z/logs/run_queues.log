@@ -1,0 +1,124 @@
+### run_sec432 2026-09-15T21:37:02Z TAG=queues SUFFIX=rc16 JOBID=1561452 INIT=kolyoz59 TGT=kolyoz58 PASSES='1 2 3' STALL_S=90 RETRIES=5
+### LEGS='372r_inst_O3 372r_lean_O3 372i_inst_O3 372i_lean_O3'
+### SEAM='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait' O2_NEV='--seam-nev 16'
+### PROXY_FLAGS='--threads 4 --rings 32 --chain 16 --cpu-base 8 --push plain --inline off --consumed-cache on --producer atomic --compl gpu --sig-every 64' RC_PER_PE=16 GIN_NCTX=32
+### bin f4bf7ee9958415ecc29a4476601a6dcf 2026-09-14 13:35:49 seam2_372r_inst_O3
+### bin 4b796350d261238f01e6e2d35bfe5edb 2026-09-14 13:35:50 seam2_372r_lean_O3
+### bin 17f3a3cf5ad22012274fa706cccf55d5 2026-09-14 13:36:27 seam2_372i_inst_O3
+### bin 87ddd85fc4b2a0fe9d41c13bb108a74d 2026-09-14 13:36:27 seam2_372i_lean_O3
+### src 6de675a64e3ae80395a84b4d564051c2 sec432/seamv2.cuh;c91fe7070f5188f175a25030cbff9849 mgda_host.cpp;16c8abb15574aea5c4114e4c48713715 mgda_device.cuh;4e1108916438773bfc67bd730db108c2 mini_proxy/mproxy_host.cpp;10271ba30059f5332a48e14944db7c49 mini_proxy/mproxy_device.cuh;6a455ccce606115cd8e7ca196d6b0424 regcost_bench.cu;
+### git 33c9dc22 dirty=1176
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_inst_O3 md5 17f3a3cf5ad2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 28 kernels, 28 gate rows, 0 FAIL
+### 21:37:59 leg=372r_inst_O3 suffix=rc16 pass=1 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:38:17 leg=372r_lean_O3 suffix=rc16 pass=1 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### STALL leg=372r_lean_O3 pass=1 attempt=1 after 90s (empty csv); killing step
+### rc=0 rows=10 attempts=2
+### 21:40:15 leg=372i_inst_O3 suffix=rc16 pass=1 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:40:33 leg=372i_lean_O3 suffix=rc16 pass=1 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:40:51 leg=372i_lean_O3 suffix=rc16 pass=2 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:41:09 leg=372i_inst_O3 suffix=rc16 pass=2 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:41:26 leg=372r_lean_O3 suffix=rc16 pass=2 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:41:44 leg=372r_inst_O3 suffix=rc16 pass=2 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:42:02 leg=372i_inst_O3 suffix=rc16 pass=3 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### STALL leg=372i_inst_O3 pass=3 attempt=1 after 90s (empty csv); killing step
+### rc=0 rows=10 attempts=2
+### 21:44:00 leg=372i_lean_O3 suffix=rc16 pass=3 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:44:18 leg=372r_inst_O3 suffix=rc16 pass=3 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:44:36 leg=372r_lean_O3 suffix=rc16 pass=3 RC_PER_PE=16 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### done 2026-09-15T21:44:54Z
+### run_sec432 2026-09-15T21:44:54Z TAG=queues SUFFIX=rc64 JOBID=1561452 INIT=kolyoz59 TGT=kolyoz58 PASSES='1 2 3' STALL_S=90 RETRIES=5
+### LEGS='372r_inst_O3 372r_lean_O3 372i_inst_O3 372i_lean_O3'
+### SEAM='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait' O2_NEV='--seam-nev 16'
+### PROXY_FLAGS='--threads 4 --rings 32 --chain 16 --cpu-base 8 --push plain --inline off --consumed-cache on --producer atomic --compl gpu --sig-every 64' RC_PER_PE=64 GIN_NCTX=32
+### bin f4bf7ee9958415ecc29a4476601a6dcf 2026-09-14 13:35:49 seam2_372r_inst_O3
+### bin 4b796350d261238f01e6e2d35bfe5edb 2026-09-14 13:35:50 seam2_372r_lean_O3
+### bin 17f3a3cf5ad22012274fa706cccf55d5 2026-09-14 13:36:27 seam2_372i_inst_O3
+### bin 87ddd85fc4b2a0fe9d41c13bb108a74d 2026-09-14 13:36:27 seam2_372i_lean_O3
+### src 6de675a64e3ae80395a84b4d564051c2 sec432/seamv2.cuh;c91fe7070f5188f175a25030cbff9849 mgda_host.cpp;16c8abb15574aea5c4114e4c48713715 mgda_device.cuh;4e1108916438773bfc67bd730db108c2 mini_proxy/mproxy_host.cpp;10271ba30059f5332a48e14944db7c49 mini_proxy/mproxy_device.cuh;6a455ccce606115cd8e7ca196d6b0424 regcost_bench.cu;
+### git ddb3ea05 dirty=1138
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_inst_O3 md5 17f3a3cf5ad2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 28 kernels, 28 gate rows, 0 FAIL
+### 21:45:49 leg=372r_inst_O3 suffix=rc64 pass=1 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### STALL leg=372r_inst_O3 pass=1 attempt=1 after 90s (empty csv); killing step
+### rc=0 rows=10 attempts=2
+### 21:47:48 leg=372r_lean_O3 suffix=rc64 pass=1 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:48:06 leg=372i_inst_O3 suffix=rc64 pass=1 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:48:24 leg=372i_lean_O3 suffix=rc64 pass=1 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:48:42 leg=372i_lean_O3 suffix=rc64 pass=2 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:49:00 leg=372i_inst_O3 suffix=rc64 pass=2 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:49:18 leg=372r_lean_O3 suffix=rc64 pass=2 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### STALL leg=372r_lean_O3 pass=2 attempt=1 after 90s (empty csv); killing step
+### rc=0 rows=10 attempts=2
+### 21:51:17 leg=372r_inst_O3 suffix=rc64 pass=2 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:51:35 leg=372i_inst_O3 suffix=rc64 pass=3 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:51:53 leg=372i_lean_O3 suffix=rc64 pass=3 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:52:11 leg=372r_inst_O3 suffix=rc64 pass=3 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:52:29 leg=372r_lean_O3 suffix=rc64 pass=3 RC_PER_PE=64 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### done 2026-09-15T21:52:47Z
+### run_sec432 2026-09-15T21:52:47Z TAG=queues SUFFIX=rc528 JOBID=1561452 INIT=kolyoz59 TGT=kolyoz58 PASSES='1 2 3' STALL_S=90 RETRIES=5
+### LEGS='372r_inst_O3 372r_lean_O3 372i_inst_O3 372i_lean_O3'
+### SEAM='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait' O2_NEV='--seam-nev 16'
+### PROXY_FLAGS='--threads 4 --rings 32 --chain 16 --cpu-base 8 --push plain --inline off --consumed-cache on --producer atomic --compl gpu --sig-every 64' RC_PER_PE=528 GIN_NCTX=32
+### bin f4bf7ee9958415ecc29a4476601a6dcf 2026-09-14 13:35:49 seam2_372r_inst_O3
+### bin 4b796350d261238f01e6e2d35bfe5edb 2026-09-14 13:35:50 seam2_372r_lean_O3
+### bin 17f3a3cf5ad22012274fa706cccf55d5 2026-09-14 13:36:27 seam2_372i_inst_O3
+### bin 87ddd85fc4b2a0fe9d41c13bb108a74d 2026-09-14 13:36:27 seam2_372i_lean_O3
+### src 6de675a64e3ae80395a84b4d564051c2 sec432/seamv2.cuh;c91fe7070f5188f175a25030cbff9849 mgda_host.cpp;16c8abb15574aea5c4114e4c48713715 mgda_device.cuh;4e1108916438773bfc67bd730db108c2 mini_proxy/mproxy_host.cpp;10271ba30059f5332a48e14944db7c49 mini_proxy/mproxy_device.cuh;6a455ccce606115cd8e7ca196d6b0424 regcost_bench.cu;
+### git ddb3ea05 dirty=1167
+seam2_372r_inst_O3 md5 f4bf7ee99584: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_inst_O3 md5 17f3a3cf5ad2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+seam2_372i_lean_O3 md5 87ddd85fc4b2: 91 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 28 kernels, 28 gate rows, 0 FAIL
+### 21:53:43 leg=372r_inst_O3 suffix=rc528 pass=1 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:54:06 leg=372r_lean_O3 suffix=rc528 pass=1 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:54:29 leg=372i_inst_O3 suffix=rc528 pass=1 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:54:52 leg=372i_lean_O3 suffix=rc528 pass=1 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 1'
+### rc=0 rows=10 attempts=1
+### 21:55:15 leg=372i_lean_O3 suffix=rc528 pass=2 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:55:38 leg=372i_inst_O3 suffix=rc528 pass=2 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:56:01 leg=372r_lean_O3 suffix=rc528 pass=2 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:56:24 leg=372r_inst_O3 suffix=rc528 pass=2 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 2'
+### rc=0 rows=10 attempts=1
+### 21:56:47 leg=372i_inst_O3 suffix=rc528 pass=3 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:57:10 leg=372i_lean_O3 suffix=rc528 pass=3 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:57:33 leg=372r_inst_O3 suffix=rc528 pass=3 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### 21:57:56 leg=372r_lean_O3 suffix=rc528 pass=3 RC_PER_PE=528 GIN_NCTX=32 args='--seam-grid 528 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-callers c16 --seam-bytes 8 --seam-nev 0,16 --seam-states absent,dormant,empty,active,wait --seam-pass 3'
+### rc=0 rows=10 attempts=1
+### done 2026-09-15T21:58:19Z

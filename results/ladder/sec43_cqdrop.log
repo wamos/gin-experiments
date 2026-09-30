@@ -1,0 +1,5 @@
+== sec43 pair=kolyoz58,kolyoz59 reps=3 legs=r1 r4 r5 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec43/20260911T100041Z
+===== REP 1/3 16:55:08 =====
+== c1301 r1 r1 minigda o5p2dcq issue b=8 bg=0 16:55:08
+== c1302 r1 r1 minigda o5p2dcq lat b=8 bg=0 16:55:16
+== c1303 r1 r1 minigda o5p2dcq rtt b=8 bg=0 16:55:24

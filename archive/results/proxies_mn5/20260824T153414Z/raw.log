@@ -1,0 +1,450 @@
+### rep=1 mscclpp svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 1 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585658.595098] [as02r2b31:95507:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1692.1030,2.4207,0.0194,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585658.595344] [as02r2b32:92781:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpp svc8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585665.839056] [as02r2b31:95589:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,16,256,1000,4096000,1820.7294,2.2496,0.0180,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585665.839539] [as02r2b32:92838:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585673.459824] [as02r2b31:95674:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1495.0674,2.7397,0.0219,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585673.462089] [as02r2b32:92902:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpph svc8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585680.996431] [as02r2b31:95752:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,16,256,1000,4096000,1653.2395,2.4776,0.0198,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585680.995150] [as02r2b32:92957:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpp svc8_thr8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 8 --mode msgrate --bytes 8 --iters 20000 --ctas 1 --cta-threads 8
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585688.791694] [as02r2b31:95837:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,1,8,20000,160000,60.7195,2.6351,0.0211,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[1787585688.790089] [as02r2b32:93022:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpph svc8_thr8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 8 --mode msgrate --bytes 8 --iters 20000 --ctas 1 --cta-threads 8
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585693.848937] [as02r2b31:95921:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,1,8,20000,160000,65.4084,2.4462,0.0196,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[1787585693.850886] [as02r2b32:93086:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585699.042579] [as02r2b31:96006:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_putc,as02r2b31,mscclpp_svc1,8,1,1,5000,5000,34.5190,0.1448,0.0012,7232,7488,0,1980.0,6144,6208,7328,8832,9568,6831.4,0,0,0.0000
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787585699.046749] [as02r2b32:93151:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585704.173437] [as02r2b31:96083:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_rtt,as02r2b31,mscclpp_svc1,8,1,1,5000,5000,110.6977,0.0452,0.0004,22016,23552,0,1980.0,21504,21856,22336,25216,27200,22080.9,0,0,0.0000
+[mscclpp] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mscclpp] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787585704.177064] [as02r2b32:93260:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpp svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 1 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585709.407513] [as02r2b31:96228:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1698.4910,2.4116,0.0193,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585709.408757] [as02r2b32:93331:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpp svc8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585716.525749] [as02r2b31:96309:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,16,256,1000,4096000,1328.6012,3.0829,0.0247,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585716.528443] [as02r2b32:93390:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585723.279353] [as02r2b31:96393:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1589.5255,2.5769,0.0206,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585723.280572] [as02r2b32:93453:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpph svc8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585730.301627] [as02r2b31:96470:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,16,256,1000,4096000,1530.9856,2.6754,0.0214,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585730.302547] [as02r2b32:93509:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpp svc8_thr8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 8 --mode msgrate --bytes 8 --iters 20000 --ctas 1 --cta-threads 8
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585737.223377] [as02r2b31:96556:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,1,8,20000,160000,69.9084,2.2887,0.0183,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[1787585737.223848] [as02r2b32:93575:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpph svc8_thr8 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 8 --mode msgrate --bytes 8 --iters 20000 --ctas 1 --cta-threads 8
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585742.321656] [as02r2b31:96639:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc8,8,1,8,20000,160000,68.5341,2.3346,0.0187,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[1787585742.322562] [as02r2b32:93638:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode putc --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585747.253436] [as02r2b31:96728:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_putc,as02r2b31,mscclpp_svc1,8,1,1,5000,5000,33.4195,0.1496,0.0012,6304,7520,0,1980.0,6144,6208,7328,9664,19616,6611.6,0,0,0.0000
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[1787585747.255681] [as02r2b32:93700:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=2 mscclpph svc1 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_hoist_mn5 --services 1 --mode rtt --bytes 8 --iters 5000
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585752.469459] [as02r2b31:96804:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_rtt,as02r2b31,mscclpp_svc1,8,1,1,5000,5000,111.0820,0.0450,0.0004,22112,24320,0,1980.0,21600,21952,22400,25312,34144,22157.8,0,0,0.0000
+[mscclpp] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mscclpp] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+[1787585752.470728] [as02r2b32:93756:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpp svc1_wq64 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 1 --wqsize 64 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585757.433316] [as02r2b31:96882:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1663.3446,2.4625,0.0197,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585757.436084] [as02r2b32:93814:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### rep=1 mscclpp svc1_wq512 | /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/mscclpp_bench_mn5 --services 1 --wqsize 512 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585764.482171] [as02r2b31:96962:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+mscclpp_msgrate,as02r2b31,mscclpp_svc1,8,16,256,1000,4096000,1671.6595,2.4503,0.0196,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[1787585764.483149] [as02r2b32:93871:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q256 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787585825.789348] [as02r2b31:97298:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,1,8,8,16.2134,1.0377,120.1,as02r2b31
+[1787585825.789865] [as02r2b32:94072:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q256 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787585834.866094] [as02r2b31:97379:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,1,8,8,16.4367,1.0519,118.8,as02r2b31
+[1787585834.867478] [as02r2b32:94124:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q1024 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787585843.926533] [as02r2b31:97463:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,1,8,8,14.4130,0.9224,464.6,as02r2b31
+[1787585843.927966] [as02r2b32:94180:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q1024 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585853.786578] [as02r2b31:97545:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,1,8,8,16.3012,1.0433,468.1,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787585853.786096] [as02r2b32:94234:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q1344 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787585863.677979] [as02r2b31:97626:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,1,8,8,17.2053,1.1011,610.8,as02r2b31
+[1787585863.678991] [as02r2b32:94287:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q1344 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787585873.864360] [as02r2b31:97706:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,1,8,8,15.9116,1.0183,620.4,as02r2b31
+[1787585873.866081] [as02r2b32:94338:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q2048 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585884.427379] [as02r2b31:97795:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,1,8,8,15.3433,0.9820,917.7,as02r2b31
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787585884.427438] [as02r2b32:94393:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q2048 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787585895.340599] [as02r2b31:97945:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,1,8,8,16.2703,1.0413,924.8,as02r2b31
+[1787585895.340464] [as02r2b32:94515:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q4096 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787585906.251570] [as02r2b31:98034:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,1,8,8,17.0077,1.0885,1883.3,as02r2b31
+[1787585906.252943] [as02r2b32:94571:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q4096 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585919.181322] [as02r2b31:98117:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,1,8,8,14.8317,0.9492,1859.7,as02r2b31
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787585919.183197] [as02r2b32:94625:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q8192 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585932.140653] [as02r2b31:98197:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,1,8,8,14.4769,0.9265,3712.2,as02r2b31
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787585932.139221] [as02r2b32:94676:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T8 q8192 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585949.214727] [as02r2b31:98345:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,1,8,8,14.8298,0.9491,3748.2,as02r2b31
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787585949.216353] [as02r2b32:94795:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q256 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787585966.216118] [as02r2b31:98427:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,8,8,8,15.5125,0.9928,143.7,as02r2b31
+[1787585966.214190] [as02r2b32:94850:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q256 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787585975.374373] [as02r2b31:98515:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,8,8,8,16.6367,1.0648,142.0,as02r2b31
+[1787585975.374426] [as02r2b32:94904:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q1024 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585984.503162] [as02r2b31:98596:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,8,8,8,16.3036,1.0434,548.2,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787585984.502227] [as02r2b32:94957:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q1024 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787585994.480664] [as02r2b31:98676:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,8,8,8,15.8010,1.0113,551.5,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787585994.478992] [as02r2b32:95008:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q1344 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586004.548685] [as02r2b31:98758:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,8,8,8,16.4021,1.0497,694.4,as02r2b31
+[1787586004.549155] [as02r2b32:95066:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q1344 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586014.949259] [as02r2b31:98909:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,8,8,8,15.5077,0.9925,687.3,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586014.950761] [as02r2b32:95188:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q2048 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586025.176948] [as02r2b31:99008:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,8,8,8,15.8855,1.0167,1043.5,as02r2b31
+[1787586025.177261] [as02r2b32:95245:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q2048 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586036.192684] [as02r2b31:99089:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,8,8,8,15.7438,1.0076,995.7,as02r2b31
+[1787586036.194945] [as02r2b32:95300:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q4096 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586047.211841] [as02r2b31:99169:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,8,8,8,17.6135,1.1273,1998.8,as02r2b31
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586047.212266] [as02r2b32:95354:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q4096 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586060.287144] [as02r2b31:99264:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,8,8,8,16.4471,1.0526,1997.9,as02r2b31
+[1787586060.290190] [as02r2b32:95406:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q8192 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586073.447318] [as02r2b31:99460:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,8,8,8,15.9895,1.0233,4020.8,as02r2b31
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586073.447847] [as02r2b32:95575:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if8 T8 q8192 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586090.961275] [as02r2b31:99548:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,8,8,8,17.5456,1.1229,4001.8,as02r2b31
+[1787586090.962406] [as02r2b32:95632:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q256 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586108.449529] [as02r2b31:99632:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,16,8,8,8,147.0637,9.4121,151.1,as02r2b31
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787586108.448536] [as02r2b32:95686:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q256 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787586117.599608] [as02r2b31:99711:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,16,8,8,8,154.4596,9.8854,150.3,as02r2b31
+[1787586117.600372] [as02r2b32:95738:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q1024 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586126.721823] [as02r2b31:99866:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,16,8,8,8,165.7773,10.6098,583.2,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787586126.721433] [as02r2b32:95794:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q1024 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586136.704807] [as02r2b31:99951:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,16,8,8,8,168.6997,10.7968,582.6,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787586136.705760] [as02r2b32:95910:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q1344 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586146.747263] [as02r2b31:100032:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,16,8,8,8,163.6466,10.4734,772.6,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586146.745963] [as02r2b32:95966:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q1344 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586157.092890] [as02r2b31:100113:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,16,8,8,8,159.9827,10.2389,774.4,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586157.094293] [as02r2b32:96018:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q2048 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586167.458185] [as02r2b31:100195:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,16,8,8,8,167.4914,10.7195,1182.4,as02r2b31
+[1787586167.459403] [as02r2b32:96071:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q2048 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586178.597524] [as02r2b31:100274:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,16,8,8,8,163.8417,10.4859,1186.5,as02r2b31
+[1787586178.597340] [as02r2b32:96123:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q4096 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586189.738093] [as02r2b31:100423:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,16,8,8,8,162.1058,10.3748,2358.1,as02r2b31
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586189.737024] [as02r2b32:96241:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q4096 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586203.371943] [as02r2b31:100512:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,16,8,8,8,161.7629,10.3528,2348.4,as02r2b31
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586203.371215] [as02r2b32:96298:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q8192 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586216.897120] [as02r2b31:100593:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,16,8,8,8,157.9293,10.1075,4598.3,as02r2b31
+[1787586216.897762] [as02r2b32:96353:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl16 if8 T8 q8192 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586235.249932] [as02r2b31:100677:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,16,8,8,8,158.7917,10.1627,4606.2,as02r2b31
+[1787586235.248700] [as02r2b32:96407:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q256 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787586253.590012] [as02r2b31:100828:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,1,8,1,4.9572,0.3173,120.1,as02r2b31
+[1787586253.590654] [as02r2b32:96530:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q256 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[1787586262.723529] [as02r2b31:100903:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,256,1,1,8,1,4.9567,0.3172,125.8,as02r2b31
+[1787586262.723300] [as02r2b32:96583:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q1024 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787586271.873298] [as02r2b31:100978:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,1,8,1,4.8922,0.3131,464.4,as02r2b31
+[1787586271.871146] [as02r2b32:96637:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q1024 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586281.688897] [as02r2b31:101056:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1024,1,1,8,1,4.7987,0.3071,462.9,as02r2b31
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+[1787586281.689561] [as02r2b32:96688:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q1344 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586291.552854] [as02r2b31:101131:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,1,8,1,3.8951,0.2493,633.0,as02r2b31
+[1787586291.551692] [as02r2b32:96742:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q1344 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+[1787586301.735219] [as02r2b31:101206:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,1344,1,1,8,1,3.9828,0.2549,630.0,as02r2b31
+[1787586301.736493] [as02r2b32:96795:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q2048 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586313.666766] [as02r2b31:101355:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,1,8,1,3.9542,0.2531,933.8,as02r2b31
+[1787586313.665932] [as02r2b32:96925:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q2048 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586326.239879] [as02r2b31:101429:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,2048,1,1,8,1,4.0549,0.2595,943.5,as02r2b31
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+[1787586326.239013] [as02r2b32:96981:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q4096 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586338.723541] [as02r2b31:101503:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,1,8,1,3.0828,0.1973,1876.1,as02r2b31
+[1787586338.723249] [as02r2b32:97034:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q4096 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+[1787586351.799459] [as02r2b31:101579:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,4096,1,1,8,1,3.8804,0.2483,1893.3,as02r2b31
+[1787586351.797033] [as02r2b32:97087:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q8192 rep1
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586366.636078] [as02r2b31:101727:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,1,8,1,3.8790,0.2483,3734.1,as02r2b31
+[1787586366.633372] [as02r2b32:97209:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+### e5 pl1 if1 T1 q8192 rep2
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[1787586383.918987] [as02r2b31:101802:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+hostknee,RC,8192,1,1,8,1,3.1734,0.2031,3773.0,as02r2b31
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+[1787586383.916644] [as02r2b32:97265:0]     ucp_context.c:2137 UCX  WARN  UCP API version is incompatible: required >= 1.21, actual 1.16.0 (loaded from /apps/ACC/UCX/1.16.0/lib/libucp.so.0)
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=64 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=64 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1024 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=1344 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=2048 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=4096 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[hostknee] VALIDATE pe=1 checked=8192 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+srun: Job step's --cpus-per-task value exceeds that of job (80 > 20). Job step may never run.
+[mscclpp] VALIDATE mode=putc pe=1 checked=8 mismatched=0

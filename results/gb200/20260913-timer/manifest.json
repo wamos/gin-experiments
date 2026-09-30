@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "Experiments/gb200/run_timer.py",
+    "--out",
+    "results/gb200/20260913-timer",
+    "--repeats",
+    "3"
+  ],
+  "benchmark_source_origin": "/tmp/gb200-timer-control-build-xncq0fjq/timer_control.cu",
+  "binary_sha256": "cc4d999d690e35d66ce3c32f656bc738168e9aab471519b63097acdd36dfbb8d",
+  "host": "cmp-gpu-001a",
+  "local_only": true,
+  "lock": "/tmp/dissecting-gin-gb200-gpu0.lock",
+  "options": {
+    "binary": "/tmp/gb200-timer-control-build-xncq0fjq/timer_control",
+    "gpu": 0,
+    "nic": "ibp3s0",
+    "out": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-timer",
+    "peer": "user@192.0.2.2",
+    "repeats": 3,
+    "runtime": "/tmp/dissecting-gin-gb200"
+  },
+  "semantics": "back_to_back_globaltimer_reads_lower_bound",
+  "source_relation": "adjacent_build_source",
+  "source_sha256": {
+    "run.py": "74933e6b8dc1141cf139418e72791265553d65015218955c993d3ebfb4808709",
+    "run_timer.py": "b5d8a411678ff16daf27c3297d7404ed6389373f921c08f7ddc6b3c994ebd4b8",
+    "snapshot.py": "50b8ea49c4c0cf2e52dbcde31a92fa4d512c156b2db86c5c2461f3168d2bbb1e",
+    "timer_control.cu": "b369e0978ab86189221888b763c675f9ee3909a8a29a28b23facf481f28a340e"
+  },
+  "started_ns": 1789341484787928512
+}

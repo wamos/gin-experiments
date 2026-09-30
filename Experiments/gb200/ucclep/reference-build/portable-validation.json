@@ -1,0 +1,45 @@
+{
+  "portable_recipe_path": "/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/Experiments/gb200/ucclep/build.py",
+  "recipe_sha256": "b0cc027f7440e176a8b4c913b7d75074135906886e830a922a7b954ec96d1c2d",
+  "cpu_only": true,
+  "source": "local Git object fetch of pinned commit, working tree not copied",
+  "output": "/tmp/gb200-ucclep-portable-check2",
+  "binary_sha256": "6c65e07bcd58fa6203823e87c2f1e2f74559f3804764373342289273eb5efbe7",
+  "reference_binary_sha256": "0b5a99da28090fab7cf7eedd33183d952758b42a77e55821cbc7bb308ec95542",
+  "patch_sha256": {
+    "uccl.patch": "6ac2c51053a8dfc6565439b873a8c7ca95ca0af6c0c3b2a8cd60ea07ec762ac8",
+    "harness.patch": "678cb6769957d60261d6e6bdb638c5aee1041b92d7156767288a1bcc1570b862"
+  },
+  "harness_sha256": "e7c39dd9677cd115bd4ac8435dc4e45b7b076fb4585592bf0ee0cfc18e9687f3",
+  "manifests_passed": {
+    "artifacts.sha256": true,
+    "source.sha256": true,
+    "compiler-binaries.sha256": true,
+    "runtime-libraries.sha256": true
+  },
+  "existing_output_rejected": true,
+  "original_candidate_unchanged": true,
+  "existing_output_error": "Build failed: [Errno 17] File exists: '/tmp/gb200-ucclep/isolated'",
+  "device_comparison": {
+    "_Z11k_uc_bgloadPKmPKiiimmiPViPyPjS5_j": {
+      "instruction_lines": 352,
+      "identical_to_reference": true
+    },
+    "_Z14k_uc_quiet_allPKm": {
+      "instruction_lines": 1264,
+      "identical_to_reference": true
+    },
+    "_Z12k_uc_msgratePKmiimmi": {
+      "instruction_lines": 288,
+      "identical_to_reference": true
+    },
+    "_Z8k_uc_rttPKmiPVmPmmmiiiS3_": {
+      "instruction_lines": 512,
+      "identical_to_reference": true
+    },
+    "_Z8k_uc_latPKmiiimiPm": {
+      "instruction_lines": 552,
+      "identical_to_reference": true
+    }
+  }
+}

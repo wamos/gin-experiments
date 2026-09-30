@@ -1,0 +1,12 @@
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[bench] GEOM producers_per_queue=1 queues=16 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=10000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=10000 warmup=100 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=128 mismatched=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15

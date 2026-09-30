@@ -1,0 +1,534 @@
+[
+  {
+    "cell": "results/gb200/20260913-ordering/excluded-interference/r02-ordering-o0p0-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "0",
+      "poll_order": "0",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": false
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o0p0-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "0",
+      "poll_order": "0",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o0p0-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "0",
+      "poll_order": "0",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o1p1-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "1",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o1p1-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "1",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o2p1-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "2",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o2p1-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "2",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o3p1-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "3",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o3p1-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "3",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o4p3-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "4",
+      "poll_order": "3",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o4p3-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "4",
+      "poll_order": "3",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o5p2-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "5",
+      "poll_order": "2",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o5p2-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "5",
+      "poll_order": "2",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o5p2d-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "5",
+      "poll_order": "2",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r01-ordering-o5p2d-gpu-lat",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "lat",
+      "sqloc": "gpu",
+      "db_order": "5",
+      "poll_order": "2",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r02-ordering-o2p1-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "2",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r02-ordering-o3p1-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "3",
+      "poll_order": "1",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r02-ordering-o4p3-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "4",
+      "poll_order": "3",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  },
+  {
+    "cell": "results/gb200/20260913-ordering/r02-ordering-o5p2-gpu-issue",
+    "raw_count": 5000,
+    "expected": {
+      "mode": "issue",
+      "sqloc": "gpu",
+      "db_order": "5",
+      "poll_order": "2",
+      "inline": "1",
+      "bytes": "8",
+      "transport": "rc",
+      "submitters": "1",
+      "uar": "nc",
+      "nic": "ibp3s0"
+    },
+    "raw_argument_mismatches": [],
+    "endpoint_topology": [
+      {
+        "rank": 1,
+        "line": "[mgda] host=cmp-gpu-001b rank=1 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      },
+      {
+        "rank": 0,
+        "line": "[mgda] host=cmp-gpu-001a rank=0 gpu=0008:01:00.0 nic=ibp3s0 0000:03:00.0 common=/sys/devices"
+      }
+    ],
+    "audit_valid": true
+  }
+]

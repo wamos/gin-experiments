@@ -1,0 +1,7 @@
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=0 effective_ms=20000
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[boost] mgda BOOST_DONE ms=20000 sms=132
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=512 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5

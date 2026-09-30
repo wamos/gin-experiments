@@ -1,0 +1,15 @@
+{
+  "time_ns": 1789341688944112128,
+  "original_cell_path": "r02-ordering-o0p0-gpu-issue",
+  "preserved_path": "excluded-interference/r02-ordering-o0p0-gpu-issue",
+  "original_files_sha256": {
+    "raw.log": "346b839e6b524aed5ba419788bd572636252d98e139596ff538e83bd9cf313f1",
+    "audit.json": "210df2086a624d8c92fcffba8cea48bbe588a2ba96d63388758312e2a1f3626f",
+    "result.json": "1ff2a731fc97f422e931db6c372d1fbae4690a86cc4df41bc8496c424cfc6dcd",
+    "before.json": "46b8f60003abf869382ea1db7309b2ee244a66bb092cd2664415a9210c19230c",
+    "command.json": "03112ea1a7f5e329c65215184c4fefc64586054a4a75b5abd376ed01200e967e",
+    "after.json": "93ac1717e99ef4d6f4f823eb9622af7098ff47e297e650ccc2508f4cd0b0bdf7"
+  },
+  "reason": "Peer GPU0 occupied in after snapshot. Its process may have started during measurement or later in the snapshot window; uncontended measurement cannot be established. Original valid=true is retained, supplemental audit rejects analysis. Conservatively exclude this run, without claiming its latency is wrong. The same planned repetition must be measured again after the peer becomes free.",
+  "original_results_modified": false
+}

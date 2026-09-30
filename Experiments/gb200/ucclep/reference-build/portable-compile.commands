@@ -1,0 +1,27 @@
+# proxy
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/proxy.cpp -o /tmp/gb200-ucclep-portable-check2/objects/proxy.o
+
+# rdma
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/rdma.cpp -o /tmp/gb200-ucclep-portable-check2/objects/rdma.o
+
+# common
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/common.cpp -o /tmp/gb200-ucclep-portable-check2/objects/common.o
+
+# uccl_proxy
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/uccl_proxy.cpp -o /tmp/gb200-ucclep-portable-check2/objects/uccl_proxy.o
+
+# fifo
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/fifo.cpp -o /tmp/gb200-ucclep-portable-check2/objects/fifo.o
+
+# cxi_transport
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/cxi_transport.cpp -o /tmp/gb200-ucclep-portable-check2/objects/cxi_transport.o
+
+# adaptive_sleeper
+/usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include -Wno-interference-size -Wno-unused-function -fPIC -pthread -c /tmp/gb200-ucclep-portable-check2/source/uccl/ep/src/adaptive_sleeper.cc -o /tmp/gb200-ucclep-portable-check2/objects/adaptive_sleeper.o
+
+# harness
+/usr/local/cuda-13.0/bin/nvcc -arch=sm_100 -ccbin /usr/bin/g++ -O3 -std=c++17 -DUSE_DMABUF -DkNumProxyThs=1 -DUCCL_BENCH_ISOLATED_BARRIERS -I/tmp/gb200-ucclep-portable-check2/source/uccl/ep/include -I/tmp/gb200-ucclep-portable-check2/source/uccl/include -I/usr/lib/aarch64-linux-gnu/openmpi/include -I/usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -I/usr/local/cuda-13.0/include --expt-relaxed-constexpr -Xcompiler '-pthread -Wno-interference-size' -c /tmp/gb200-ucclep-portable-check2/source/benchmark/Experiments/ucclep_bench.cu -o /tmp/gb200-ucclep-portable-check2/objects/ucclep_bench.o
+
+# link
+/usr/bin/g++ -o /tmp/gb200-ucclep-portable-check2/ucclep_bench_T1 /tmp/gb200-ucclep-portable-check2/objects/proxy.o /tmp/gb200-ucclep-portable-check2/objects/rdma.o /tmp/gb200-ucclep-portable-check2/objects/common.o /tmp/gb200-ucclep-portable-check2/objects/uccl_proxy.o /tmp/gb200-ucclep-portable-check2/objects/fifo.o /tmp/gb200-ucclep-portable-check2/objects/cxi_transport.o /tmp/gb200-ucclep-portable-check2/objects/adaptive_sleeper.o /tmp/gb200-ucclep-portable-check2/objects/ucclep_bench.o -L/usr/lib/aarch64-linux-gnu/openmpi/lib -lmpi -L/usr/local/cuda-13.0/lib64 -lcudart -lcuda -libverbs -lnuma -lpthread
+

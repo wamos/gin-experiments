@@ -1,0 +1,365 @@
+===== preflight: node test  Sun Sep 13 12:03:02 UTC 2026
+   ib_write_lat:  8       5000          1.30           2.89         1.34     	       1.34        	0.01   		1.41    		2.26   
+   ib_write_bw:  65536      2000             194.29             194.27 		     0.370549
+-- pf_old_rc16 (arm=pf_anchor pool=16 active=16 burst=0 warp=0 grid=16x256 rep=0) 12:03:10
+   mmps=257.4509 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na min/max=na/na sum/expect=na/na validate_bad=0 rc=0 5s wire=49.2B/msg err=0
+as07r2b27:2558086:2558086 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:875626:875626 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2558086:2558086 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pf_old_rc256 (arm=pf_anchor pool=256 active=256 burst=0 warp=0 grid=256x256 rep=0) 12:03:15
+   mmps=234.5887 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/256 idle_touched=na min/max=na/na sum/expect=na/na validate_bad=0 rc=0 6s wire=49.2B/msg err=0
+as07r2b28:876759:876759 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2559425:2559425 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:876759:876759 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pf_new_rc16 (arm=pf_anchor pool=16 active=16 burst=0 warp=0 grid=16x256 rep=0) 12:03:22
+   mmps=257.7329 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na min/max=na/na sum/expect=na/na validate_bad=0 rc=0 4s wire=49.2B/msg err=0
+as07r2b27:2560825:2560825 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:877915:877915 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2560825:2560825 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pf_old_rc16b (arm=pf_anchor pool=16 active=16 burst=0 warp=0 grid=16x256 rep=1) 12:03:28
+   mmps=257.5191 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na min/max=na/na sum/expect=na/na validate_bad=0 rc=0 4s wire=49.2B/msg err=0
+as07r2b27:2562165:2562165 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:879041:879041 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2562165:2562165 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+   preflight: rc16=na / na (ref 257.4) rc256=na (ref 234.2) newbin_rc16=257.7 err_delta_sum=0
+   PREFLIGHT OK
+===== pilot: submitter grid  Sun Sep 13 12:03:33 UTC 2026
+-- pl_a256_c1_p1 (arm=pilot pool=4096 active=256 burst=1 warp=1 grid=1x256 rep=1) 12:03:33
+   mmps=62.4517 handler=CPU_with_gdrcopy post_ms=32.711 drain_ms=0.082 touched=256/256 idle_touched=0 min/max=8096/8152 sum/expect=2073624/2073600 validate_bad=0 rc=0 15s wire=50.7B/msg err=0
+as07r2b27:2563511:2563511 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:880166:880166 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2563511:2563511 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a256_c2_p1 (arm=pilot pool=4096 active=256 burst=1 warp=1 grid=2x256 rep=1) 12:03:49
+   mmps=122.4166 handler=CPU_with_gdrcopy post_ms=33.315 drain_ms=0.144 touched=256/256 idle_touched=0 min/max=16192/16248 sum/expect=4147224/4147200 validate_bad=0 rc=0 15s wire=50.7B/msg err=0
+as07r2b28:881803:881803 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2565872:2565872 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:881803:881803 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a256_c4_p1 (arm=pilot pool=4096 active=256 burst=1 warp=1 grid=4x256 rep=1) 12:04:04
+   mmps=241.2082 handler=CPU_with_gdrcopy post_ms=33.836 drain_ms=0.127 touched=256/256 idle_touched=0 min/max=32384/32440 sum/expect=8294424/8294400 validate_bad=0 rc=0 14s wire=49.1B/msg err=0
+as07r2b27:2568299:2568299 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:883511:883511 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2568299:2568299 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a256_c8_p1 (arm=pilot pool=4096 active=256 burst=1 warp=1 grid=8x256 rep=1) 12:04:20
+   mmps=245.3308 handler=CPU_with_gdrcopy post_ms=65.839 drain_ms=0.944 touched=256/256 idle_touched=0 min/max=64800/64824 sum/expect=16588824/16588800 validate_bad=0 rc=0 15s wire=48.9B/msg err=0
+as07r2b27:2570665:2570665 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:885151:885151 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:885151:885151 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a256_c16_p1 (arm=pilot pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:04:36
+   mmps=245.5568 handler=CPU_with_gdrcopy post_ms=132.436 drain_ms=1.008 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:886787:886787 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2573025:2573025 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2573025:2573025 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a4096_c4_p1 (arm=pilot pool=4096 active=4096 burst=1 warp=1 grid=4x256 rep=1) 12:04:52
+   mmps=244.6179 handler=CPU_with_gdrcopy post_ms=31.117 drain_ms=2.372 touched=4096/4096 idle_touched=0 min/max=1984/2072 sum/expect=8294424/8294400 validate_bad=0 rc=0 15s wire=49.1B/msg err=0
+as07r2b27:2575387:2575387 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:888427:888427 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2575387:2575387 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- pl_a4096_c16_p1 (arm=pilot pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=1) 12:05:07
+   mmps=243.1224 handler=CPU_with_gdrcopy post_ms=119.387 drain_ms=15.392 touched=4096/4096 idle_touched=0 min/max=8096/8152 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2577817:2577817 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:890132:890132 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:890132:890132 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== sweep pass 1  Sun Sep 13 12:05:23 UTC 2026
+-- sw_a16_p1 (arm=sweep pool=4096 active=16 burst=1 warp=1 grid=16x256 rep=1) 12:05:23
+   mmps=129.7349 handler=CPU_with_gdrcopy post_ms=252.478 drain_ms=0.098 touched=16/16 idle_touched=0 min/max=2073600/2073624 sum/expect=33177624/33177600 validate_bad=0 rc=0 14s wire=48.7B/msg err=0
+as07r2b27:2580182:2580182 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:891772:891772 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2580182:2580182 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a64_p1 (arm=sweep pool=4096 active=64 burst=1 warp=1 grid=16x256 rep=1) 12:05:39
+   mmps=256.1494 handler=CPU_with_gdrcopy post_ms=127.781 drain_ms=0.145 touched=64/64 idle_touched=0 min/max=518400/518424 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:893408:893408 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2582542:2582542 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:893408:893408 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a256_p1 (arm=sweep pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:05:55
+   mmps=245.4654 handler=CPU_with_gdrcopy post_ms=132.575 drain_ms=0.919 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2584905:2584905 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:895047:895047 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2584905:2584905 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a512_p1 (arm=sweep pool=4096 active=512 burst=1 warp=1 grid=16x256 rep=1) 12:06:11
+   mmps=251.6930 handler=CPU_with_gdrcopy post_ms=128.209 drain_ms=1.982 touched=512/512 idle_touched=0 min/max=64800/64824 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:896755:896755 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2587333:2587333 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2587333:2587333 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1024_p1 (arm=sweep pool=4096 active=1024 burst=1 warp=1 grid=16x256 rep=1) 12:06:37
+   mmps=243.0839 handler=CPU_with_gdrcopy post_ms=131.162 drain_ms=3.640 touched=1024/1024 idle_touched=0 min/max=32384/32440 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:898391:898391 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2589696:2589696 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2589696:2589696 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1280_p1 (arm=sweep pool=4096 active=1280 burst=1 warp=1 grid=16x256 rep=1) 12:06:53
+   mmps=243.7238 handler=CPU_with_gdrcopy post_ms=129.650 drain_ms=4.797 touched=1280/1280 idle_touched=0 min/max=25920/25944 sum/expect=33177624/33177600 validate_bad=0 rc=0 14s wire=48.7B/msg err=0
+as07r2b28:900028:900028 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2592059:2592059 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:900028:900028 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1408_p1 (arm=sweep pool=4096 active=1408 burst=1 warp=1 grid=16x256 rep=1) 12:07:09
+   mmps=243.5890 handler=CPU_with_gdrcopy post_ms=129.377 drain_ms=5.145 touched=1408/1408 idle_touched=0 min/max=23552/23640 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:901731:901731 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2594487:2594487 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:901731:901731 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1536_p1 (arm=sweep pool=4096 active=1536 burst=1 warp=1 grid=16x256 rep=1) 12:07:25
+   mmps=243.2828 handler=CPU_with_gdrcopy post_ms=129.301 drain_ms=5.390 touched=1536/1536 idle_touched=0 min/max=21568/21656 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2596852:2596852 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:903370:903370 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2596852:2596852 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a2048_p1 (arm=sweep pool=4096 active=2048 burst=1 warp=1 grid=16x256 rep=1) 12:07:41
+   mmps=243.0222 handler=CPU_with_gdrcopy post_ms=126.620 drain_ms=8.216 touched=2048/2048 idle_touched=0 min/max=16192/16248 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.9B/msg err=0
+as07r2b27:2599213:2599213 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:905009:905009 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2599213:2599213 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a3072_p1 (arm=sweep pool=4096 active=3072 burst=1 warp=1 grid=16x256 rep=1) 12:08:39
+   mmps=244.6331 handler=CPU_with_gdrcopy post_ms=123.717 drain_ms=10.230 touched=3072/3072 idle_touched=0 min/max=10784/10872 sum/expect=33177624/33177600 validate_bad=0 rc=0 17s wire=48.7B/msg err=0
+as07r2b28:906719:906719 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2601647:2601647 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2601647:2601647 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a4096_p1 (arm=sweep pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=1) 12:08:59
+   mmps=243.3916 handler=CPU_with_gdrcopy post_ms=118.020 drain_ms=16.611 touched=4096/4096 idle_touched=0 min/max=8096/8152 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2604073:2604073 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:908423:908423 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2604073:2604073 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== sweep pass 2  Sun Sep 13 12:09:17 UTC 2026
+-- sw_a16_p2 (arm=sweep pool=4096 active=16 burst=1 warp=1 grid=16x256 rep=2) 12:09:17
+   mmps=128.8365 handler=CPU_with_gdrcopy post_ms=254.180 drain_ms=0.158 touched=16/16 idle_touched=0 min/max=2073600/2073624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2606436:2606436 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:910063:910063 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2606436:2606436 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a64_p2 (arm=sweep pool=4096 active=64 burst=1 warp=1 grid=16x256 rep=2) 12:09:33
+   mmps=256.3456 handler=CPU_with_gdrcopy post_ms=127.655 drain_ms=0.172 touched=64/64 idle_touched=0 min/max=518400/518424 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2608844:2608844 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:911746:911746 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2608844:2608844 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a256_p2 (arm=sweep pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=2) 12:09:49
+   mmps=245.4864 handler=CPU_with_gdrcopy post_ms=132.436 drain_ms=1.046 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2611208:2611208 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:913386:913386 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2611208:2611208 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a512_p2 (arm=sweep pool=4096 active=512 burst=1 warp=1 grid=16x256 rep=2) 12:10:05
+   mmps=249.6729 handler=CPU_with_gdrcopy post_ms=129.211 drain_ms=2.033 touched=512/512 idle_touched=0 min/max=64800/64824 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2613637:2613637 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:915091:915091 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2613637:2613637 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1024_p2 (arm=sweep pool=4096 active=1024 burst=1 warp=1 grid=16x256 rep=2) 12:10:21
+   mmps=243.1043 handler=CPU_with_gdrcopy post_ms=131.196 drain_ms=3.594 touched=1024/1024 idle_touched=0 min/max=32384/32440 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2616000:2616000 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:916732:916732 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:916732:916732 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1280_p2 (arm=sweep pool=4096 active=1280 burst=1 warp=1 grid=16x256 rep=2) 12:10:36
+   mmps=241.8896 handler=CPU_with_gdrcopy post_ms=130.459 drain_ms=5.008 touched=1280/1280 idle_touched=0 min/max=25920/25944 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2618362:2618362 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:918368:918368 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:918368:918368 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1408_p2 (arm=sweep pool=4096 active=1408 burst=1 warp=1 grid=16x256 rep=2) 12:10:52
+   mmps=242.4689 handler=CPU_with_gdrcopy post_ms=129.822 drain_ms=5.321 touched=1408/1408 idle_touched=0 min/max=23552/23640 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2620723:2620723 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:920005:920005 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2620723:2620723 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1536_p2 (arm=sweep pool=4096 active=1536 burst=1 warp=1 grid=16x256 rep=2) 12:11:08
+   mmps=243.5395 handler=CPU_with_gdrcopy post_ms=129.139 drain_ms=5.410 touched=1536/1536 idle_touched=0 min/max=21568/21656 sum/expect=33177624/33177600 validate_bad=0 rc=0 14s wire=48.7B/msg err=0
+as07r2b27:2623148:2623148 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:921707:921707 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:921707:921707 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a2048_p2 (arm=sweep pool=4096 active=2048 burst=1 warp=1 grid=16x256 rep=2) 12:11:24
+   mmps=243.0499 handler=CPU_with_gdrcopy post_ms=127.850 drain_ms=6.970 touched=2048/2048 idle_touched=0 min/max=16192/16248 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2625511:2625511 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:923348:923348 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2625511:2625511 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a3072_p2 (arm=sweep pool=4096 active=3072 burst=1 warp=1 grid=16x256 rep=2) 12:11:40
+   mmps=244.5444 handler=CPU_with_gdrcopy post_ms=122.729 drain_ms=11.267 touched=3072/3072 idle_touched=0 min/max=10784/10872 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2627871:2627871 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:924987:924987 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2627871:2627871 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a4096_p2 (arm=sweep pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=2) 12:11:56
+   mmps=243.2005 handler=CPU_with_gdrcopy post_ms=118.585 drain_ms=16.152 touched=4096/4096 idle_touched=0 min/max=8096/8152 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:926626:926626 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2630235:2630235 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2630235:2630235 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== sweep pass 3  Sun Sep 13 12:12:11 UTC 2026
+-- sw_a16_p3 (arm=sweep pool=4096 active=16 burst=1 warp=1 grid=16x256 rep=3) 12:12:11
+   mmps=129.2376 handler=CPU_with_gdrcopy post_ms=253.452 drain_ms=0.096 touched=16/16 idle_touched=0 min/max=2073600/2073624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2632663:2632663 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:928329:928329 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2632663:2632663 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a64_p3 (arm=sweep pool=4096 active=64 burst=1 warp=1 grid=16x256 rep=3) 12:12:27
+   mmps=256.0215 handler=CPU_with_gdrcopy post_ms=127.768 drain_ms=0.222 touched=64/64 idle_touched=0 min/max=518400/518424 sum/expect=33177624/33177600 validate_bad=0 rc=0 14s wire=48.7B/msg err=0
+as07r2b28:929968:929968 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2635030:2635030 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:929968:929968 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a256_p3 (arm=sweep pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=3) 12:12:43
+   mmps=245.5348 handler=CPU_with_gdrcopy post_ms=132.418 drain_ms=1.038 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:931603:931603 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2637388:2637388 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2637388:2637388 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a512_p3 (arm=sweep pool=4096 active=512 burst=1 warp=1 grid=16x256 rep=3) 12:12:59
+   mmps=250.9419 handler=CPU_with_gdrcopy post_ms=128.614 drain_ms=1.966 touched=512/512 idle_touched=0 min/max=64800/64824 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:933243:933243 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2639748:2639748 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2639748:2639748 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1024_p3 (arm=sweep pool=4096 active=1024 burst=1 warp=1 grid=16x256 rep=3) 12:13:15
+   mmps=242.7358 handler=CPU_with_gdrcopy post_ms=131.265 drain_ms=3.730 touched=1024/1024 idle_touched=0 min/max=32384/32440 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2642177:2642177 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:934948:934948 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:934948:934948 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1280_p3 (arm=sweep pool=4096 active=1280 burst=1 warp=1 grid=16x256 rep=3) 12:13:31
+   mmps=242.4528 handler=CPU_with_gdrcopy post_ms=130.212 drain_ms=4.940 touched=1280/1280 idle_touched=0 min/max=25920/25944 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:936585:936585 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2644538:2644538 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2644538:2644538 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1408_p3 (arm=sweep pool=4096 active=1408 burst=1 warp=1 grid=16x256 rep=3) 12:13:46
+   mmps=242.5497 handler=CPU_with_gdrcopy post_ms=129.879 drain_ms=5.220 touched=1408/1408 idle_touched=0 min/max=23552/23640 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2646899:2646899 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:938223:938223 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:938223:938223 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a1536_p3 (arm=sweep pool=4096 active=1536 burst=1 warp=1 grid=16x256 rep=3) 12:14:03
+   mmps=243.6905 handler=CPU_with_gdrcopy post_ms=128.895 drain_ms=5.570 touched=1536/1536 idle_touched=0 min/max=21568/21656 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2649264:2649264 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:939929:939929 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:939929:939929 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a2048_p3 (arm=sweep pool=4096 active=2048 burst=1 warp=1 grid=16x256 rep=3) 12:14:18
+   mmps=243.8596 handler=CPU_with_gdrcopy post_ms=126.570 drain_ms=7.802 touched=2048/2048 idle_touched=0 min/max=16192/16248 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2651690:2651690 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:941569:941569 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2651690:2651690 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a3072_p3 (arm=sweep pool=4096 active=3072 burst=1 warp=1 grid=16x256 rep=3) 12:14:34
+   mmps=243.3202 handler=CPU_with_gdrcopy post_ms=122.636 drain_ms=12.035 touched=3072/3072 idle_touched=0 min/max=10784/10872 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:943205:943205 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2654051:2654051 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2654051:2654051 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- sw_a4096_p3 (arm=sweep pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=3) 12:14:50
+   mmps=243.0254 handler=CPU_with_gdrcopy post_ms=120.006 drain_ms=14.828 touched=4096/4096 idle_touched=0 min/max=8096/8152 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2656413:2656413 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:944841:944841 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2656413:2656413 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== burst  Sun Sep 13 12:15:06 UTC 2026
+-- bu_a256_b16_p1 (arm=burst pool=4096 active=256 burst=16 warp=1 grid=16x256 rep=1) 12:15:06
+   mmps=245.4406 handler=CPU_with_gdrcopy post_ms=132.582 drain_ms=0.925 touched=256/256 idle_touched=0 min/max=129536/129688 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2658855:2658855 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:946551:946551 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2658855:2658855 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a1024_b16_p1 (arm=burst pool=4096 active=1024 burst=16 warp=1 grid=16x256 rep=1) 12:15:22
+   mmps=243.7570 handler=CPU_with_gdrcopy post_ms=131.144 drain_ms=3.285 touched=1024/1024 idle_touched=0 min/max=31744/32792 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2661219:2661219 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:948192:948192 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2661219:2661219 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a2048_b16_p1 (arm=burst pool=4096 active=2048 burst=16 warp=1 grid=16x256 rep=1) 12:15:38
+   mmps=244.3997 handler=CPU_with_gdrcopy post_ms=127.116 drain_ms=6.960 touched=2048/2048 idle_touched=0 min/max=15872/16920 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2663579:2663579 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:949828:949828 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2663579:2663579 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a4096_b16_p1 (arm=burst pool=4096 active=4096 burst=16 warp=1 grid=16x256 rep=1) 12:15:54
+   mmps=244.4179 handler=CPU_with_gdrcopy post_ms=120.979 drain_ms=13.086 touched=4096/4096 idle_touched=0 min/max=7680/8728 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2665941:2665941 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:951465:951465 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2665941:2665941 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a256_b256_p1 (arm=burst pool=4096 active=256 burst=256 warp=1 grid=16x256 rep=1) 12:16:10
+   mmps=247.3329 handler=CPU_with_gdrcopy post_ms=132.114 drain_ms=0.371 touched=256/256 idle_touched=0 min/max=124928/134296 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:953170:953170 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2668369:2668369 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:953170:953170 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a1024_b256_p1 (arm=burst pool=4096 active=1024 burst=256 warp=1 grid=16x256 rep=1) 12:16:26
+   mmps=248.4292 handler=CPU_with_gdrcopy post_ms=131.455 drain_ms=0.445 touched=1024/1024 idle_touched=0 min/max=26624/35992 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2670732:2670732 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:954808:954808 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2670732:2670732 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a2048_b256_p1 (arm=burst pool=4096 active=2048 burst=256 warp=1 grid=16x256 rep=1) 12:16:42
+   mmps=248.7392 handler=CPU_with_gdrcopy post_ms=131.348 drain_ms=0.389 touched=2048/2048 idle_touched=0 min/max=10240/19608 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2673095:2673095 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:956445:956445 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2673095:2673095 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- bu_a4096_b256_p1 (arm=burst pool=4096 active=4096 burst=256 warp=1 grid=16x256 rep=1) 12:16:58
+   mmps=248.5094 handler=CPU_with_gdrcopy post_ms=131.402 drain_ms=0.456 touched=4096/4096 idle_touched=0 min/max=2048/11416 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2675456:2675456 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:958083:958083 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2675456:2675456 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== allocated-but-idle  Sun Sep 13 12:17:14 UTC 2026
+-- id_pool256_a256_p1 (arm=idle pool=256 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:17:14
+   mmps=245.4860 handler=CPU_with_gdrcopy post_ms=132.535 drain_ms=0.947 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 5s wire=48.6B/msg err=0
+as07r2b27:2677884:2677884 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:959785:959785 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2677884:2677884 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- id_pool256_a256_p2 (arm=idle pool=256 active=256 burst=1 warp=1 grid=16x256 rep=2) 12:17:20
+   mmps=245.7816 handler=CPU_with_gdrcopy post_ms=132.335 drain_ms=0.986 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 5s wire=48.6B/msg err=0
+as07r2b28:960942:960942 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2679285:2679285 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:960942:960942 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- id_pool1024_a256_p1 (arm=idle pool=1024 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:17:26
+   mmps=245.6296 handler=CPU_with_gdrcopy post_ms=132.458 drain_ms=0.946 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 7s wire=48.6B/msg err=0
+as07r2b27:2680732:2680732 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:962145:962145 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2680732:2680732 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- id_pool1024_a256_p2 (arm=idle pool=1024 active=256 burst=1 warp=1 grid=16x256 rep=2) 12:17:34
+   mmps=245.7042 handler=CPU_with_gdrcopy post_ms=132.399 drain_ms=0.965 touched=256/256 idle_touched=0 min/max=129600/129624 sum/expect=33177624/33177600 validate_bad=0 rc=0 7s wire=48.7B/msg err=0
+as07r2b27:2682324:2682324 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:963396:963396 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2682324:2682324 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== second grid (4 CTAs)  Sun Sep 13 12:17:42 UTC 2026
+-- gr_c4_a256_p1 (arm=grid pool=4096 active=256 burst=1 warp=1 grid=4x256 rep=1) 12:17:42
+   mmps=241.3230 handler=CPU_with_gdrcopy post_ms=33.813 drain_ms=0.133 touched=256/256 idle_touched=0 min/max=32384/32440 sum/expect=8294424/8294400 validate_bad=0 rc=0 15s wire=49.2B/msg err=0
+as07r2b27:2683917:2683917 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:964647:964647 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2683917:2683917 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- gr_c4_a1024_p1 (arm=grid pool=4096 active=1024 burst=1 warp=1 grid=4x256 rep=1) 12:17:58
+   mmps=245.4129 handler=CPU_with_gdrcopy post_ms=33.150 drain_ms=0.231 touched=1024/1024 idle_touched=0 min/max=8096/8152 sum/expect=8294424/8294400 validate_bad=0 rc=0 15s wire=49.1B/msg err=0
+as07r2b27:2686280:2686280 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:966284:966284 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2686280:2686280 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- gr_c4_a2048_p1 (arm=grid pool=4096 active=2048 burst=1 warp=1 grid=4x256 rep=1) 12:18:14
+   mmps=246.7565 handler=CPU_with_gdrcopy post_ms=32.503 drain_ms=0.696 touched=2048/2048 idle_touched=0 min/max=4032/4088 sum/expect=8294424/8294400 validate_bad=0 rc=0 15s wire=49.1B/msg err=0
+as07r2b27:2688710:2688710 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:967989:967989 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2688710:2688710 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- gr_c4_a4096_p1 (arm=grid pool=4096 active=4096 burst=1 warp=1 grid=4x256 rep=1) 12:18:29
+   mmps=244.9522 handler=CPU_with_gdrcopy post_ms=31.354 drain_ms=2.089 touched=4096/4096 idle_touched=0 min/max=1984/2072 sum/expect=8294424/8294400 validate_bad=0 rc=0 15s wire=49.1B/msg err=0
+as07r2b27:2691075:2691075 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:969624:969624 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2691075:2691075 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== per-thread contrast (warp=0)  Sun Sep 13 12:18:45 UTC 2026
+-- th_a1024_p1 (arm=thread pool=4096 active=1024 burst=1 warp=0 grid=16x256 rep=1) 12:18:45
+   mmps=226.9924 handler=CPU_with_gdrcopy post_ms=141.366 drain_ms=2.991 touched=1024/1024 idle_touched=0 min/max=32400/32424 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2693436:2693436 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:971262:971262 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2693436:2693436 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- th_a1024_p2 (arm=thread pool=4096 active=1024 burst=1 warp=0 grid=16x256 rep=2) 12:19:01
+   mmps=229.1804 handler=CPU_with_gdrcopy post_ms=140.640 drain_ms=2.339 touched=1024/1024 idle_touched=0 min/max=32400/32424 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b28:972916:972916 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2695798:2695798 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2695798:2695798 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- th_a2048_p1 (arm=thread pool=4096 active=2048 burst=1 warp=0 grid=16x256 rep=1) 12:19:21
+   mmps=228.7414 handler=CPU_with_gdrcopy post_ms=135.420 drain_ms=7.833 touched=2048/2048 idle_touched=0 min/max=16200/16224 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2698226:2698226 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:974604:974604 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2698226:2698226 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- th_a2048_p2 (arm=thread pool=4096 active=2048 burst=1 warp=0 grid=16x256 rep=2) 12:19:41
+   mmps=228.8293 handler=CPU_with_gdrcopy post_ms=135.374 drain_ms=7.824 touched=2048/2048 idle_touched=0 min/max=16200/16224 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2700589:2700589 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:976243:976243 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2700589:2700589 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- th_a4096_p1 (arm=thread pool=4096 active=4096 burst=1 warp=0 grid=16x256 rep=1) 12:19:59
+   mmps=229.5607 handler=CPU_with_gdrcopy post_ms=127.785 drain_ms=14.957 touched=4096/4096 idle_touched=0 min/max=8100/8124 sum/expect=33177624/33177600 validate_bad=0 rc=0 18s wire=48.7B/msg err=0
+as07r2b27:2703021:2703021 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:977882:977882 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2703021:2703021 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- th_a4096_p2 (arm=thread pool=4096 active=4096 burst=1 warp=0 grid=16x256 rep=2) 12:20:21
+   mmps=228.9975 handler=CPU_with_gdrcopy post_ms=127.707 drain_ms=15.387 touched=4096/4096 idle_touched=0 min/max=8100/8124 sum/expect=33177624/33177600 validate_bad=0 rc=0 15s wire=48.7B/msg err=0
+as07r2b27:2705383:2705383 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:979588:979588 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2705383:2705383 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== duration  Sun Sep 13 12:20:39 UTC 2026
+-- du_a256_i2000_p1 (arm=dur pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:20:39
+   mmps=244.7341 handler=CPU_with_gdrcopy post_ms=32.526 drain_ms=0.947 touched=256/256 idle_touched=0 min/max=33600/33624 sum/expect=8601624/8601600 validate_bad=0 rc=0 15s wire=50.9B/msg err=0
+as07r2b27:2707744:2707744 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:981225:981225 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2707744:2707744 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- du_a256_i32000_p1 (arm=dur pool=4096 active=256 burst=1 warp=1 grid=16x256 rep=1) 12:20:55
+   mmps=245.7768 handler=CPU_with_gdrcopy post_ms=532.270 drain_ms=1.026 touched=256/256 idle_touched=0 min/max=513600/513624 sum/expect=131481624/131481600 validate_bad=0 rc=0 16s wire=48.2B/msg err=0
+as07r2b27:2710106:2710106 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:982865:982865 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2710106:2710106 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- du_a4096_i2000_p1 (arm=dur pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=1) 12:21:11
+   mmps=240.4673 handler=CPU_with_gdrcopy post_ms=19.130 drain_ms=14.937 touched=4096/4096 idle_touched=0 min/max=2080/2168 sum/expect=8601624/8601600 validate_bad=0 rc=0 15s wire=50.9B/msg err=0
+as07r2b27:2712535:2712535 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:984570:984570 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2712535:2712535 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+-- du_a4096_i32000_p1 (arm=dur pool=4096 active=4096 burst=1 warp=1 grid=16x256 rep=1) 12:21:27
+   mmps=244.7296 handler=CPU_with_gdrcopy post_ms=519.873 drain_ms=15.706 touched=4096/4096 idle_touched=0 min/max=32096/32152 sum/expect=131481624/131481600 validate_bad=0 rc=0 15s wire=48.2B/msg err=0
+as07r2b27:2714897:2714897 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b28:986213:986213 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as07r2b27:2714897:2714897 [0] /home/user/Code/nvshmem/src/host/team/team_internal.cpp:759 NVSHMEM WARN Skipping NVLINK SHARP resource initialized for team ID: 1
+===== k1 done -> /home/user/Code/Dissecting-IBGDA-Experiments/results/knee_review/k1w_45817002  Sun Sep 13 12:22:01 UTC 2026

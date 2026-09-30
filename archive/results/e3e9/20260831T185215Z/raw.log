@@ -1,0 +1,149 @@
+NOTE: 16x256 dbagg cell excluded: aggregation + credit check livelocks (unrung WQEs)
+### rep=1 gdaki plain_ctx1_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 1 --threads 8 --contexts 1 --disc 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### rep=1 gdaki dbagg_ctx1_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 1 --threads 8 --contexts 1 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=64 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### rep=1 gdaki plain_ctx2_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 2 --threads 8 --contexts 2 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=128 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+### rep=1 gdaki dbagg_ctx2_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 2 --threads 8 --contexts 2 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=128 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+### rep=1 gdaki plain_ctx4_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 4 --threads 8 --contexts 4 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=256 mismatched=0
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+### rep=1 gdaki dbagg_ctx4_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 4 --threads 8 --contexts 4 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=256 mismatched=0
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+### rep=1 gdaki plain_ctx8_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 8 --threads 8 --contexts 8 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=8 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=8 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=512 mismatched=0
+[gin_bench] contexts=8 probe_ctx=7 nctx_bg=7
+### rep=1 gdaki dbagg_ctx8_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 8 --threads 8 --contexts 8 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=8 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=8 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=512 mismatched=0
+[gin_bench] contexts=8 probe_ctx=7 nctx_bg=7
+### rep=1 gdaki plain_ctx16_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 16 --threads 8 --contexts 16 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=1024 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### rep=1 gdaki dbagg_ctx16_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 16 --threads 8 --contexts 16 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=1024 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### rep=1 gdaki plain_ctx32_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 32 --threads 8 --contexts 32 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=32 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=32 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=2048 mismatched=0
+[gin_bench] contexts=32 probe_ctx=31 nctx_bg=31
+### rep=1 gdaki dbagg_ctx32_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 32 --threads 8 --contexts 32 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=32 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=32 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=2048 mismatched=0
+[gin_bench] contexts=32 probe_ctx=31 nctx_bg=31
+### rep=1 gdaki plain_ctx64_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 64 --threads 8 --contexts 64 --disc 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=64 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=64 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] contexts=64 probe_ctx=63 nctx_bg=63
+### rep=1 gdaki dbagg_ctx64_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 64 --threads 8 --contexts 64 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=64 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=64 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] contexts=64 probe_ctx=63 nctx_bg=63
+### rep=1 gdaki plain_ctx128_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 128 --threads 8 --contexts 128 --disc 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=128 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=128 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=8192 mismatched=0
+[gin_bench] contexts=128 probe_ctx=127 nctx_bg=127
+### rep=1 gdaki dbagg_ctx128_t8 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 128 --threads 8 --contexts 128 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=128 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=128 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=8192 mismatched=0
+[gin_bench] contexts=128 probe_ctx=127 nctx_bg=127
+### rep=1 gdaki dbagg_ctx16_t1 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 16 --threads 1 --contexts 16 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=128 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### rep=1 gdaki dbagg_ctx16_t32 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 16 --threads 32 --contexts 16 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### rep=1 gdaki dbagg_ctx16_t64 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 4000 --ctas 16 --threads 64 --contexts 16 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=8192 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### rep=1 gdaki dbagg_payload512 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 512 --iters 1000 --ctas 64 --threads 8 --contexts 64 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=64 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=64 ginConnectionCount=1
+[gin_bench] contexts=64 probe_ctx=63 nctx_bg=63
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=262144 mismatched=0
+### rep=1 gdaki dbagg_payload4096 NCCL_GIN_TYPE=3 OMPI_MCA_coll_hcoll_enable=0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 4096 --iters 1000 --ctas 64 --threads 8 --contexts 64 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=64 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=64 ginConnectionCount=1
+[gin_bench] contexts=64 probe_ctx=63 nctx_bg=63
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=2097152 mismatched=0
+NOTE: ctx256 point measured on kolyoz59-60 (pair effect applies); ctx128 on same pair measured 244.2 M earlier

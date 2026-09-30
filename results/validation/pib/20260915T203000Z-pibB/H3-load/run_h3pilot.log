@@ -1,0 +1,14 @@
+== h3 pair=kolyoz41,kolyoz59 reps=1 legs=h3pilot h3delay -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/validation/pib/20260915T203000Z-pibB/H3-load
+===== REP 1/1 23:00:00 =====
+== c70 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p1000 latload b=8 bg=64 23:00:00
+== c71 r1 h3pilot mproxy T4_R32_B16_bg31_other_p1000 latload b=8 bg=64 23:00:10
+== c72 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p10000 latload b=8 bg=64 23:00:17
+== c73 r1 h3pilot mproxy T4_R32_B16_bg31_other_p10000 latload b=8 bg=64 23:00:27
+== c74 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p100000 latload b=8 bg=64 23:00:34
+== c75 r1 h3pilot mproxy T4_R32_B16_bg31_other_p100000 latload b=8 bg=64 23:00:44
+== c76 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p1000000 latload b=8 bg=64 23:00:51
+== c77 r1 h3pilot mproxy T4_R32_B16_bg31_other_p1000000 latload b=8 bg=64 23:01:01
+== c78 r1 h3delay gdaki ctx65_pool64_gpu_probe64_d50u latload b=8 bg=16 23:01:08
+== c79 r1 h3delay mproxy T4_R32_B16_bg31_other_d50u latload b=8 bg=16 23:01:18
+===== h3 done 23:01:25 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/validation/pib/20260915T203000Z-pibB/H3-load
+-- cells: 79 total, 0 invalid/empty

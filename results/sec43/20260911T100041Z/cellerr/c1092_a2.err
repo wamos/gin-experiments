@@ -1,0 +1,7 @@
+srun: forcing job termination
+srun: got SIGCONT
+srun: StepId=1554337.9658 aborted before step completely launched.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.9658 ON kolyoz58 CANCELLED AT 2026-09-11T17:30:41 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed

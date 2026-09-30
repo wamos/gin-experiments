@@ -1,0 +1,20 @@
+== sec43 pair=kolyoz58,kolyoz59 reps=1 legs=series -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/ibrcdiag2_20260914T205049Z
+===== REP 1/1 20:50:55 =====
+== c1 r1 ser ibrc default_l1 msgrate b=8 bg=0 20:50:55
+== c2 r1 ser ibrc nobf_l1 msgrate b=8 bg=0 20:51:04
+== c3 r1 ser ibrc default_l2 msgrate b=8 bg=0 20:52:47
+== c4 r1 ser ibrc nobf_l2 msgrate b=8 bg=0 20:52:57
+== c5 r1 ser ibrc default_l3 msgrate b=8 bg=0 20:53:06
+== c6 r1 ser ibrc nobf_l3 msgrate b=8 bg=0 20:53:15
+== c7 r1 ser ibrc default_l4 msgrate b=8 bg=0 20:53:24
+== c8 r1 ser ibrc nobf_l4 msgrate b=8 bg=0 20:53:33
+== c9 r1 ser ibrc default_l5 msgrate b=8 bg=0 20:53:42
+== c10 r1 ser ibrc nobf_l5 msgrate b=8 bg=0 20:53:51
+== c11 r1 ser ibrc default_l6 msgrate b=8 bg=0 20:54:00
+== c12 r1 ser ibrc nobf_l6 msgrate b=8 bg=0 20:54:09
+== c13 r1 ser ibrc default_l7 msgrate b=8 bg=0 20:54:18
+== c14 r1 ser ibrc nobf_l7 msgrate b=8 bg=0 20:54:27
+== c15 r1 ser ibrc default_l8 msgrate b=8 bg=0 20:56:10
+== c16 r1 ser ibrc nobf_l8 msgrate b=8 bg=0 20:56:20
+===== sec43 done 20:56:29 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/ibrcdiag2_20260914T205049Z
+-- cells: 16 total, 0 invalid/empty

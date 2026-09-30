@@ -1,0 +1,22 @@
+{
+  "_Z11k_uc_bgloadPKmPKiiimmiPViPyPjS5_j": {
+    "instruction_lines": 352,
+    "identical_to_unisolated": true
+  },
+  "_Z14k_uc_quiet_allPKm": {
+    "instruction_lines": 1264,
+    "identical_to_unisolated": true
+  },
+  "_Z12k_uc_msgratePKmiimmi": {
+    "instruction_lines": 288,
+    "identical_to_unisolated": true
+  },
+  "_Z8k_uc_rttPKmiPVmPmmmiiiS3_": {
+    "instruction_lines": 512,
+    "identical_to_unisolated": true
+  },
+  "_Z8k_uc_latPKmiiimiPm": {
+    "instruction_lines": 552,
+    "identical_to_unisolated": true
+  }
+}

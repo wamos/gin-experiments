@@ -1,0 +1,2 @@
+seam2_gin231_inst_O3 md5 796327273d1e: 90 kernels parsed, 6 expected, 0 FAIL, 0 PASS-DIFF
+TOTAL: 6 kernels, 6 gate rows, 0 FAIL

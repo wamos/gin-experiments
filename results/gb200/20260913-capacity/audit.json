@@ -1,0 +1,268 @@
+{
+  "audit_passed": 36,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "results/gb200/20260913-capacity",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-gin-type2-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-gin-type2-T4",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-gin-type3-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-ibgda",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T1R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T1R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T2R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T2R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T4R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T4R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T8R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r01-capacity-proxy-T8R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-gin-type2-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-gin-type2-T4",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-gin-type3-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-ibgda",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T1R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T1R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T2R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T2R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T4R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T4R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T8R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r02-capacity-proxy-T8R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-gin-type2-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-gin-type2-T4",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-gin-type3-T1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-ibgda",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T1R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T1R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T2R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T2R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T4R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T4R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T8R32B1",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-capacity/r03-capacity-proxy-T8R32B16",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 36,
+  "eligible_for_analysis": 36,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "results/gb200/20260913-capacity/manifest.json",
+    "sha256": "2183677bd2677d4139f5b2ed75b6a7b5124fdf8ea6910b71823ed28cf1b3d68e"
+  }
+}

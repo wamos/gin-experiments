@@ -1,0 +1,19 @@
+sec62b -- what each knob is worth
+p50 us, median over repeats; (+) slower, (-) faster.
+
+knobs:  pl = plain descriptor store (no system release)
+        id = inline descriptor (payload in the descriptor, no source fence)
+        cc = cached `consumed` (no PCIe read per push)
+        cg = completion in GPU memory via GDRCopy (no PCIe read per poll)
+        sp = single-producer slot counter (no atomicAdd)
+
+== added one at a time to the shipped proxy ==
+                                                            issue        put+compl              rtt
+shipped                                                       nan              nan              nan
+
+== knocked out one at a time from the four-knob floor ==
+                                                            issue        put+compl              rtt
+
+== the whole 16-cell cross (+ the two single-producer cells) ==
+variant                               issue          put+compl     wait                rtt
+ref                          2.14 +-0.03 n3     7.71 +-0.10 n3     5.57    14.82 +-0.22 n3

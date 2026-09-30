@@ -1,0 +1,55 @@
+[1,1]<stderr>:[gb200-rank] {"binary": "/tmp/dissecting-gin-gb200/bin/ucclep_bench_T1", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin", "UCCL_ATOMICS_USE_HOST_MEMORY": "1", "UCCL_IB_HCA": "ibp3s0", "UCCL_SOCKET_IFNAME": "bond1"}, "host": "cmp-gpu-001b", "rank": "1", "sha256": "6c65e07bcd58fa6203823e87c2f1e2f74559f3804764373342289273eb5efbe7"}
+[1,0]<stderr>:[gb200-rank] {"binary": "/tmp/dissecting-gin-gb200/bin/ucclep_bench_T1", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin", "UCCL_ATOMICS_USE_HOST_MEMORY": "1", "UCCL_IB_HCA": "ibp3s0", "UCCL_SOCKET_IFNAME": "bond1"}, "host": "cmp-gpu-001a", "rank": "0", "sha256": "6c65e07bcd58fa6203823e87c2f1e2f74559f3804764373342289273eb5efbe7"}
+[1,0]<stderr>:[bench] PROTO rtt=polling-word
+[1,0]<stderr>:[bench] GEOM producers_per_queue=1 queues=0 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[1,0]<stderr>:[bench] IPC local_barrier_namespace=per-process-pid pid=1262072 cleanup=owned-only
+[1,1]<stderr>:[bench] IPC local_barrier_namespace=per-process-pid pid=455598 cleanup=owned-only
+[1,1]<stdout>:[RDMA] Selected NIC ibp3s0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+[1,0]<stdout>:[RDMA] Selected NIC ibp3s0 (index 0) for affinity rank 0, CUDA device 0, NUMA node 0
+[1,1]<stderr>:[RDMA] DMA-BUF: gpu_buf=0xee2a9dc00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[1,0]<stderr>:[RDMA] DMA-BUF: gpu_buf=0xf46fbdc00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[1,1]<stderr>:[RDMA] Registered GPU memory via DMA-BUF (addr=0xee2a9dc00000, len=2097152, rkey=0x1819d9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[1,1]<stdout>:Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+[1,1]<stdout>:Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+[1,0]<stderr>:[RDMA] Registered GPU memory via DMA-BUF (addr=0xf46fbdc00000, len=2097152, rkey=0x1814d3) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[1,0]<stdout>:Pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+[1,0]<stdout>:Local CPU thread pinned to NUMA node 0, thread_idx: 0, local_rank: 0, running on CPU 0.
+[1,1]<stderr>:[Proxy] Registered atomic_buffer_ptr MR: addr=0xee2a60081000, len=81960, rkey=0x149859
+[1,0]<stderr>:[Proxy] Registered atomic_buffer_ptr MR: addr=0xf46f80081000, len=81960, rkey=0x124602
+[1,1]<stderr>:[create_per_thread_qp] Populated atomic buffer info: addr=0xee2a60081000, len=81960, rkey=0x149859
+[1,0]<stderr>:[create_per_thread_qp] Populated atomic buffer info: addr=0xf46f80081000, len=81960, rkey=0x124602
+[1,1]<stdout>:QP modified to INIT state
+[1,0]<stdout>:QP modified to INIT state
+[1,0]<stdout>:InfiniBand detected
+[1,0]<stdout>:Remote LID: 0x67, QPN: 23831, PSN: 0
+[1,0]<stdout>:Verifying port state:
+[1,0]<stdout>:  link_layer: InfiniBand
+[1,0]<stdout>:  port_state: ACTIVE
+[1,0]<stdout>:  max_mtu: 5
+[1,0]<stdout>:  active_mtu: 5
+[1,0]<stdout>:  lid: 0x69
+[1,1]<stdout>:InfiniBand detected
+[1,1]<stdout>:Remote LID: 0x69, QPN: 83668, PSN: 0
+[1,1]<stdout>:Verifying port state:
+[1,1]<stdout>:  link_layer: InfiniBand
+[1,1]<stdout>:  port_state: ACTIVE
+[1,1]<stdout>:  max_mtu: 5
+[1,1]<stdout>:  active_mtu: 5
+[1,1]<stdout>:  lid: 0x67
+[1,0]<stdout>:QP modified to RTR state
+[1,1]<stdout>:QP modified to RTR state
+[1,0]<stdout>:ACK-QP modified to RTR state
+[1,1]<stdout>:ACK-QP modified to RTR state
+[1,0]<stdout>:QP modified to RTS state
+[1,1]<stdout>:QP modified to RTS state
+[1,0]<stderr>:[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x1819d9)
+[1,0]<stderr>:[Proxy] Remote atomic buffer info for peer 1: addr=0xee2a60081000, len=81960, rkey=0x149859
+[1,0]<stdout>:ACK-QP modified to RTS state
+[1,1]<stderr>:[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x1814d3)
+[1,1]<stderr>:[Proxy] Remote atomic buffer info for peer 0: addr=0xf46f80081000, len=81960, rkey=0x124602
+[1,1]<stdout>:ACK-QP modified to RTS state
+[1,0]<stderr>:[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=1262079 allowed=0
+[1,1]<stderr>:[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=455603 allowed=0
+[1,1]<stderr>:[ucclep] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[1,0]<stdout>:mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,bg_win_mmps,bg_peer_win_mmps,producers_per_queue,queues,queue_slots
+[1,0]<stdout>:ucclep_issue,cmp-gpu-001a,ucclep_T1_C8,8,1,1,5000,5000,32.3831,0.1544,0.0012,1408,1408,0,2062.1,1376,1376,1408,1408,1568,1396.6,0,0,0.0000,0.0000,0.0000,1,0,2048

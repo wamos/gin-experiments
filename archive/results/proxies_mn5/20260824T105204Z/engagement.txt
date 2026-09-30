@@ -1,0 +1,2 @@
+     38 /home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4011 NIC handler will be CPU with gdrcopy backend.
+     38 /home/user/Code/nvshmem/src/modules/transport/ibgda/ibgda.cpp 4013 NIC handler will be CPU with host memory backend.

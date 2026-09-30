@@ -1,0 +1,20 @@
+[fabriclib r0] START mode=rtt pid=1297796
+[fabriclib r1] START mode=rtt pid=2441720
+[fabriclib r0] SYNC tcp kolyoz41:47311 ok
+[fabriclib r1] SYNC tcp kolyoz41:47311 ok
+[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r1] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r1] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r0] CUDA buf=0x1502f8000000 size=67108864
+[fabriclib r1] CUDA buf=0x1515ac000000 size=67108864
+[fabriclib r0] MR registered; exchanging descriptor
+[fabriclib r1] MR registered; exchanging descriptor
+[fabriclib r0] MR local_ptr=0x1502f8000000 peer_ptr=0x1515ac000000 peer_domains=1
+[fabriclib r0] PROTO compl=atomic notify=callback rtt=write_imm/imm-callback-thread
+[fabriclib r1] MR local_ptr=0x1515ac000000 peer_ptr=0x1502f8000000 peer_domains=1
+[fabriclib r1] PROTO compl=atomic notify=callback rtt=write_imm/imm-callback-thread
+[fabriclib r0] IMMCOUNT req=0 resp=5500 expected=5500
+[fabriclib r1] IMMCOUNT req=5500 resp=0 expected=5500
+[fabriclib r0] VALIDATE mode=rtt pe=0 checked=8 mismatched=0
+[fabriclib r1] VALIDATE mode=rtt pe=1 checked=8 mismatched=0

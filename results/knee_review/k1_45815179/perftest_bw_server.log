@@ -1,0 +1,26 @@
+Disabling dynamic polling
+
+************************************
+* Waiting for client to connect... *
+************************************
+---------------------------------------------------------------------------------------
+                    RDMA_Write BW Test
+ Dual-port       : OFF		Device         : mlx5_0
+ Number of qps   : 1		Transport type : IB
+ Connection type : RC		Using SRQ      : OFF
+ PCIe relax order: ON		Lock-free      : OFF
+ ibv_wr* API     : ON		Using Enhanced Reorder      : OFF
+ CQ Moderation   : 1
+ CQE Poll Batch  : 16
+ Mtu             : 4096[B]
+ Link type       : IB
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0x2511 QPN 0xb9a3 PSN 0x27ed7e RKey 0x005400 VAddr 0x007f6c02f8c000
+ remote address: LID 0x2291 QPN 0xb19f PSN 0x8a83e RKey 0x004500 VAddr 0x007fb7e0ad2000
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 65536      2000             194.26             194.25 		     0.370507
+---------------------------------------------------------------------------------------

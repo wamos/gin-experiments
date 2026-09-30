@@ -1,0 +1,15 @@
+[hostknee] VALIDATE pe=1 checked=64 mismatched=0
+[hostknee] VALIDATE pe=1 checked=64 mismatched=0
+[hostknee] VALIDATE pe=1 checked=128 mismatched=0
+[hostknee] VALIDATE pe=1 checked=128 mismatched=0
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[hostknee] VALIDATE pe=1 checked=256 mismatched=0
+[hostknee] VALIDATE pe=1 checked=512 mismatched=0
+[hostknee] VALIDATE pe=1 checked=512 mismatched=0
+srun: forcing job termination
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1517099.53 ON kolyoz23 CANCELLED AT 2026-08-24T12:05:16 ***
+srun: error: kolyoz23: task 0: Killed
+srun: error: kolyoz58: task 1: Killed

@@ -1,0 +1,4 @@
+mlx5_0: xmit=221004493546739 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0
+mlx5_1: xmit=131315909171744 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0
+mlx5_4: xmit=146104883544765 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0
+mlx5_5: xmit=152368946879755 out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=0

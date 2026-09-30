@@ -1,0 +1,108 @@
+### cell=1 rep=1 minigda/o2p1/inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=2 rep=1 minigda/o2p1/inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=3 rep=1 minigda/o5p2/inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=4 rep=1 minigda/o5p2/inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+[mgda] sm_mhz=1980.0
+### cell=5 rep=1 minigda/o2p1/rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode rtt --iters 5000 --warmup 1000 --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1980.0
+### cell=6 rep=1 minigda/o2p1/rtt_d50u | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode rtt --iters 5000 --warmup 1000 --resp-delay-ns 50000 --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1980.0
+### cell=7 rep=1 minigda/o5p2/rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode rtt --iters 5000 --warmup 1000 --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1980.0
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+### cell=8 rep=1 minigda/o5p2/rtt_d50u | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode rtt --iters 5000 --warmup 1000 --resp-delay-ns 50000 --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=50000
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=50000
+[mgda] sm_mhz=1980.0
+### cell=9 rep=1 minigda/o2p1/xswitch_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev mlx5_4
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=10 rep=1 minigda/o2p1/xswitch_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev mlx5_4
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=11 rep=1 minigda/o2p1/xswitch_rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode rtt --iters 5000 --warmup 1000 --dev mlx5_4
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1980.0
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+### cell=12 rep=1 minigda/o2p1/swap_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --roles swap --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.5
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=13 rep=1 minigda/o2p1/swap_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --roles swap --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=14 rep=1 minigda/o2p1/swap_rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o2p1 --mode rtt --iters 5000 --warmup 1000 --roles swap --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.8
+### cell=15 rep=1 minigda/o5p2/xswitch_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev mlx5_4
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=16 rep=1 minigda/o5p2/xswitch_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --dev mlx5_4
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=17 rep=1 minigda/o5p2/xswitch_rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode rtt --iters 5000 --warmup 1000 --dev mlx5_4
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0 common=/sys/devices
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1980.0
+### cell=18 rep=1 minigda/o5p2/swap_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode issue --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --roles swap --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=19 rep=1 minigda/o5p2/swap_inline8 | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode lat --bytes 8 --inline on --iters 20000 --warmup 1000 --stamp on --roles swap --dev auto
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=lat stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+### cell=20 rep=1 minigda/o5p2/swap_rtt | /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/Experiments/mgda_bench_o5p2 --mode rtt --iters 5000 --warmup 1000 --roles swap --dev auto
+[mgda] host=kolyoz41 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] RTT host=kolyoz59 rank=1 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] RTT host=kolyoz41 rank=0 flag=6000 expect=6000 err=0 resp_delay_ns=0
+[mgda] sm_mhz=1979.7

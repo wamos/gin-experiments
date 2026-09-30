@@ -1,0 +1,10 @@
+sec62b -- hygiene
+
+== cross-switch cells, wire bracket on the HCA they actually used ==
+
+== cross-switch latency (mlx5_4, the NIC on the other socket) ==
+
+== p_lat validator (ibgda_bench_372b, rebuilt with the fix) ==
+
+== host-only ib_write_lat -s 8 (no GPU in the path) ==
+  hostlat.txt absent

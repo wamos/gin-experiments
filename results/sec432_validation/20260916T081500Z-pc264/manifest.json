@@ -1,0 +1,28 @@
+{
+  "stamp": "20260916T081500Z-pc264",
+  "campaign": "sec432 producer/consumer (R1)",
+  "date_utc": "2026-09-16",
+  "jobid": 1561452,
+  "init": "kolyoz59",
+  "target": "kolyoz58",
+  "gpu": "NVIDIA H200",
+  "legs": [
+    "mgda_lean_O3",
+    "372r_lean_O3",
+    "372i_lean_O3"
+  ],
+  "passes": 3,
+  "seam_args": "--seam-grid 200 --seam-tpb 256 --seam-iters 15 --seam-rounds 60000 --seam-warm-min 10 --seam-pc 1 --seam-pc-nev 4,16",
+  "binaries_md5": {
+    "seam2_372r_lean_O3": "4b796350d261238f01e6e2d35bfe5edb",
+    "seam2_mgda_lean_O3": "a64be12bbaf390012ed14adf482fdef2",
+    "seam2_372i_lean_O3": "87ddd85fc4b2a0fe9d41c13bb108a74d"
+  },
+  "git": "63e022a9",
+  "attempts": 10,
+  "valid": 9,
+  "rows": 72,
+  "hash_match_failures": 0,
+  "diagnosis_stamp": "20260916T074500Z-pcdiag2",
+  "supersedes": "the pc leg of 20260914T102042Z (NVSHMEM legs deadlocked at grid 528)"
+}

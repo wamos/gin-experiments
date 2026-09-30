@@ -1,0 +1,3 @@
+cell,when,host,ibdev,xmit_pkts,rcv_pkts,xmit_data
+1,pre,kolyoz58,mlx5_0,1288447067,2382309543,158860159134
+1,pre,kolyoz59,mlx5_0,2387284314,1280123962,186778317953

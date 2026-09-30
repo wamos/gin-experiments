@@ -1,0 +1,583 @@
+{
+  "audit_passed": 81,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "results/gb200/20260913-oneop-default",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gdaki-inline-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gdaki-inline-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gdaki-inline-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gdaki-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gdaki-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gin-proxy-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gin-proxy-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-gin-proxy-pointer-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-mgda-off-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-mgda-off-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-mgda-on-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-mgda-on-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-mgda-on-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-ibrc-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-ibrc-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-ibrc-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-internal-internal_cost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-internal-internal_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-public-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-public-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-nv-public-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-base-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-base-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-tuned-hostack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r01-proxy-tuned-hostack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gdaki-inline-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gdaki-inline-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gdaki-inline-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gdaki-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gdaki-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gin-proxy-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gin-proxy-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-gin-proxy-pointer-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-mgda-off-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-mgda-off-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-mgda-on-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-mgda-on-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-mgda-on-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-ibrc-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-ibrc-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-ibrc-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-internal-internal_cost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-internal-internal_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-public-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-public-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-nv-public-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-base-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-base-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-tuned-hostack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r02-proxy-tuned-hostack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gdaki-inline-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gdaki-inline-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gdaki-inline-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gdaki-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gdaki-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gin-proxy-pointer-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gin-proxy-pointer-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-gin-proxy-pointer-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-mgda-off-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-mgda-off-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-mgda-on-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-mgda-on-lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-mgda-on-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-ibrc-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-ibrc-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-ibrc-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-internal-internal_cost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-internal-internal_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-public-put_lat",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-public-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-nv-public-wqecost",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-base-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-base-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-tuned-hostack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-oneop-default/r03-proxy-tuned-hostack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 81,
+  "eligible_for_analysis": 81,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "explicit_fallback",
+    "path": "results/gb200/20260913-build-final/stage-manifest.json",
+    "sha256": "15c3ad1ca2b4770c8bd7b5e6f0db5703ba18516fb15af1143fc33dfd73786e97"
+  }
+}

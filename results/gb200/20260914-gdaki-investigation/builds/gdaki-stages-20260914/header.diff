@@ -1,0 +1,52 @@
+--- /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-doorbells-20260914/headers/nccl_device/gin/gdaki/doca_gpunetio/device/doca_gpunetio_dev_verbs_qp.cuh	2026-09-14 00:35:50.393355680 +0000
++++ /home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/build/gb200/gdaki-stages-20260914/headers/nccl_device/gin/gdaki/doca_gpunetio/device/doca_gpunetio_dev_verbs_qp.cuh	2026-09-14 00:37:54.758292256 +0000
+@@ -113,11 +113,13 @@
+ __device__ static __forceinline__ uint64_t
+ doca_gpu_dev_verbs_reserve_wq_slots(struct doca_gpu_dev_verbs_qp *qp, uint32_t count,
+                                     uint32_t code_opt = DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_DEFAULT) {
++    auto gb200_start=gb200_diag_ns();
+     uint64_t wqe_idx =
+         doca_gpu_dev_verbs_atomic_add<uint64_t, resource_sharing_mode>(&qp->sq_rsvd_index, count);
+     if (!(code_opt & DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_SKIP_AVAILABILITY_CHECK))
+         doca_gpu_dev_verbs_wait_until_slot_available<resource_sharing_mode, qp_type, cq_type>(
+             qp, wqe_idx + count - 1);
++    gb200_stage_ns[blockIdx.x*blockDim.x+threadIdx.x][0]+=gb200_diag_ns()-gb200_start;
+     return wqe_idx;
+ }
+ 
+@@ -231,6 +233,7 @@
+ __device__ static __forceinline__ void doca_gpu_dev_verbs_mark_wqes_ready(
+     struct doca_gpu_dev_verbs_qp *qp, uint64_t from_wqe_idx, uint64_t to_wqe_idx,
+     uint32_t code_opt = DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_DEFAULT) {
++    auto gb200_start=gb200_diag_ns();
+     if ((nic_handler == DOCA_GPUNETIO_VERBS_NIC_HANDLER_CPU_PROXY_FREE_FLOW) ||
+         (nic_handler == DOCA_GPUNETIO_VERBS_NIC_HANDLER_AUTO &&
+          (qp->nic_handler == DOCA_GPUNETIO_VERBS_NIC_HANDLER_CPU_PROXY_FREE_FLOW))) {
+@@ -239,6 +242,7 @@
+         doca_gpu_dev_common_mark_wqes_ready<resource_sharing_mode, ready_mode>(
+             qp->sq_ready_index, from_wqe_idx, to_wqe_idx);
+     }
++    gb200_stage_ns[blockIdx.x*blockDim.x+threadIdx.x][1]+=gb200_diag_ns()-gb200_start;
+ }
+ 
+ /* *********** QP DBR/DB *********** */
+@@ -526,7 +530,9 @@
+     uint32_t code_opt = DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_DEFAULT) {
+     if (!(code_opt & DOCA_GPUNETIO_VERBS_GPU_CODE_OPT_SKIP_DB_RINGING)) {
+         ++gb200_db_attempt[blockIdx.x*blockDim.x+threadIdx.x];
++        auto gb200_start=gb200_diag_ns();
+         doca_gpu_dev_verbs_lock<resource_sharing_mode>(&qp->sq_lock);
++        auto gb200_locked=gb200_diag_ns();
+ 
+         uint64_t old_prod_index =
+             doca_gpu_dev_verbs_atomic_max<uint64_t, resource_sharing_mode, true>(&qp->sq_wqe_pi,
+@@ -549,6 +555,9 @@
+         }
+ 
+         doca_gpu_dev_verbs_unlock<resource_sharing_mode>(&qp->sq_lock);
++        auto gb200_end=gb200_diag_ns();
++        gb200_stage_ns[blockIdx.x*blockDim.x+threadIdx.x][2]+=gb200_locked-gb200_start;
++        gb200_stage_ns[blockIdx.x*blockDim.x+threadIdx.x][3]+=gb200_end-gb200_locked;
+     }
+ }
+ 

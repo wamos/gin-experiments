@@ -1,0 +1,79 @@
+[bench] PROTO rtt=polling-word
+[bench] GEOM producers_per_queue=257 queues=64 queue_slots=2048 probe_queue=0 bg_map=per-cta
+[RDMA] atomic buffer probe failed on NIC mlx5_0 (bytes=81960, errno=14: Bad address)
+[RDMA] DMA-BUF: gpu_buf=0x14615fe00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14615fe00000, len=2097152, rkey=0x180bca) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[RDMA] DMA-BUF: gpu_buf=0x14ecfde00000 bytes=2097152 export_size=2097152 (0.0 GiB)
+[RDMA] Registered GPU memory via DMA-BUF (addr=0x14ecfde00000, len=2097152, rkey=0x181ad9) — no peermem needed (e.g. no nvidia_peermem for NVIDIA GPU)
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc5e05
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc6006
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x152fed
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x1508c7
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x14e8a7
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc6a07
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x15f4b3
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x14c484
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x1514d3
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0x15e7a6
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x14ed02881000, len=81960, rkey=0xe0bcb
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc6c08
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc7609
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc820a
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc8d0b
+[Proxy] Registered atomic_buffer_ptr MR: addr=0x146164a02000, len=81960, rkey=0xc910c
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x152fed
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc5e05
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x1508c7
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc6006
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x14c484
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x1514d3
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc7609
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc6a07
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0xe0bcb
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc820a
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc910c
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x14e8a7
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc8d0b
+[create_per_thread_qp] Populated atomic buffer info: addr=0x146164a02000, len=81960, rkey=0xc6c08
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x15f4b3
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x1508c7
+[create_per_thread_qp] Populated atomic buffer info: addr=0x14ed02881000, len=81960, rkey=0x15e7a6
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc5e05
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x15e7a6
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x1514d3
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0xe0bcb
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc6006
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc7609
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc6a07
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x14e8a7
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x152fed
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc820a
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc8d0b
+[Proxy] Peer 1 has num_mr_chunks=0 (single MR: rkey=0x181ad9)
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x15f4b3
+[Proxy] Peer 0 has num_mr_chunks=0 (single MR: rkey=0x180bca)
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc910c
+[Proxy] Remote atomic buffer info for peer 1: addr=0x14ed02881000, len=81960, rkey=0x14c484
+[Proxy] Remote atomic buffer info for peer 0: addr=0x146164a02000, len=81960, rkey=0xc6c08
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=1 tid=2474564 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=1 tid=2474565 allowed=1
+[bench] AFFINITY thread=0 cpu=0 numa=0 pe=0 tid=1352377 allowed=0
+[bench] AFFINITY thread=1 cpu=1 numa=0 pe=0 tid=1352378 allowed=1
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=1 tid=2474566 allowed=2
+[bench] AFFINITY thread=2 cpu=2 numa=0 pe=0 tid=1352379 allowed=2
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=1 tid=2474567 allowed=3
+[bench] AFFINITY thread=3 cpu=3 numa=0 pe=0 tid=1352380 allowed=3
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=1 tid=2474568 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=1 tid=2474569 allowed=5
+[bench] AFFINITY thread=4 cpu=4 numa=0 pe=0 tid=1352381 allowed=4
+[bench] AFFINITY thread=5 cpu=5 numa=0 pe=0 tid=1352382 allowed=5
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=1 tid=2474570 allowed=6
+[bench] AFFINITY thread=6 cpu=6 numa=0 pe=0 tid=1352383 allowed=6
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=0 tid=1352384 allowed=7
+[bench] AFFINITY thread=7 cpu=7 numa=0 pe=1 tid=2474571 allowed=7
+[bench] BGREADY ctas=16 settle_ms=50 t_ready_ms=27.1 pe=1 pace_ns=0
+[bench] BGREADY ctas=16 settle_ms=50 t_ready_ms=27.8 pe=0 pace_ns=0
+[bench] WIN pe=1 posts=76892160 ms=8037.904 bg_win_mmps=9.5662 peer=10.0257
+[bench] WIN pe=0 posts=80608128 ms=8040.181 bg_win_mmps=10.0257 peer=9.5662
+[ucclep] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[ucclep] VALIDATE mode=latload pe=0 checked=1 mismatched=0

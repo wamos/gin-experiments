@@ -1,0 +1,268 @@
+{
+  "audit_passed": 36,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "results/gb200/20260913-fifo",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-managed-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-managed-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-managed-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-managed-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-pinned-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-pinned-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-pinned-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-pinned-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-system-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-system-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-system-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r01-fifo-system-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-managed-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-managed-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-managed-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-managed-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-pinned-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-pinned-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-pinned-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-pinned-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-system-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-system-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-system-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r02-fifo-system-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-managed-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-managed-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-managed-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-managed-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-pinned-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-pinned-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-pinned-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-pinned-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-system-host-base-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-system-host-base-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-system-host-tuned-hostack-ack",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-fifo/r03-fifo-system-host-tuned-hostack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 36,
+  "eligible_for_analysis": 36,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "explicit_fallback",
+    "path": "results/gb200/20260913-fifo/reconstructed-stage-manifest.json",
+    "sha256": "618667ad9b8e9395746f40865f50b8be928c3cfaed8d9bf7b38041739cfad3ff"
+  }
+}

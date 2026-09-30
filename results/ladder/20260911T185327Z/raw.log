@@ -1,0 +1,1165 @@
+### cell=1 rep=1 A1/o5p2d_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=2 rep=1 A1/o5p2d_q1_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 2 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=3 rep=1 A1/o5p2d_q1_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 4 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=4 rep=1 A1/o5p2d_q1_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 8 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=5 rep=1 A1/o5p2d_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=6 rep=1 A1/o5p2d_q1_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=7 rep=1 A1/o5p2d_q1_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=8 rep=1 A1/o5p2d_q1_b128 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 128 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=9 rep=1 A1/o5p2d_q1_b256 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 256 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=10 rep=1 A2/o0p0_q1_b1 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=11 rep=1 A2/o0p0_q1_b16 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=12 rep=1 A2/o2p1_q1_b1 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=13 rep=1 A2/o2p1_q1_b16 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=14 rep=1 A2/o5p2d_q1_b1_uaroff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536 --uar-per-qp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=15 rep=1 A2/o5p2_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=16 rep=1 A2/o5p2_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=17 rep=1 A3/rr_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=18 rep=1 A3/rr_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a000000007000
+### cell=19 rep=1 A3/rr_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a000000003000
+### cell=20 rep=1 A3/rr_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a000000001000
+### cell=21 rep=1 A3/rr_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a000000000000
+### cell=22 rep=1 A4/multi_q1_s1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=23 rep=1 A4/multi_q1_s4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 4 --batch 1 --posts 262144
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000003f000
+### cell=24 rep=1 A4/multi_q1_s32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 32 --batch 1 --posts 2097152
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a0000001ff000
+### cell=25 rep=1 B1/packed_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=26 rep=1 B1/packed_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=27 rep=1 B1/packed_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=28 rep=1 B1/packed_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=29 rep=1 B1/packed_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=30 rep=1 B1/packed_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=31 rep=1 B1/packed_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=32 rep=1 B1/packed_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=33 rep=1 B1/packed_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=34 rep=1 B1/packed_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=35 rep=1 B1/packed_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=36 rep=1 B1/packed_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11544 ON kolyoz58 CANCELLED AT 2026-09-11T22:00:01 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=37 rep=1 B2/cta_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=38 rep=1 B2/cta_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=39 rep=1 B2/cta_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=40 rep=1 B2/cta_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=41 rep=1 B2/cta_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=42 rep=1 B2/cta_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=43 rep=1 B2/cta_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=44 rep=1 B2/cta_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=45 rep=1 B2/cta_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=46 rep=1 B2/cta_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11575 ON kolyoz58 CANCELLED AT 2026-09-11T22:03:45 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11576 ON kolyoz58 CANCELLED AT 2026-09-11T22:06:20 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 2 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+### GAVE UP after 2 attempts: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+### cell=47 rep=1 B2/cta_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=48 rep=1 B2/cta_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=49 rep=1 B2/cta_q64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=50 rep=1 B2/cta_q64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=51 rep=1 B4/cta_q16_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 2 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=52 rep=1 B4/cta_q16_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 4 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=53 rep=1 B4/cta_q16_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 8 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=54 rep=1 B4/cta_q16_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=55 rep=1 B4/cta_q16_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=56 rep=1 B4/packed_q32_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 2 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=57 rep=1 B4/packed_q32_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 4 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=58 rep=1 B4/packed_q32_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 8 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=59 rep=1 B4/packed_q32_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=60 rep=1 B4/packed_q32_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=61 rep=2 A1/o5p2d_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=62 rep=2 A1/o5p2d_q1_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 2 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=63 rep=2 A1/o5p2d_q1_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 4 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=64 rep=2 A1/o5p2d_q1_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 8 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=65 rep=2 A1/o5p2d_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=66 rep=2 A1/o5p2d_q1_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=67 rep=2 A1/o5p2d_q1_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=68 rep=2 A1/o5p2d_q1_b128 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 128 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=69 rep=2 A1/o5p2d_q1_b256 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 256 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=70 rep=2 A2/o0p0_q1_b1 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=71 rep=2 A2/o0p0_q1_b16 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=72 rep=2 A2/o2p1_q1_b1 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=73 rep=2 A2/o2p1_q1_b16 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=74 rep=2 A2/o5p2d_q1_b1_uaroff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536 --uar-per-qp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=75 rep=2 A2/o5p2_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=76 rep=2 A2/o5p2_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=77 rep=2 A3/rr_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=78 rep=2 A3/rr_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a000000007000
+### cell=79 rep=2 A3/rr_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a000000003000
+### cell=80 rep=2 A3/rr_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a000000001000
+### cell=81 rep=2 A3/rr_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a000000000000
+### cell=82 rep=2 A4/multi_q1_s1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=83 rep=2 A4/multi_q1_s4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 4 --batch 1 --posts 262144
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000003f000
+### cell=84 rep=2 A4/multi_q1_s32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 32 --batch 1 --posts 2097152
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a0000001ff000
+### cell=85 rep=2 B1/packed_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=86 rep=2 B1/packed_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=87 rep=2 B1/packed_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=88 rep=2 B1/packed_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=89 rep=2 B1/packed_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=90 rep=2 B1/packed_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=91 rep=2 B1/packed_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=92 rep=2 B1/packed_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=93 rep=2 B1/packed_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=94 rep=2 B1/packed_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=95 rep=2 B1/packed_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=96 rep=2 B1/packed_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=97 rep=2 B2/cta_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=98 rep=2 B2/cta_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=99 rep=2 B2/cta_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=100 rep=2 B2/cta_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=101 rep=2 B2/cta_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=102 rep=2 B2/cta_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=103 rep=2 B2/cta_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=104 rep=2 B2/cta_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 16 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11750 ON kolyoz58 CANCELLED AT 2026-09-11T22:15:34 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=105 rep=2 B2/cta_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=106 rep=2 B2/cta_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=107 rep=2 B2/cta_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=108 rep=2 B2/cta_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=109 rep=2 B2/cta_q64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=110 rep=2 B2/cta_q64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=111 rep=2 B4/cta_q16_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 2 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=112 rep=2 B4/cta_q16_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 4 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=113 rep=2 B4/cta_q16_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 8 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=114 rep=2 B4/cta_q16_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 32 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=115 rep=2 B4/cta_q16_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 64 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=116 rep=2 B4/packed_q32_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 2 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=117 rep=2 B4/packed_q32_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 4 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=118 rep=2 B4/packed_q32_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 8 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=119 rep=2 B4/packed_q32_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=120 rep=2 B4/packed_q32_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 64 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=121 rep=3 A1/o5p2d_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=122 rep=3 A1/o5p2d_q1_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 2 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=123 rep=3 A1/o5p2d_q1_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 4 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=124 rep=3 A1/o5p2d_q1_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 8 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=125 rep=3 A1/o5p2d_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=126 rep=3 A1/o5p2d_q1_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 32 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=127 rep=3 A1/o5p2d_q1_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=128 rep=3 A1/o5p2d_q1_b128 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 128 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=129 rep=3 A1/o5p2d_q1_b256 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 256 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=130 rep=3 A2/o0p0_q1_b1 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=131 rep=3 A2/o0p0_q1_b16 | /home/user/ladderbin4/mgda_bench_o0p0 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=132 rep=3 A2/o2p1_q1_b1 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11835 ON kolyoz58 CANCELLED AT 2026-09-11T22:21:23 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=133 rep=3 A2/o2p1_q1_b16 | /home/user/ladderbin4/mgda_bench_o2p1 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=134 rep=3 A2/o5p2d_q1_b1_uaroff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536 --uar-per-qp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=135 rep=3 A2/o5p2_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=136 rep=3 A2/o5p2_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2 --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=137 rep=3 A3/rr_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=138 rep=3 A3/rr_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a000000007000
+### cell=139 rep=3 A3/rr_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a000000003000
+### cell=140 rep=3 A3/rr_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a000000001000
+### cell=141 rep=3 A3/rr_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --rr on --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a000000000000
+### cell=142 rep=3 A4/multi_q1_s1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=143 rep=3 A4/multi_q1_s4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 4 --batch 1 --posts 262144
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000003f000
+### cell=144 rep=3 A4/multi_q1_s32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --submitters 32 --batch 1 --posts 2097152
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a0000001ff000
+### cell=145 rep=3 B1/packed_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=146 rep=3 B1/packed_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=147 rep=3 B1/packed_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=148 rep=3 B1/packed_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=149 rep=3 B1/packed_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=150 rep=3 B1/packed_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=151 rep=3 B1/packed_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=152 rep=3 B1/packed_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=153 rep=3 B1/packed_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 1 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11899 ON kolyoz58 CANCELLED AT 2026-09-11T22:26:24 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=154 rep=3 B1/packed_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 16 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=155 rep=3 B1/packed_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=156 rep=3 B1/packed_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=157 rep=3 B2/cta_q1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=158 rep=3 B2/cta_q1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 1 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=159 rep=3 B2/cta_q2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=160 rep=3 B2/cta_q2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 2 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=8192 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=161 rep=3 B2/cta_q4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=162 rep=3 B2/cta_q4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 4 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=16384 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=163 rep=3 B2/cta_q8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 1 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.11930 ON kolyoz58 CANCELLED AT 2026-09-11T22:30:09 ***
+srun: error: kolyoz58: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=164 rep=3 B2/cta_q8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 8 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=32768 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=165 rep=3 B2/cta_q16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=166 rep=3 B2/cta_q16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=167 rep=3 B2/cta_q32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=168 rep=3 B2/cta_q32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=169 rep=3 B2/cta_q64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=170 rep=3 B2/cta_q64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=171 rep=3 B4/cta_q16_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 2 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=172 rep=3 B4/cta_q16_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 4 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=173 rep=3 B4/cta_q16_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 8 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=174 rep=3 B4/cta_q16_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 32 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=175 rep=3 B4/cta_q16_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 16 --batch 64 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=176 rep=3 B4/packed_q32_b2 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 2 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=177 rep=3 B4/packed_q32_b4 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 4 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=178 rep=3 B4/packed_q32_b8 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 8 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=179 rep=3 B4/packed_q32_b32 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 32 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=180 rep=3 B4/packed_q32_b64 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 64 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=181 rep=1 B5/packed_q64_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=182 rep=1 B5/packed_q64_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=183 rep=1 B5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=184 rep=1 B5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=185 rep=1 B5/packed_q64_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=186 rep=1 B5/packed_q64_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 16 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.12000 ON kolyoz58 CANCELLED AT 2026-09-11T22:35:28 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=187 rep=1 B5/packed_q64_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=188 rep=1 B5/packed_q64_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=189 rep=1 B5/packed_q64_c16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=190 rep=1 B5/packed_q64_c16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=191 rep=1 B5/packed_q64_c32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=192 rep=1 B5/packed_q64_c32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=193 rep=1 B5/packed_q64_c64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=194 rep=1 B5/packed_q64_c64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=195 rep=1 B6/packed_q128_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=196 rep=1 B6/packed_q128_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=197 rep=1 B6/packed_q256_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=198 rep=1 B6/packed_q256_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=199 rep=1 P/warp_q16_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=200 rep=1 P/warp_q64_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 64 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=201 rep=1 P/warp_q8_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 8 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=202 rep=1 P/cta_q64_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=203 rep=1 P/packed_q32_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=204 rep=1 P/warp_q1_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 1 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=205 rep=1 C5/packed_q32_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=206 rep=1 C5/packed_q32_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=207 rep=1 C5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=208 rep=1 C5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=209 rep=1 C5/packed_q128_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=210 rep=1 C5/packed_q128_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=211 rep=1 C5/packed_q256_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=212 rep=1 C5/packed_q256_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=213 rep=2 B5/packed_q64_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=214 rep=2 B5/packed_q64_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=215 rep=2 B5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=216 rep=2 B5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=217 rep=2 B5/packed_q64_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=218 rep=2 B5/packed_q64_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=219 rep=2 B5/packed_q64_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=220 rep=2 B5/packed_q64_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=221 rep=2 B5/packed_q64_c16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=222 rep=2 B5/packed_q64_c16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=223 rep=2 B5/packed_q64_c32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=224 rep=2 B5/packed_q64_c32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=225 rep=2 B5/packed_q64_c64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=226 rep=2 B5/packed_q64_c64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=227 rep=2 B6/packed_q128_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=228 rep=2 B6/packed_q128_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=229 rep=2 B6/packed_q256_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=230 rep=2 B6/packed_q256_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=231 rep=2 P/warp_q16_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=232 rep=2 P/warp_q64_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 64 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=233 rep=2 P/warp_q8_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 8 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=234 rep=2 P/cta_q64_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=235 rep=2 P/packed_q32_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=236 rep=2 P/warp_q1_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 1 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=237 rep=2 C5/packed_q32_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=238 rep=2 C5/packed_q32_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=239 rep=2 C5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=240 rep=2 C5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=241 rep=2 C5/packed_q128_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=242 rep=2 C5/packed_q128_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=243 rep=2 C5/packed_q256_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=244 rep=2 C5/packed_q256_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=245 rep=3 B5/packed_q64_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=246 rep=3 B5/packed_q64_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=247 rep=3 B5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=248 rep=3 B5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=249 rep=3 B5/packed_q64_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=250 rep=3 B5/packed_q64_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=251 rep=3 B5/packed_q64_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 1 --posts 65536
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.12196 ON kolyoz58 CANCELLED AT 2026-09-11T22:46:14 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz58: task 1: Killed
+### EMPTY attempt 1 (timeout 150s), retrying: /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=252 rep=3 B5/packed_q64_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=253 rep=3 B5/packed_q64_c16_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=254 rep=3 B5/packed_q64_c16_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 16 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=255 rep=3 B5/packed_q64_c32_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=256 rep=3 B5/packed_q64_c32_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 32 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=257 rep=3 B5/packed_q64_c64_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=258 rep=3 B5/packed_q64_c64_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 64 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=259 rep=3 B6/packed_q128_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=260 rep=3 B6/packed_q128_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=261 rep=3 B6/packed_q256_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=262 rep=3 B6/packed_q256_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=263 rep=3 P/warp_q16_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=264 rep=3 P/warp_q64_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 64 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=265 rep=3 P/warp_q8_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 8 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=266 rep=3 P/cta_q64_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --qps 64 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=267 rep=3 P/packed_q32_b16_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --qps 32 --batch 16 --posts 65536 --stamp off
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=268 rep=3 P/warp_q1_s256_b32_stampoff | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 1 --submitters 256 --batch 32 --posts 4194304 --stamp off
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=0 slots=64 bytes=8 mismatched=0 first-qword=0xdeadbeefcafef00d
+### cell=269 rep=3 C5/packed_q32_c1_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=270 rep=3 C5/packed_q32_c1_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 1 --qps 32 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=131072 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=271 rep=3 C5/packed_q64_c2_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=272 rep=3 C5/packed_q64_c2_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 2 --qps 64 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=262144 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=273 rep=3 C5/packed_q128_c4_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 1 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=274 rep=3 C5/packed_q128_c4_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 4 --qps 128 --batch 16 --posts 65536
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=524288 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=275 rep=3 C5/packed_q256_c8_b1 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 1 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000
+### cell=276 rep=3 C5/packed_q256_c8_b16 | /home/user/ladderbin4/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --packed on --ctas 8 --qps 256 --batch 16 --posts 65536
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=1048576 bytes=8 mismatched=0 first-qword=0x5a5a00000000f000

@@ -1,0 +1,6 @@
+prim,impl,build,host,primitive,regs,lmem_bytes,smem_bytes,blocks_theor_256
+prim,nvshmem,372p,kolyoz41,base,10,0,0,8
+prim,nvshmem,372p,kolyoz41,put,32,0,0,8
+prim,nvshmem,372p,kolyoz41,put_signal,32,0,0,8
+prim,nvshmem,372p,kolyoz41,signal_wait,8,0,0,8
+prim,nvshmem,372p,kolyoz41,pe_quiet,6,0,0,8

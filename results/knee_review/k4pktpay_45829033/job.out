@@ -1,0 +1,205 @@
+===== preflight: node test  Sun Sep 13 19:29:44 UTC 2026
+   ib_write_lat:  8       5000          1.32           3.29         1.36     	       1.36        	0.02   		1.42    		2.12   
+   ib_write_bw:  65536      2000             194.26             194.23 		     0.370469
+-- pf_old_rc16 (arm=pf_anchor pool=16 active=16 peers=1 drivers=-1 target=-1 burst=0 warp=0 grid=16x256 rep=0) 19:29:52
+   min=257.1 med=257.4 max=257.5 sum=1029.4 gbps_sum=8.24 n=4 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na sum/expect=na/na validate_bad=0 rc=0 5s pe0_wire=49.2B/msg err_all=0
+as01r3b01:3577997:3577997 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1238065:1238065 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:1987074:1987074 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- pf_old_rc16b (arm=pf_anchor pool=16 active=16 peers=1 drivers=-1 target=-1 burst=0 warp=0 grid=16x256 rep=1) 19:29:59
+   min=257.1 med=257.2 max=257.4 sum=1029.0 gbps_sum=8.23 n=4 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na sum/expect=na/na validate_bad=0 rc=0 5s pe0_wire=49.2B/msg err_all=0
+as01r3b01:3581090:3581090 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1545461:1545461 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1239459:1239459 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- pf_new_rc16 (arm=pf_anchor pool=16 active=16 peers=1 drivers=-1 target=-1 burst=0 warp=0 grid=16x256 rep=0) 19:30:05
+   min=257.2 med=257.3 max=257.5 sum=1029.3 gbps_sum=8.23 n=4 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/16 idle_touched=na sum/expect=na/na validate_bad=0 rc=0 5s pe0_wire=49.2B/msg err_all=0
+as01r3b12:1747955:1747955 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1240931:1240931 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3584262:3584262 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- pf_new_aq1024 (arm=pf_aq pool=1024 active=1024 peers=1 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=0) 19:30:12
+   min=242.4 med=242.4 max=242.4 sum=242.4 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=132.021 drain_ms=3.183 touched=1024/1024 idle_touched=0 sum/expect=33177624/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b01:3587403:3587403 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1548385:1548385 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1242370:1242370 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+   preflight: min over pairs rc16=257.1 / 257.1 (ref 257.4) newbin=257.2 newbin_aq1024=242.4 (k4: 241.6) err_delta_sum=0
+   PREFLIGHT OK
+===== pkt pass 1: uni (PE0 drives, receivers idle) then all (every PE drives)  Sun Sep 13 19:30:33 UTC 2026
+-- un_a1024_k1_p1 (arm=uni pool=1024 active=1024 peers=1 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:30:33
+   min=241.2 med=241.2 max=241.2 sum=241.2 gbps_sum=1.93 n=1 handler=CPU_with_gdrcopy post_ms=132.167 drain_ms=3.704 touched=1024/1024 idle_touched=0 sum/expect=33177624/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b01:3594532:3594532 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1549916:1549916 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3263432:3263432 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a1024_k2_p1 (arm=uni pool=1024 active=1024 peers=2 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:30:51
+   min=242.2 med=242.2 max=242.2 sum=242.2 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=131.636 drain_ms=3.672 touched=1024/1024 idle_touched=0 sum/expect=33177648/33177600 validate_bad=0 rc=0 16s pe0_wire=48.9B/msg err_all=0
+as01r3b01:3598251:3598251 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1245411:1245411 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3629574:3629574 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a1024_k4_p1 (arm=uni pool=1024 active=1024 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:31:09
+   min=241.5 med=241.5 max=241.5 sum=241.5 gbps_sum=1.93 n=1 handler=CPU_with_gdrcopy post_ms=132.306 drain_ms=3.371 touched=1024/1024 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b04:1246994:1246994 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3602036:3602036 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1553034:1553034 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a1280_k4_p1 (arm=uni pool=1024 active=1280 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:31:27
+   min=241.6 med=241.6 max=241.6 sum=241.6 gbps_sum=1.93 n=1 handler=CPU_with_gdrcopy post_ms=131.739 drain_ms=3.885 touched=1280/1280 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b13:1997530:1997530 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3632688:3632688 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b12:1755626:1755626 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a1792_k4_p1 (arm=uni pool=1024 active=1792 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:31:45
+   min=242.8 med=242.8 max=242.8 sum=242.8 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=129.128 drain_ms=5.810 touched=1792/1792 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b01:3609483:3609483 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1250040:1250040 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3634207:3634207 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a2048_k2_p1 (arm=uni pool=1024 active=2048 peers=2 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:32:03
+   min=242.0 med=242.0 max=242.0 sum=242.0 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=127.759 drain_ms=7.637 touched=2048/2048 idle_touched=0 sum/expect=33177648/33177600 validate_bad=0 rc=0 17s pe0_wire=48.7B/msg err_all=0
+as01r3b04:1251628:1251628 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3271164:3271164 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3635794:3635794 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a2048_k4_p1 (arm=uni pool=1024 active=2048 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:32:21
+   min=242.7 med=242.7 max=242.7 sum=242.7 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=127.999 drain_ms=7.041 touched=2048/2048 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b03:1559220:1559220 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1253150:1253150 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b12:1760253:1760253 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a2560_k4_p1 (arm=uni pool=1024 active=2560 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:32:39
+   min=242.6 med=242.6 max=242.6 sum=242.6 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=126.848 drain_ms=8.219 touched=2560/2560 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b10:3274202:3274202 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3620713:3620713 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b11:3882788:3882788 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a4096_k4_p1 (arm=uni pool=1024 active=4096 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:32:57
+   min=242.8 med=242.8 max=242.8 sum=242.8 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=120.945 drain_ms=14.022 touched=4096/4096 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b03:1562271:1562271 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3624430:3624430 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2005195:2005195 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a3584_k7_p1 (arm=uni pool=1024 active=3584 peers=7 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:33:15
+   min=242.2 med=242.2 max=242.2 sum=242.2 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=122.850 drain_ms=12.442 touched=3584/3584 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b01:3628217:3628217 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b11:3885893:3885893 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3277308:3277308 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- un_a7168_k7_p1 (arm=uni pool=1024 active=7168 peers=7 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:33:33
+   min=242.5 med=242.5 max=242.5 sum=242.5 gbps_sum=1.94 n=1 handler=CPU_with_gdrcopy post_ms=108.561 drain_ms=26.554 touched=7168/7168 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=48.7B/msg err_all=0
+as01r3b13:2008300:2008300 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1259299:1259299 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1565394:1565394 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a1024_k1_p1 (arm=all pool=1024 active=1024 peers=1 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:33:51
+   min=202.2 med=204.3 max=208.5 sum=1637.1 gbps_sum=13.10 n=8 handler=CPU_with_gdrcopy post_ms=159.756 drain_ms=2.106 touched=1024/1024 idle_touched=0 sum/expect=33177624/33177600 validate_bad=0 rc=0 16s pe0_wire=49.2B/msg err_all=0
+as01r3b12:1767916:1767916 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3635657:3635657 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1260820:1260820 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a1024_k2_p1 (arm=all pool=1024 active=1024 peers=2 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:34:10
+   min=200.5 med=202.8 max=205.3 sum=1624.1 gbps_sum=12.99 n=8 handler=CPU_with_gdrcopy post_ms=160.641 drain_ms=0.812 touched=1024/1024 idle_touched=0 sum/expect=33177648/33177600 validate_bad=0 rc=0 16s pe0_wire=49.2B/msg err_all=0
+as01r3b01:3639458:3639458 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1568515:1568515 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3646575:3646575 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a1024_k4_p1 (arm=all pool=1024 active=1024 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:34:28
+   min=151.5 med=152.0 max=152.5 sum=1216.2 gbps_sum=9.73 n=8 handler=CPU_with_gdrcopy post_ms=214.356 drain_ms=1.050 touched=1024/1024 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=49.1B/msg err_all=0
+as01r3b03:1570048:1570048 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3643195:3643195 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3283458:3283458 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a1280_k4_p1 (arm=all pool=1024 active=1280 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:34:46
+   min=151.7 med=152.1 max=153.0 sum=1218.7 gbps_sum=9.75 n=8 handler=CPU_with_gdrcopy post_ms=215.914 drain_ms=0.159 touched=1280/1280 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=49.0B/msg err_all=0
+as01r3b02:3649618:3649618 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1265450:1265450 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3646926:3646926 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a1792_k4_p1 (arm=all pool=1024 active=1792 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:35:04
+   min=139.6 med=140.8 max=141.9 sum=1125.1 gbps_sum=9.00 n=8 handler=CPU_with_gdrcopy post_ms=233.348 drain_ms=1.310 touched=1792/1792 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=49.1B/msg err_all=0
+as01r3b03:1573165:1573165 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3650724:3650724 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2015989:2015989 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a2048_k2_p1 (arm=all pool=1024 active=2048 peers=2 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:35:22
+   min=110.5 med=116.6 max=120.9 sum=929.2 gbps_sum=7.43 n=8 handler=CPU_with_gdrcopy post_ms=266.884 drain_ms=4.114 touched=2048/2048 idle_touched=0 sum/expect=33177648/33177600 validate_bad=0 rc=0 16s pe0_wire=52.2B/msg err_all=0
+as01r3b01:3654530:3654530 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3652796:3652796 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b11:3896742:3896742 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a2048_k4_p1 (arm=all pool=1024 active=2048 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:36:40
+   min=122.5 med=124.3 max=124.9 sum=992.1 gbps_sum=7.94 n=8 handler=CPU_with_gdrcopy post_ms=263.490 drain_ms=0.963 touched=2048/2048 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 32s pe0_wire=49.9B/msg err_all=0
+as01r3b01:3658268:3658268 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1576298:1576298 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b12:1777250:1777250 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a2560_k4_p1 (arm=all pool=1024 active=2560 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:37:14
+   min=100.0 med=101.8 max=102.3 sum=811.3 gbps_sum=6.49 n=8 handler=CPU_with_gdrcopy post_ms=319.482 drain_ms=0.895 touched=2560/2560 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=50.1B/msg err_all=0
+as01r3b01:3662068:3662068 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3655907:3655907 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1271749:1271749 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a4096_k4_p1 (arm=all pool=1024 active=4096 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:37:32
+   min=70.1 med=75.8 max=80.7 sum=603.0 gbps_sum=4.82 n=8 handler=CPU_with_gdrcopy post_ms=428.271 drain_ms=1.935 touched=4096/4096 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 17s pe0_wire=50.3B/msg err_all=0
+as01r3b02:3657427:3657427 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3665801:3665801 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2022259:2022259 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a3584_k7_p1 (arm=all pool=1024 active=3584 peers=7 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:37:50
+   min=91.1 med=91.4 max=103.0 sum=746.5 gbps_sum=5.97 n=8 handler=CPU_with_gdrcopy post_ms=285.784 drain_ms=32.454 touched=3584/3584 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=64.3B/msg err_all=0
+as01r3b03:1580945:1580945 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2023780:2023780 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3658946:3658946 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- al_a7168_k7_p1 (arm=all pool=1024 active=7168 peers=7 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:38:09
+   min=66.6 med=67.5 max=92.1 sum=580.2 gbps_sum=4.64 n=8 handler=CPU_with_gdrcopy post_ms=425.973 drain_ms=34.215 touched=7168/7168 idle_touched=0 sum/expect=33177672/33177600 validate_bad=0 rc=0 16s pe0_wire=50.8B/msg err_all=0
+as01r3b10:3295961:3295961 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3673338:3673338 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3660530:3660530 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+===== pay pass 1: bytes in [7168], uni and all  Sun Sep 13 19:38:27 UTC 2026
+-- py_un_b7168_a1024_k4_p1 (arm=uni pool=1024 active=1024 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:38:27
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=658.185 drain_ms=295.039 touched=1024/1024 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 18s pe0_wire=8155.4B/msg err_all=0
+as01r3b03:1584070:1584070 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1277905:1277905 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b11:3906006:3906006 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a1024_k4_p1 (arm=all pool=1024 active=1024 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:38:46
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/1024 idle_touched=na sum/expect=na/na validate_bad=na rc=143 16s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a1024_k4_p1
+as01r3b10:3299019:3299019 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3680889:3680889 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3663589:3663589 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_un_b7168_a2048_k4_p1 (arm=uni pool=1024 active=2048 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:39:05
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=363.240 drain_ms=589.998 touched=2048/2048 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 17s pe0_wire=8155.4B/msg err_all=0
+as01r3b01:3684798:3684798 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2030075:2030075 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3665239:3665239 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a2048_k4_p1 (arm=all pool=1024 active=2048 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:39:24
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/2048 idle_touched=na sum/expect=na/na validate_bad=na rc=143 16s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a2048_k4_p1
+as01r3b03:1588822:1588822 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3302208:3302208 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b11:3910731:3910731 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_un_b7168_a4096_k4_p1 (arm=uni pool=1024 active=4096 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:40:00
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=3.145 drain_ms=950.099 touched=4096/4096 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 18s pe0_wire=8155.4B/msg err_all=0
+as01r3b01:3692412:3692412 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2033155:2033155 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b04:1284170:1284170 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a4096_k4_p1 (arm=all pool=1024 active=4096 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=1) 19:40:19
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/4096 idle_touched=na sum/expect=na/na validate_bad=na rc=143 16s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a4096_k4_p1
+as01r3b03:1591986:1591986 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3305356:3305356 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2034764:2034764 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+===== pay pass 2: bytes in [7168], uni and all  Sun Sep 13 19:40:38 UTC 2026
+-- py_un_b7168_a1024_k4_p2 (arm=uni pool=1024 active=1024 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:40:38
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=658.114 drain_ms=295.151 touched=1024/1024 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 17s pe0_wire=8155.4B/msg err_all=0
+as01r3b03:1593531:1593531 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2036305:2036305 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b01:3700105:3700105 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a1024_k4_p2 (arm=all pool=1024 active=1024 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:40:57
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/1024 idle_touched=na sum/expect=na/na validate_bad=na rc=143 16s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a1024_k4_p2
+as01r3b10:3308432:3308432 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b12:1795941:1795941 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b13:2037842:2037842 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_un_b7168_a2048_k4_p2 (arm=uni pool=1024 active=2048 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:41:15
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=363.409 drain_ms=589.857 touched=2048/2048 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 18s pe0_wire=8155.4B/msg err_all=0
+as01r3b03:1596687:1596687 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3674610:3674610 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3310040:3310040 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a2048_k4_p2 (arm=all pool=1024 active=2048 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:41:34
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/2048 idle_touched=na sum/expect=na/na validate_bad=na rc=143 17s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a2048_k4_p2
+as01r3b01:3711594:3711594 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b12:1799082:1799082 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3676150:3676150 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_un_b7168_a4096_k4_p2 (arm=uni pool=1024 active=4096 peers=4 drivers=1 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:41:52
+   min=3.4 med=3.4 max=3.4 sum=3.4 gbps_sum=24.64 n=1 handler=CPU_with_gdrcopy post_ms=3.042 drain_ms=950.170 touched=4096/4096 idle_touched=0 sum/expect=3686472/3686400 validate_bad=0 rc=0 17s pe0_wire=8155.4B/msg err_all=0
+as01r3b01:3715392:3715392 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1599778:1599778 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b10:3313114:3313114 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+-- py_al_b7168_a4096_k4_p2 (arm=all pool=1024 active=4096 peers=4 drivers=0 target=-1 burst=1 warp=1 grid=16x256 rep=2) 19:42:12
+   min=0.0 med=0.0 max=0.0 sum=0.0 gbps_sum=0.00 n=1 handler=CPU_with_gdrcopy post_ms=na drain_ms=na touched=na/4096 idle_touched=na sum/expect=na/na validate_bad=na rc=143 16s pe0_wire=naB/msg err_all=0
+   !! rc=143 for py_al_b7168_a4096_k4_p2
+as01r3b04:1295141:1295141 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b03:1601393:1601393 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+as01r3b02:3679291:3679291 [0] /home/user/Code/nvshmem/src/host/transport/transport.cpp:94 NVSHMEM WARN P2P access was disabled in the environment
+===== k4pkt done -> /home/user/Code/Dissecting-IBGDA-Experiments/results/knee_review/k4pktpay_45829033  Sun Sep 13 19:42:30 UTC 2026

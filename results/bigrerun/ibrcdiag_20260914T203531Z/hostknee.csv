@@ -1,0 +1,9 @@
+impl,transport,qps,post_list,inflight,bytes,threads,mmps,gbps,setup_ms,host,cq,rep,pair,stack,cfg,leg,cell
+hostknee,RC,1,1,1,8,1,0.3757,0.0240,27.3,kolyoz59,cq_per_thread,2,kolyoz58-kolyoz59,hostverbs,pl1_if1,diag,32
+hostknee,RC,1,1,64,8,1,5.9193,0.3788,27.9,kolyoz59,cq_per_thread,2,kolyoz58-kolyoz59,hostverbs,pl1_if64,diag,33
+hostknee,RC,1,16,1,8,1,3.2501,0.2080,27.1,kolyoz59,cq_per_thread,2,kolyoz58-kolyoz59,hostverbs,pl16_if1,diag,34
+hostknee,RC,1,16,64,8,1,18.0835,1.1573,27.9,kolyoz59,cq_per_thread,2,kolyoz58-kolyoz59,hostverbs,pl16_if64,diag,35
+hostknee,RC,1,1,1,8,1,0.3683,0.0236,26.7,kolyoz59,cq_per_thread,3,kolyoz58-kolyoz59,hostverbs,pl1_if1,diag,49
+hostknee,RC,1,1,64,8,1,4.9875,0.3192,26.5,kolyoz59,cq_per_thread,3,kolyoz58-kolyoz59,hostverbs,pl1_if64,diag,50
+hostknee,RC,1,16,1,8,1,3.2137,0.2057,25.7,kolyoz59,cq_per_thread,3,kolyoz58-kolyoz59,hostverbs,pl16_if1,diag,51
+hostknee,RC,1,16,64,8,1,3.9291,0.2515,28.5,kolyoz59,cq_per_thread,3,kolyoz58-kolyoz59,hostverbs,pl16_if64,diag,52

@@ -1,0 +1,194 @@
+[
+  {
+    "name": "gdaki-n1000-w100-ras0",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "0"
+    },
+    "local": false,
+    "iters": 1000,
+    "warmup": 100
+  },
+  {
+    "name": "gdaki-n1000-w100-ras1",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "1"
+    },
+    "local": false,
+    "iters": 1000,
+    "warmup": 100
+  },
+  {
+    "name": "gdaki-n1000-w1000-ras0",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "0"
+    },
+    "local": false,
+    "iters": 1000,
+    "warmup": 1000
+  },
+  {
+    "name": "gdaki-n1000-w1000-ras1",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "1"
+    },
+    "local": false,
+    "iters": 1000,
+    "warmup": 1000
+  },
+  {
+    "name": "gdaki-n10000-w100-ras0",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "0"
+    },
+    "local": false,
+    "iters": 10000,
+    "warmup": 100
+  },
+  {
+    "name": "gdaki-n10000-w100-ras1",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "1"
+    },
+    "local": false,
+    "iters": 10000,
+    "warmup": 100
+  },
+  {
+    "name": "gdaki-n10000-w1000-ras0",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "0"
+    },
+    "local": false,
+    "iters": 10000,
+    "warmup": 1000
+  },
+  {
+    "name": "gdaki-n10000-w1000-ras1",
+    "family": "gin",
+    "mode": "msgrate",
+    "binary": "gin_bench",
+    "args": [
+      "--ctas",
+      "16",
+      "--threads",
+      "32",
+      "--contexts",
+      "16",
+      "--disc",
+      "2"
+    ],
+    "env": {
+      "NCCL_GIN_TYPE": "3",
+      "NCCL_GIN_PROXY_NTHREADS": "1",
+      "NCCL_RAS_ENABLE": "1"
+    },
+    "local": false,
+    "iters": 10000,
+    "warmup": 1000
+  }
+]

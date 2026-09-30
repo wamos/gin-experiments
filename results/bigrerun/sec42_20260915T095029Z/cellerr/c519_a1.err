@@ -1,0 +1,12 @@
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=4
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=4
+[bench] GEOM producers_per_queue=0 queues=0 queue_slots=0 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[gin_bench] SIGSTATE pe=0 iters=2000 warmup=500 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=2000 warmup=500 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0
+[gin_bench] VALIDATE mode=putc pe=1 checked=131072 mismatched=0
+[gin_bench] probe_scope=thread
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3

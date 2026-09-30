@@ -1,0 +1,416 @@
+### cell=1 rep=1 minigda q16_b16 msgrate 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 8 --inline off --posts 65536 --qps 16 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=2 rep=1 minigda q16_b16 msgrate 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 64 --inline off --posts 65536 --qps 16 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=64 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=3 rep=1 minigda q16_b16 msgrate 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 512 --inline off --posts 65536 --qps 16 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=512 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=4 rep=1 minigda q16_b16 msgrate 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 2048 --inline off --posts 65536 --qps 16 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=2048 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=5 rep=1 minigda q4_b16 msgrate 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 7168 --inline off --posts 16384 --qps 4 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=7168 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=6 rep=1 minigda q4_b16 msgrate 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 8192 --inline off --posts 16384 --qps 4 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=8192 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=7 rep=1 minigda q4_b16 msgrate 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 32768 --inline off --posts 16384 --qps 4 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=32768 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=8 rep=1 minigda q1_b16 msgrate 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 131072 --inline off --posts 4096 --qps 1 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=131072 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=9 rep=1 minigda q1_b16 msgrate 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 524288 --inline off --posts 4096 --qps 1 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=524288 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=10 rep=1 minigda q1_b16 msgrate 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode msgrate --bytes 1048576 --inline off --posts 4096 --qps 1 --batch 16
+[mgda] VALIDATE mode=msgrate slots=64 bytes=1048576 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=11 rep=1 minigda ptr putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 8 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1976.9
+### cell=12 rep=1 minigda ptr putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 64 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=64 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=13 rep=1 minigda ptr putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 512 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=512 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=14 rep=1 minigda ptr putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 2048 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=2048 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=15 rep=1 minigda ptr putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 7168 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=7168 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1976.8
+### cell=16 rep=1 minigda ptr putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 8192 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=8192 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=17 rep=1 minigda ptr putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 32768 --inline off --iters 2000
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=32768 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=18 rep=1 minigda ptr putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 131072 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=131072 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=19 rep=1 minigda ptr putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 524288 --inline off --iters 2000
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=524288 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=20 rep=1 minigda ptr putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 1048576 --inline off --iters 2000
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=1048576 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=21 rep=2 minigda ptr putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 8 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=22 rep=2 minigda ptr putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 64 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=64 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=23 rep=2 minigda ptr putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 512 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=512 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=24 rep=2 minigda ptr putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 2048 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=2048 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=25 rep=2 minigda ptr putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 7168 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=7168 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=26 rep=2 minigda ptr putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 8192 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=8192 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=27 rep=2 minigda ptr putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 32768 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=32768 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=28 rep=2 minigda ptr putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 131072 --inline off --iters 2000
+[mgda] VALIDATE mode=lat slots=1 bytes=131072 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+[mgda] sm_mhz=1980.0
+### cell=29 rep=2 minigda ptr putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 524288 --inline off --iters 2000
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=524288 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=30 rep=2 minigda ptr putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mgda_bench_e8 --dev mlx5_0 --mode lat --bytes 1048576 --inline off --iters 2000
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=1048576 mismatched=0 first-qword=0xa5a5a5a5a5a5a5a5
+### cell=31 rep=1 ibgda rc16 msgrate 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### cell=32 rep=1 ibgda rc16 msgrate 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 64 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=262144 mismatched=0
+### cell=33 rep=1 ibgda rc16 msgrate 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 512 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=2097152 mismatched=0
+### cell=34 rep=1 ibgda rc16 msgrate 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 2048 --iters 1000 --ctas 16 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=8388608 mismatched=0
+### cell=35 rep=1 ibgda rc16 msgrate 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 7168 --iters 200 --ctas 4 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=7340032 mismatched=0
+### cell=36 rep=1 ibgda rc16 msgrate 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 8192 --iters 200 --ctas 4 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=8388608 mismatched=0
+### cell=37 rep=1 ibgda rc16 msgrate 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 32768 --iters 200 --ctas 4 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=33554432 mismatched=0
+### cell=38 rep=1 ibgda rc16 msgrate 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 131072 --iters 100 --ctas 1 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=33554432 mismatched=0
+### cell=39 rep=1 ibgda rc16 msgrate 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 524288 --iters 100 --ctas 1 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=134217728 mismatched=0
+### cell=40 rep=1 ibgda rc16 msgrate 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode msgrate --bytes 1048576 --iters 100 --ctas 1 --threads 256 --boost-ms 200
+[bench] VALIDATE mode=msgrate payload bytes checked=268435456 mismatched=0
+### cell=41 rep=1 ibgda default put_lat 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=42 rep=1 ibgda default put_lat 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### cell=43 rep=1 ibgda default put_lat 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### cell=44 rep=1 ibgda default put_lat 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### cell=45 rep=1 ibgda default put_lat 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 7168 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=7168 mismatched=0
+### cell=46 rep=1 ibgda default put_lat 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### cell=47 rep=1 ibgda default put_lat 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 32768 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=32768 mismatched=0
+### cell=48 rep=1 ibgda default put_lat 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 131072 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=131072 mismatched=0
+### cell=49 rep=1 ibgda default put_lat 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 524288 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=524288 mismatched=0
+### cell=50 rep=1 ibgda default put_lat 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 1048576 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=1048576 mismatched=0
+### cell=51 rep=2 ibgda default put_lat 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 8 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+### cell=52 rep=2 ibgda default put_lat 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 64 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=64 mismatched=0
+### cell=53 rep=2 ibgda default put_lat 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 512 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=512 mismatched=0
+### cell=54 rep=2 ibgda default put_lat 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 2048 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=2048 mismatched=0
+### cell=55 rep=2 ibgda default put_lat 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 7168 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=7168 mismatched=0
+### cell=56 rep=2 ibgda default put_lat 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 8192 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=8192 mismatched=0
+### cell=57 rep=2 ibgda default put_lat 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 32768 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=32768 mismatched=0
+### cell=58 rep=2 ibgda default put_lat 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 131072 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=131072 mismatched=0
+### cell=59 rep=2 ibgda default put_lat 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 524288 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=524288 mismatched=0
+### cell=60 rep=2 ibgda default put_lat 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/ibgda_bench_372 --mode put_lat --bytes 1048576 --iters 2000 --boost-ms 200
+[bench] VALIDATE mode=put_lat payload bytes checked=1048576 mismatched=0
+### cell=61 rep=1 gdaki dbagg_ctx16_t32 msgrate 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --threads 32 --contexts 16 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### cell=62 rep=1 gdaki dbagg_ctx16_t32 msgrate 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 64 --iters 1000 --ctas 16 --threads 32 --contexts 16 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+### cell=63 rep=1 gdaki dbagg_ctx16_t32 msgrate 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 512 --iters 1000 --ctas 16 --threads 32 --contexts 16 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=262144 mismatched=0
+### cell=64 rep=1 gdaki dbagg_ctx16_t32 msgrate 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 2048 --iters 1000 --ctas 16 --threads 32 --contexts 16 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=1048576 mismatched=0
+### cell=65 rep=1 gdaki dbagg_ctx4_t32 msgrate 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 7168 --iters 200 --ctas 4 --threads 32 --contexts 4 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=1
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=917504 mismatched=0
+### cell=66 rep=1 gdaki dbagg_ctx4_t32 msgrate 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 8192 --iters 200 --ctas 4 --threads 32 --contexts 4 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=1
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=1048576 mismatched=0
+### cell=67 rep=1 gdaki dbagg_ctx4_t32 msgrate 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 32768 --iters 200 --ctas 4 --threads 32 --contexts 4 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=4 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=4 ginConnectionCount=1
+[gin_bench] contexts=4 probe_ctx=3 nctx_bg=3
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4194304 mismatched=0
+### cell=68 rep=1 gdaki dbagg_ctx1_t32 msgrate 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 131072 --iters 100 --ctas 1 --threads 32 --contexts 1 --disc 2
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=4194304 mismatched=0
+### cell=69 rep=1 gdaki dbagg_ctx1_t32 msgrate 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 524288 --iters 100 --ctas 1 --threads 32 --contexts 1 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=16777216 mismatched=0
+### cell=70 rep=1 gdaki dbagg_ctx1_t32 msgrate 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode msgrate --bytes 1048576 --iters 100 --ctas 1 --threads 32 --contexts 1 --disc 2
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=msgrate pe=1 checked=33554432 mismatched=0
+### cell=71 rep=1 gdaki ctx1 putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 8 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=72 rep=1 gdaki ctx1 putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 64 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=64 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=73 rep=1 gdaki ctx1 putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 512 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=512 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=74 rep=1 gdaki ctx1 putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 2048 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=2048 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=75 rep=1 gdaki ctx1 putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 7168 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=7168 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=76 rep=1 gdaki ctx1 putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 8192 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=8192 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=77 rep=1 gdaki ctx1 putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 32768 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=32768 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=78 rep=1 gdaki ctx1 putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 131072 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=131072 mismatched=0
+### cell=79 rep=1 gdaki ctx1 putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 524288 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=524288 mismatched=0
+### cell=80 rep=1 gdaki ctx1 putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 1048576 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=1048576 mismatched=0
+### cell=81 rep=2 gdaki ctx1 putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 8 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=82 rep=2 gdaki ctx1 putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 64 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=64 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=83 rep=2 gdaki ctx1 putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 512 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=512 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=84 rep=2 gdaki ctx1 putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 2048 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=2048 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=85 rep=2 gdaki ctx1 putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 7168 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=7168 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=86 rep=2 gdaki ctx1 putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 8192 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=8192 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=87 rep=2 gdaki ctx1 putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 32768 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=32768 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+### cell=88 rep=2 gdaki ctx1 putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 131072 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=131072 mismatched=0
+### cell=89 rep=2 gdaki ctx1 putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 524288 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=524288 mismatched=0
+### cell=90 rep=2 gdaki ctx1 putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231 --mode putc --bytes 1048576 --iters 2000 --warmup 500 --contexts 1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=putc pe=1 checked=1048576 mismatched=0
+### cell=91 rep=1 mproxy T4_R32_B16_gpubuf msgrate 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 8 --iters 1000 --ctas 16 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=32768 mismatched=0
+### cell=92 rep=1 mproxy T4_R32_B16_gpubuf msgrate 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 64 --iters 1000 --ctas 16 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=262144 mismatched=0
+### cell=93 rep=1 mproxy T4_R32_B16_gpubuf msgrate 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 512 --iters 1000 --ctas 16 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=2097152 mismatched=0
+### cell=94 rep=1 mproxy T4_R32_B16_gpubuf msgrate 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 2048 --iters 1000 --ctas 16 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=8388608 mismatched=0
+### cell=95 rep=1 mproxy T4_R32_B16_gpubuf msgrate 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 7168 --iters 200 --ctas 4 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=7340032 mismatched=0
+### cell=96 rep=1 mproxy T4_R32_B16_gpubuf msgrate 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 8192 --iters 200 --ctas 4 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=8388608 mismatched=0
+### cell=97 rep=1 mproxy T4_R32_B16_gpubuf msgrate 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 32768 --iters 200 --ctas 4 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=33554432 mismatched=0
+### cell=98 rep=1 mproxy T4_R32_B16_gpubuf msgrate 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 131072 --iters 100 --ctas 1 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=33554432 mismatched=0
+### cell=99 rep=1 mproxy T4_R32_B16_gpubuf msgrate 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 524288 --iters 100 --ctas 1 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=134217728 mismatched=0
+### cell=100 rep=1 mproxy T4_R32_B16_gpubuf msgrate 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode msgrate --bytes 1048576 --iters 100 --ctas 1 --cta-threads 256
+[mproxy] VALIDATE mode=msgrate pe=1 checked=268435456 mismatched=0
+### cell=101 rep=1 mproxy T4_R32_B16_gpubuf putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=102 rep=1 mproxy T4_R32_B16_gpubuf putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 64 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=64 mismatched=0
+### cell=103 rep=1 mproxy T4_R32_B16_gpubuf putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 512 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=512 mismatched=0
+### cell=104 rep=1 mproxy T4_R32_B16_gpubuf putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 2048 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=2048 mismatched=0
+### cell=105 rep=1 mproxy T4_R32_B16_gpubuf putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 7168 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=7168 mismatched=0
+### cell=106 rep=1 mproxy T4_R32_B16_gpubuf putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8192 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=8192 mismatched=0
+### cell=107 rep=1 mproxy T4_R32_B16_gpubuf putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 32768 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=32768 mismatched=0
+### cell=108 rep=1 mproxy T4_R32_B16_gpubuf putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 131072 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=131072 mismatched=0
+### cell=109 rep=1 mproxy T4_R32_B16_gpubuf putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 524288 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=524288 mismatched=0
+### cell=110 rep=1 mproxy T4_R32_B16_gpubuf putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 1048576 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=1048576 mismatched=0
+### cell=111 rep=1 mproxy T4_R32_B16_gpubuf rtt 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode rtt --bytes 8 --iters 5000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+### cell=112 rep=2 mproxy T4_R32_B16_gpubuf putc 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=8 mismatched=0
+### cell=113 rep=2 mproxy T4_R32_B16_gpubuf putc 64 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 64 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=64 mismatched=0
+### cell=114 rep=2 mproxy T4_R32_B16_gpubuf putc 512 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 512 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=512 mismatched=0
+### cell=115 rep=2 mproxy T4_R32_B16_gpubuf putc 2048 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 2048 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=2048 mismatched=0
+### cell=116 rep=2 mproxy T4_R32_B16_gpubuf putc 7168 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 7168 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=7168 mismatched=0
+### cell=117 rep=2 mproxy T4_R32_B16_gpubuf putc 8192 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 8192 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=8192 mismatched=0
+### cell=118 rep=2 mproxy T4_R32_B16_gpubuf putc 32768 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 32768 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=32768 mismatched=0
+### cell=119 rep=2 mproxy T4_R32_B16_gpubuf putc 131072 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 131072 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=131072 mismatched=0
+### cell=120 rep=2 mproxy T4_R32_B16_gpubuf putc 524288 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 524288 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=524288 mismatched=0
+### cell=121 rep=2 mproxy T4_R32_B16_gpubuf putc 1048576 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode putc --bytes 1048576 --iters 2000
+[mproxy] VALIDATE mode=putc pe=1 checked=1048576 mismatched=0
+### cell=122 rep=2 mproxy T4_R32_B16_gpubuf rtt 8 B | /home/user/Code/Dissecting-IBGDA/Experiments/mproxy_bench --dev mlx5_0 --buf gpu --threads 4 --rings 32 --chain 16 --cpu-base 8 --mode rtt --bytes 8 --iters 5000
+[mproxy] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[mproxy] VALIDATE mode=rtt pe=0 checked=1 mismatched=0

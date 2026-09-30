@@ -1,0 +1,78 @@
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.513 ON kolyoz59 CANCELLED AT 2026-08-01T18:11:43 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz60: task 1: Killed
+srun: forcing job termination
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.518 ON kolyoz59 CANCELLED AT 2026-08-01T18:11:47 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz60: task 1: Killed
+srun: forcing job termination
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.526 ON kolyoz59 CANCELLED AT 2026-08-01T18:15:18 ***
+srun: error: kolyoz60: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+srun: forcing job termination
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.540 ON kolyoz59 CANCELLED AT 2026-08-01T18:18:01 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz60: task 1: Killed
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode acquire --words 512 --iters 20000 --bg-ctas 0 --quiet-every 1 | timeout=300s
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode relaxed --words 512 --iters 20000 --bg-ctas 0 --quiet-every 1 | timeout=300s
+### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode signal_wait --words 512 --iters 20000 --bg-ctas 0 --quiet-every 1 | timeout=300s
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode acquire --words 512 --iters 10000 --bg-ctas 1 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.740 ON kolyoz59 CANCELLED AT 2026-08-01T19:30:45 ***
+srun: error: kolyoz60: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### rc=124 (124 = timeout)
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode acquire --words 512 --iters 10000 --bg-ctas 4 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.741 ON kolyoz59 CANCELLED AT 2026-08-01T19:34:06 ***
+srun: error: kolyoz60: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### rc=124 (124 = timeout)
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode relaxed --words 512 --iters 10000 --bg-ctas 1 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.743 ON kolyoz59 CANCELLED AT 2026-08-01T19:37:26 ***
+srun: error: kolyoz60: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### rc=124 (124 = timeout)
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode relaxed --words 512 --iters 10000 --bg-ctas 4 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.744 ON kolyoz59 CANCELLED AT 2026-08-01T19:40:47 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz60: task 1: Killed
+### rc=124 (124 = timeout)
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode signal_wait --words 512 --iters 10000 --bg-ctas 1 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.745 ON kolyoz59 CANCELLED AT 2026-08-01T19:44:07 ***
+srun: error: kolyoz60: task 1: Killed
+srun: error: kolyoz59: task 0: Killed
+### rc=124 (124 = timeout)
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=16 NVSHMEM_IBGDA_RC_MAP_BY=cta | /home/user/Code/Dissecting-IBGDA/Experiments/hazard_bench_345 --mode signal_wait --words 512 --iters 10000 --bg-ctas 4 --quiet-every 0 | timeout=200s
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1445298.746 ON kolyoz59 CANCELLED AT 2026-08-01T19:47:27 ***
+srun: error: kolyoz59: task 0: Killed
+srun: error: kolyoz60: task 1: Killed
+### rc=124 (124 = timeout)

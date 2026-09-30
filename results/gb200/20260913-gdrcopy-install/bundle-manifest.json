@@ -1,0 +1,8 @@
+{
+  "version": "2.5.2",
+  "source_commit": "c91ad9f178e5fb729fc5b6dc62a77c3bb364d6c9",
+  "kernel": "6.17.0-1026-nvidia-64k",
+  "nvidia_driver": "580.159.03",
+  "flavor": "open",
+  "build_command": "taskset -c 72-79 make -j8 CUDA=/usr/local/cuda-13.0 NVCCFLAGS='-arch=sm_100 --std=c++17' NVIDIA_SRC_DIR=/usr/src/nvidia-580.159.03/nvidia all"
+}

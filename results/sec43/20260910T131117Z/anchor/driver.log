@@ -1,0 +1,13 @@
+== sec62 pair=kolyoz41,kolyoz59 reps=1 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec43/20260910T131117Z/anchor
+===== REP 1/1 13:11:26 =====
+== rep1 minigda fence matrix (issue + put/CQE) 13:11:26
+== rep1 anchors: stages, pointer payload, rtt 13:11:59
+== rep1 placement + direction 13:12:23
+===== sec62 done 13:13:38 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec43/20260910T131117Z/anchor
+-- VALIDATE --
+     12 stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
+-- RTT flags --
+     16 flag=6000 expect=6000 err=0
+-- placement --
+     28 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0
+     12 gpu=0000:42:00.0 nic=mlx5_4 0000:d1:00.0

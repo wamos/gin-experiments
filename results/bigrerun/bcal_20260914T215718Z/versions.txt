@@ -1,0 +1,40 @@
+stamp=20260914T215718Z pair=kolyoz58,kolyoz59 jobid=1561452 reps=2 legs=bcal smoke nic=mlx5_0 bin=/home/user/bigbin2
+git: b4c2462b dev dirty=1048
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+nvshmem: 3.7.2 (env/nvshmem372_env.sh); nccl: 2.31.2 (~/Code/nccl-2.31.2); uccl: a3d520e0; mscclpp: 6231b4f3 (+ const-ref patch in ~/Code/mscclpp-tuned); fabric-lib: pplx-garden 2446003
+spec: sec43-protocol 19f2fe744696
+-- binaries
+60ab7add73d4366aa3de8512c0e55c45  bench_boost.cuh
+9cb9ada429a154499e545d209ac81015  build_bigrerun2.log
+11ab460ab30646ae157ba4c08128a0da  fabriclib_native_bin
+f27e5859781681bc0cca7820e52a134f  gin_bench_231s
+604f5914a82c29b7a2f7780a12ff0e89  gin_bench_231sync
+b050f976dde3d96a5670007758ed2eee  gpu_burn_pib
+b61b8da81a0c40785d3d19322e2951c4  hostknee_bench
+77f7bdd34cee954ee56db7eb94005c85  ibgda_bench_372g
+f8279aac7dbc648a92c5e9fb549c47ab  ibgda_bench_372s
+6fd13170408bf6a96a49f38ac1035efb  ibgda_bench_int372s
+c28a507b4a225d2efabec79ea0d208f9  mgda_bench_o0p0
+a365e97ac922d925e5392a8a10f71408  mgda_bench_o0p1
+608760daacc9ecc6dd8d69e9b73a6fa9  mgda_bench_o1p1
+f94818788d1bbbcaee52a27c8d794e0e  mgda_bench_o2p0
+6abbef34dfc5583195b1cde879c75e87  mgda_bench_o2p1
+9c82658e045558e4434f5d6183f70072  mgda_bench_o3p1
+02ab9488bab0a400b0ff099571960d09  mgda_bench_o3p3
+6fe1443a7e022bec1b5b969c1b58a160  mgda_bench_o4p1
+953007cdf340d37a8a756ea2dc0b5c39  mgda_bench_o4p2
+5500b9c4da3328dfedc99b352c12483b  mgda_bench_o4p3
+6c99bd39b2d2b604cd4ba097efd0eccd  mgda_bench_o5p1
+69fca80748d6e71d5f67f5657cf9d454  mgda_bench_o5p2
+6d3d1c030b7504b46765367a33d47ced  mgda_bench_o5p2d
+64a5156da878c2d7204ec34308f12eae  mgda_bench_o7p1
+45fbc9cbbe552edb2fa688b604527c47  mgda_bench_o8p1
+5d9268b52dd5c12404b2d0c23ad9eddd  mproxy_bench
+f6cd6677ec820f29d314093ad87492bf  mproxy_bench_ref
+f3758832eb746fe6375a55b8c823d96c  mscclpp_bench
+9ac0adcd21ec426453bed8c3d9d5411b  mscclpp_bench_tuned
+f82837edc6409541e7a67da0a64c1d5e  timer_control_pib
+bbb4016bdd78b722a87d1ae78cb8a753  ucclep_bench_T1
+4d2d8a44f12410cb1770ece2141bde90  ucclep_bench_T2
+eede356eecfb3a31d14fdf7983fad752  ucclep_bench_T4
+9c79d1e9cbfb777a23da6aff2b6021e8  ucclep_bench_T8

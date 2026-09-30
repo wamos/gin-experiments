@@ -1,0 +1,483 @@
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=issue slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+[mgda] sm_mhz=1980.0
+[mgda] VALIDATE mode=lat slots=1 bytes=8 mismatched=0 first-qword=0x1122334455667788
+### rep=1 gdaki g0_buggy_w200_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1200 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=1.943 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1200 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.922 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g0_buggy_w200_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1200 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=1.946 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1200 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.917 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g1_buggy_w2000_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset --warmup 2000
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=1.945 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.917 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g1_buggy_w2000_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset --warmup 2000
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.921 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=1.945 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g2_buggy_w2000_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset --warmup 2000 --resp-delay-ns 50000
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=51.969 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.902 resp_delay_ns=50000
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g2_buggy_w2000_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --buggy-reset --warmup 2000 --resp-delay-ns 50000
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=51.968 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=2000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=3000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=1.902 resp_delay_ns=50000
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g3_fixed_other_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other
+WIRE pre  gdaki/g3_fixed_other_d0/r1 kolyoz41 xmit=630822198961 rcv=586834483180
+WIRE pre  gdaki/g3_fixed_other_d0/r1 kolyoz58 xmit=249810690065 rcv=306759700259
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.321 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.322 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+WIRE post gdaki/g3_fixed_other_d0/r1 kolyoz41 xmit=630822205283 rcv=586834489529
+WIRE post gdaki/g3_fixed_other_d0/r1 kolyoz58 xmit=249810695705 rcv=306759705911
+### rep=2 gdaki g3_fixed_other_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other
+WIRE pre  gdaki/g3_fixed_other_d0/r2 kolyoz41 xmit=630822205726 rcv=586834489970
+WIRE pre  gdaki/g3_fixed_other_d0/r2 kolyoz58 xmit=249810695971 rcv=306759706177
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.317 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.323 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+WIRE post gdaki/g3_fixed_other_d0/r2 kolyoz41 xmit=630822211877 rcv=586834496109
+WIRE post gdaki/g3_fixed_other_d0/r2 kolyoz58 xmit=249810701584 rcv=306759711800
+### rep=1 gdaki g4_fixed_other_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --resp-delay-ns 50000
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=62.358 resp_delay_ns=50000
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=62.374 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g4_fixed_other_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other --resp-delay-ns 50000
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=62.409 resp_delay_ns=50000
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=62.343 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g5_fixed_same_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.190 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.173 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g5_fixed_same_d0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.198 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.191 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g6_fixed_same_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same --resp-delay-ns 50000
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=62.224 resp_delay_ns=50000
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=62.249 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki g6_fixed_same_d50u | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same --resp-delay-ns 50000
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=62.224 resp_delay_ns=50000
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=62.223 resp_delay_ns=50000
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki g7_rtt_wire | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode rtt --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200
+WIRE pre  gdaki/g7_rtt_wire/r1 kolyoz41 xmit=630822246585 rcv=586834530875
+WIRE pre  gdaki/g7_rtt_wire/r1 kolyoz58 xmit=249810733794 rcv=306759744059
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=5000 ctx0.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=63.608 resp_delay_ns=0
+[gin_bench] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=5000 ctx0.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=63.611 resp_delay_ns=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+WIRE post gdaki/g7_rtt_wire/r1 kolyoz41 xmit=630822271892 rcv=586834556190
+WIRE post gdaki/g7_rtt_wire/r1 kolyoz58 xmit=249810758579 rcv=306759768852
+### rep=2 gdaki g7_rtt_wire | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode rtt --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200
+WIRE pre  gdaki/g7_rtt_wire/r2 kolyoz41 xmit=630822272330 rcv=586834556626
+WIRE pre  gdaki/g7_rtt_wire/r2 kolyoz58 xmit=249810758845 rcv=306759769118
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=5000 ctx0.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=63.666 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=5000 ctx0.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=63.671 resp_delay_ns=0
+[gin_bench] VALIDATE mode=rtt pe=1 checked=1 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=rtt pe=0 checked=1 mismatched=0
+WIRE post gdaki/g7_rtt_wire/r2 kolyoz41 xmit=630822297641 rcv=586834581946
+WIRE post gdaki/g7_rtt_wire/r2 kolyoz58 xmit=249810783628 rcv=306759793913
+### rep=1 gdaki latctx0_issue_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode issue --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 0
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+### rep=2 gdaki latctx0_issue_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode issue --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 0
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+### rep=1 gdaki latctx0_putc_ctr_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode putc_ctr --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 0
+WIRE pre  gdaki/latctx0_putc_ctr_f/r1 kolyoz41 xmit=630822311984 rcv=586834596546
+WIRE pre  gdaki/latctx0_putc_ctr_f/r1 kolyoz58 xmit=249810796977 rcv=306759807533
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=5000 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=putc_ctr pe=1 checked=8 mismatched=0
+WIRE post gdaki/latctx0_putc_ctr_f/r1 kolyoz41 xmit=630822319298 rcv=586834615881
+WIRE post gdaki/latctx0_putc_ctr_f/r1 kolyoz58 xmit=249810803767 rcv=306759814348
+### rep=2 gdaki latctx0_putc_ctr_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode putc_ctr --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 0
+WIRE pre  gdaki/latctx0_putc_ctr_f/r2 kolyoz41 xmit=630822319737 rcv=586834616319
+WIRE pre  gdaki/latctx0_putc_ctr_f/r2 kolyoz58 xmit=249810804033 rcv=306759814614
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=5000 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=putc_ctr pe=1 checked=8 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+WIRE post gdaki/latctx0_putc_ctr_f/r2 kolyoz41 xmit=630822327057 rcv=586834635660
+WIRE post gdaki/latctx0_putc_ctr_f/r2 kolyoz58 xmit=249810810836 rcv=306759821440
+### rep=1 gdaki latctx1_issue_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode issue --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+### rep=2 gdaki latctx1_issue_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode issue --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=issue pe=1 checked=8 mismatched=0
+### rep=1 gdaki latctx1_putc_ctr_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode putc_ctr --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 1
+WIRE pre  gdaki/latctx1_putc_ctr_f/r1 kolyoz41 xmit=630822341366 rcv=586834649991
+WIRE pre  gdaki/latctx1_putc_ctr_f/r1 kolyoz58 xmit=249810824183 rcv=306759834806
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=5000
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=putc_ctr pe=1 checked=8 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+WIRE post gdaki/latctx1_putc_ctr_f/r1 kolyoz41 xmit=630822348677 rcv=586834669307
+WIRE post gdaki/latctx1_putc_ctr_f/r1 kolyoz58 xmit=249810830965 rcv=306759841600
+### rep=2 gdaki latctx1_putc_ctr_f | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode putc_ctr --bytes 8 --iters 5000 --warmup 1000 --boost-ms 200 --contexts 2 --lat-ctx 1
+WIRE pre  gdaki/latctx1_putc_ctr_f/r2 kolyoz41 xmit=630822349131 rcv=586834669760
+WIRE pre  gdaki/latctx1_putc_ctr_f/r2 kolyoz58 xmit=249810831231 rcv=306759841867
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=5000
+[gin_bench] SIGSTATE pe=1 iters=5000 warmup=1000 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] VALIDATE mode=putc_ctr pe=1 checked=8 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+WIRE post gdaki/latctx1_putc_ctr_f/r2 kolyoz41 xmit=630822356434 rcv=586834689057
+WIRE post gdaki/latctx1_putc_ctr_f/r2 kolyoz58 xmit=249810838007 rcv=306759848663
+### rep=1 gdaki f_dbagg_ctx1_t8_same_bg0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --bg-threads 8 --contexts 1 --disc 2 --probe-ctx same
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.281 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.294 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_dbagg_ctx1_t8_same_bg0 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --bg-threads 8 --contexts 1 --disc 2 --probe-ctx same
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.289 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.306 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki f_ctx2_bg0_same_ctrl | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.193 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.186 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_ctx2_bg0_same_ctrl | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx same
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.190 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=1000 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.190 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=0 nctx_bg=2
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki f_ctx2_bg0_other_ctrl | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.348 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.348 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_ctx2_bg0_other_ctrl | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 0 --contexts 2 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.337 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.343 resp_delay_ns=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki f_dbagg_ctx2_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 1 --bg-threads 8 --contexts 2 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.377 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.372 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=65 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_dbagg_ctx2_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 1 --bg-threads 8 --contexts 2 --disc 2 --probe-ctx other
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=2 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=2 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.401 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=1000 ctx1.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.371 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=65 mismatched=0
+[gin_bench] contexts=2 probe_ctx=1 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki f_dbagg_ctx5_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 4 --bg-threads 8 --contexts 5 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=5 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=5 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=1000 ctx4.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.544 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=257 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=1000 ctx4.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.527 resp_delay_ns=0
+[gin_bench] contexts=5 probe_ctx=4 nctx_bg=4
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_dbagg_ctx5_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 4 --bg-threads 8 --contexts 5 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=5 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=5 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=1000 ctx4.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.529 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=257 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=1000 ctx4.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.521 resp_delay_ns=0
+[gin_bench] contexts=5 probe_ctx=4 nctx_bg=4
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=1 gdaki f_dbagg_ctx17_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 16 --bg-threads 8 --contexts 17 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=17 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=17 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=1000 ctx16.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=13.103 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1025 mismatched=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=1000 ctx16.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=12.974 resp_delay_ns=0
+[gin_bench] contexts=17 probe_ctx=16 nctx_bg=16
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+### rep=2 gdaki f_dbagg_ctx17_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 16 --bg-threads 8 --contexts 17 --disc 2 --probe-ctx other
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=17 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=17 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=1000 ctx16.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=13.027 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=1000 ctx16.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=12.988 resp_delay_ns=0
+[gin_bench] contexts=17 probe_ctx=16 nctx_bg=16
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=1025 mismatched=0
+### rep=1 gdaki f_dbagg_ctx65_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 64 --bg-threads 8 --contexts 65 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=65 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=65 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=0 ctx16.ctr=0 ctx17.sig=0 ctx17.ctr=0 ctx18.sig=0 ctx18.ctr=0 ctx19.sig=0 ctx19.ctr=0 ctx20.sig=0 ctx20.ctr=0 ctx21.sig=0 ctx21.ctr=0 ctx22.sig=0 ctx22.ctr=0 ctx23.sig=0 ctx23.ctr=0 ctx24.sig=0 ctx24.ctr=0 ctx25.sig=0 ctx25.ctr=0 ctx26.sig=0 ctx26.ctr=0 ctx27.sig=0 ctx27.ctr=0 ctx28.sig=0 ctx28.ctr=0 ctx29.sig=0 ctx29.ctr=0 ctx30.sig=0 ctx30.ctr=0 ctx31.sig=0 ctx31.ctr=0 ctx32.sig=0 ctx32.ctr=0 ctx33.sig=0 ctx33.ctr=0 ctx34.sig=0 ctx34.ctr=0 ctx35.sig=0 ctx35.ctr=0 ctx36.sig=0 ctx36.ctr=0 ctx37.sig=0 ctx37.ctr=0 ctx38.sig=0 ctx38.ctr=0 ctx39.sig=0 ctx39.ctr=0 ctx40.sig=0 ctx40.ctr=0 ctx41.sig=0 ctx41.ctr=0 ctx42.sig=0 ctx42.ctr=0 ctx43.sig=0 ctx43.ctr=0 ctx44.sig=0 ctx44.ctr=0 ctx45.sig=0 ctx45.ctr=0 ctx46.sig=0 ctx46.ctr=0 ctx47.sig=0 ctx47.ctr=0 ctx48.sig=0 ctx48.ctr=0 ctx49.sig=0 ctx49.ctr=0 ctx50.sig=0 ctx50.ctr=0 ctx51.sig=0 ctx51.ctr=0 ctx52.sig=0 ctx52.ctr=0 ctx53.sig=0 ctx53.ctr=0 ctx54.sig=0 ctx54.ctr=0 ctx55.sig=0 ctx55.ctr=0 ctx56.sig=0 ctx56.ctr=0 ctx57.sig=0 ctx57.ctr=0 ctx58.sig=0 ctx58.ctr=0 ctx59.sig=0 ctx59.ctr=0 ctx60.sig=0 ctx60.ctr=0 ctx61.sig=0 ctx61.ctr=0 ctx62.sig=0 ctx62.ctr=0 ctx63.sig=0 ctx63.ctr=0 ctx64.sig=1000 ctx64.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=19.379 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=0 ctx16.ctr=0 ctx17.sig=0 ctx17.ctr=0 ctx18.sig=0 ctx18.ctr=0 ctx19.sig=0 ctx19.ctr=0 ctx20.sig=0 ctx20.ctr=0 ctx21.sig=0 ctx21.ctr=0 ctx22.sig=0 ctx22.ctr=0 ctx23.sig=0 ctx23.ctr=0 ctx24.sig=0 ctx24.ctr=0 ctx25.sig=0 ctx25.ctr=0 ctx26.sig=0 ctx26.ctr=0 ctx27.sig=0 ctx27.ctr=0 ctx28.sig=0 ctx28.ctr=0 ctx29.sig=0 ctx29.ctr=0 ctx30.sig=0 ctx30.ctr=0 ctx31.sig=0 ctx31.ctr=0 ctx32.sig=0 ctx32.ctr=0 ctx33.sig=0 ctx33.ctr=0 ctx34.sig=0 ctx34.ctr=0 ctx35.sig=0 ctx35.ctr=0 ctx36.sig=0 ctx36.ctr=0 ctx37.sig=0 ctx37.ctr=0 ctx38.sig=0 ctx38.ctr=0 ctx39.sig=0 ctx39.ctr=0 ctx40.sig=0 ctx40.ctr=0 ctx41.sig=0 [gin_bench] contexts=65 probe_ctx=64 nctx_bg=64
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+ctx41.ctr=0 ctx42.sig=0 ctx42.ctr=0 ctx43.sig=0 ctx43.ctr=0 ctx44.sig=0 ctx44.ctr=0 ctx45.sig=0 ctx45.ctr=0 ctx46.sig=0 ctx46.ctr=0 ctx47.sig=0 ctx47.ctr=0 ctx48.sig=0 ctx48.ctr=0 ctx49.sig=0 ctx49.ctr=0 ctx50.sig=0 ctx50.ctr=0 ctx51.sig=0 ctx51.ctr=0 ctx52.sig=0 ctx52.ctr=0 ctx53.sig=0 ctx53.ctr=0 ctx54.sig=0 ctx54.ctr=0 ctx55.sig=0 ctx55.ctr=0 ctx56.sig=0 ctx56.ctr=0 ctx57.sig=0 ctx57.ctr=0 ctx58.sig=0 ctx58.ctr=0 ctx59.sig=0 ctx59.ctr=0 ctx60.sig=0 ctx60.ctr=0 ctx61.sig=0 ctx61.ctr=0 ctx62.sig=0 ctx62.ctr=0 ctx63.sig=0 ctx63.ctr=0 ctx64.sig=1000 ctx64.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=19.658 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=4097 mismatched=0
+### rep=2 gdaki f_dbagg_ctx65_t8_other | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 64 --bg-threads 8 --contexts 65 --disc 2 --probe-ctx other
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginContextCount=65 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=65 ginConnectionCount=1
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=0 ctx16.ctr=0 ctx17.sig=0 ctx17.ctr=0 ctx18.sig=0 ctx18.ctr=0 ctx19.sig=0 ctx19.ctr=0 ctx20.sig=0 ctx20.ctr=0 ctx21.sig=0 ctx21.ctr=0 ctx22.sig=0 ctx22.ctr=0 ctx23.sig=0 ctx23.ctr=0 ctx24.sig=0 ctx24.ctr=0 ctx25.sig=0 ctx25.ctr=0 ctx26.sig=0 ctx26.ctr=0 ctx27.sig=0 ctx27.ctr=0 ctx28.sig=0 ctx28.ctr=0 ctx29.sig=0 ctx29.ctr=0 ctx30.sig=0 ctx30.ctr=0 ctx31.sig=0 ctx31.ctr=0 ctx32.sig=0 ctx32.ctr=0 ctx33.sig=0 ctx33.ctr=0 ctx34.sig=0 ctx34.ctr=0 ctx35.sig=0 ctx35.ctr=0 ctx36.sig=0 ctx36.ctr=0 ctx37.sig=0 ctx37.ctr=0 ctx38.sig=0 ctx38.ctr=0 ctx39.sig=0 ctx39.ctr=0 ctx40.sig=0 ctx40.ctr=0 ctx41.sig=0 [gin_bench] SIGSTATE pe=1 iters=1000 warmup=200 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0 ctx16.sig=0 ctx16.ctr=0 ctx17.sig=0 ctx17.ctr=0 ctx18.sig=0 ctx18.ctr=0 ctx19.sig=0 ctx19.ctr=0 ctx20.sig=0 ctx20.ctr=0 ctx21.sig=0 ctx21.ctr=0 ctx22.sig=0 ctx22.ctr=0 ctx23.sig=0 ctx23.ctr=0 ctx24.sig=0 ctx24.ctr=0 ctx25.sig=0 ctx25.ctr=0 ctx26.sig=0 ctx26.ctr=0 ctx27.sig=0 ctx27.ctr=0 ctx28.sig=0 ctx28.ctr=0 ctx29.sig=0 ctx29.ctr=0 ctx30.sig=0 ctx30.ctr=0 ctx31.sig=0 ctx31.ctr=0 ctx32.sig=0 ctx32.ctr=0 ctx33.sig=0 ctx33.ctr=0 ctx34.sig=0 ctx34.ctr=0 ctx35.sig=0 ctx35.ctr=0 ctx36.sig=0 ctx36.ctr=0 ctx37.sig=0 ctx37.ctr=0 ctx38.sig=0 ctx38.ctr=0 ctx39.sig=0 ctx39.ctr=0 ctx40.sig=0 ctx40.ctr=0 ctx41.sig=0 ctx41.ctr=0 ctx42.sig=0 ctx42.ctr=0 ctx43.sig=0 ctx43.ctr=0 ctx44.sig=0 ctx44.ctr=0 ctx45.sig=0 ctx45.ctr=0 ctx46.sig=0 ctx46.ctr=0 ctx47.sig=0 ctx47.ctr=0 ctx48.sig=0 ctx48.ctr=0 ctx49.sig=0 ctx49.ctr=0 ctx50.sig=0 ctx50.ctr=0 ctx51.sig=0 ctx51.ctr=0 ctx52.sig=0 ctx52.ctr=0 ctx53.sig=0 ctx53.ctr=0 ctx54.sig=0 ctx54.ctr=0 ctx55.sig=0 ctx55.ctr=0 ctx56.sig=0 ctx56.ctr=0 ctx57.sig=0 ctx57.ctr=0 ctx58.sig=0 ctx58.ctr=0 ctx59.sig=0 ctx59.ctr=0 ctx60.sig=0 ctx60.ctr=0 ctx61.sig=0 ctx61.ctr=0 ctx62.sig=0 ctx62.ctr=0 ctx63.sig=0 ctx63.ctr=0 ctx64.sig=1000 ctx64.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=16.682 resp_delay_ns=0
+[gin_bench] contexts=65 probe_ctx=64 nctx_bg=64
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0
+ctx41.ctr=0 ctx42.sig=0 ctx42.ctr=0 ctx43.sig=0 ctx43.ctr=0 ctx44.sig=0 ctx44.ctr=0 ctx45.sig=0 ctx45.ctr=0 ctx46.sig=0 ctx46.ctr=0 ctx47.sig=0 ctx47.ctr=0 ctx48.sig=0 ctx48.ctr=0 ctx49.sig=0 ctx49.ctr=0 ctx50.sig=0 ctx50.ctr=0 ctx51.sig=0 ctx51.ctr=0 ctx52.sig=0 ctx52.ctr=0 ctx53.sig=0 ctx53.ctr=0 ctx54.sig=0 ctx54.ctr=0 ctx55.sig=0 ctx55.ctr=0 ctx56.sig=0 ctx56.ctr=0 ctx57.sig=0 ctx57.ctr=0 ctx58.sig=0 ctx58.ctr=0 ctx59.sig=0 ctx59.ctr=0 ctx60.sig=0 ctx60.ctr=0 ctx61.sig=0 ctx61.ctr=0 ctx62.sig=0 ctx62.ctr=0 ctx63.sig=0 ctx63.ctr=0 ctx64.sig=1000 ctx64.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=16.528 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=4097 mismatched=0
+### rep=1 gdaki f_dbagg_ctx1_t8_same_bg1 | /home/user/Code/Dissecting-IBGDA/Experiments/gin_bench_231f --mode latload --iters 1000 --bg-ctas 1 --bg-threads 8 --contexts 1 --disc 2 --probe-ctx same
+[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1539909.1343 ON kolyoz41 CANCELLED AT 2026-09-01T17:17:34 ***
+srun: error: kolyoz41: task 0: Killed
+srun: error: kolyoz58: task 1: Killed

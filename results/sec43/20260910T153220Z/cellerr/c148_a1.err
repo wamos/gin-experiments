@@ -1,0 +1,17 @@
+[gin_bench] rank 0 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 1 ginType=2 (want 2) deviceApi=1
+[gin_bench] rank 1 ginContextCount=1 ginConnectionCount=1
+[gin_bench] rank 0 ginContextCount=1 ginConnectionCount=1
+[bench] GEOM producers_per_queue=16385 queues=1 queue_slots=8192 probe_queue=0 bg_map=per-cta allow_oversub=0
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=40.238
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=99.697
+[bench] WIN pe=0 bg_win_mmps=0.1499 posts_win=15321182 win_ms=102220.222 bg_mmps=0.1499 posts_total=15353950 bg_ms=102424.328 pace_ns=0
+[bench] WIN pe=1 bg_win_mmps=0.1672 posts_win=17090513 win_ms=102222.864 bg_mmps=0.1675 posts_total=17157137 bg_ms=102428.891 pace_ns=0
+[gin_bench] SIGSTATE pe=1 iters=1000 warmup=100 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=1 role=resp kernel_ms=102210.311 resp_delay_ns=0
+[gin_bench] SIGSTATE pe=0 iters=1000 warmup=100 ctx0.sig=1000 ctx0.ctr=0
+[gin_bench] WALL pe=0 role=init kernel_ms=102215.836 resp_delay_ns=0
+[gin_bench] VALIDATE mode=latload pe=1 checked=131073 mismatched=0
+[gin_bench] probe_scope=gpu
+[gin_bench] contexts=1 probe_ctx=0 nctx_bg=1
+[gin_bench] VALIDATE mode=latload pe=0 checked=1 mismatched=0

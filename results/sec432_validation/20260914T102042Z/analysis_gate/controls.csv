@@ -1,0 +1,9 @@
+tag,sub,impl,flavor,opt,caller,bytes,nev0_controls,nev0_max_abs_dev,bound,dormant_pass_spread_max
+gctx,ctx32,gin,inst,O3,c8,8,9,0.0001,0.0020,0.0002
+gctx,ctx32,gin,inst,O3,s16,8,9,0.0013,0.0020,0.0012
+gctx,ctx32,gin,lean,O3,c8,8,9,0.0023,0.0023,0.0023
+gctx,ctx32,gin,lean,O3,s16,8,9,0.0013,0.0020,0.0023
+gctx,ctx528,gin,inst,O3,c8,8,9,0.0001,0.0020,0.0002
+gctx,ctx528,gin,inst,O3,s16,8,9,0.0007,0.0020,0.0020
+gctx,ctx528,gin,lean,O3,c8,8,9,0.0040,0.0040,0.0001
+gctx,ctx528,gin,lean,O3,s16,8,9,0.0012,0.0020,0.0037

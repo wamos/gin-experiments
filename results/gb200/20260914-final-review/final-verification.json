@@ -1,0 +1,25 @@
+{
+  "summary-complete": {
+    "runs": 507,
+    "all_original_valid_and_hash_bound_audits": true
+  },
+  "20260914-capacity-stability-summary": {
+    "runs": 12,
+    "all_original_valid_and_hash_bound_audits": true
+  },
+  "local_links": {
+    "checked": 116,
+    "missing": []
+  },
+  "historical_artifacts_unchanged": 78,
+  "endpoints_after_runs": {
+    "both_gdrcopy_services_active": true,
+    "compute_processes": 0,
+    "snapshot_utc": "2026-09-14T00:12:50.039128+00:00"
+  },
+  "figures_visually_reviewed": [
+    "oneop.png",
+    "capacity.png",
+    "payload.png"
+  ]
+}

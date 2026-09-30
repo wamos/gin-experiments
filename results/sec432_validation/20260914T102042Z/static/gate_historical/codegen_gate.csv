@@ -1,0 +1,77 @@
+binary,kernel,gate,detail
+mgda_bench_seam,"k_seam<8,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<8,0,1>",PASS,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops equivalent (present 5 loops / 112 FMA, baseline 5 / 112); spills 0 vs 0; timer_reads 2"
+mgda_bench_seam,"k_seam<8,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<8,1,1>",PASS-DIFF,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops DIFFER (present 5 loops / 81 FMA, baseline 5 / 81); spills 0 vs 0; timer_reads 2"
+mgda_bench_seam,"k_seam<16,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<16,0,1>",PASS,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops equivalent (present 5 loops / 224 FMA, baseline 5 / 224); spills 0 vs 0; timer_reads 2"
+mgda_bench_seam,"k_seam<16,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<16,1,1>",PASS-DIFF,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops DIFFER (present 5 loops / 161 FMA, baseline 5 / 161); spills 0 vs 0; timer_reads 2"
+mgda_bench_seam,"k_seam<48,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<48,0,1>",PASS,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops equivalent (present 5 loops / 672 FMA, baseline 5 / 672); spills 0 vs 0; timer_reads 2"
+mgda_bench_seam,"k_seam<48,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mgda_bench_seam,"k_seam<48,1,1>",PASS-DIFF,"comm ops +9 (ext_calls 0, mmio 1, atomics 3); hot leaf work loops DIFFER (present 5 loops / 481 FMA, baseline 5 / 481); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<8,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<8,0,1>",PASS,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops equivalent (present 5 loops / 112 FMA, baseline 5 / 112); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<8,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<8,1,1>",PASS-DIFF,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops DIFFER (present 5 loops / 81 FMA, baseline 5 / 81); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<16,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<16,0,1>",PASS,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops equivalent (present 5 loops / 224 FMA, baseline 5 / 224); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<16,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<16,1,1>",PASS-DIFF,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops DIFFER (present 5 loops / 161 FMA, baseline 5 / 161); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<48,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<48,0,1>",PASS,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops equivalent (present 5 loops / 672 FMA, baseline 5 / 672); spills 0 vs 0; timer_reads 2"
+mproxy_bench_seam,"k_seam<48,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+mproxy_bench_seam,"k_seam<48,1,1>",PASS-DIFF,"comm ops +10 (ext_calls 0, mmio 0, atomics 5); hot leaf work loops DIFFER (present 5 loops / 481 FMA, baseline 5 / 481); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_regcost<160,0,0>",PASS,baseline; local_calls 0 atomics 3 timer_reads 0 spills 0
+regcost_372r,"k_regcost<160,0,1>",PASS-DIFF,"comm ops +5 (ext_calls 2, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 320 FMA, baseline 2 / 320); spills 256 vs 0; timer_reads 0"
+regcost_372r,"k_regcost<160,0,2>",PASS-DIFF,"comm ops +2 (ext_calls 1, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 320 FMA, baseline 2 / 320); spills 256 vs 0; timer_reads 0"
+regcost_372r,"k_regcost<160,0,3>",PASS-DIFF,"comm ops +5 (ext_calls 2, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 320 FMA, baseline 2 / 320); spills 256 vs 0; timer_reads 0"
+regcost_372r,"k_regcost<224,0,0>",PASS,baseline; local_calls 0 atomics 3 timer_reads 0 spills 0
+regcost_372r,"k_regcost<224,0,1>",PASS-DIFF,"comm ops +5 (ext_calls 2, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 704 vs 0; timer_reads 0"
+regcost_372r,"k_regcost<224,0,2>",PASS-DIFF,"comm ops +2 (ext_calls 1, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 704 vs 0; timer_reads 0"
+regcost_372r,"k_regcost<224,0,3>",PASS-DIFF,"comm ops +5 (ext_calls 2, mmio 0, atomics 3); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 704 vs 0; timer_reads 0"
+regcost_372r,"k_seam<8,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372r,"k_seam<8,0,1>",PASS,"comm ops +7 (ext_calls 3, mmio 0, atomics 3); hot leaf work loops equivalent token-identical (present 5 loops / 112 FMA, baseline 5 / 112); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_seam<8,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372r,"k_seam<8,1,1>",PASS,"comm ops +7 (ext_calls 4, mmio 0, atomics 3); hot leaf work loops equivalent token-identical (present 5 loops / 81 FMA, baseline 5 / 81); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_seam<16,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372r,"k_seam<16,0,1>",PASS-DIFF,"comm ops +7 (ext_calls 3, mmio 0, atomics 3); hot leaf work loops DIFFER (present 5 loops / 224 FMA, baseline 5 / 224); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_seam<16,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372r,"k_seam<16,1,1>",PASS-DIFF,"comm ops +7 (ext_calls 4, mmio 0, atomics 3); hot leaf work loops DIFFER (present 5 loops / 161 FMA, baseline 5 / 161); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_seam<48,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372r,"k_seam<48,0,1>",PASS,"comm ops +7 (ext_calls 3, mmio 0, atomics 3); hot leaf work loops equivalent token-identical (present 5 loops / 672 FMA, baseline 5 / 672); spills 0 vs 0; timer_reads 2"
+regcost_372r,"k_seam<48,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372r,"k_seam<48,1,1>",PASS,"comm ops +7 (ext_calls 4, mmio 0, atomics 3); hot leaf work loops equivalent (present 5 loops / 481 FMA, baseline 5 / 481); spills 0 vs 0; timer_reads 2"
+regcost_372i,"k_regcost<160,0,0>",PASS,baseline; local_calls 0 atomics 3 timer_reads 0 spills 0
+regcost_372i,"k_regcost<160,0,1>",PASS,"comm ops +580 (ext_calls 52, mmio 0, atomics 122); hot leaf work loops equivalent token-identical (present 2 loops / 320 FMA, baseline 2 / 320); spills 6 vs 0; timer_reads 0"
+regcost_372i,"k_regcost<160,0,2>",PASS,"comm ops +227 (ext_calls 20, mmio 0, atomics 49); hot leaf work loops equivalent token-identical (present 2 loops / 320 FMA, baseline 2 / 320); spills 2 vs 0; timer_reads 0"
+regcost_372i,"k_regcost<160,0,3>",PASS,"comm ops +580 (ext_calls 52, mmio 0, atomics 122); hot leaf work loops equivalent token-identical (present 2 loops / 320 FMA, baseline 2 / 320); spills 6 vs 0; timer_reads 0"
+regcost_372i,"k_regcost<224,0,0>",PASS,baseline; local_calls 0 atomics 3 timer_reads 0 spills 0
+regcost_372i,"k_regcost<224,0,1>",PASS-DIFF,"comm ops +580 (ext_calls 52, mmio 0, atomics 122); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 236 vs 0; timer_reads 0"
+regcost_372i,"k_regcost<224,0,2>",PASS-DIFF,"comm ops +227 (ext_calls 20, mmio 0, atomics 49); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 227 vs 0; timer_reads 0"
+regcost_372i,"k_regcost<224,0,3>",PASS-DIFF,"comm ops +580 (ext_calls 52, mmio 0, atomics 122); hot leaf work loops DIFFER (present 2 loops / 448 FMA, baseline 2 / 448); spills 236 vs 0; timer_reads 0"
+regcost_372i,"k_seam<8,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372i,"k_seam<8,0,1>",PASS-DIFF,"comm ops +582 (ext_calls 53, mmio 0, atomics 122); hot leaf work loops DIFFER (present 5 loops / 112 FMA, baseline 5 / 112); spills 6 vs 0; timer_reads 2"
+regcost_372i,"k_seam<8,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372i,"k_seam<8,1,1>",PASS,"comm ops +582 (ext_calls 54, mmio 0, atomics 122); hot leaf work loops equivalent token-identical (present 5 loops / 81 FMA, baseline 5 / 81); spills 6 vs 0; timer_reads 2"
+regcost_372i,"k_seam<16,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372i,"k_seam<16,0,1>",PASS-DIFF,"comm ops +582 (ext_calls 53, mmio 0, atomics 122); hot leaf work loops DIFFER (present 5 loops / 224 FMA, baseline 5 / 224); spills 6 vs 0; timer_reads 2"
+regcost_372i,"k_seam<16,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372i,"k_seam<16,1,1>",PASS-DIFF,"comm ops +582 (ext_calls 54, mmio 0, atomics 122); hot leaf work loops DIFFER (present 5 loops / 161 FMA, baseline 5 / 161); spills 6 vs 0; timer_reads 2"
+regcost_372i,"k_seam<48,0,0>",FAIL,baseline kernel has external calls=1 mmio=0
+regcost_372i,"k_seam<48,0,1>",PASS,"comm ops +582 (ext_calls 53, mmio 0, atomics 122); hot leaf work loops equivalent token-identical (present 5 loops / 672 FMA, baseline 5 / 672); spills 6 vs 0; timer_reads 2"
+regcost_372i,"k_seam<48,1,0>",FAIL,baseline kernel has external calls=2 mmio=0
+regcost_372i,"k_seam<48,1,1>",PASS,"comm ops +582 (ext_calls 54, mmio 0, atomics 122); hot leaf work loops equivalent (present 5 loops / 481 FMA, baseline 5 / 481); spills 6 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<8,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<8,0,1>",PASS-DIFF,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops DIFFER (present 5 loops / 112 FMA, baseline 5 / 112); spills 62 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<8,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<8,1,1>",PASS-DIFF,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops DIFFER (present 5 loops / 81 FMA, baseline 5 / 81); spills 62 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<16,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<16,0,1>",PASS,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops equivalent (present 5 loops / 224 FMA, baseline 5 / 224); spills 62 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<16,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<16,1,1>",PASS-DIFF,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops DIFFER (present 5 loops / 161 FMA, baseline 5 / 161); spills 62 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<48,0,0>",PASS,baseline; local_calls 1 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<48,0,1>",PASS,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops equivalent (present 5 loops / 672 FMA, baseline 5 / 672); spills 62 vs 0; timer_reads 2"
+regcost_gin231,"k_seam<48,1,0>",PASS,baseline; local_calls 2 atomics 3 timer_reads 0 spills 0
+regcost_gin231,"k_seam<48,1,1>",PASS-DIFF,"comm ops +225 (ext_calls 0, mmio 26, atomics 60); hot leaf work loops DIFFER (present 5 loops / 481 FMA, baseline 5 / 481); spills 62 vs 0; timer_reads 2"

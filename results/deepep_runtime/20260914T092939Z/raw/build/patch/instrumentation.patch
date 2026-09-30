@@ -1,0 +1,753 @@
+diff --git a/csrc/kernels/legacy/api.cuh b/csrc/kernels/legacy/api.cuh
+index 641028d..65b933e 100644
+--- a/csrc/kernels/legacy/api.cuh
++++ b/csrc/kernels/legacy/api.cuh
+@@ -248,6 +248,12 @@ void combine(cudaDataType_t type,
+ // Internode low-latency kernels
+ namespace internode_ll {
+ 
++// [deepep_runtime] instrumentation hooks
++void rt_set_trace(int op, uint64_t* mark, uint64_t* put, const int* flags, int mode);
++void rt_get_geom(int op, int64_t* out);
++void rt_qp_snapshot(uint64_t* out, int num_pes, int num_qps, cudaStream_t stream);
++void rt_timer_probe(uint64_t* out, int n, int64_t spin_ns, cudaStream_t stream);
++
+ void clean_low_latency_buffer(int* clean_0,
+                               int num_clean_int_0,
+                               int* clean_1,
+diff --git a/csrc/kernels/legacy/compiled.cuh b/csrc/kernels/legacy/compiled.cuh
+index 1f59d6d..da3f751 100644
+--- a/csrc/kernels/legacy/compiled.cuh
++++ b/csrc/kernels/legacy/compiled.cuh
+@@ -16,3 +16,11 @@
+ 
+ #define LEGACY_NUM_CPU_TIMEOUT_SECS 100
+ #define LEGACY_NUM_TIMEOUT_CYCLES 200000000000ull  // 200G cycles ~= 100s
++
++// [deepep_runtime] instrumentation record geometry shared by host and device
++#define LEGACY_RT_MAX_SMS 132
++#define LEGACY_RT_MAX_WARPS 32
++#define LEGACY_RT_NUM_MARKS 20
++#define LEGACY_RT_NUM_PUT_SLOTS 5  // 4 token slots + 1 control slot
++#define LEGACY_RT_NUM_PUT_FIELDS 10
++#define LEGACY_RT_CTL_SLOT 4
+diff --git a/csrc/kernels/legacy/ibgda_device.cuh b/csrc/kernels/legacy/ibgda_device.cuh
+index 819bdd1..76713f1 100644
+--- a/csrc/kernels/legacy/ibgda_device.cuh
++++ b/csrc/kernels/legacy/ibgda_device.cuh
+@@ -78,6 +78,23 @@ __device__ static __forceinline__ nvshmemi_ibgda_device_state_t* ibgda_get_state
+     return &nvshmemi_ibgda_device_state_d;
+ }
+ 
++// [deepep_runtime] GPU-wide elapsed time (ns) and a private stamp store; instrumentation only, lane 0 only
++__device__ static __forceinline__ uint64_t ll_rt_now() {
++    uint64_t t;
++    asm volatile("mov.u64 %0, %%globaltimer;" : "=l"(t) :: "memory");
++    return t;
++}
++
++__device__ static __forceinline__ void ll_rt_stamp(uint64_t* slot) {
++    st_na_global<int64_t>(reinterpret_cast<int64_t*>(slot), static_cast<int64_t>(ll_rt_now()));
++}
++
++// meta word: kind | dst_pe << 8 | qp << 16 | index/value << 32 | num_wqes << 48 | (0x80 | post code) << 56
++__device__ static __forceinline__ uint64_t ll_rt_meta(int kind, int dst_pe, int qp_id, int idx, int num_wqes) {
++    return static_cast<uint64_t>(kind & 0xff) | (static_cast<uint64_t>(dst_pe & 0xff) << 8) | (static_cast<uint64_t>(qp_id & 0xffff) << 16) |
++        (static_cast<uint64_t>(idx & 0xffff) << 32) | (static_cast<uint64_t>(num_wqes & 0xff) << 48) | (1ull << 63);
++}
++
+ __device__ static __forceinline__ nvshmemi_ibgda_device_qp_t* ibgda_get_rc(int pe, int id) {
+     auto state = ibgda_get_state();
+     const auto num_rc_per_pe = ibgda_get_state()->num_rc_per_pe;
+@@ -125,7 +142,7 @@ __device__ static __forceinline__ void ibgda_ring_db(nvshmemi_ibgda_device_qp_t*
+     st_na_release(bf_ptr, *(reinterpret_cast<uint64_t*>(&ctrl_seg)));
+ }
+ 
+-__device__ static __forceinline__ void ibgda_post_send(nvshmemi_ibgda_device_qp_t* qp, uint64_t new_prod_idx) {
++__device__ static __forceinline__ bool ibgda_post_send(nvshmemi_ibgda_device_qp_t* qp, uint64_t new_prod_idx) {
+     nvshmemi_ibgda_device_qp_management_t* mvars = &qp->mvars;
+     uint64_t old_prod_idx;
+ 
+@@ -133,18 +150,21 @@ __device__ static __forceinline__ void ibgda_post_send(nvshmemi_ibgda_device_qp_
+     ibgda_lock_acquire(&mvars->post_send_lock);
+ 
+     old_prod_idx = atomicMax(reinterpret_cast<unsigned long long int*>(&mvars->tx_wq.prod_idx), new_prod_idx);
+-    if (new_prod_idx > old_prod_idx) {
++    const bool rang = new_prod_idx > old_prod_idx;
++    if (rang) {
+         ibgda_update_dbr(qp, new_prod_idx);
+         ibgda_ring_db(qp, new_prod_idx);
+     }
+     ibgda_lock_release(&mvars->post_send_lock);
++    return rang;
+ }
+ 
+ template <bool kAlwaysDoPostSend>
+-__device__ static __forceinline__ void ibgda_submit_requests(nvshmemi_ibgda_device_qp_t* qp,
++__device__ static __forceinline__ int ibgda_submit_requests(nvshmemi_ibgda_device_qp_t* qp,
+                                                              uint64_t base_wqe_idx,
+                                                              uint32_t num_wqes,
+-                                                             int message_idx = 0) {
++                                                             int message_idx = 0,
++                                                             uint64_t* rt_rec = nullptr) {
+     auto state = ibgda_get_state();
+     nvshmemi_ibgda_device_qp_management_t* mvars = &qp->mvars;
+     uint64_t new_wqe_idx = base_wqe_idx + num_wqes;
+@@ -158,13 +178,19 @@ __device__ static __forceinline__ void ibgda_submit_requests(nvshmemi_ibgda_devi
+     // Wait for prior WQE slots to be filled first
+     while (atomicCAS(ready_idx, base_wqe_idx, new_wqe_idx) != base_wqe_idx)
+         ;
++    if (rt_rec != nullptr)
++        ll_rt_stamp(rt_rec + 2);
+ 
+     // Always post, not in batch
++    int rt_post_code = 0;
+     if (!state->use_async_postsend) {
+         constexpr int kNumRequestInBatch = 4;
+         if (kAlwaysDoPostSend or (message_idx + 1) % kNumRequestInBatch == 0)
+-            ibgda_post_send(qp, new_wqe_idx);
++            rt_post_code = 1 | (ibgda_post_send(qp, new_wqe_idx) ? 2 : 0);
+     }
++    if (rt_rec != nullptr)
++        ll_rt_stamp(rt_rec + 3);
++    return rt_post_code;
+ }
+ 
+ __device__ static __forceinline__ void ibgda_write_rdma_write_inl_wqe(
+@@ -334,7 +360,11 @@ __device__ static __forceinline__ void ibgda_write_empty_recv_wqe(void* out_wqe)
+ 
+ template <bool kAlwaysDoPostSend = false>
+ __device__ static __forceinline__ void nvshmemi_ibgda_put_nbi_warp(
+-    uint64_t req_rptr, uint64_t req_lptr, size_t bytes, int dst_pe, int qp_id, int lane_id, int message_idx) {
++    uint64_t req_rptr, uint64_t req_lptr, size_t bytes, int dst_pe, int qp_id, int lane_id, int message_idx, uint64_t* rt_rec = nullptr) {
++    // [deepep_runtime] inclusive-call entry (lane 0)
++    if (lane_id == 0 and rt_rec != nullptr)
++        ll_rt_stamp(rt_rec + 0);
++
+     // Get lkey and rkey, store them into lanes
+     uint32_t num_wqes = 0;
+     __be32 my_lkey = 0;
+@@ -364,8 +394,13 @@ __device__ static __forceinline__ void nvshmemi_ibgda_put_nbi_warp(
+ 
+     // Process WQE
+     uint64_t base_wqe_idx = 0;
+-    if (lane_id == 0)
++    if (lane_id == 0) {
+         base_wqe_idx = ibgda_reserve_wqe_slots(qp, num_wqes);
++        if (rt_rec != nullptr) {
++            rt_rec[5] = ll_rt_meta(1, dst_pe, qp_id, message_idx, num_wqes);
++            rt_rec[6] = (bytes & 0xffffffffull) | ((base_wqe_idx & 0xffffffffull) << 32);
++        }
++    }
+     base_wqe_idx = __shfl_sync(0xffffffff, base_wqe_idx, 0);
+     if (lane_id < num_wqes) {
+         auto wqe_idx = base_wqe_idx + lane_id;
+@@ -373,11 +408,18 @@ __device__ static __forceinline__ void nvshmemi_ibgda_put_nbi_warp(
+         ibgda_write_rdma_write_wqe(qp, my_laddr, my_lkey, my_raddr, my_rkey, my_chunk_size, wqe_idx, &wqe_ptr);
+     }
+     __syncwarp();
++    if (lane_id == 0 and rt_rec != nullptr)
++        ll_rt_stamp(rt_rec + 1);
+ 
+     // Submit
+-    if (lane_id == 0)
+-        ibgda_submit_requests<kAlwaysDoPostSend>(qp, base_wqe_idx, num_wqes, message_idx);
++    if (lane_id == 0) {
++        const int rt_post_code = ibgda_submit_requests<kAlwaysDoPostSend>(qp, base_wqe_idx, num_wqes, message_idx, rt_rec);
++        if (rt_rec != nullptr)
++            reinterpret_cast<uint8_t*>(rt_rec + 5)[7] = static_cast<uint8_t>(0x80 | rt_post_code);
++    }
+     __syncwarp();
++    if (lane_id == 0 and rt_rec != nullptr)
++        ll_rt_stamp(rt_rec + 4);
+ }
+ 
+ __device__ static __forceinline__ void ibgda_write_amo_add_wqe(nvshmemi_ibgda_device_qp_t* qp,
+@@ -426,10 +468,12 @@ __device__ static __forceinline__ void ibgda_write_amo_add_wqe(nvshmemi_ibgda_de
+ }
+ 
+ __device__ __forceinline__ void nvshmemi_ibgda_amo_nonfetch_add(
+-    void* rptr, const int& value, int pe, int qp_id, bool is_local_copy = false) {
++    void* rptr, const int& value, int pe, int qp_id, bool is_local_copy = false, uint64_t* rt_rec = nullptr) {
+     if (is_local_copy) {
+         atomicAdd(static_cast<unsigned long long*>(rptr), value);
+     } else {
++        if (rt_rec != nullptr)
++            ll_rt_stamp(rt_rec + 0);
+         nvshmemi_ibgda_device_qp_t* qp = ibgda_get_rc(pe, qp_id);
+ 
+         __be32 rkey;
+@@ -441,7 +485,16 @@ __device__ __forceinline__ void nvshmemi_ibgda_amo_nonfetch_add(
+ 
+         ibgda_write_amo_add_wqe(qp, value, reinterpret_cast<uint64_t>(qp->ibuf.buf), qp->ibuf.lkey, raddr, rkey, my_wqe_idx, &wqe_ptrs);
+ 
+-        ibgda_submit_requests<true>(qp, my_wqe_idx, 1);
++        if (rt_rec != nullptr) {
++            ll_rt_stamp(rt_rec + 1);
++            rt_rec[5] = ll_rt_meta(4, pe, qp_id, value, 1);
++            rt_rec[6] = sizeof(int) | ((my_wqe_idx & 0xffffffffull) << 32);
++        }
++        const int rt_post_code = ibgda_submit_requests<true>(qp, my_wqe_idx, 1, 0, rt_rec);
++        if (rt_rec != nullptr) {
++            reinterpret_cast<uint8_t*>(rt_rec + 5)[7] = static_cast<uint8_t>(0x80 | rt_post_code);
++            ll_rt_stamp(rt_rec + 4);
++        }
+     }
+ }
+ 
+diff --git a/csrc/kernels/legacy/internode_ll.cu b/csrc/kernels/legacy/internode_ll.cu
+index 38ff722..9c32fee 100644
+--- a/csrc/kernels/legacy/internode_ll.cu
++++ b/csrc/kernels/legacy/internode_ll.cu
+@@ -6,6 +6,87 @@ namespace deep_ep::legacy {
+ 
+ namespace internode_ll {
+ 
++// [deepep_runtime] Instrumentation. Records live in caller-provided per-launch GPU arrays:
++//   marks[sm][warp][LEGACY_RT_NUM_MARKS] and puts[sm][warp][LEGACY_RT_NUM_PUT_SLOTS][LEGACY_RT_NUM_PUT_FIELDS],
++// written non-atomically by lane 0 of the owning warp. `rt_mode` bit 0: progress marks; bit 1: per-call records for
++// warps whose `rt_flags[sm][warp]` has bit 1; bit 2: empty stamp control right before each recorded call.
++// Put fields: 0 entry, 1 WQE written, 2 ready-CAS exit, 3 post decision, 4 exit, 5 meta, 6 bytes | base WQE << 32,
++//   7 empty-control stamp, 8 dispatch: after the post-send warp sync / combine: copy end, 9 combine: copy start.
++constexpr int RT_ENTRY = 0;
++constexpr int RT_D_SEND_LOOP_END = 1, RT_D_SEND_SYNCTHREADS = 2, RT_D_CNT_WAIT_START = 3, RT_D_CNT_WAIT_END = 4,
++              RT_D_CNT_POST_END = 5, RT_D_SEND_PHASE_END = 6, RT_D_GRID_SYNC_END = 7, RT_D_RECV_WAIT_START = 8,
++              RT_D_RECV_WAIT_END = 9, RT_D_RECV_GROUP_SYNC_END = 10, RT_D_END = 11;
++constexpr int RT_C_MBAR_INIT_END = 1, RT_C_SEND_TOKENS_END = 2, RT_C_GROUP_SYNC_END = 3, RT_C_FLAG_WAIT_START = 4,
++              RT_C_FLAG_WAIT_END = 5, RT_C_FLAG_POST_END = 6, RT_C_SEND_PHASE_END = 7, RT_C_RECV_WAIT_START = 8,
++              RT_C_RECV_WAIT_END = 9, RT_C_PRE_GRID = 10, RT_C_GRID_SYNC_END = 11, RT_C_RECV_GROUP_SYNC_END = 17,
++              RT_C_END = 18, RT_C_CLEAN_END = 19;
++constexpr int RT_META_RECV = 12, RT_META_GEOM = 13, RT_OVF = 14, RT_CLK_ENTRY = 15, RT_CLK_END = 16;
++
++#define RT_WIDX() (sm_id * LEGACY_RT_MAX_WARPS + warp_id)
++#define RT_MARK(slot)                                                                       \
++    do {                                                                                    \
++        if (lane_id == 0 and (rt_mode & 1))                                                 \
++            ll_rt_stamp(rt_mark + (RT_WIDX() * LEGACY_RT_NUM_MARKS + (slot)));              \
++    } while (0)
++#define RT_MARK_VALUE(slot, value)                                                          \
++    do {                                                                                    \
++        if (lane_id == 0 and (rt_mode & 1))                                                 \
++            st_na_global<int64_t>(reinterpret_cast<int64_t*>(rt_mark + (RT_WIDX() * LEGACY_RT_NUM_MARKS + (slot))), \
++                                  static_cast<int64_t>(value));                             \
++    } while (0)
++
++// Record pointer for token ordinal `k` (k < 0 selects the control slot), or nullptr when not recorded.
++__device__ __forceinline__ uint64_t* rt_token_rec(uint64_t* rt_mark, uint64_t* rt_put, const int* rt_flags, int rt_mode, int widx, int lane_id, int k) {
++    if (lane_id != 0 or (rt_mode & 2) == 0)
++        return nullptr;
++    if ((__ldg(rt_flags + widx) & 2) == 0)
++        return nullptr;
++    if (k >= LEGACY_RT_CTL_SLOT) {
++        if (rt_mark != nullptr)
++            rt_mark[widx * LEGACY_RT_NUM_MARKS + RT_OVF] += 1;
++        return nullptr;
++    }
++    const int slot = k < 0 ? LEGACY_RT_CTL_SLOT : k;
++    return rt_put + (widx * LEGACY_RT_NUM_PUT_SLOTS + slot) * LEGACY_RT_NUM_PUT_FIELDS;
++}
++
++struct RtConfig {
++    uint64_t* mark = nullptr;
++    uint64_t* put = nullptr;
++    const int* flags = nullptr;
++    int mode = 0;
++};
++static RtConfig g_rt_cfg[2];
++static int64_t g_rt_geom[2][8] = {};
++
++void rt_set_trace(int op, uint64_t* mark, uint64_t* put, const int* flags, int mode) {
++    EP_HOST_ASSERT(op == 0 or op == 1);
++    g_rt_cfg[op].mark = mark;
++    g_rt_cfg[op].put = put;
++    g_rt_cfg[op].flags = flags;
++    g_rt_cfg[op].mode = mode;
++}
++
++void rt_get_geom(int op, int64_t* out) {
++    EP_HOST_ASSERT(op == 0 or op == 1);
++    for (int i = 0; i < 8; ++i)
++        out[i] = g_rt_geom[op][i];
++}
++
++static const RtConfig& rt_prepare(int op, int num_sms, int num_threads, int num_warp_groups, int num_warps_per_group, int smem_size) {
++    g_rt_geom[op][0] = num_sms;
++    g_rt_geom[op][1] = num_threads;
++    g_rt_geom[op][2] = num_warp_groups;
++    g_rt_geom[op][3] = num_warps_per_group;
++    g_rt_geom[op][4] = smem_size;
++    g_rt_geom[op][5] += 1;
++    const auto& cfg = g_rt_cfg[op];
++    if (cfg.mode != 0)
++        EP_HOST_ASSERT(num_sms <= LEGACY_RT_MAX_SMS and num_threads <= 32 * LEGACY_RT_MAX_WARPS and cfg.mark != nullptr and
++                       cfg.put != nullptr and cfg.flags != nullptr);
++    return cfg;
++}
++
+ template <bool use_warp_sync = false>
+ __forceinline__ __device__ bool is_rank_masked(int* mask_buffer_ptr, int rank) {
+     if (mask_buffer_ptr == nullptr) {
+@@ -152,7 +233,11 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+                                                     int num_warp_groups,
+                                                     int num_warps_per_group,
+                                                     bool round_scale,
+-                                                    int phases) {
++                                                    int phases,
++                                                    uint64_t* rt_mark,
++                                                    uint64_t* rt_put,
++                                                    const int* rt_flags,
++                                                    int rt_mode) {
+     const auto sm_id = static_cast<int>(blockIdx.x);
+     const auto thread_id = static_cast<int>(threadIdx.x);
+     const auto warp_id = thread_id / 32, lane_id = get_lane_id();
+@@ -185,6 +270,14 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+     constexpr int kNumMaxWarpGroups = 32;
+     __shared__ int shared_num_tokens_sent_per_expert[kNumMaxWarpGroups];
+ 
++    // [deepep_runtime] entry mark, in-kernel clock pairing and launch geometry
++    RT_MARK(RT_ENTRY);
++    RT_MARK_VALUE(RT_CLK_ENTRY, clock64());
++    if (sm_id == 0 and warp_id == 0)
++        RT_MARK_VALUE(RT_META_GEOM,
++                      static_cast<uint64_t>(num_sms) | (static_cast<uint64_t>(blockDim.x) << 16) | (static_cast<uint64_t>(num_warp_groups) << 32) |
++                          (static_cast<uint64_t>(num_warps_per_group) << 40) | (static_cast<uint64_t>(rank) << 48));
++
+     // Sending phase
+     if ((phases & LEGACY_LOW_LATENCY_SEND_PHASE) == 0)
+         goto LOW_LATENCY_DISPATCH_RECV;
+@@ -254,6 +347,7 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+             if (dst_expert_idx >= 0) {
+                 int slot_idx = lane_id == 0 ? atomicAdd(atomic_counter_per_expert + dst_expert_idx, 1) : 0;
+                 slot_idx = __shfl_sync(0xffffffff, slot_idx, 0);
++                uint64_t* rt_rec = rt_token_rec(rt_mark, rt_put, rt_flags, rt_mode, RT_WIDX(), lane_id, token_idx / num_sms);
+                 const auto dst_rank = dst_expert_idx / num_local_experts;
+                 const auto dst_expert_local_idx = dst_expert_idx % num_local_experts;
+                 const auto src_ptr = reinterpret_cast<uint64_t>(rdma_x_src_idx);
+@@ -262,9 +356,16 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+                     rank * num_max_dispatch_tokens_per_rank * num_bytes_per_msg + slot_idx * num_bytes_per_msg;
+                 const auto dst_p2p_ptr = nvshmemi_get_p2p_ptr(dst_ptr, rank, dst_rank);
+                 if (not is_rank_masked<true>(mask_buffer_ptr, dst_rank)) {
++                    if (rt_rec != nullptr and (rt_mode & 4))
++                        ll_rt_stamp(rt_rec + 7);
+                     if (dst_p2p_ptr == 0) {
+-                        nvshmemi_ibgda_put_nbi_warp(dst_ptr, src_ptr, num_bytes_per_msg, dst_rank, dst_expert_local_idx, lane_id, slot_idx);
++                        nvshmemi_ibgda_put_nbi_warp(dst_ptr, src_ptr, num_bytes_per_msg, dst_rank, dst_expert_local_idx, lane_id, slot_idx, rt_rec);
+                     } else {
++                        if (rt_rec != nullptr) {
++                            ll_rt_stamp(rt_rec + 0);
++                            rt_rec[5] = ll_rt_meta(dst_rank == rank ? 3 : 2, dst_rank, dst_expert_local_idx, slot_idx, 0);
++                            rt_rec[6] = num_bytes_per_msg;
++                        }
+                         // NOTES: only 2 load iterations for 7K hidden with 8 unrolls
+                         const auto* src_int4_ptr = reinterpret_cast<const int4*>(src_ptr);
+                         const auto* dst_int4_ptr = reinterpret_cast<int4*>(dst_p2p_ptr);
+@@ -274,6 +375,8 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+ 
+                 // Increase counter after finishing
+                 __syncwarp();
++                if (rt_rec != nullptr)
++                    ll_rt_stamp(rt_rec + 8);
+                 lane_id == 0 ? atomic_add_release_global(atomic_finish_counter_per_expert + dst_expert_idx, 1) : 0;
+             }
+         }
+@@ -318,7 +421,9 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+             }
+         }
+     }
++    RT_MARK(RT_D_SEND_LOOP_END);
+     __syncthreads();
++    RT_MARK(RT_D_SEND_SYNCTHREADS);
+ 
+     // Issue count sends
+     if (responsible_expert_idx < num_experts and sub_warp_id == 0 and lane_id == 0) {
+@@ -327,17 +432,27 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+         const auto num_tokens_sent = shared_num_tokens_sent_per_expert[responsible_expert_idx - sm_id * num_warp_groups];
+ 
+         // Wait local sends issued and send expert counts
++        RT_MARK(RT_D_CNT_WAIT_START);
+         while (ld_acquire_global(atomic_finish_counter_per_expert + responsible_expert_idx) != LEGACY_FINISHED_SUM_TAG * 2)
+             ;
++        RT_MARK(RT_D_CNT_WAIT_END);
+         auto dst_ptr = reinterpret_cast<uint64_t>(rdma_recv_count + dst_expert_local_idx * num_ranks + rank);
+         auto dst_p2p_ptr = nvshmemi_get_p2p_ptr(dst_ptr, rank, dst_rank);
+         if (not is_rank_masked(mask_buffer_ptr, dst_rank)) {
++            uint64_t* rt_ctl = rt_token_rec(rt_mark, rt_put, rt_flags, rt_mode, RT_WIDX(), lane_id, -1);
+             if (dst_p2p_ptr == 0) {
+-                nvshmemi_ibgda_amo_nonfetch_add(reinterpret_cast<int*>(dst_ptr), -num_tokens_sent - 1, dst_rank, dst_expert_local_idx);
++                nvshmemi_ibgda_amo_nonfetch_add(reinterpret_cast<int*>(dst_ptr), -num_tokens_sent - 1, dst_rank, dst_expert_local_idx, false, rt_ctl);
+             } else {
++                if (rt_ctl != nullptr) {
++                    ll_rt_stamp(rt_ctl + 0);
++                    rt_ctl[5] = ll_rt_meta(dst_rank == rank ? 6 : 5, dst_rank, dst_expert_local_idx, -num_tokens_sent - 1, 0);
++                }
+                 st_release_sys_global(reinterpret_cast<int*>(dst_p2p_ptr), -num_tokens_sent - 1);
++                if (rt_ctl != nullptr)
++                    ll_rt_stamp(rt_ctl + 4);
+             }
+         }
++        RT_MARK(RT_D_CNT_POST_END);
+ 
+         // Clean workspace for next use
+         atomic_counter_per_expert[responsible_expert_idx] = 0;
+@@ -348,15 +463,21 @@ __global__ __launch_bounds__(1024, 1) void dispatch(void* packed_recv_x,
+             packed_recv_count[dst_expert_local_idx] = 0;
+     }
+     __syncwarp();
++    RT_MARK(RT_D_SEND_PHASE_END);
+ 
+ // Receiving phase
+ LOW_LATENCY_DISPATCH_RECV:
+-    if ((phases & LEGACY_LOW_LATENCY_RECV_PHASE) == 0)
++    if ((phases & LEGACY_LOW_LATENCY_RECV_PHASE) == 0) {
++        RT_MARK(RT_D_END);
++        RT_MARK_VALUE(RT_CLK_END, clock64());
+         return;
++    }
+ 
+     // For send-and-recv kernels, we need a grid sync for making `packed_recv_count` visible
+-    if (phases & LEGACY_LOW_LATENCY_SEND_PHASE)
++    if (phases & LEGACY_LOW_LATENCY_SEND_PHASE) {
+         cg::this_grid().sync();
++        RT_MARK(RT_D_GRID_SYNC_END);
++    }
+ 
+     // Receiving and packing
+     if (responsible_expert_idx < num_experts) {
+@@ -381,6 +502,7 @@ LOW_LATENCY_DISPATCH_RECV:
+         int num_recv_tokens = 0, recv_token_begin_idx;
+         EP_DEVICE_ASSERT(num_warps_per_group > 1 and num_warp_groups < 15);
+         if (sub_warp_id == 1 and lane_id == 0) {
++            RT_MARK(RT_D_RECV_WAIT_START);
+             auto start_time = clock64();
+             uint64_t wait_recv_cost = 0;
+             if (not is_rank_masked(mask_buffer_ptr, src_rank)) {
+@@ -390,6 +512,7 @@ LOW_LATENCY_DISPATCH_RECV:
+                 )
+                     ;
+             }
++            RT_MARK(RT_D_RECV_WAIT_END);
+             // Do not receive tokens if rank timeout or masked
+             if (num_recv_tokens == 0)
+                 num_recv_tokens = -1;
+@@ -405,6 +528,9 @@ LOW_LATENCY_DISPATCH_RECV:
+             }
+ 
+             num_recv_tokens = -num_recv_tokens - 1;
++            RT_MARK_VALUE(RT_META_RECV,
++                          static_cast<uint64_t>(static_cast<uint32_t>(num_recv_tokens)) |
++                              ((wait_recv_cost > 0xffffffffull ? 0xffffffffull : wait_recv_cost) << 32));
+             recv_token_begin_idx = atomicAdd(packed_recv_count + local_expert_idx, num_recv_tokens);
+             shared_num_recv_tokens[warp_group_id] = num_recv_tokens;
+             shared_recv_token_begin_idx[warp_group_id] = recv_token_begin_idx;
+@@ -417,6 +543,7 @@ LOW_LATENCY_DISPATCH_RECV:
+                 atomicAdd(reinterpret_cast<unsigned long long*>(dispatch_wait_recv_cost_stats + src_rank), wait_recv_cost);
+         }
+         asm volatile("bar.sync %0, %1;" ::"r"(warp_group_id + 2), "r"(num_warps_per_group * 32));
++        RT_MARK(RT_D_RECV_GROUP_SYNC_END);
+         num_recv_tokens = shared_num_recv_tokens[warp_group_id];
+         recv_token_begin_idx = shared_recv_token_begin_idx[warp_group_id];
+ 
+@@ -459,6 +586,8 @@ LOW_LATENCY_DISPATCH_RECV:
+             }
+         }
+     }
++    RT_MARK(RT_D_END);
++    RT_MARK_VALUE(RT_CLK_END, clock64());
+ }
+ 
+ void dispatch(void* packed_recv_x,
+@@ -544,10 +673,11 @@ void dispatch(void* packed_recv_x,
+                       num_warp_groups,                       \
+                       num_warps_per_group,                   \
+                       round_scale,                           \
+-                      phases);                               \
++                      phases, rt_cfg.mark, rt_cfg.put, rt_cfg.flags, rt_cfg.mode);                               \
+     }                                                        \
+     break
+ 
++    const auto& rt_cfg = rt_prepare(0, num_sms, num_warps * 32, num_warp_groups, num_warps_per_group, 0);
+     SETUP_LAUNCH_CONFIG(num_sms, num_warps * 32, stream);
+     SWITCH_HIDDEN(DISPATCH_LAUNCH_CASE);
+ #undef DISPATCH_LAUNCH_CASE
+@@ -736,7 +866,11 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+                                                    int num_warp_groups,
+                                                    int num_warps_per_group,
+                                                    int phases,
+-                                                   bool zero_copy) {
++                                                   bool zero_copy,
++                                                   uint64_t* rt_mark,
++                                                   uint64_t* rt_put,
++                                                   const int* rt_flags,
++                                                   int rt_mode) {
+     const auto sm_id = __shfl_sync(0xffffffff, static_cast<int>(blockIdx.x), 0);
+     const auto num_sms = __shfl_sync(0xffffffff, static_cast<int>(gridDim.x), 0);
+     const auto thread_id = static_cast<int>(threadIdx.x);
+@@ -769,6 +903,14 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+     constexpr size_t num_bytes_per_slot = kHidden * sizeof(nv_bfloat16) + kNumMetaBytes;
+     EP_STATIC_ASSERT(num_bytes_per_slot % sizeof(int4) == 0, "Invalid vectorization");
+ 
++    // [deepep_runtime] entry mark, in-kernel clock pairing and launch geometry
++    RT_MARK(RT_ENTRY);
++    RT_MARK_VALUE(RT_CLK_ENTRY, clock64());
++    if (sm_id == 0 and warp_id == 0)
++        RT_MARK_VALUE(RT_META_GEOM,
++                      static_cast<uint64_t>(num_sms) | (static_cast<uint64_t>(num_threads) << 16) | (static_cast<uint64_t>(num_warp_groups) << 32) |
++                          (static_cast<uint64_t>(num_warps_per_group) << 40) | (static_cast<uint64_t>(rank) << 48));
++
+     // Sending phase
+     if ((phases & LEGACY_LOW_LATENCY_SEND_PHASE) == 0)
+         goto LOW_LATENCY_COMBINE_RECV;
+@@ -783,6 +925,7 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+         __syncwarp();
+         if (lane_id == 0)
+             atomic_add_release_global(atomic_clean_flag, num_experts);
++        RT_MARK(RT_C_CLEAN_END);
+     }
+ 
+     // Issue IBGDA sends
+@@ -821,6 +964,7 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+             fence_barrier_init();
+         }
+         __syncwarp();
++        RT_MARK(RT_C_MBAR_INIT_END);
+ 
+         constexpr int kNumIters = hidden_bf16_int4_pad / (32 * kNumSendUnrolls);
+         auto tma_load_and_arrive = [&](const int& stage_idx, const int4* gmem_ptr, const int& num_bytes) {
+@@ -845,6 +989,9 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+                     (global_expert_idx * num_max_dispatch_tokens_per_rank + src_idx) * num_bytes_per_slot;
+                 const auto dst_p2p_ptr = nvshmemi_get_p2p_ptr(dst_ptr, rank, dst_rank);
+                 int num_send_bytes = hidden * sizeof(nv_bfloat16);
++                uint64_t* rt_rec = rt_token_rec(rt_mark, rt_put, rt_flags, rt_mode, RT_WIDX(), lane_id, (token_idx - offset - sub_warp_id) / num_warps_per_group);
++                if (rt_rec != nullptr)
++                    ll_rt_stamp(rt_rec + 9);
+ 
+                 if (not zero_copy or dst_p2p_ptr != 0) {
+                     // Read from `cpy_src_int4_ptr` and copy into `cpy_dst_int4_ptr`
+@@ -904,30 +1051,50 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+                     tma_store_wait<0>();
+                     __syncwarp();
+                 }
++                if (rt_rec != nullptr)
++                    ll_rt_stamp(rt_rec + 8);
+ 
+                 // Issue RDMA
+                 // NOTES: for zero-copy mode, we assume the data is already in the send buffer
+-                if (dst_p2p_ptr == 0)
+-                    nvshmemi_ibgda_put_nbi_warp(dst_ptr, buf_ptr, num_send_bytes, dst_rank, local_expert_idx, lane_id, token_idx - offset);
++                if (dst_p2p_ptr == 0) {
++                    if (rt_rec != nullptr and (rt_mode & 4))
++                        ll_rt_stamp(rt_rec + 7);
++                    nvshmemi_ibgda_put_nbi_warp(dst_ptr, buf_ptr, num_send_bytes, dst_rank, local_expert_idx, lane_id, token_idx - offset, rt_rec);
++                } else if (rt_rec != nullptr) {
++                    rt_rec[5] = ll_rt_meta(dst_rank == rank ? 3 : 2, dst_rank, local_expert_idx, token_idx - offset, 0);
++                    rt_rec[6] = num_send_bytes;
++                }
+             }
+         }
+ 
+         // Put the finishing flag
+         EP_DEVICE_ASSERT(num_warps_per_group > 1 and num_warp_groups < 16);
++        RT_MARK(RT_C_SEND_TOKENS_END);
+         asm volatile("bar.sync %0, %1;" ::"r"(warp_group_id + 1), "r"(num_warps_per_group * 32));
++        RT_MARK(RT_C_GROUP_SYNC_END);
+         if (sub_warp_id == 1 and lane_id == 0) {
++            RT_MARK(RT_C_FLAG_WAIT_START);
+             while (ld_acquire_global(atomic_clean_flag) == 0)
+                 ;
++            RT_MARK(RT_C_FLAG_WAIT_END);
+             auto dst_ptr = reinterpret_cast<uint64_t>(rdma_recv_flag + global_expert_idx);
+             auto dst_p2p_ptr = nvshmemi_get_p2p_ptr(dst_ptr, rank, dst_rank);
+             if (not is_rank_masked(mask_buffer_ptr, dst_rank)) {
++                uint64_t* rt_ctl = rt_token_rec(rt_mark, rt_put, rt_flags, rt_mode, RT_WIDX(), lane_id, -1);
+                 if (dst_p2p_ptr == 0) {
+-                    nvshmemi_ibgda_amo_nonfetch_add(reinterpret_cast<int*>(dst_ptr), 1, dst_rank, local_expert_idx);
++                    nvshmemi_ibgda_amo_nonfetch_add(reinterpret_cast<int*>(dst_ptr), 1, dst_rank, local_expert_idx, false, rt_ctl);
+                 } else {
++                    if (rt_ctl != nullptr) {
++                        ll_rt_stamp(rt_ctl + 0);
++                        rt_ctl[5] = ll_rt_meta(dst_rank == rank ? 6 : 5, dst_rank, local_expert_idx, 1, 0);
++                    }
+                     st_release_sys_global(reinterpret_cast<int*>(dst_p2p_ptr), 1);
++                    if (rt_ctl != nullptr)
++                        ll_rt_stamp(rt_ctl + 4);
+                 }
+             }
+             atomic_add_release_global(atomic_clean_flag, -1);
++            RT_MARK(RT_C_FLAG_POST_END);
+         }
+         __syncwarp();
+ 
+@@ -937,18 +1104,23 @@ __global__ __launch_bounds__(1024, 1) void combine(void* combined_x,
+             fence_barrier_init();
+         }
+         __syncwarp();
++        RT_MARK(RT_C_SEND_PHASE_END);
+     }
+ 
+ // Receiving phase
+ LOW_LATENCY_COMBINE_RECV:
+-    if ((phases & LEGACY_LOW_LATENCY_RECV_PHASE) == 0)
++    if ((phases & LEGACY_LOW_LATENCY_RECV_PHASE) == 0) {
++        RT_MARK(RT_C_END);
++        RT_MARK_VALUE(RT_CLK_END, clock64());
+         return;
++    }
+ 
+     // Wait all ranks to arrive
+     if (responsible_expert_idx < num_experts) {
+         EP_DEVICE_ASSERT(num_warps_per_group > 1);
+         if (sub_warp_id == 0 and lane_id == 0) {
+             const auto src_rank = responsible_expert_idx / num_local_experts;
++            RT_MARK(RT_C_RECV_WAIT_START);
+             auto start_time = clock64();
+             uint64_t wait_recv_cost = 0;
+             if (not is_rank_masked(mask_buffer_ptr, src_rank)) {
+@@ -957,6 +1129,8 @@ LOW_LATENCY_COMBINE_RECV:
+                 )
+                     ;
+             }
++            RT_MARK(RT_C_RECV_WAIT_END);
++            RT_MARK_VALUE(RT_META_RECV, (wait_recv_cost > 0xffffffffull ? 0xffffffffull : wait_recv_cost) << 32);
+             // Mask rank if timeout
+             if (wait_recv_cost > LEGACY_NUM_TIMEOUT_CYCLES) {
+                 printf("Warning: DeepEP timeout for combine receive, rank %d, local_expert_idx %d, src_rank %d\n",
+@@ -973,7 +1147,9 @@ LOW_LATENCY_COMBINE_RECV:
+             }
+         }
+     }
++    RT_MARK(RT_C_PRE_GRID);
+     cg::this_grid().sync();
++    RT_MARK(RT_C_GRID_SYNC_END);
+ 
+     // Reassign warp groups
+     constexpr int kMaxNumGroups = 2;
+@@ -1027,6 +1203,7 @@ LOW_LATENCY_COMBINE_RECV:
+             mbarrier_init(empty_barriers[lane_id], num_decode_warps);
+         }
+         asm volatile("bar.sync %0, %1;" ::"r"(group_idx + 1), "r"((num_decode_warps + 1) * 32));
++        RT_MARK(RT_C_RECV_GROUP_SYNC_END);
+ 
+         int stage_idx = 0, topk_idx_by_lane = 0;
+         EP_STATIC_ASSERT(kNumMaxTopk <= 32, "Invalid number of topks");
+@@ -1135,6 +1312,8 @@ LOW_LATENCY_COMBINE_RECV:
+             }
+         }
+     }
++    RT_MARK(RT_C_END);
++    RT_MARK_VALUE(RT_CLK_END, clock64());
+ }
+ 
+ void combine(void* combined_x,
+@@ -1228,10 +1407,11 @@ void combine(void* combined_x,
+                       num_warp_groups,                                                                                             \
+                       num_warps_per_group,                                                                                         \
+                       phases,                                                                                                      \
+-                      zero_copy);                                                                                                  \
++                      zero_copy, rt_cfg.mark, rt_cfg.put, rt_cfg.flags, rt_cfg.mode);                                                                                                  \
+     }                                                                                                                              \
+     break
+ 
++    const auto& rt_cfg = rt_prepare(1, num_sms, num_warps * 32, num_warp_groups, num_warps_per_group, smem_size);
+     SETUP_LAUNCH_CONFIG(num_sms, num_warps * 32, stream);
+     SWITCH_HIDDEN(COMBINE_LAUNCH_CASE);
+ #undef COMBINE_LAUNCH_CASE
+@@ -1284,6 +1464,60 @@ void clean_mask_buffer(int* mask_buffer_ptr, int num_ranks, cudaStream_t stream)
+     LAUNCH_KERNEL(&cfg, clean_mask_buffer<kNumThreads>, mask_buffer_ptr, num_ranks);
+ }
+ 
++// [deepep_runtime] Device QP census: management indices of every RC entry visible from this PE.
++// out[0..7]: num_rc_per_pe, num_devices_initialized, use_async_postsend, log2_cumem_granularity, npes;
++// out[8 + (pe * num_qps + q) * 8 ..]: resv_head, ready_head, prod_idx, qpn, nwqes, dev_idx, cons_idx.
++__launch_bounds__(32, 1) __global__ void rt_qp_snapshot_kernel(uint64_t* out, int num_pes, int num_qps) {
++    if (threadIdx.x == 0) {
++        auto state = ibgda_get_state();
++        out[0] = state->num_rc_per_pe;
++        out[1] = state->num_devices_initialized;
++        out[2] = state->use_async_postsend ? 1 : 0;
++        out[3] = state->log2_cumem_granularity;
++        out[4] = nvshmemi_device_state_d.npes;
++        const int qps_per_pe = state->num_rc_per_pe * state->num_devices_initialized;
++        for (int pe = 0; pe < num_pes; ++pe) {
++            for (int q = 0; q < num_qps and q < qps_per_pe; ++q) {
++                auto qp = &state->globalmem.rcs[pe * qps_per_pe + q];
++                auto rec = out + 8 + (pe * num_qps + q) * 8;
++                rec[0] = qp->mvars.tx_wq.resv_head;
++                rec[1] = qp->mvars.tx_wq.ready_head;
++                rec[2] = qp->mvars.tx_wq.prod_idx;
++                rec[3] = qp->qpn;
++                rec[4] = qp->tx_wq.nwqes;
++                rec[5] = qp->dev_idx;
++                rec[6] = qp->mvars.tx_wq.cons_idx;
++            }
++        }
++    }
++}
++
++void rt_qp_snapshot(uint64_t* out, int num_pes, int num_qps, cudaStream_t stream) {
++    SETUP_LAUNCH_CONFIG(1, 32, stream);
++    LAUNCH_KERNEL(&cfg, rt_qp_snapshot_kernel, out, num_pes, num_qps);
++}
++
++// [deepep_runtime] Timer probe: `n` consecutive stamps into out[8..] (resolution and stamp cost), then
++// out[0..3] = clock64, globaltimer, clock64, globaltimer around a globaltimer busy spin of `spin_ns`.
++__launch_bounds__(32, 1) __global__ void rt_timer_probe_kernel(uint64_t* out, int n, int64_t spin_ns) {
++    if (threadIdx.x == 0) {
++        for (int i = 0; i < n; ++i)
++            ll_rt_stamp(out + 8 + i);
++        out[0] = clock64();
++        out[1] = ll_rt_now();
++        const uint64_t t0 = out[1];
++        while (static_cast<int64_t>(ll_rt_now() - t0) < spin_ns)
++            ;
++        out[2] = clock64();
++        out[3] = ll_rt_now();
++    }
++}
++
++void rt_timer_probe(uint64_t* out, int n, int64_t spin_ns, cudaStream_t stream) {
++    SETUP_LAUNCH_CONFIG(1, 32, stream);
++    LAUNCH_KERNEL(&cfg, rt_timer_probe_kernel, out, n, spin_ns);
++}
++
+ }  // namespace internode_ll
+ 
+ }  // namespace deep_ep::legacy
+diff --git a/csrc/legacy/buffer.hpp b/csrc/legacy/buffer.hpp
+index 39ddcee..6af18e8 100644
+--- a/csrc/legacy/buffer.hpp
++++ b/csrc/legacy/buffer.hpp
+@@ -4,6 +4,7 @@
+ #include <ATen/cuda/CUDADataType.h>
+ #include <cuda_runtime.h>
+ #include <torch/python.h>
++#include <pybind11/stl.h>
+ 
+ #include <chrono>
+ #include <memory>
+@@ -1760,6 +1761,26 @@ static void register_apis(pybind11::module_& m) {
+         .def("get_rdma_buffer_size_hint", &Config::get_rdma_buffer_size_hint);
+     m.def("get_low_latency_rdma_size_hint", &get_low_latency_rdma_size_hint);
+ 
++    // [deepep_runtime] instrumentation hooks
++    m.def("rt_dims", []() {
++        return std::vector<int64_t>{
++            LEGACY_RT_MAX_SMS, LEGACY_RT_MAX_WARPS, LEGACY_RT_NUM_MARKS, LEGACY_RT_NUM_PUT_SLOTS, LEGACY_RT_NUM_PUT_FIELDS, LEGACY_RT_CTL_SLOT};
++    });
++    m.def("rt_set_trace", [](int op, int64_t mark, int64_t put, int64_t flags, int mode) {
++        internode_ll::rt_set_trace(op, reinterpret_cast<uint64_t*>(mark), reinterpret_cast<uint64_t*>(put), reinterpret_cast<const int*>(flags), mode);
++    });
++    m.def("rt_get_geom", [](int op) {
++        std::vector<int64_t> v(8);
++        internode_ll::rt_get_geom(op, v.data());
++        return v;
++    });
++    m.def("rt_qp_snapshot", [](int64_t out, int num_pes, int num_qps) {
++        internode_ll::rt_qp_snapshot(reinterpret_cast<uint64_t*>(out), num_pes, num_qps, at::cuda::getCurrentCUDAStream());
++    });
++    m.def("rt_timer_probe", [](int64_t out, int n, int64_t spin_ns) {
++        internode_ll::rt_timer_probe(reinterpret_cast<uint64_t*>(out), n, spin_ns, at::cuda::getCurrentCUDAStream());
++    });
++
+     pybind11::class_<EventHandle>(m, "EventHandle")
+         .def(pybind11::init<>())
+         .def("current_stream_wait", &EventHandle::current_stream_wait);

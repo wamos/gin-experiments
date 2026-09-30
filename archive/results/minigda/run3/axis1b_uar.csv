@@ -1,0 +1,7 @@
+impl,uar,batch,bytes,mops
+minigda,bf,1,8,0.436
+minigda,bf,4,8,1.238
+minigda,bf,16,8,2.290
+minigda,nc,1,8,0.436
+minigda,nc,4,8,1.238
+minigda,nc,16,8,2.289

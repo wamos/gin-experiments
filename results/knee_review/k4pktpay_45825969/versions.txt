@@ -1,0 +1,124 @@
+== Sun Sep 13 17:52:39 UTC 2026 STAMP=k4pktpay_45825969 JOB=45825969 NODES=as05r2b[25-32] sender=as05r2b25 target=as05r2b26
+== sched=[preflight pfq pkt half pay burst target] pool=1024 iters=8000 ctas=16 threads=256 warp=1
+== pkt=[1024:1 1024:2 1024:4 1280:4 1792:4 2048:2 2048:4 2560:4 4096:4 3584:7 7168:7] x3 pay_bytes=[64 128 256 512 1024 7168] pay=[1024:4 2048:4 4096:4] x2 burst=[16 256] target_d=[1 2 4 7] R=7 A=1024
+== bin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5k4c oldbin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b nvenv=env/nvshmem345_mn5.sh dev=mlx5_0
+98fa93eae70c95788bc226e46bd073c0  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5k4c
+1ada345458cc4ddb0ca5d8fa36343925  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b
+3d2ba5046d91af3ee5cd58345bc0bf96  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench.cu
+NVSHMEM: 
+perftest: Version: 6.27
+== counter units: counters/port_{xmit,rcv}_data are 32-bit words (x4 = bytes; LRH..ICRC, VCRC excluded);
+   port_{xmit,rcv}_packets count every packet incl. ACKs; port_xmit_wait = ticks the port had data but no
+   credit (only ratios between cells are used); hw_counters/rx_write_requests = RDMA WRITE requests served.
+--- as05r2b25
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b26
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b27
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b28
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b29
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b30
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b31
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4
+--- as05r2b32
+NVIDIA H100, 595.71.05, 1980 MHz
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+	max_qp:				131072
+	max_qp_wr:			32768
+			state:			PORT_ACTIVE (4)
+			active_mtu:		4096 (5)
+			link_layer:		InfiniBand
+			phys_state:		LINK_UP (5)
+200 Gb/sec (2X NDR)
+0
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+
+NUMA node(s):                            4

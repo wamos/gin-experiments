@@ -1,0 +1,432 @@
+{
+  "family": "mproxy",
+  "mode": "msgrate",
+  "valid": true,
+  "row_count": 1,
+  "rows": [
+    {
+      "mode": "mproxy_msgrate",
+      "host": "cmp-gpu-001a",
+      "transport": "mproxy_T4_R32_B16",
+      "bytes": 8,
+      "ctas": 16,
+      "threads": 256,
+      "iters": 1000,
+      "msgs": 4096000,
+      "ms": 55.9678,
+      "mmps": 73.1849,
+      "gbps": 0.5855,
+      "p50_ns": 0,
+      "p99_ns": 0,
+      "pe": 0,
+      "sm_mhz": 2062.0,
+      "min_ns": 0,
+      "p10_ns": 0,
+      "p90_ns": 0,
+      "p999_ns": 0,
+      "max_ns": 0,
+      "mean_ns": 0.0,
+      "p50_first_ns": 0,
+      "bg_ctas": 0,
+      "bg_mmps": 0.0,
+      "bg_win_mmps": 0.0,
+      "bg_peer_win_mmps": 0.0,
+      "producers_per_queue": 128,
+      "queues": 32,
+      "queue_slots": 1024,
+      "_raw_columns": [
+        "mproxy_msgrate",
+        "cmp-gpu-001a",
+        "mproxy_T4_R32_B16",
+        "8",
+        "16",
+        "256",
+        "1000",
+        "4096000",
+        "55.9678",
+        "73.1849",
+        "0.5855",
+        "0",
+        "0",
+        "0",
+        "2062.0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.0",
+        "0",
+        "0",
+        "0.0000",
+        "0.0000",
+        "0.0000",
+        "128",
+        "32",
+        "1024"
+      ],
+      "_line_number": 18,
+      "_mpi_rank": 0
+    }
+  ],
+  "stage_rows": [],
+  "headers": [
+    [
+      "mode",
+      "host",
+      "transport",
+      "bytes",
+      "ctas",
+      "threads",
+      "iters",
+      "msgs",
+      "ms",
+      "mmps",
+      "gbps",
+      "p50_ns",
+      "p99_ns",
+      "pe",
+      "sm_mhz",
+      "min_ns",
+      "p10_ns",
+      "p90_ns",
+      "p999_ns",
+      "max_ns",
+      "mean_ns",
+      "p50_first_ns",
+      "bg_ctas",
+      "bg_mmps",
+      "bg_win_mmps",
+      "bg_peer_win_mmps",
+      "producers_per_queue",
+      "queues",
+      "queue_slots"
+    ]
+  ],
+  "metrics": {
+    "messages_per_second": 73184900.0,
+    "goodput_GB_per_second": 0.5855,
+    "elapsed_ms": 55.9678,
+    "bg_win_mmps": 0.0,
+    "bg_peer_win_mmps": 0.0,
+    "producers_per_queue": 128,
+    "queues": 32,
+    "queue_slots": 1024,
+    "sm_mhz": 2062.0,
+    "bytes": 8,
+    "transport": "mproxy_T4_R32_B16"
+  },
+  "validation": {
+    "status": "passed",
+    "required": true,
+    "records": [
+      {
+        "line_number": 19,
+        "mpi_rank": 1,
+        "stream": "stderr",
+        "text": "[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0",
+        "mode": "msgrate",
+        "pe": 1,
+        "inline": 0,
+        "checked": 32768,
+        "mismatched": 0
+      }
+    ],
+    "protocol_records": [],
+    "scope": "payload",
+    "checked": 32768,
+    "mismatched": 0
+  },
+  "sample_validity": {
+    "status": "not_applicable",
+    "valid": true,
+    "expected_iters": 1000,
+    "raw_verified": false,
+    "expected_raw_count": 1000,
+    "observed_raw_count": null
+  },
+  "errors": [],
+  "warnings": [],
+  "diagnostic_flags": [],
+  "diagnostics": [
+    {
+      "line_number": 1,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[gb200-rank] {\"binary\": \"/tmp/dissecting-gin-gb200/bin/mproxy_bench\", \"cpu_mask\": \"0-31\", \"env\": {\"CUDA_HOME\": \"/usr/local/cuda-13.0\", \"CUDA_VISIBLE_DEVICES\": \"0\", \"LD_LIBRARY_PATH\": \"/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib\", \"NCCL_DEBUG\": \"INFO\", \"NCCL_DEBUG_SUBSYS\": \"INIT,NET,ENV,GIN\", \"NCCL_GIN_ENABLE\": \"1\", \"NCCL_GIN_PROXY_NTHREADS\": \"1\", \"NCCL_GIN_TYPE\": \"3\", \"NCCL_IB_HCA\": \"=ibp3s0:1\", \"NCCL_MNNVL_ENABLE\": \"0\", \"NCCL_NET\": \"IB\", \"NCCL_P2P_DISABLE\": \"1\", \"NCCL_SHM_DISABLE\": \"1\", \"NCCL_SOCKET_IFNAME\": \"bond1\", \"NVSHMEM_BOOTSTRAP\": \"MPI\", \"NVSHMEM_BOOTSTRAP_MPI_PLUGIN\": \"/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3\", \"NVSHMEM_DEBUG\": \"INFO\", \"NVSHMEM_DISABLE_DATA_DIRECT\": \"1\", \"NVSHMEM_DISABLE_MNNVL\": \"1\", \"NVSHMEM_DISABLE_NVLS\": \"1\", \"NVSHMEM_DISABLE_P2P\": \"1\", \"NVSHMEM_HCA_LIST\": \"ibp3s0:1\", \"NVSHMEM_HOME\": \"/tmp/dissecting-gin-gb200/deps/nvshmem\", \"NVSHMEM_IBGDA_NIC_HANDLER\": \"gpu\", \"NVSHMEM_IBGDA_NUM_DCI\": \"1\", \"NVSHMEM_IBGDA_NUM_RC_PER_PE\": \"2\", \"NVSHMEM_IBGDA_NUM_SHARED_DCI\": \"1\", \"NVSHMEM_IB_ENABLE_IBGDA\": \"1\", \"NVSHMEM_IB_ENABLE_RELAXED_ORDERING\": \"1\", \"NVSHMEM_REMOTE_TRANSPORT\": \"ibgda\", \"NVSHMEM_SYMMETRIC_SIZE\": \"1g\", \"PATH\": \"/usr/local/cuda-13.0/bin:/usr/bin:/bin\"}, \"host\": \"cmp-gpu-001a\", \"rank\": \"0\", \"sha256\": \"7c24ff941fe4d21b991c39972fd511513f8dfbf47566a34ff2a4c294cec323c4\"}",
+      "fields": {}
+    },
+    {
+      "line_number": 2,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[gb200-rank] {\"binary\": \"/tmp/dissecting-gin-gb200/bin/mproxy_bench\", \"cpu_mask\": \"0-31\", \"env\": {\"CUDA_HOME\": \"/usr/local/cuda-13.0\", \"CUDA_VISIBLE_DEVICES\": \"0\", \"LD_LIBRARY_PATH\": \"/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib\", \"NCCL_DEBUG\": \"INFO\", \"NCCL_DEBUG_SUBSYS\": \"INIT,NET,ENV,GIN\", \"NCCL_GIN_ENABLE\": \"1\", \"NCCL_GIN_PROXY_NTHREADS\": \"1\", \"NCCL_GIN_TYPE\": \"3\", \"NCCL_IB_HCA\": \"=ibp3s0:1\", \"NCCL_MNNVL_ENABLE\": \"0\", \"NCCL_NET\": \"IB\", \"NCCL_P2P_DISABLE\": \"1\", \"NCCL_SHM_DISABLE\": \"1\", \"NCCL_SOCKET_IFNAME\": \"bond1\", \"NVSHMEM_BOOTSTRAP\": \"MPI\", \"NVSHMEM_BOOTSTRAP_MPI_PLUGIN\": \"/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3\", \"NVSHMEM_DEBUG\": \"INFO\", \"NVSHMEM_DISABLE_DATA_DIRECT\": \"1\", \"NVSHMEM_DISABLE_MNNVL\": \"1\", \"NVSHMEM_DISABLE_NVLS\": \"1\", \"NVSHMEM_DISABLE_P2P\": \"1\", \"NVSHMEM_HCA_LIST\": \"ibp3s0:1\", \"NVSHMEM_HOME\": \"/tmp/dissecting-gin-gb200/deps/nvshmem\", \"NVSHMEM_IBGDA_NIC_HANDLER\": \"gpu\", \"NVSHMEM_IBGDA_NUM_DCI\": \"1\", \"NVSHMEM_IBGDA_NUM_RC_PER_PE\": \"2\", \"NVSHMEM_IBGDA_NUM_SHARED_DCI\": \"1\", \"NVSHMEM_IB_ENABLE_IBGDA\": \"1\", \"NVSHMEM_IB_ENABLE_RELAXED_ORDERING\": \"1\", \"NVSHMEM_REMOTE_TRANSPORT\": \"ibgda\", \"NVSHMEM_SYMMETRIC_SIZE\": \"1g\", \"PATH\": \"/usr/local/cuda-13.0/bin:/usr/bin:/bin\"}, \"host\": \"cmp-gpu-001b\", \"rank\": \"1\", \"sha256\": \"7c24ff941fe4d21b991c39972fd511513f8dfbf47566a34ff2a4c294cec323c4\"}",
+      "fields": {}
+    },
+    {
+      "line_number": 3,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] CLOCK source=cntvct_el0 calibrated_ticks_per_ns=0.999982170 nominal_hz=1000000000",
+      "fields": {
+        "source": "cntvct_el0",
+        "calibrated_ticks_per_ns": 0.99998217,
+        "nominal_hz": 1000000000
+      }
+    },
+    {
+      "line_number": 4,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal",
+      "fields": {
+        "producers_per_queue": 128,
+        "queues": 32,
+        "queue_slots": 1024,
+        "probe_queue": -1,
+        "bg_map": "per-thread",
+        "bg_pace_ns": 0,
+        "worker": "normal"
+      }
+    },
+    {
+      "line_number": 5,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] CLOCK source=cntvct_el0 calibrated_ticks_per_ns=0.999998107 nominal_hz=1000000000",
+      "fields": {
+        "source": "cntvct_el0",
+        "calibrated_ticks_per_ns": 0.999998107,
+        "nominal_hz": 1000000000
+      }
+    },
+    {
+      "line_number": 6,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=1 native_host_atomics=1 pageable=1 ring_loc=pinned ack_loc=pinned",
+      "fields": {
+        "device": 0,
+        "managed": 1,
+        "concurrent": 1,
+        "direct_host_access": 0,
+        "host_page_tables": 1,
+        "native_host_atomics": 1,
+        "pageable": 1,
+        "ring_loc": "pinned",
+        "ack_loc": "pinned"
+      }
+    },
+    {
+      "line_number": 7,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] SHARED_CAPS device=0 managed=1 concurrent=1 direct_host_access=0 host_page_tables=1 native_host_atomics=1 pageable=1 ring_loc=pinned ack_loc=pinned",
+      "fields": {
+        "device": 0,
+        "managed": 1,
+        "concurrent": 1,
+        "direct_host_access": 0,
+        "host_page_tables": 1,
+        "native_host_atomics": 1,
+        "pageable": 1,
+        "ring_loc": "pinned",
+        "ack_loc": "pinned"
+      }
+    },
+    {
+      "line_number": 8,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0",
+      "fields": {
+        "t": 1,
+        "cpu": 9,
+        "numa": 0,
+        "ok": 1,
+        "req": 9,
+        "pe": 0
+      }
+    },
+    {
+      "line_number": 9,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0",
+      "fields": {
+        "t": 0,
+        "cpu": 8,
+        "numa": 0,
+        "ok": 1,
+        "req": 8,
+        "pe": 0
+      }
+    },
+    {
+      "line_number": 10,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0",
+      "fields": {
+        "t": 3,
+        "cpu": 11,
+        "numa": 0,
+        "ok": 1,
+        "req": 11,
+        "pe": 0
+      }
+    },
+    {
+      "line_number": 11,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1",
+      "fields": {
+        "t": 0,
+        "cpu": 8,
+        "numa": 0,
+        "ok": 1,
+        "req": 8,
+        "pe": 1
+      }
+    },
+    {
+      "line_number": 12,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1",
+      "fields": {
+        "t": 1,
+        "cpu": 9,
+        "numa": 0,
+        "ok": 1,
+        "req": 9,
+        "pe": 1
+      }
+    },
+    {
+      "line_number": 13,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1",
+      "fields": {
+        "t": 2,
+        "cpu": 10,
+        "numa": 0,
+        "ok": 1,
+        "req": 10,
+        "pe": 1
+      }
+    },
+    {
+      "line_number": 14,
+      "mpi_rank": 1,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1",
+      "fields": {
+        "t": 3,
+        "cpu": 11,
+        "numa": 0,
+        "ok": 1,
+        "req": 11,
+        "pe": 1
+      }
+    },
+    {
+      "line_number": 15,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0",
+      "fields": {
+        "t": 2,
+        "cpu": 10,
+        "numa": 0,
+        "ok": 1,
+        "req": 10,
+        "pe": 0
+      }
+    },
+    {
+      "line_number": 16,
+      "mpi_rank": 0,
+      "stream": "stderr",
+      "text": "[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=cmp-gpu-001a cpu=8 numa=0 dev=ibp3s0 tsc_ghz=1.0000 worker=normal ring_loc=pinned ack_loc=pinned local=0 clock=cntvct_el0",
+      "fields": {
+        "push": "fenced",
+        "inline": "off",
+        "consumed-cache": "off",
+        "producer": "atomic",
+        "compl": "host",
+        "resp_delay_ns": 0,
+        "host": "cmp-gpu-001a",
+        "cpu": 8,
+        "numa": 0,
+        "dev": "ibp3s0",
+        "tsc_ghz": 1.0,
+        "worker": "normal",
+        "ring_loc": "pinned",
+        "ack_loc": "pinned",
+        "local": 0,
+        "clock": "cntvct_el0"
+      }
+    }
+  ],
+  "background_ready_count": 0,
+  "exit_status_verified": true,
+  "log_valid": true,
+  "exit_code": 0,
+  "wire": {
+    "local": {
+      "unicast_rcv_packets": 730746,
+      "port_xmit_data": 54165504,
+      "port_xmit_constraint_errors": 0,
+      "VL15_dropped": 0,
+      "port_rcv_errors": 0,
+      "port_xmit_wait": 0,
+      "link_error_recovery": 0,
+      "multicast_rcv_packets": 0,
+      "multicast_xmit_packets": 0,
+      "port_rcv_remote_physical_errors": 0,
+      "port_rcv_packets": 730746,
+      "unicast_xmit_packets": 4513792,
+      "excessive_buffer_overrun_errors": 0,
+      "port_rcv_data": 5115222,
+      "port_rcv_constraint_errors": 0,
+      "link_downed": 0,
+      "local_link_integrity_errors": 0,
+      "port_xmit_discards": 0,
+      "port_rcv_switch_relay_errors": 0,
+      "port_xmit_packets": 4513792,
+      "symbol_error": 0,
+      "port_xmit_bytes": 216662016,
+      "port_rcv_bytes": 20460888
+    },
+    "peer": {
+      "unicast_rcv_packets": 4513792,
+      "port_xmit_data": 5115222,
+      "port_xmit_constraint_errors": 0,
+      "VL15_dropped": 0,
+      "port_rcv_errors": 0,
+      "port_xmit_wait": 0,
+      "link_error_recovery": 0,
+      "multicast_rcv_packets": 0,
+      "multicast_xmit_packets": 0,
+      "port_rcv_remote_physical_errors": 0,
+      "port_rcv_packets": 4513792,
+      "unicast_xmit_packets": 730746,
+      "excessive_buffer_overrun_errors": 0,
+      "port_rcv_data": 54165504,
+      "port_rcv_constraint_errors": 0,
+      "link_downed": 0,
+      "local_link_integrity_errors": 0,
+      "port_xmit_discards": 0,
+      "port_rcv_switch_relay_errors": 0,
+      "port_xmit_packets": 730746,
+      "symbol_error": 0,
+      "port_xmit_bytes": 20460888,
+      "port_rcv_bytes": 216662016
+    }
+  },
+  "extra_flags": [],
+  "finished_ns": 1789339038995328480
+}

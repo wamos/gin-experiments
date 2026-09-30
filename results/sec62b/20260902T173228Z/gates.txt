@@ -1,0 +1,37 @@
+sec62b -- gates
+
+G-repro: mini-proxy as shipped reproduces sec62 pair A (issue 2.34 / putc 9.50 / rtt 16.80)
+  ref      issue    2.24 (spread 0.13, n=3)  delta vs sec62 -0.10
+  ref      putc     9.70 (spread 1.73, n=3)  delta vs sec62 +0.20
+  ref      rtt     16.77 (spread 0.54, n=3)  delta vs sec62 -0.03
+  shipped  issue    2.30 (spread 0.29, n=3)  delta vs sec62 -0.04
+  shipped  putc     9.66 (spread 0.90, n=3)  delta vs sec62 +0.16
+  shipped  rtt     17.09 (spread 0.58, n=3)  delta vs sec62 +0.29
+  new binary vs pre-SEC62B binary, same session: issue +0.06 (tol 0.30), putc -0.03 (tol 1.73), rtt +0.32 (tol 0.58)  PASS
+
+G3: a 50 us responder hold must move the round trip by +50 us
+  shipped           +49.63 us over 3 repeats (per rep: +49.73, +49.09, +49.63)
+  pl_id_cc_cg_sp    +49.66 us over 3 repeats (per rep: +49.63, +49.66, +49.66)
+  NOTE: mini-gda moves by +49.98..+50.02 with the same responder hold.
+  A proxy that lands slightly under +50 is not a broken probe: during
+  the hold the responder's proxy thread drains work that otherwise
+  sits on the critical path. Quote the measured number.
+
+G-valid: every mini-proxy cell ended with the target holding what it should
+  mproxy   315 clean / 0 mismatched   PASS
+  minigda  174 clean / 0 mismatched   PASS
+  rtt final flags: 36 runs, 0 with err != 0   PASS
+
+G-wire: xmit delta per mini-proxy cell (iters=5000, warmup=200)
+  71 proxy cfgs bracketed (sender-side xmit delta, median over repeats); expected >= iters = 5000
+  0 cfgs below 4000 packets
+  PASS
+
+G-dep: MGDA_STAGE_DEP must not touch the no-stages lat cell
+  o0p0   dep0 5600  dep1 5600  dep2 5600  dep3 5600  spread 0 ns  PASS
+  o5p2   dep0 6560  dep1 6592  dep2 6592  dep3 6560  spread 32 ns  PASS
+  o2p1   dep0 8160  dep1 8192  dep2 8128  dep3 8224  spread 96 ns  PASS
+  o1p1   dep0 8576  dep1 8608  dep2 8608  dep3 8640  spread 64 ns  PASS
+
+G4b: see sass_gate_dep.txt (one extra strong load per dep build,
+     at the scope its name claims, and nothing else changed).

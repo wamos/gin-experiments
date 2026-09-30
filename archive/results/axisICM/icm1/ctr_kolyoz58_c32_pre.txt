@@ -1,0 +1,1 @@
+out_of_buffer=0 local_ack_timeout_err=0 packet_seq_err=0 req_cqe_error=508 duplicate_request=2678 port_xmit_data=1746993661224

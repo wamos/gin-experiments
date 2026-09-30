@@ -1,0 +1,3 @@
+phase,cell,repeat,measured_iters,warmup,discipline,ras,queue_state,reserve_ns,ready_ns,lock_ns,submit_ns,mmsg_s,source
+phase7-stages,gdaki-d2-w100,1,10000,100,2,0,0,7555118624,5188194592,922745856,340744160,63.862,phase7-stages/campaign/r01-gdaki-d2-w100
+phase7-stages,gdaki-d2-w1000,1,10000,1000,2,0,0,7246738304,126123951840,642028928,355724672,15.9491,phase7-stages/campaign/r01-gdaki-d2-w1000

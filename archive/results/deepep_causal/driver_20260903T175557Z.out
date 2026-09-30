@@ -1,0 +1,13 @@
+== repeat 1 legacy
+   rc=0 16 result lines
+== repeat 1 elastic
+   rc=0 0 result lines
+== repeat 2 legacy
+   rc=0 16 result lines
+== repeat 2 elastic
+   rc=0 0 result lines
+== repeat 3 legacy
+   rc=0 16 result lines
+== repeat 3 elastic
+   rc=0 0 result lines
+done -> /home/user/Code/Dissecting-IBGDA/results/deepep_causal/20260903T175557Z

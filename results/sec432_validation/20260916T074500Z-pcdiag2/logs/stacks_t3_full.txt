@@ -1,0 +1,75 @@
+##### LIVE CAPTURE t3_full 2026-09-16T07:55:52Z
+########## kolyoz59
+host=kolyoz59 pid=495326
+State:	R (running)
+Threads:	6
+--- gstack ---
+Thread 6 (Thread 0x15428d8b5000 (LWP 495341) "seam2_372r_lean"):
+#0  0x00001546f468be1c in nvshmemi_proxy_progress_minimal(void*) () from /home/user/Code/nvshmem-3.7.2/build/src/lib/libnvshmem_host.so.3
+#1  0x00001546edc9f802 in start_thread () from /lib64/libc.so.6
+#2  0x00001546edc3f450 in clone3 () from /lib64/libc.so.6
+Thread 5 (Thread 0x154294bc7000 (LWP 495340) "cuda-EvtHandlr"):
+#0  0x00001546edd4290f in poll () from /lib64/libc.so.6
+#1  0x00001546ee71ce27 in ?? () from /lib64/libcuda.so.1
+#2  0x00001546ee80c5f7 in ?? () from /lib64/libcuda.so.1
+#3  0x00001546ee708bb3 in ?? () from /lib64/libcuda.so.1
+#4  0x00001546edc9f802 in start_thread () from /lib64/libc.so.6
+#5  0x00001546edc3f450 in clone3 () from /lib64/libc.so.6
+Thread 4 (Thread 0x1544dc64f000 (LWP 495337) "async"):
+#0  0x00001546edd4ea5e in epoll_wait () from /lib64/libc.so.6
+#1  0x00001546ed6f64d0 in ucs_event_set_wait (event_set=0x1253130, num_events=num_events@entry=0x1544dc64a8bc, timeout_ms=-1, event_set_handler=event_set_handler@entry=0x1546ed6d0260 <ucs_async_thread_ev_handler>, arg=arg@entry=0x1544dc64a8c0) at sys/event_set.c:198
+#2  0x00001546ed6d07fa in ucs_async_thread_func (arg=0x1254df0) at async/thread.c:131
+#3  0x00001546edc9f802 in start_thread () from /lib64/libc.so.6
+#4  0x00001546edc3f450 in clone3 () from /lib64/libc.so.6
+Thread 3 (Thread 0x1546ec5ac000 (LWP 495336) "cuda00005c00018"):
+#0  0x00001546edd4290f in poll () from /lib64/libc.so.6
+#1  0x00001546ee71ce27 in ?? () from /lib64/libcuda.so.1
+#2  0x00001546ee80c5f7 in ?? () from /lib64/libcuda.so.1
+#3  0x00001546ee708bb3 in ?? () from /lib64/libcuda.so.1
+#4  0x00001546edc9f802 in start_thread () from /lib64/libc.so.6
+#5  0x00001546edc3f450 in clone3 () from /lib64/libc.so.6
+Thread 2 (Thread 0x1546ed0b4000 (LWP 495332) "seam2_372r_lean"):
+--- compute-apps ---
+495326, 2146 MiB
+--- gpu ---
+0, 100 %, 1980 MHz, 147.34 W
+1, 0 %, 345 MHz, 75.49 W
+2, 0 %, 345 MHz, 74.85 W
+3, 0 %, 345 MHz, 75.32 W
+########## kolyoz58
+host=kolyoz58 pid=488434
+State:	R (running)
+Threads:	6
+--- gstack ---
+Thread 6 (Thread 0x149f0234c000 (LWP 488448) "seam2_372r_lean"):
+#0  0x000014a36804ae1c in nvshmemi_proxy_progress_minimal(void*) () from /home/user/Code/nvshmem-3.7.2/build/src/lib/libnvshmem_host.so.3
+#1  0x000014a36169f802 in start_thread () from /lib64/libc.so.6
+#2  0x000014a36163f450 in clone3 () from /lib64/libc.so.6
+Thread 5 (Thread 0x149f08500000 (LWP 488447) "cuda-EvtHandlr"):
+#0  0x000014a36174290f in poll () from /lib64/libc.so.6
+#1  0x000014a36211ce27 in ?? () from /lib64/libcuda.so.1
+#2  0x000014a36220c5f7 in ?? () from /lib64/libcuda.so.1
+#3  0x000014a362108bb3 in ?? () from /lib64/libcuda.so.1
+#4  0x000014a36169f802 in start_thread () from /lib64/libc.so.6
+#5  0x000014a36163f450 in clone3 () from /lib64/libc.so.6
+Thread 4 (Thread 0x149f46dde000 (LWP 488446) "async"):
+#0  0x000014a36174ea5e in epoll_wait () from /lib64/libc.so.6
+#1  0x000014a3610f64d0 in ucs_event_set_wait (event_set=0x1ade720, num_events=num_events@entry=0x149f46dd98bc, timeout_ms=-1, event_set_handler=event_set_handler@entry=0x14a3610d0260 <ucs_async_thread_ev_handler>, arg=arg@entry=0x149f46dd98c0) at sys/event_set.c:198
+#2  0x000014a3610d07fa in ucs_async_thread_func (arg=0x1ae07a0) at async/thread.c:131
+#3  0x000014a36169f802 in start_thread () from /lib64/libc.so.6
+#4  0x000014a36163f450 in clone3 () from /lib64/libc.so.6
+Thread 3 (Thread 0x14a15071d000 (LWP 488445) "cuda00005800017"):
+#0  0x000014a36174290f in poll () from /lib64/libc.so.6
+#1  0x000014a36211ce27 in ?? () from /lib64/libcuda.so.1
+#2  0x000014a36220c5f7 in ?? () from /lib64/libcuda.so.1
+#3  0x000014a362108bb3 in ?? () from /lib64/libcuda.so.1
+#4  0x000014a36169f802 in start_thread () from /lib64/libc.so.6
+#5  0x000014a36163f450 in clone3 () from /lib64/libc.so.6
+Thread 2 (Thread 0x14a360a75000 (LWP 488441) "seam2_372r_lean"):
+--- compute-apps ---
+488434, 2146 MiB
+--- gpu ---
+0, 100 %, 1980 MHz, 147.04 W
+1, 0 %, 345 MHz, 77.84 W
+2, 0 %, 345 MHz, 76.51 W
+3, 0 %, 345 MHz, 76.23 W

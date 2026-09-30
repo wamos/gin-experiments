@@ -1,0 +1,17 @@
+== sec62 pair=kolyoz58,kolyoz59 reps=3 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62/20260911T072908Z
+===== REP 1/3 07:29:46 =====
+== rep1 NVSHMEM 3.7.2 IBGDA rc2 / rc16 / IBRC pinned 07:29:46
+===== REP 2/3 07:32:22 =====
+== rep2 NVSHMEM 3.7.2 IBGDA rc2 / rc16 / IBRC pinned 07:32:22
+===== REP 3/3 07:34:55 =====
+== rep3 NVSHMEM 3.7.2 IBGDA rc2 / rc16 / IBRC pinned 07:34:55
+===== sec62 done 07:42:33 -> /home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/sec62/20260911T072908Z
+-- VALIDATE --
+      6 [bench] VALIDATE mode=internal_cost payload bytes checked=8 mismatched=0
+      6 [bench] VALIDATE mode=internal_lat payload bytes checked=8 mismatched=0
+      6 [bench] VALIDATE mode=p_lat payload bytes checked=8 mismatched=0
+     15 [bench] VALIDATE mode=put_lat payload bytes checked=8 mismatched=0
+     15 [bench] VALIDATE mode=rtt payload bytes checked=8 mismatched=0
+     15 [bench] VALIDATE mode=wqecost payload bytes checked=8 mismatched=0
+-- RTT flags --
+-- placement --

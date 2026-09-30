@@ -1,0 +1,249 @@
+variant transport  rank     host  valid  md5_expected_ok  full_validation_ok  record_overflow  errors  kineto_counts_ok
+      A       nvl     0 kolyoz58   True             True                True                0       0              True
+      A       nvl     1 kolyoz58   True             True                True                0       0              True
+      A       nvl     2 kolyoz58   True             True                True                0       0              True
+      A       nvl     3 kolyoz58   True             True                True                0       0              True
+      A       nvl     4 kolyoz59   True             True                True                0       0              True
+      A       nvl     5 kolyoz59   True             True                True                0       0              True
+      A       nvl     6 kolyoz59   True             True                True                0       0              True
+      A       nvl     7 kolyoz59   True             True                True                0       0              True
+      A       nvl     0 kolyoz58   True             True                True                0       0              True
+      A       nvl     1 kolyoz58   True             True                True                0       0              True
+      A       nvl     2 kolyoz58   True             True                True                0       0              True
+      A       nvl     3 kolyoz58   True             True                True                0       0              True
+      A       nvl     4 kolyoz59   True             True                True                0       0              True
+      A       nvl     5 kolyoz59   True             True                True                0       0              True
+      A       nvl     6 kolyoz59   True             True                True                0       0              True
+      A       nvl     7 kolyoz59   True             True                True                0       0              True
+      A       nvl     0 kolyoz58   True             True                True                0       0              True
+      A       nvl     1 kolyoz58   True             True                True                0       0              True
+      A       nvl     2 kolyoz58   True             True                True                0       0              True
+      A       nvl     3 kolyoz58   True             True                True                0       0              True
+      A       nvl     4 kolyoz59   True             True                True                0       0              True
+      A       nvl     5 kolyoz59   True             True                True                0       0              True
+      A       nvl     6 kolyoz59   True             True                True                0       0              True
+      A       nvl     7 kolyoz59   True             True                True                0       0              True
+      A       nvl     0 kolyoz58   True             True                True                0       0              True
+      A       nvl     1 kolyoz58   True             True                True                0       0              True
+      A       nvl     2 kolyoz58   True             True                True                0       0              True
+      A       nvl     3 kolyoz58   True             True                True                0       0              True
+      A       nvl     4 kolyoz59   True             True                True                0       0              True
+      A       nvl     5 kolyoz59   True             True                True                0       0              True
+      A       nvl     6 kolyoz59   True             True                True                0       0              True
+      A       nvl     7 kolyoz59   True             True                True                0       0              True
+      A       nvl     0 kolyoz58   True             True                True                0       0              True
+      A       nvl     1 kolyoz58   True             True                True                0       0              True
+      A       nvl     2 kolyoz58   True             True                True                0       0              True
+      A       nvl     3 kolyoz58   True             True                True                0       0              True
+      A       nvl     4 kolyoz59   True             True                True                0       0              True
+      A       nvl     5 kolyoz59   True             True                True                0       0              True
+      A       nvl     6 kolyoz59   True             True                True                0       0              True
+      A       nvl     7 kolyoz59   True             True                True                0       0              True
+      A      rdma     0 kolyoz58   True             True                True                0       0              True
+      A      rdma     1 kolyoz58   True             True                True                0       0              True
+      A      rdma     2 kolyoz58   True             True                True                0       0              True
+      A      rdma     3 kolyoz58   True             True                True                0       0              True
+      A      rdma     4 kolyoz59   True             True                True                0       0              True
+      A      rdma     5 kolyoz59   True             True                True                0       0              True
+      A      rdma     6 kolyoz59   True             True                True                0       0              True
+      A      rdma     7 kolyoz59   True             True                True                0       0              True
+      A      rdma     0 kolyoz58   True             True                True                0       0              True
+      A      rdma     1 kolyoz58   True             True                True                0       0              True
+      A      rdma     2 kolyoz58   True             True                True                0       0              True
+      A      rdma     3 kolyoz58   True             True                True                0       0              True
+      A      rdma     4 kolyoz59   True             True                True                0       0              True
+      A      rdma     5 kolyoz59   True             True                True                0       0              True
+      A      rdma     6 kolyoz59   True             True                True                0       0              True
+      A      rdma     7 kolyoz59   True             True                True                0       0              True
+      A      rdma     0 kolyoz58   True             True                True                0       0              True
+      A      rdma     1 kolyoz58   True             True                True                0       0              True
+      A      rdma     2 kolyoz58   True             True                True                0       0              True
+      A      rdma     3 kolyoz58   True             True                True                0       0              True
+      A      rdma     4 kolyoz59   True             True                True                0       0              True
+      A      rdma     5 kolyoz59   True             True                True                0       0              True
+      A      rdma     6 kolyoz59   True             True                True                0       0              True
+      A      rdma     7 kolyoz59   True             True                True                0       0              True
+      A      rdma     0 kolyoz58   True             True                True                0       0              True
+      A      rdma     1 kolyoz58   True             True                True                0       0              True
+      A      rdma     2 kolyoz58   True             True                True                0       0              True
+      A      rdma     3 kolyoz58   True             True                True                0       0              True
+      A      rdma     4 kolyoz59   True             True                True                0       0              True
+      A      rdma     5 kolyoz59   True             True                True                0       0              True
+      A      rdma     6 kolyoz59   True             True                True                0       0              True
+      A      rdma     7 kolyoz59   True             True                True                0       0              True
+      A      rdma     0 kolyoz58   True             True                True                0       0              True
+      A      rdma     1 kolyoz58   True             True                True                0       0              True
+      A      rdma     2 kolyoz58   True             True                True                0       0              True
+      A      rdma     3 kolyoz58   True             True                True                0       0              True
+      A      rdma     4 kolyoz59   True             True                True                0       0              True
+      A      rdma     5 kolyoz59   True             True                True                0       0              True
+      A      rdma     6 kolyoz59   True             True                True                0       0              True
+      A      rdma     7 kolyoz59   True             True                True                0       0              True
+      I       nvl     0 kolyoz58   True             True                True                0       0              True
+      I       nvl     1 kolyoz58   True             True                True                0       0              True
+      I       nvl     2 kolyoz58   True             True                True                0       0              True
+      I       nvl     3 kolyoz58   True             True                True                0       0              True
+      I       nvl     4 kolyoz59   True             True                True                0       0              True
+      I       nvl     5 kolyoz59   True             True                True                0       0              True
+      I       nvl     6 kolyoz59   True             True                True                0       0              True
+      I       nvl     7 kolyoz59   True             True                True                0       0              True
+      I       nvl     0 kolyoz58   True             True                True                0       0              True
+      I       nvl     1 kolyoz58   True             True                True                0       0              True
+      I       nvl     2 kolyoz58   True             True                True                0       0              True
+      I       nvl     3 kolyoz58   True             True                True                0       0              True
+      I       nvl     4 kolyoz59   True             True                True                0       0              True
+      I       nvl     5 kolyoz59   True             True                True                0       0              True
+      I       nvl     6 kolyoz59   True             True                True                0       0              True
+      I       nvl     7 kolyoz59   True             True                True                0       0              True
+      I       nvl     0 kolyoz58   True             True                True                0       0              True
+      I       nvl     1 kolyoz58   True             True                True                0       0              True
+      I       nvl     2 kolyoz58   True             True                True                0       0              True
+      I       nvl     3 kolyoz58   True             True                True                0       0              True
+      I       nvl     4 kolyoz59   True             True                True                0       0              True
+      I       nvl     5 kolyoz59   True             True                True                0       0              True
+      I       nvl     6 kolyoz59   True             True                True                0       0              True
+      I       nvl     7 kolyoz59   True             True                True                0       0              True
+      I       nvl     0 kolyoz58   True             True                True                0       0              True
+      I       nvl     1 kolyoz58   True             True                True                0       0              True
+      I       nvl     2 kolyoz58   True             True                True                0       0              True
+      I       nvl     3 kolyoz58   True             True                True                0       0              True
+      I       nvl     4 kolyoz59   True             True                True                0       0              True
+      I       nvl     5 kolyoz59   True             True                True                0       0              True
+      I       nvl     6 kolyoz59   True             True                True                0       0              True
+      I       nvl     7 kolyoz59   True             True                True                0       0              True
+      I       nvl     0 kolyoz58   True             True                True                0       0              True
+      I       nvl     1 kolyoz58   True             True                True                0       0              True
+      I       nvl     2 kolyoz58   True             True                True                0       0              True
+      I       nvl     3 kolyoz58   True             True                True                0       0              True
+      I       nvl     4 kolyoz59   True             True                True                0       0              True
+      I       nvl     5 kolyoz59   True             True                True                0       0              True
+      I       nvl     6 kolyoz59   True             True                True                0       0              True
+      I       nvl     7 kolyoz59   True             True                True                0       0              True
+      I      rdma     0 kolyoz58   True             True                True                0       0              True
+      I      rdma     1 kolyoz58   True             True                True                0       0              True
+      I      rdma     2 kolyoz58   True             True                True                0       0              True
+      I      rdma     3 kolyoz58   True             True                True                0       0              True
+      I      rdma     4 kolyoz59   True             True                True                0       0              True
+      I      rdma     5 kolyoz59   True             True                True                0       0              True
+      I      rdma     6 kolyoz59   True             True                True                0       0              True
+      I      rdma     7 kolyoz59   True             True                True                0       0              True
+      I      rdma     0 kolyoz58   True             True                True                0       0              True
+      I      rdma     1 kolyoz58   True             True                True                0       0              True
+      I      rdma     2 kolyoz58   True             True                True                0       0              True
+      I      rdma     3 kolyoz58   True             True                True                0       0              True
+      I      rdma     4 kolyoz59   True             True                True                0       0              True
+      I      rdma     5 kolyoz59   True             True                True                0       0              True
+      I      rdma     6 kolyoz59   True             True                True                0       0              True
+      I      rdma     7 kolyoz59   True             True                True                0       0              True
+      I      rdma     0 kolyoz58   True             True                True                0       0              True
+      I      rdma     1 kolyoz58   True             True                True                0       0              True
+      I      rdma     2 kolyoz58   True             True                True                0       0              True
+      I      rdma     3 kolyoz58   True             True                True                0       0              True
+      I      rdma     4 kolyoz59   True             True                True                0       0              True
+      I      rdma     5 kolyoz59   True             True                True                0       0              True
+      I      rdma     6 kolyoz59   True             True                True                0       0              True
+      I      rdma     7 kolyoz59   True             True                True                0       0              True
+      I      rdma     0 kolyoz58   True             True                True                0       0              True
+      I      rdma     1 kolyoz58   True             True                True                0       0              True
+      I      rdma     2 kolyoz58   True             True                True                0       0              True
+      I      rdma     3 kolyoz58   True             True                True                0       0              True
+      I      rdma     4 kolyoz59   True             True                True                0       0              True
+      I      rdma     5 kolyoz59   True             True                True                0       0              True
+      I      rdma     6 kolyoz59   True             True                True                0       0              True
+      I      rdma     7 kolyoz59   True             True                True                0       0              True
+      I      rdma     0 kolyoz58   True             True                True                0       0              True
+      I      rdma     1 kolyoz58   True             True                True                0       0              True
+      I      rdma     2 kolyoz58   True             True                True                0       0              True
+      I      rdma     3 kolyoz58   True             True                True                0       0              True
+      I      rdma     4 kolyoz59   True             True                True                0       0              True
+      I      rdma     5 kolyoz59   True             True                True                0       0              True
+      I      rdma     6 kolyoz59   True             True                True                0       0              True
+      I      rdma     7 kolyoz59   True             True                True                0       0              True
+validation failures: 0
+census vs expectations: rows 2560 mismatches 0
+device QP: rows 640 resv/prod mismatches 0 use_async_postsend [np.float64(0.0)]
+idle bracket QP activity: 0
+transport  rank     host    nic  launches  expected_tx_packets_lower_bound  measured_port_xmit_packets  measured_port_rcv_packets
+      nvl     0 kolyoz58 mlx5_0      20.0                          68320.0                     95864.0                   113252.0
+      nvl     1 kolyoz58 mlx5_1      20.0                          68480.0                    109163.0                   110275.0
+      nvl     2 kolyoz58 mlx5_4      20.0                          67520.0                    106818.0                   106963.0
+      nvl     3 kolyoz58 mlx5_5      20.0                          67200.0                    108250.0                   107490.0
+      nvl     4 kolyoz59 mlx5_0      20.0                          64880.0                    107357.0                   101023.0
+      nvl     5 kolyoz59 mlx5_1      20.0                          68960.0                    111033.0                   107024.0
+      nvl     6 kolyoz59 mlx5_4      20.0                          69040.0                    109878.0                   107693.0
+      nvl     7 kolyoz59 mlx5_5      20.0                          67040.0                    108735.0                   105812.0
+      nvl     0 kolyoz58 mlx5_0      20.0                          68320.0                    111881.0                   127648.0
+      nvl     1 kolyoz58 mlx5_1      20.0                          68480.0                    112209.0                   127847.0
+      nvl     2 kolyoz58 mlx5_4      20.0                          67520.0                    109506.0                   124899.0
+      nvl     3 kolyoz58 mlx5_5      20.0                          67200.0                    108645.0                   124049.0
+      nvl     4 kolyoz59 mlx5_0      20.0                          64880.0                    117206.0                    95220.0
+      nvl     5 kolyoz59 mlx5_1      20.0                          68960.0                    129092.0                   115782.0
+      nvl     6 kolyoz59 mlx5_4      20.0                          69040.0                    129430.0                   115600.0
+      nvl     7 kolyoz59 mlx5_5      20.0                          67040.0                    127767.0                   115626.0
+      nvl     0 kolyoz58 mlx5_0      20.0                          68320.0                     96120.0                   112082.0
+      nvl     1 kolyoz58 mlx5_1      20.0                          68480.0                    107030.0                   107844.0
+      nvl     2 kolyoz58 mlx5_4      20.0                          67520.0                    106019.0                   106557.0
+      nvl     3 kolyoz58 mlx5_5      20.0                          67200.0                    106287.0                   105746.0
+      nvl     4 kolyoz59 mlx5_0      20.0                          64880.0                    106233.0                   100048.0
+      nvl     5 kolyoz59 mlx5_1      20.0                          68960.0                    109994.0                   105982.0
+      nvl     6 kolyoz59 mlx5_4      20.0                          69040.0                    109947.0                   106724.0
+      nvl     7 kolyoz59 mlx5_5      20.0                          67040.0                    106557.0                   103829.0
+      nvl     0 kolyoz58 mlx5_0      20.0                          68320.0                    111696.0                   127612.0
+      nvl     1 kolyoz58 mlx5_1      20.0                          68480.0                    111439.0                   128061.0
+      nvl     2 kolyoz58 mlx5_4      20.0                          67520.0                    109483.0                   125303.0
+      nvl     3 kolyoz58 mlx5_5      20.0                          67200.0                    108432.0                   124037.0
+      nvl     4 kolyoz59 mlx5_0      20.0                          64880.0                    117114.0                    95744.0
+      nvl     5 kolyoz59 mlx5_1      20.0                          68960.0                    129743.0                   115453.0
+      nvl     6 kolyoz59 mlx5_4      20.0                          69040.0                    129310.0                   115274.0
+      nvl     7 kolyoz59 mlx5_5      20.0                          67040.0                    128212.0                   115459.0
+      nvl     0 kolyoz58 mlx5_0      20.0                          68320.0                     96620.0                   112064.0
+      nvl     1 kolyoz58 mlx5_1      20.0                          68480.0                    108012.0                   109041.0
+      nvl     2 kolyoz58 mlx5_4      20.0                          67520.0                    110155.0                   109010.0
+      nvl     3 kolyoz58 mlx5_5      20.0                          67200.0                    109463.0                   108464.0
+      nvl     4 kolyoz59 mlx5_0      20.0                          64880.0                    106264.0                   101627.0
+      nvl     5 kolyoz59 mlx5_1      20.0                          68960.0                    112766.0                   108779.0
+      nvl     6 kolyoz59 mlx5_4      20.0                          69040.0                    109696.0                   107863.0
+      nvl     7 kolyoz59 mlx5_5      20.0                          67040.0                    108901.0                   106849.0
+     rdma     0 kolyoz58 mlx5_0      20.0                         119080.0                    145747.0                   169002.0
+     rdma     1 kolyoz58 mlx5_1      20.0                         118800.0                    145312.0                   170803.0
+     rdma     2 kolyoz58 mlx5_4      20.0                         119280.0                    145645.0                   169361.0
+     rdma     3 kolyoz58 mlx5_5      20.0                         114400.0                    139262.0                   165743.0
+     rdma     4 kolyoz59 mlx5_0      20.0                         114720.0                    194938.0                   182901.0
+     rdma     5 kolyoz59 mlx5_1      20.0                         115960.0                    170367.0                   140492.0
+     rdma     6 kolyoz59 mlx5_4      20.0                         118640.0                    170434.0                   143630.0
+     rdma     7 kolyoz59 mlx5_5      20.0                         116200.0                    170953.0                   141827.0
+     rdma     0 kolyoz58 mlx5_0      20.0                         119080.0                    185977.0                   191277.0
+     rdma     1 kolyoz58 mlx5_1      20.0                         118800.0                    143223.0                   175895.0
+     rdma     2 kolyoz58 mlx5_4      20.0                         119280.0                    143524.0                   177767.0
+     rdma     3 kolyoz58 mlx5_5      20.0                         114400.0                    138508.0                   171298.0
+     rdma     4 kolyoz59 mlx5_0      20.0                         114720.0                    166519.0                   139201.0
+     rdma     5 kolyoz59 mlx5_1      20.0                         115960.0                    165352.0                   140162.0
+     rdma     6 kolyoz59 mlx5_4      20.0                         118640.0                    167254.0                   141377.0
+     rdma     7 kolyoz59 mlx5_5      20.0                         116200.0                    166035.0                   140377.0
+     rdma     0 kolyoz58 mlx5_0      20.0                         119080.0                    146520.0                   167398.0
+     rdma     1 kolyoz58 mlx5_1      20.0                         118800.0                    145300.0                   170502.0
+     rdma     2 kolyoz58 mlx5_4      20.0                         119280.0                    142064.0                   171753.0
+     rdma     3 kolyoz58 mlx5_5      20.0                         114400.0                    140299.0                   164346.0
+     rdma     4 kolyoz59 mlx5_0      20.0                         114720.0                    199715.0                   189243.0
+     rdma     5 kolyoz59 mlx5_1      20.0                         115960.0                    170507.0                   140375.0
+     rdma     6 kolyoz59 mlx5_4      20.0                         118640.0                    172271.0                   143850.0
+     rdma     7 kolyoz59 mlx5_5      20.0                         116200.0                    170948.0                   143147.0
+     rdma     0 kolyoz58 mlx5_0      20.0                         119080.0                    172497.0                   185946.0
+     rdma     1 kolyoz58 mlx5_1      20.0                         118800.0                    146546.0                   175343.0
+     rdma     2 kolyoz58 mlx5_4      20.0                         119280.0                    147678.0                   175002.0
+     rdma     3 kolyoz58 mlx5_5      20.0                         114400.0                    142764.0                   167618.0
+     rdma     4 kolyoz59 mlx5_0      20.0                         114720.0                    185829.0                   169719.0
+     rdma     5 kolyoz59 mlx5_1      20.0                         115960.0                    168117.0                   142920.0
+     rdma     6 kolyoz59 mlx5_4      20.0                         118640.0                    170368.0                   145697.0
+     rdma     7 kolyoz59 mlx5_5      20.0                         116200.0                    170882.0                   144024.0
+     rdma     0 kolyoz58 mlx5_0      20.0                         119080.0                    186056.0                   192877.0
+     rdma     1 kolyoz58 mlx5_1      20.0                         118800.0                    142325.0                   176672.0
+     rdma     2 kolyoz58 mlx5_4      20.0                         119280.0                    144284.0                   176406.0
+     rdma     3 kolyoz58 mlx5_5      20.0                         114400.0                    138765.0                   171493.0
+     rdma     4 kolyoz59 mlx5_0      20.0                         114720.0                    167459.0                   139631.0
+     rdma     5 kolyoz59 mlx5_1      20.0                         115960.0                    165454.0                   140296.0
+     rdma     6 kolyoz59 mlx5_4      20.0                         118640.0                    167632.0                   141796.0
+     rdma     7 kolyoz59 mlx5_5      20.0                         116200.0                    166772.0                   140814.0
+NICs below tx lower bound: 0
+negative intervals: 0
+GATE PASS

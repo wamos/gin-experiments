@@ -1,0 +1,17 @@
+2026-09-13T22:19:46Z
+cmp-gpu-001a
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:57:39_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+SRC=/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/Experiments
+NCCL_ROOT=/tmp/erinyes-profiles/nccl-2.31.2/nvidia/nccl
+NVSHMEM_ROOT=/tmp/erinyes-profiles/nvshmem-3.7.2/nvidia/nvshmem
+NVSHMEM_SOURCE=/tmp/nvshmem-source-3.7.2
+MPI_ROOT=/usr/lib/aarch64-linux-gnu/openmpi

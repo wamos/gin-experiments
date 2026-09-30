@@ -1,0 +1,10 @@
+% sec62b -- mini-proxy: as shipped and at its floor.
+% p50 us, 0.0000, median over 3 repeats.
+% wait = same-repeat p50(put+completion) - p50(issue).
+\begin{tabular}{lrrrr}
+\toprule
+mini-proxy variant & issue & put+compl. & wait & round trip \\
+\midrule
+as shipped (pre-SEC62B binary) & 2.14 & 7.71 & 5.57 & 14.82 \\
+\bottomrule
+\end{tabular}

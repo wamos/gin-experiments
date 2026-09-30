@@ -1,0 +1,7 @@
+mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,bg_win_mmps,bg_peer_win_mmps,producers_per_queue,queues,queue_slots,rep,pair,stack,cfg,leg,cell
+rtt,kolyoz41,ibgda,8,1,1,5000,5000,104.2796,0.0479,0.0004,20768,21312,0,1978.7,20288,20448,21120,21472,23808,20783.8,20800,0,0.0000,0.0000,0.0000,0,16,0,1,kolyoz41-kolyoz59,ibgda,rc16,r1,1
+gin_putc_pv,kolyoz41,gin_gdaki,8,1,1,5000,5000,39.9360,0.1252,0.0010,7968,8256,0,1977.7,6912,7744,8128,8384,8512,7919.4,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz41-kolyoz59,gdaki,ctx65,r1,2
+gin_rtt,kolyoz41,gin_gdaki,8,1,1,5000,5000,56.5067,0.0885,0.0007,10912,12288,0,1976.1,10656,10752,12064,12352,12512,11268.0,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz41-kolyoz59,gdaki,ctx65,r1,3
+gin_rtt,kolyoz41,gin_proxy,8,1,1,5000,5000,87.6738,0.0570,0.0005,17376,18816,0,1976.0,16288,17248,17600,41472,41984,17502.5,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz41-kolyoz59,ginproxy,nthr1_ctx1,r1,4
+mproxy_putc,kolyoz41,mproxy_T1_R1_B1,8,1,1,5000,5000,52.9731,0.0944,0.0008,10528,13216,0,1980.0,9088,10464,10624,16128,20032,10534.2,0,0,0.0000,0.0000,0.0000,1,1,1024,1,kolyoz41-kolyoz59,mproxy,T1_R1_B1,r1,5
+fabriclib_rtt,kolyoz41,fabriclib_dom1_atomic_counter,8,1,1,5000,5000,73.6007,0.0679,0.0005,11938,14799,0,0.0,11373,11698,12219,18755,59917,12033.3,0,0,0.0000,0.0000,0.0000,1,1,0,1,kolyoz41-kolyoz59,fabriclib,dom1,r1,6

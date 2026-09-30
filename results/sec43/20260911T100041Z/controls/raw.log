@@ -1,0 +1,124 @@
+### A init=kolyoz59 nv372 rc16_c16_t256 rep=1 | /home/user/sec43bin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### A init=kolyoz59 mgda_o5p2d warp_q16_s256_b32 rep=1 | /home/user/ladderbin3/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a0000003ff000
+### A init=kolyoz58 nv372 rc16_c16_t256 rep=1 | /home/user/sec43bin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### A init=kolyoz58 mgda_o5p2d warp_q16_s256_b32 rep=1 | /home/user/ladderbin3/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304
+[mgda] host=kolyoz58 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a0000003ff000
+### B init=kolyoz59 mproxy_bench T1_R32_B1 rep=1 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench T4_R32_B1 rep=1 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench T1_R32_B16 rep=1 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T1_R32_B1 rep=1 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T4_R32_B1 rep=1 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T1_R32_B16 rep=1 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### A init=kolyoz59 nv372 rc16_c16_t256 rep=2 | /home/user/sec43bin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### A init=kolyoz59 mgda_o5p2d warp_q16_s256_b32 rep=2 | /home/user/ladderbin3/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a0000003ff000
+### A init=kolyoz58 nv372 rc16_c16_t256 rep=2 | /home/user/sec43bin/ibgda_bench_372s --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --threads 256 --boost-ms 200
+[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### A init=kolyoz58 mgda_o5p2d warp_q16_s256_b32 rep=2 | /home/user/ladderbin3/mgda_bench_o5p2d --dev auto --mode msgrate --bytes 8 --inline on --uar-per-qp on --stamp on --coalesce on --qps 16 --submitters 256 --batch 32 --posts 4194304
+[mgda] host=kolyoz59 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz58 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] VALIDATE mode=msgrate stamp=1 slots=65536 bytes=8 mismatched=0 first-qword=0x5a5a0000003ff000
+### B init=kolyoz59 mproxy_bench T1_R32_B1 rep=2 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench T4_R32_B1 rep=2 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench T1_R32_B16 rep=2 | /home/user/sec43bin/mproxy_bench --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T1_R32_B1 rep=2 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T4_R32_B1 rep=2 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 4 --rings 32 --chain 1 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0
+### B init=kolyoz59 mproxy_bench_pub1 T1_R32_B16 rep=2 | /home/user/sec43bin/mproxy_bench_pub1 --dev mlx5_0 --buf gpu --cpu-base 8 --threads 1 --rings 32 --chain 16 --mode msgrate --bytes 8 --iters 1000 --warmup 100 --ctas 16 --cta-threads 256
+[bench] GEOM producers_per_queue=128 queues=32 queue_slots=1024 probe_queue=-1 bg_map=per-thread bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=msgrate pe=1 inline=0 checked=32768 mismatched=0

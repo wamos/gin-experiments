@@ -1,0 +1,6 @@
+impl,uar,fence,bytes,p50_ns,p99_ns,min_ns
+minigda,bf,2,8,6752,6944,5984
+minigda,bf,2,64,6752,6912,6496
+minigda,bf,2,512,6816,7008,6560
+minigda,bf,2,4096,7104,7360,6368
+minigda,bf,2,8192,7328,7616,7040

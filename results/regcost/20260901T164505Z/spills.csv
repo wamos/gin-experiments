@@ -1,0 +1,528 @@
+binary,function,spill_store_bytes,spill_load_bytes
+regcost_372r,void k_regcost<224, 2, 2>,812,1212
+regcost_372r,void k_regcost<224, 2, 1>,812,1212
+regcost_372r,void k_regcost<224, 2, 0>,0,0
+regcost_372r,void k_regcost<224, 1, 2>,812,1212
+regcost_372r,void k_regcost<224, 1, 1>,812,1212
+regcost_372r,void k_regcost<224, 1, 0>,0,0
+regcost_372r,void k_regcost<160, 2, 2>,300,444
+regcost_372r,void k_regcost<160, 2, 1>,300,444
+regcost_372r,void k_regcost<160, 2, 0>,0,0
+regcost_372r,void k_regcost<160, 1, 2>,300,444
+regcost_372r,void k_regcost<160, 1, 1>,300,444
+regcost_372r,void k_regcost<160, 1, 0>,0,0
+regcost_372r,void k_regcost<128, 2, 2>,44,60
+regcost_372r,void k_regcost<128, 2, 1>,44,60
+regcost_372r,void k_regcost<128, 2, 0>,0,0
+regcost_372r,void k_regcost<128, 1, 2>,44,60
+regcost_372r,void k_regcost<128, 1, 1>,44,60
+regcost_372r,void k_regcost<128, 1, 0>,0,0
+regcost_372r,void k_regcost<96, 2, 2>,0,0
+regcost_372r,void k_regcost<96, 2, 1>,0,0
+regcost_372r,void k_regcost<96, 2, 0>,0,0
+regcost_372r,void k_regcost<96, 1, 2>,0,0
+regcost_372r,void k_regcost<96, 1, 1>,0,0
+regcost_372r,void k_regcost<96, 1, 0>,0,0
+regcost_372r,void k_regcost<48, 2, 2>,0,0
+regcost_372r,void k_regcost<48, 2, 1>,0,0
+regcost_372r,void k_regcost<48, 2, 0>,0,0
+regcost_372r,void k_regcost<48, 1, 2>,0,0
+regcost_372r,void k_regcost<48, 1, 1>,0,0
+regcost_372r,void k_regcost<48, 1, 0>,0,0
+regcost_372r,void k_regcost<16, 2, 2>,0,0
+regcost_372r,void k_regcost<16, 2, 1>,0,0
+regcost_372r,void k_regcost<16, 2, 0>,0,0
+regcost_372r,void k_regcost<16, 1, 2>,0,0
+regcost_372r,void k_regcost<16, 1, 1>,0,0
+regcost_372r,void k_regcost<16, 1, 0>,0,0
+regcost_372r,void k_regcost<224, 0, 3>,1212,1612
+regcost_372r,void k_regcost<224, 0, 2>,1212,1612
+regcost_372r,void k_regcost<224, 0, 1>,1212,1612
+regcost_372r,void k_regcost<224, 0, 0>,0,0
+regcost_372r,void k_regcost<192, 0, 3>,828,1100
+regcost_372r,void k_regcost<192, 0, 2>,828,1100
+regcost_372r,void k_regcost<192, 0, 1>,828,1100
+regcost_372r,void k_regcost<192, 0, 0>,0,0
+regcost_372r,void k_regcost<160, 0, 3>,444,588
+regcost_372r,void k_regcost<160, 0, 2>,444,588
+regcost_372r,void k_regcost<160, 0, 1>,444,588
+regcost_372r,void k_regcost<160, 0, 0>,0,0
+regcost_372r,void k_regcost<128, 0, 3>,60,76
+regcost_372r,void k_regcost<128, 0, 2>,60,76
+regcost_372r,void k_regcost<128, 0, 1>,60,76
+regcost_372r,void k_regcost<128, 0, 0>,0,0
+regcost_372r,void k_regcost<96, 0, 3>,0,0
+regcost_372r,void k_regcost<96, 0, 2>,0,0
+regcost_372r,void k_regcost<96, 0, 1>,0,0
+regcost_372r,void k_regcost<96, 0, 0>,0,0
+regcost_372r,void k_regcost<80, 0, 3>,0,0
+regcost_372r,void k_regcost<80, 0, 2>,0,0
+regcost_372r,void k_regcost<80, 0, 1>,0,0
+regcost_372r,void k_regcost<80, 0, 0>,0,0
+regcost_372r,void k_regcost<64, 0, 3>,0,0
+regcost_372r,void k_regcost<64, 0, 2>,0,0
+regcost_372r,void k_regcost<64, 0, 1>,0,0
+regcost_372r,void k_regcost<64, 0, 0>,0,0
+regcost_372r,void k_regcost<48, 0, 3>,0,0
+regcost_372r,void k_regcost<48, 0, 2>,0,0
+regcost_372r,void k_regcost<48, 0, 1>,0,0
+regcost_372r,void k_regcost<48, 0, 0>,0,0
+regcost_372r,void k_regcost<32, 0, 3>,0,0
+regcost_372r,void k_regcost<32, 0, 2>,0,0
+regcost_372r,void k_regcost<32, 0, 1>,0,0
+regcost_372r,void k_regcost<32, 0, 0>,0,0
+regcost_372r,void k_regcost<24, 0, 3>,0,0
+regcost_372r,void k_regcost<24, 0, 2>,0,0
+regcost_372r,void k_regcost<24, 0, 1>,0,0
+regcost_372r,void k_regcost<24, 0, 0>,0,0
+regcost_372r,void k_regcost<16, 0, 3>,0,0
+regcost_372r,void k_regcost<16, 0, 2>,0,0
+regcost_372r,void k_regcost<16, 0, 1>,0,0
+regcost_372r,void k_regcost<16, 0, 0>,0,0
+regcost_372r,void k_regcost<8, 0, 3>,0,0
+regcost_372r,void k_regcost<8, 0, 2>,0,0
+regcost_372r,void k_regcost<8, 0, 1>,0,0
+regcost_372r,void k_regcost<8, 0, 0>,0,0
+regcost_372r,k_stamp,0,0
+regcost_372r,k_drain,0,0
+regcost_372r,void nvshmemi_fence<,8,8
+regcost_372r,void nvshmemi_fence<,8,8
+regcost_372r,void nvshmemi_fence<,8,8
+regcost_372r,void nvshmemi_flush<,8,8
+regcost_372r,void nvshmemi_flush<,12,12
+regcost_372r,void nvshmemi_flush<,8,8
+regcost_372r,void nvshmemi_quiet<,8,8
+regcost_372r,void nvshmemi_quiet<,8,8
+regcost_372r,void nvshmemi_quiet<,8,8
+regcost_372i,void k_regcost<224, 2, 2>,256,384
+regcost_372i,void k_regcost<224, 2, 1>,256,384
+regcost_372i,void k_regcost<224, 2, 0>,0,0
+regcost_372i,void k_regcost<224, 1, 2>,256,384
+regcost_372i,void k_regcost<224, 1, 1>,256,384
+regcost_372i,void k_regcost<224, 1, 0>,0,0
+regcost_372i,void k_regcost<160, 2, 2>,0,0
+regcost_372i,void k_regcost<160, 2, 1>,0,0
+regcost_372i,void k_regcost<160, 2, 0>,0,0
+regcost_372i,void k_regcost<160, 1, 2>,0,0
+regcost_372i,void k_regcost<160, 1, 1>,0,0
+regcost_372i,void k_regcost<160, 1, 0>,0,0
+regcost_372i,void k_regcost<128, 2, 2>,0,0
+regcost_372i,void k_regcost<128, 2, 1>,0,0
+regcost_372i,void k_regcost<128, 2, 0>,0,0
+regcost_372i,void k_regcost<128, 1, 2>,0,0
+regcost_372i,void k_regcost<128, 1, 1>,0,0
+regcost_372i,void k_regcost<128, 1, 0>,0,0
+regcost_372i,void k_regcost<96, 2, 2>,0,0
+regcost_372i,void k_regcost<96, 2, 1>,0,0
+regcost_372i,void k_regcost<96, 2, 0>,0,0
+regcost_372i,void k_regcost<96, 1, 2>,0,0
+regcost_372i,void k_regcost<96, 1, 1>,0,0
+regcost_372i,void k_regcost<96, 1, 0>,0,0
+regcost_372i,void k_regcost<48, 2, 2>,0,0
+regcost_372i,void k_regcost<48, 2, 1>,0,0
+regcost_372i,void k_regcost<48, 2, 0>,0,0
+regcost_372i,void k_regcost<48, 1, 2>,0,0
+regcost_372i,void k_regcost<48, 1, 1>,0,0
+regcost_372i,void k_regcost<48, 1, 0>,0,0
+regcost_372i,void k_regcost<16, 2, 2>,0,0
+regcost_372i,void k_regcost<16, 2, 1>,0,0
+regcost_372i,void k_regcost<16, 2, 0>,0,0
+regcost_372i,void k_regcost<16, 1, 2>,0,0
+regcost_372i,void k_regcost<16, 1, 1>,0,0
+regcost_372i,void k_regcost<16, 1, 0>,0,0
+regcost_372i,void k_regcost<224, 0, 3>,400,520
+regcost_372i,void k_regcost<224, 0, 2>,388,528
+regcost_372i,void k_regcost<224, 0, 1>,400,520
+regcost_372i,void k_regcost<224, 0, 0>,0,0
+regcost_372i,void k_regcost<192, 0, 3>,0,0
+regcost_372i,void k_regcost<192, 0, 2>,0,0
+regcost_372i,void k_regcost<192, 0, 1>,0,0
+regcost_372i,void k_regcost<192, 0, 0>,0,0
+regcost_372i,void k_regcost<160, 0, 3>,0,0
+regcost_372i,void k_regcost<160, 0, 2>,0,0
+regcost_372i,void k_regcost<160, 0, 1>,0,0
+regcost_372i,void k_regcost<160, 0, 0>,0,0
+regcost_372i,void k_regcost<128, 0, 3>,0,0
+regcost_372i,void k_regcost<128, 0, 2>,0,0
+regcost_372i,void k_regcost<128, 0, 1>,0,0
+regcost_372i,void k_regcost<128, 0, 0>,0,0
+regcost_372i,void k_regcost<96, 0, 3>,0,0
+regcost_372i,void k_regcost<96, 0, 2>,0,0
+regcost_372i,void k_regcost<96, 0, 1>,0,0
+regcost_372i,void k_regcost<96, 0, 0>,0,0
+regcost_372i,void k_regcost<80, 0, 3>,0,0
+regcost_372i,void k_regcost<80, 0, 2>,0,0
+regcost_372i,void k_regcost<80, 0, 1>,0,0
+regcost_372i,void k_regcost<80, 0, 0>,0,0
+regcost_372i,void k_regcost<64, 0, 3>,0,0
+regcost_372i,void k_regcost<64, 0, 2>,0,0
+regcost_372i,void k_regcost<64, 0, 1>,0,0
+regcost_372i,void k_regcost<64, 0, 0>,0,0
+regcost_372i,void k_regcost<48, 0, 3>,0,0
+regcost_372i,void k_regcost<48, 0, 2>,0,0
+regcost_372i,void k_regcost<48, 0, 1>,0,0
+regcost_372i,void k_regcost<48, 0, 0>,0,0
+regcost_372i,void k_regcost<32, 0, 3>,0,0
+regcost_372i,void k_regcost<32, 0, 2>,0,0
+regcost_372i,void k_regcost<32, 0, 1>,0,0
+regcost_372i,void k_regcost<32, 0, 0>,0,0
+regcost_372i,void k_regcost<24, 0, 3>,0,0
+regcost_372i,void k_regcost<24, 0, 2>,0,0
+regcost_372i,void k_regcost<24, 0, 1>,0,0
+regcost_372i,void k_regcost<24, 0, 0>,0,0
+regcost_372i,void k_regcost<16, 0, 3>,0,0
+regcost_372i,void k_regcost<16, 0, 2>,0,0
+regcost_372i,void k_regcost<16, 0, 1>,0,0
+regcost_372i,void k_regcost<16, 0, 0>,0,0
+regcost_372i,void k_regcost<8, 0, 3>,0,0
+regcost_372i,void k_regcost<8, 0, 2>,0,0
+regcost_372i,void k_regcost<8, 0, 1>,0,0
+regcost_372i,void k_regcost<8, 0, 0>,0,0
+regcost_372i,k_stamp,0,0
+regcost_372i,k_drain,0,0
+regcost_372i,void nvshmemi_fence<,0,0
+regcost_372i,void nvshmemi_fence<,0,0
+regcost_372i,void nvshmemi_fence<,0,0
+regcost_372i,void nvshmemi_flush<,0,0
+regcost_372i,void nvshmemi_flush<,0,0
+regcost_372i,void nvshmemi_flush<,0,0
+regcost_372i,void nvshmemi_quiet<,0,0
+regcost_372i,void nvshmemi_quiet<,0,0
+regcost_372i,void nvshmemi_quiet<,0,0
+regcost_372p,void k_regcost<224, 2, 2>,84,116
+regcost_372p,void k_regcost<224, 2, 1>,84,124
+regcost_372p,void k_regcost<224, 2, 0>,0,0
+regcost_372p,void k_regcost<224, 1, 2>,68,92
+regcost_372p,void k_regcost<224, 1, 1>,68,100
+regcost_372p,void k_regcost<224, 1, 0>,0,0
+regcost_372p,void k_regcost<160, 2, 2>,0,0
+regcost_372p,void k_regcost<160, 2, 1>,0,0
+regcost_372p,void k_regcost<160, 2, 0>,0,0
+regcost_372p,void k_regcost<160, 1, 2>,0,0
+regcost_372p,void k_regcost<160, 1, 1>,0,0
+regcost_372p,void k_regcost<160, 1, 0>,0,0
+regcost_372p,void k_regcost<128, 2, 2>,0,0
+regcost_372p,void k_regcost<128, 2, 1>,0,0
+regcost_372p,void k_regcost<128, 2, 0>,0,0
+regcost_372p,void k_regcost<128, 1, 2>,0,0
+regcost_372p,void k_regcost<128, 1, 1>,0,0
+regcost_372p,void k_regcost<128, 1, 0>,0,0
+regcost_372p,void k_regcost<96, 2, 2>,0,0
+regcost_372p,void k_regcost<96, 2, 1>,0,0
+regcost_372p,void k_regcost<96, 2, 0>,0,0
+regcost_372p,void k_regcost<96, 1, 2>,0,0
+regcost_372p,void k_regcost<96, 1, 1>,0,0
+regcost_372p,void k_regcost<96, 1, 0>,0,0
+regcost_372p,void k_regcost<48, 2, 2>,0,0
+regcost_372p,void k_regcost<48, 2, 1>,0,0
+regcost_372p,void k_regcost<48, 2, 0>,0,0
+regcost_372p,void k_regcost<48, 1, 2>,0,0
+regcost_372p,void k_regcost<48, 1, 1>,0,0
+regcost_372p,void k_regcost<48, 1, 0>,0,0
+regcost_372p,void k_regcost<16, 2, 2>,0,0
+regcost_372p,void k_regcost<16, 2, 1>,0,0
+regcost_372p,void k_regcost<16, 2, 0>,0,0
+regcost_372p,void k_regcost<16, 1, 2>,0,0
+regcost_372p,void k_regcost<16, 1, 1>,0,0
+regcost_372p,void k_regcost<16, 1, 0>,0,0
+regcost_372p,void k_regcost<224, 0, 3>,92,128
+regcost_372p,void k_regcost<224, 0, 2>,92,120
+regcost_372p,void k_regcost<224, 0, 1>,92,128
+regcost_372p,void k_regcost<224, 0, 0>,0,0
+regcost_372p,void k_regcost<192, 0, 3>,0,0
+regcost_372p,void k_regcost<192, 0, 2>,0,0
+regcost_372p,void k_regcost<192, 0, 1>,0,0
+regcost_372p,void k_regcost<192, 0, 0>,0,0
+regcost_372p,void k_regcost<160, 0, 3>,0,0
+regcost_372p,void k_regcost<160, 0, 2>,0,0
+regcost_372p,void k_regcost<160, 0, 1>,0,0
+regcost_372p,void k_regcost<160, 0, 0>,0,0
+regcost_372p,void k_regcost<128, 0, 3>,0,0
+regcost_372p,void k_regcost<128, 0, 2>,0,0
+regcost_372p,void k_regcost<128, 0, 1>,0,0
+regcost_372p,void k_regcost<128, 0, 0>,0,0
+regcost_372p,void k_regcost<96, 0, 3>,0,0
+regcost_372p,void k_regcost<96, 0, 2>,0,0
+regcost_372p,void k_regcost<96, 0, 1>,0,0
+regcost_372p,void k_regcost<96, 0, 0>,0,0
+regcost_372p,void k_regcost<80, 0, 3>,0,0
+regcost_372p,void k_regcost<80, 0, 2>,0,0
+regcost_372p,void k_regcost<80, 0, 1>,0,0
+regcost_372p,void k_regcost<80, 0, 0>,0,0
+regcost_372p,void k_regcost<64, 0, 3>,0,0
+regcost_372p,void k_regcost<64, 0, 2>,0,0
+regcost_372p,void k_regcost<64, 0, 1>,0,0
+regcost_372p,void k_regcost<64, 0, 0>,0,0
+regcost_372p,void k_regcost<48, 0, 3>,0,0
+regcost_372p,void k_regcost<48, 0, 2>,0,0
+regcost_372p,void k_regcost<48, 0, 1>,0,0
+regcost_372p,void k_regcost<48, 0, 0>,0,0
+regcost_372p,void k_regcost<32, 0, 3>,0,0
+regcost_372p,void k_regcost<32, 0, 2>,0,0
+regcost_372p,void k_regcost<32, 0, 1>,0,0
+regcost_372p,void k_regcost<32, 0, 0>,0,0
+regcost_372p,void k_regcost<24, 0, 3>,0,0
+regcost_372p,void k_regcost<24, 0, 2>,0,0
+regcost_372p,void k_regcost<24, 0, 1>,0,0
+regcost_372p,void k_regcost<24, 0, 0>,0,0
+regcost_372p,void k_regcost<16, 0, 3>,0,0
+regcost_372p,void k_regcost<16, 0, 2>,0,0
+regcost_372p,void k_regcost<16, 0, 1>,0,0
+regcost_372p,void k_regcost<16, 0, 0>,0,0
+regcost_372p,void k_regcost<8, 0, 3>,0,0
+regcost_372p,void k_regcost<8, 0, 2>,0,0
+regcost_372p,void k_regcost<8, 0, 1>,0,0
+regcost_372p,void k_regcost<8, 0, 0>,0,0
+regcost_372p,k_stamp,0,0
+regcost_372p,k_drain,0,0
+regcost_372p,void nvshmemi_fence<,0,0
+regcost_372p,void nvshmemi_fence<,0,0
+regcost_372p,void nvshmemi_fence<,0,0
+regcost_372p,void nvshmemi_flush<,0,0
+regcost_372p,void nvshmemi_flush<,0,0
+regcost_372p,void nvshmemi_flush<,0,0
+regcost_372p,void nvshmemi_quiet<,0,0
+regcost_372p,void nvshmemi_quiet<,0,0
+regcost_372p,void nvshmemi_quiet<,0,0
+regcost_mgda,void k_regcost<224, 2, 2>,0,0
+regcost_mgda,void k_regcost<224, 2, 1>,0,0
+regcost_mgda,void k_regcost<224, 2, 0>,0,0
+regcost_mgda,void k_regcost<224, 1, 2>,0,0
+regcost_mgda,void k_regcost<224, 1, 1>,0,0
+regcost_mgda,void k_regcost<224, 1, 0>,0,0
+regcost_mgda,void k_regcost<160, 2, 2>,0,0
+regcost_mgda,void k_regcost<160, 2, 1>,0,0
+regcost_mgda,void k_regcost<160, 2, 0>,0,0
+regcost_mgda,void k_regcost<160, 1, 2>,0,0
+regcost_mgda,void k_regcost<160, 1, 1>,0,0
+regcost_mgda,void k_regcost<160, 1, 0>,0,0
+regcost_mgda,void k_regcost<128, 2, 2>,0,0
+regcost_mgda,void k_regcost<128, 2, 1>,0,0
+regcost_mgda,void k_regcost<128, 2, 0>,0,0
+regcost_mgda,void k_regcost<128, 1, 2>,0,0
+regcost_mgda,void k_regcost<128, 1, 1>,0,0
+regcost_mgda,void k_regcost<128, 1, 0>,0,0
+regcost_mgda,void k_regcost<96, 2, 2>,0,0
+regcost_mgda,void k_regcost<96, 2, 1>,0,0
+regcost_mgda,void k_regcost<96, 2, 0>,0,0
+regcost_mgda,void k_regcost<96, 1, 2>,0,0
+regcost_mgda,void k_regcost<96, 1, 1>,0,0
+regcost_mgda,void k_regcost<96, 1, 0>,0,0
+regcost_mgda,void k_regcost<48, 2, 2>,0,0
+regcost_mgda,void k_regcost<48, 2, 1>,0,0
+regcost_mgda,void k_regcost<48, 2, 0>,0,0
+regcost_mgda,void k_regcost<48, 1, 2>,0,0
+regcost_mgda,void k_regcost<48, 1, 1>,0,0
+regcost_mgda,void k_regcost<48, 1, 0>,0,0
+regcost_mgda,void k_regcost<16, 2, 2>,0,0
+regcost_mgda,void k_regcost<16, 2, 1>,0,0
+regcost_mgda,void k_regcost<16, 2, 0>,0,0
+regcost_mgda,void k_regcost<16, 1, 2>,0,0
+regcost_mgda,void k_regcost<16, 1, 1>,0,0
+regcost_mgda,void k_regcost<16, 1, 0>,0,0
+regcost_mgda,void k_regcost<224, 0, 3>,0,0
+regcost_mgda,void k_regcost<224, 0, 2>,0,0
+regcost_mgda,void k_regcost<224, 0, 1>,0,0
+regcost_mgda,void k_regcost<224, 0, 0>,0,0
+regcost_mgda,void k_regcost<192, 0, 3>,0,0
+regcost_mgda,void k_regcost<192, 0, 2>,0,0
+regcost_mgda,void k_regcost<192, 0, 1>,0,0
+regcost_mgda,void k_regcost<192, 0, 0>,0,0
+regcost_mgda,void k_regcost<160, 0, 3>,0,0
+regcost_mgda,void k_regcost<160, 0, 2>,0,0
+regcost_mgda,void k_regcost<160, 0, 1>,0,0
+regcost_mgda,void k_regcost<160, 0, 0>,0,0
+regcost_mgda,void k_regcost<128, 0, 3>,0,0
+regcost_mgda,void k_regcost<128, 0, 2>,0,0
+regcost_mgda,void k_regcost<128, 0, 1>,0,0
+regcost_mgda,void k_regcost<128, 0, 0>,0,0
+regcost_mgda,void k_regcost<96, 0, 3>,0,0
+regcost_mgda,void k_regcost<96, 0, 2>,0,0
+regcost_mgda,void k_regcost<96, 0, 1>,0,0
+regcost_mgda,void k_regcost<96, 0, 0>,0,0
+regcost_mgda,void k_regcost<80, 0, 3>,0,0
+regcost_mgda,void k_regcost<80, 0, 2>,0,0
+regcost_mgda,void k_regcost<80, 0, 1>,0,0
+regcost_mgda,void k_regcost<80, 0, 0>,0,0
+regcost_mgda,void k_regcost<64, 0, 3>,0,0
+regcost_mgda,void k_regcost<64, 0, 2>,0,0
+regcost_mgda,void k_regcost<64, 0, 1>,0,0
+regcost_mgda,void k_regcost<64, 0, 0>,0,0
+regcost_mgda,void k_regcost<48, 0, 3>,0,0
+regcost_mgda,void k_regcost<48, 0, 2>,0,0
+regcost_mgda,void k_regcost<48, 0, 1>,0,0
+regcost_mgda,void k_regcost<48, 0, 0>,0,0
+regcost_mgda,void k_regcost<32, 0, 3>,0,0
+regcost_mgda,void k_regcost<32, 0, 2>,0,0
+regcost_mgda,void k_regcost<32, 0, 1>,0,0
+regcost_mgda,void k_regcost<32, 0, 0>,0,0
+regcost_mgda,void k_regcost<24, 0, 3>,0,0
+regcost_mgda,void k_regcost<24, 0, 2>,0,0
+regcost_mgda,void k_regcost<24, 0, 1>,0,0
+regcost_mgda,void k_regcost<24, 0, 0>,0,0
+regcost_mgda,void k_regcost<16, 0, 3>,0,0
+regcost_mgda,void k_regcost<16, 0, 2>,0,0
+regcost_mgda,void k_regcost<16, 0, 1>,0,0
+regcost_mgda,void k_regcost<16, 0, 0>,0,0
+regcost_mgda,void k_regcost<8, 0, 3>,0,0
+regcost_mgda,void k_regcost<8, 0, 2>,0,0
+regcost_mgda,void k_regcost<8, 0, 1>,0,0
+regcost_mgda,void k_regcost<8, 0, 0>,0,0
+regcost_mgda,k_mgda_msgrate_multi,0,0
+regcost_mgda,k_mgda_msgrate_rr,0,0
+regcost_mgda,k_mgda_msgrate,0,0
+regcost_mgda,k_mgda_msgrate_packed,0,0
+regcost_mgda,k_mgda_issue,0,0
+regcost_mgda,k_mgda_lat,0,0
+regcost_gin231,void k_regcost<224, 2, 2>,152,216
+regcost_gin231,void k_regcost<224, 2, 1>,136,200
+regcost_gin231,void k_regcost<224, 2, 0>,0,0
+regcost_gin231,void k_regcost<224, 1, 2>,144,204
+regcost_gin231,void k_regcost<224, 1, 1>,128,188
+regcost_gin231,void k_regcost<224, 1, 0>,0,0
+regcost_gin231,void k_regcost<160, 2, 2>,0,0
+regcost_gin231,void k_regcost<160, 2, 1>,0,0
+regcost_gin231,void k_regcost<160, 2, 0>,0,0
+regcost_gin231,void k_regcost<160, 1, 2>,0,0
+regcost_gin231,void k_regcost<160, 1, 1>,0,0
+regcost_gin231,void k_regcost<160, 1, 0>,0,0
+regcost_gin231,void k_regcost<128, 2, 2>,0,0
+regcost_gin231,void k_regcost<128, 2, 1>,0,0
+regcost_gin231,void k_regcost<128, 2, 0>,0,0
+regcost_gin231,void k_regcost<128, 1, 2>,0,0
+regcost_gin231,void k_regcost<128, 1, 1>,0,0
+regcost_gin231,void k_regcost<128, 1, 0>,0,0
+regcost_gin231,void k_regcost<96, 2, 2>,0,0
+regcost_gin231,void k_regcost<96, 2, 1>,0,0
+regcost_gin231,void k_regcost<96, 2, 0>,0,0
+regcost_gin231,void k_regcost<96, 1, 2>,0,0
+regcost_gin231,void k_regcost<96, 1, 1>,0,0
+regcost_gin231,void k_regcost<96, 1, 0>,0,0
+regcost_gin231,void k_regcost<48, 2, 2>,0,0
+regcost_gin231,void k_regcost<48, 2, 1>,0,0
+regcost_gin231,void k_regcost<48, 2, 0>,0,0
+regcost_gin231,void k_regcost<48, 1, 2>,0,0
+regcost_gin231,void k_regcost<48, 1, 1>,0,0
+regcost_gin231,void k_regcost<48, 1, 0>,0,0
+regcost_gin231,void k_regcost<16, 2, 2>,0,0
+regcost_gin231,void k_regcost<16, 2, 1>,0,0
+regcost_gin231,void k_regcost<16, 2, 0>,0,0
+regcost_gin231,void k_regcost<16, 1, 2>,0,0
+regcost_gin231,void k_regcost<16, 1, 1>,0,0
+regcost_gin231,void k_regcost<16, 1, 0>,0,0
+regcost_gin231,void k_regcost<224, 0, 3>,216,288
+regcost_gin231,void k_regcost<224, 0, 2>,224,304
+regcost_gin231,void k_regcost<224, 0, 1>,216,288
+regcost_gin231,void k_regcost<224, 0, 0>,0,0
+regcost_gin231,void k_regcost<192, 0, 3>,0,0
+regcost_gin231,void k_regcost<192, 0, 2>,0,0
+regcost_gin231,void k_regcost<192, 0, 1>,0,0
+regcost_gin231,void k_regcost<192, 0, 0>,0,0
+regcost_gin231,void k_regcost<160, 0, 3>,0,0
+regcost_gin231,void k_regcost<160, 0, 2>,0,0
+regcost_gin231,void k_regcost<160, 0, 1>,0,0
+regcost_gin231,void k_regcost<160, 0, 0>,0,0
+regcost_gin231,void k_regcost<128, 0, 3>,0,0
+regcost_gin231,void k_regcost<128, 0, 2>,0,0
+regcost_gin231,void k_regcost<128, 0, 1>,0,0
+regcost_gin231,void k_regcost<128, 0, 0>,0,0
+regcost_gin231,void k_regcost<96, 0, 3>,0,0
+regcost_gin231,void k_regcost<96, 0, 2>,0,0
+regcost_gin231,void k_regcost<96, 0, 1>,0,0
+regcost_gin231,void k_regcost<96, 0, 0>,0,0
+regcost_gin231,void k_regcost<80, 0, 3>,0,0
+regcost_gin231,void k_regcost<80, 0, 2>,0,0
+regcost_gin231,void k_regcost<80, 0, 1>,0,0
+regcost_gin231,void k_regcost<80, 0, 0>,0,0
+regcost_gin231,void k_regcost<64, 0, 3>,0,0
+regcost_gin231,void k_regcost<64, 0, 2>,0,0
+regcost_gin231,void k_regcost<64, 0, 1>,0,0
+regcost_gin231,void k_regcost<64, 0, 0>,0,0
+regcost_gin231,void k_regcost<48, 0, 3>,0,0
+regcost_gin231,void k_regcost<48, 0, 2>,0,0
+regcost_gin231,void k_regcost<48, 0, 1>,0,0
+regcost_gin231,void k_regcost<48, 0, 0>,0,0
+regcost_gin231,void k_regcost<32, 0, 3>,0,0
+regcost_gin231,void k_regcost<32, 0, 2>,0,0
+regcost_gin231,void k_regcost<32, 0, 1>,0,0
+regcost_gin231,void k_regcost<32, 0, 0>,0,0
+regcost_gin231,void k_regcost<24, 0, 3>,0,0
+regcost_gin231,void k_regcost<24, 0, 2>,0,0
+regcost_gin231,void k_regcost<24, 0, 1>,0,0
+regcost_gin231,void k_regcost<24, 0, 0>,0,0
+regcost_gin231,void k_regcost<16, 0, 3>,0,0
+regcost_gin231,void k_regcost<16, 0, 2>,0,0
+regcost_gin231,void k_regcost<16, 0, 1>,0,0
+regcost_gin231,void k_regcost<16, 0, 0>,0,0
+regcost_gin231,void k_regcost<8, 0, 3>,0,0
+regcost_gin231,void k_regcost<8, 0, 2>,0,0
+regcost_gin231,void k_regcost<8, 0, 1>,0,0
+regcost_gin231,void k_regcost<8, 0, 0>,0,0
+regcost_gin231,k_stamp,0,0
+regcost_gin231,k_drain,0,0
+regprim_372r,k_pe_quiet,0,0
+regprim_372r,k_qp_quiet,0,0
+regprim_372r,k_signal_wait,0,0
+regprim_372r,k_put_signal,0,0
+regprim_372r,k_put,0,0
+regprim_372r,k_base,0,0
+regprim_372r,void nvshmemi_fence<,8,8
+regprim_372r,void nvshmemi_fence<,8,8
+regprim_372r,void nvshmemi_fence<,8,8
+regprim_372r,void nvshmemi_flush<,8,8
+regprim_372r,void nvshmemi_flush<,12,12
+regprim_372r,void nvshmemi_flush<,8,8
+regprim_372r,void nvshmemi_quiet<,8,8
+regprim_372r,void nvshmemi_quiet<,8,8
+regprim_372r,void nvshmemi_quiet<,8,8
+regprim_372i,k_pe_quiet,0,0
+regprim_372i,k_qp_quiet,0,0
+regprim_372i,k_signal_wait,0,0
+regprim_372i,k_put_signal,0,0
+regprim_372i,k_put,0,0
+regprim_372i,k_base,0,0
+regprim_372i,void nvshmemi_fence<,0,0
+regprim_372i,void nvshmemi_fence<,0,0
+regprim_372i,void nvshmemi_fence<,0,0
+regprim_372i,void nvshmemi_flush<,0,0
+regprim_372i,void nvshmemi_flush<,0,0
+regprim_372i,void nvshmemi_flush<,0,0
+regprim_372i,void nvshmemi_quiet<,0,0
+regprim_372i,void nvshmemi_quiet<,0,0
+regprim_372i,void nvshmemi_quiet<,0,0
+regprim_372p,k_pe_quiet,0,0
+regprim_372p,k_signal_wait,0,0
+regprim_372p,k_put_signal,0,0
+regprim_372p,k_put,0,0
+regprim_372p,k_base,0,0
+regprim_372p,void nvshmemi_fence<,0,0
+regprim_372p,void nvshmemi_fence<,0,0
+regprim_372p,void nvshmemi_fence<,0,0
+regprim_372p,void nvshmemi_flush<,0,0
+regprim_372p,void nvshmemi_flush<,0,0
+regprim_372p,void nvshmemi_flush<,0,0
+regprim_372p,void nvshmemi_quiet<,0,0
+regprim_372p,void nvshmemi_quiet<,0,0
+regprim_372p,void nvshmemi_quiet<,0,0
+regprim_mgda,k_put_cqe,0,0
+regprim_mgda,k_put,0,0
+regprim_mgda,k_mgda_msgrate_multi,0,0
+regprim_mgda,k_mgda_msgrate_rr,0,0
+regprim_mgda,k_mgda_msgrate,0,0
+regprim_mgda,k_mgda_msgrate_packed,0,0
+regprim_mgda,k_mgda_issue,0,0
+regprim_mgda,k_mgda_lat,0,0
+regprim_mgda,k_base,0,0
+regprim_dep345,k_qp_quiet,0,0
+regprim_dep345,k_amo_add,0,0
+regprim_dep345,k_put_warp,0,0
+regprim_dep345,k_base,0,0
+regprim_dep345,void nvshmemi_quiet<,8,8
+regprim_dep345,void nvshmemi_quiet<,8,8
+regprim_dep345,void nvshmemi_quiet<,8,8
+regprim_gin231,k_put_counter,0,0
+regprim_gin231,k_flush,0,0
+regprim_gin231,k_signal_wait,0,0
+regprim_gin231,k_put_signal,0,0
+regprim_gin231,k_put,0,0
+regprim_gin231,k_base,0,0

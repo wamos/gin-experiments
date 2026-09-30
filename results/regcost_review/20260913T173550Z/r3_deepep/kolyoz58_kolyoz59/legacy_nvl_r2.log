@@ -1,0 +1,42 @@
+Allocating buffer size: 2146.961792 MB ...
+Allocating buffer size: 2146.961792 MB ...
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/home/user/Code/deepep-venv/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+[rank 0] Dispatch + combine bandwidth: 23.47 GB/s, avg_t=939.54 us, min_t=912.67 us, max_t=959.74 us
+[rank 1] Dispatch + combine bandwidth: 23.49 GB/s, avg_t=938.75 us, min_t=906.08 us, max_t=969.92 us
+[rank 3] Dispatch + combine bandwidth: 23.47 GB/s, avg_t=939.55 us, min_t=906.53 us, max_t=966.56 us
+[rank 2] Dispatch + combine bandwidth: 23.44 GB/s, avg_t=940.83 us, min_t=913.57 us, max_t=972.58 us
+[rank 6] Dispatch + combine bandwidth: 23.09 GB/s, avg_t=955.01 us, min_t=801.09 us, max_t=974.59 us
+[rank 7] Dispatch + combine bandwidth: 23.07 GB/s, avg_t=955.54 us, min_t=810.82 us, max_t=976.99 us
+[rank 5] Dispatch + combine bandwidth: 23.09 GB/s, avg_t=954.92 us, min_t=800.83 us, max_t=971.65 us
+[rank 4] Dispatch + combine bandwidth: 23.08 GB/s, avg_t=955.47 us, min_t=798.34 us, max_t=988.10 us
+[rank 6] Dispatch bandwidth: 21.19 GB/s, avg_t=354.50 us | Combine bandwidth: 28.87 GB/s, avg_t=503.60 us
+[rank 1] Dispatch bandwidth: 28.75 GB/s, avg_t=261.27 us | Combine bandwidth: 25.18 GB/s, avg_t=577.21 us
+[rank 3] Dispatch bandwidth: 28.56 GB/s, avg_t=262.98 us | Combine bandwidth: 25.69 GB/s, avg_t=565.75 us
+[rank 7] Dispatch bandwidth: 21.54 GB/s, avg_t=348.79 us | Combine bandwidth: 28.49 GB/s, avg_t=510.18 us
+[rank 2] Dispatch bandwidth: 28.30 GB/s, avg_t=265.47 us | Combine bandwidth: 26.50 GB/s, avg_t=548.53 us
+[rank 0] Dispatch bandwidth: 27.70 GB/s, avg_t=271.14 us | Combine bandwidth: 26.61 GB/s, avg_t=546.23 us
+[rank 4] Dispatch bandwidth: 21.01 GB/s, avg_t=357.52 us | Combine bandwidth: 29.01 GB/s, avg_t=501.07 us
+[rank 5] Dispatch bandwidth: 21.48 GB/s, avg_t=349.68 us | Combine bandwidth: 28.67 GB/s, avg_t=506.97 us
+[rank 5] Dispatch send/recv time: 23.77 + 8.08 us | Combine send/recv time: 25.03 + 9.81 us
+[rank 4] Dispatch send/recv time: 23.45 + 8.23 us | Combine send/recv time: 27.15 + 9.86 us
+[rank 2] Dispatch send/recv time: 50.28 + 8.27 us | Combine send/recv time: 133.62 + 9.89 us
+[rank 3] Dispatch send/recv time: 47.67 + 9.50 us | Combine send/recv time: 94.70 + 9.90 us
+[rank 0] Dispatch send/recv time: 48.58 + 8.42 us | Combine send/recv time: 66.05 + 9.89 us
+[rank 7] Dispatch send/recv time: 23.34 + 8.22 us | Combine send/recv time: 27.35 + 9.96 us
+[rank 6] Dispatch send/recv time: 23.35 + 8.40 us | Combine send/recv time: 29.18 + 9.86 us
+[rank 1] Dispatch send/recv time: 50.68 + 8.27 us | Combine send/recv time: 136.83 + 9.91 us

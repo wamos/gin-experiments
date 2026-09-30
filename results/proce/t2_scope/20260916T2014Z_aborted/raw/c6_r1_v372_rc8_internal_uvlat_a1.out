@@ -1,0 +1,5 @@
+[uvlat] QPUSE rcs=8 ready_head_sum=1015 min=125 max=128 iters=1000
+[uvlat] ERROR engagement: uneven or missing RC use
+[uvlat] QPUSE rcs=8 ready_head_sum=6021 min=750 max=753 iters=5000
+[uvlat] ERROR engagement: uneven or missing RC use
+internal_uvlat,fal-b200-b,ibgda,8,1,1,5000,5000,84.4027,0.0592,0.0005,17024,20352,0,1965.0,13888,14560,18880,20864,21152,16801.3,16960,0,0.0000,0.0000,0.0000,0,8,0

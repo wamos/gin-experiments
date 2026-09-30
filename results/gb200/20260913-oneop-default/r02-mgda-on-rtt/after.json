@@ -1,0 +1,90 @@
+{
+  "local": {
+    "host": "cmp-gpu-001a",
+    "time_ns": 1789338581930746656,
+    "ports": {
+      "ibp3s0:1": {
+        "counters": {
+          "unicast_rcv_packets": 861785421,
+          "port_xmit_data": 113265020166,
+          "port_xmit_constraint_errors": 0,
+          "VL15_dropped": 0,
+          "port_rcv_errors": 0,
+          "port_xmit_wait": 1086428038,
+          "link_error_recovery": 0,
+          "multicast_rcv_packets": 0,
+          "multicast_xmit_packets": 0,
+          "port_rcv_remote_physical_errors": 0,
+          "port_rcv_packets": 861785421,
+          "unicast_xmit_packets": 438186579,
+          "excessive_buffer_overrun_errors": 0,
+          "port_rcv_data": 277694709866,
+          "port_rcv_constraint_errors": 0,
+          "link_downed": 0,
+          "local_link_integrity_errors": 0,
+          "port_xmit_discards": 0,
+          "port_rcv_switch_relay_errors": 0,
+          "port_xmit_packets": 438186579,
+          "symbol_error": 0
+        },
+        "rate": "400 Gb/sec (4X NDR)",
+        "link_layer": "InfiniBand",
+        "numa_node": "0"
+      }
+    },
+    "gpus": {
+      "rc": 0,
+      "stdout": "0, GPU-9eb90b78-1c47-f099-113e-580103c423b4, 00000008:01:00.0, 0, 0, 2062, 3996, 226.93, 37\n1, GPU-cf7c75e3-0bb8-877d-2ff1-33609183ee76, 00000009:01:00.0, 0, 0, 885, 3996, 172.07, 36\n2, GPU-e29fefb5-0266-c07a-a041-68aeb72ac29a, 00000018:01:00.0, 0, 0, 1132, 3996, 186.36, 37\n3, GPU-e9379a2b-7e4a-fd0f-d268-370ae9c7369d, 00000019:01:00.0, 0, 0, 1132, 3996, 195.42, 37\n",
+      "stderr": ""
+    },
+    "processes": {
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "peer": {
+    "host": "cmp-gpu-001b",
+    "time_ns": 1789338585653659840,
+    "ports": {
+      "ibp3s0:1": {
+        "counters": {
+          "unicast_rcv_packets": 439491434,
+          "port_xmit_data": 107989078214,
+          "port_xmit_constraint_errors": 0,
+          "VL15_dropped": 0,
+          "port_rcv_errors": 0,
+          "port_xmit_wait": 0,
+          "link_error_recovery": 0,
+          "multicast_rcv_packets": 0,
+          "multicast_xmit_packets": 0,
+          "port_rcv_remote_physical_errors": 0,
+          "port_rcv_packets": 439491434,
+          "unicast_xmit_packets": 396468479,
+          "excessive_buffer_overrun_errors": 0,
+          "port_rcv_data": 109757461023,
+          "port_rcv_constraint_errors": 0,
+          "link_downed": 0,
+          "local_link_integrity_errors": 0,
+          "port_xmit_discards": 0,
+          "port_rcv_switch_relay_errors": 0,
+          "port_xmit_packets": 396468479,
+          "symbol_error": 0
+        },
+        "rate": "400 Gb/sec (4X NDR)",
+        "link_layer": "InfiniBand",
+        "numa_node": "0"
+      }
+    },
+    "gpus": {
+      "rc": 0,
+      "stdout": "0, GPU-f826fe68-0679-f8c7-65c9-4bc402137c41, 00000008:01:00.0, 0, 0, 765, 3996, 213.69, 36\n1, GPU-23c6a10e-b538-8541-f68b-cddcd793e646, 00000009:01:00.0, 0, 0, 120, 3996, 168.69, 35\n2, GPU-b31350c1-b04c-68f1-aa9d-2b4ac2aba2d5, 00000018:01:00.0, 0, 0, 142, 3996, 163.88, 36\n3, GPU-cdf6a45a-d5b2-404c-41de-1e2bf74012a0, 00000019:01:00.0, 0, 0, 120, 3996, 170.91, 36\n",
+      "stderr": ""
+    },
+    "processes": {
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  }
+}

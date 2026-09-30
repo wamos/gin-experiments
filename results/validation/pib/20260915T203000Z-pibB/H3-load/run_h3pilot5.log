@@ -1,0 +1,6 @@
+== h3 pair=kolyoz41,kolyoz59 reps=1 legs=h3pilot -> results/validation/pib/20260915T203000Z-pibB/H3-load
+===== REP 1/1 23:07:01 =====
+== c96 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p9000 latload b=8 bg=64 23:07:01
+== c97 r1 h3pilot gdaki ctx65_pool64_gpu_probe64_p9500 latload b=8 bg=64 23:07:11
+===== h3 done 23:07:21 -> results/validation/pib/20260915T203000Z-pibB/H3-load
+-- cells: 97 total, 0 invalid/empty

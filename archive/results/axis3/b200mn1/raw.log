@@ -1,0 +1,12 @@
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 128
+[bench] VALIDATE mode=msgrate payload bytes checked=65536 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=cta | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 1024
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=sm | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 128
+[bench] VALIDATE mode=msgrate payload bytes checked=65536 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=sm | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 1024
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=warp | --mode msgrate --bytes 8 --iters 1000 --ctas 64 --threads 128
+[bench] VALIDATE mode=msgrate payload bytes checked=65536 mismatched=0
+### NVSHMEM_IBGDA_NUM_RC_PER_PE=8 NVSHMEM_IBGDA_RC_MAP_BY=warp | --mode msgrate --bytes 8 --iters 1000 --ctas 4 --threads 1024
+[bench] VALIDATE mode=msgrate payload bytes checked=32768 mismatched=0

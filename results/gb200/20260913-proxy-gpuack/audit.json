@@ -1,0 +1,79 @@
+{
+  "audit_passed": 9,
+  "audit_tool_sha256": "3e272fc7e6d81d184b6d0db20e2913305d1788e48abaa1b5f7f6ff575b030d17",
+  "campaign": "results/gb200/20260913-proxy-gpuack",
+  "cells": [
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r01-proxy-tuned-gpuack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r01-proxy-tuned-gpuack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r01-proxy-tuned-gpuack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r02-proxy-tuned-gpuack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r02-proxy-tuned-gpuack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r02-proxy-tuned-gpuack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r03-proxy-tuned-gpuack-issue",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r03-proxy-tuned-gpuack-putc",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    },
+    {
+      "audit_valid": true,
+      "cell": "results/gb200/20260913-proxy-gpuack/r03-proxy-tuned-gpuack-rtt",
+      "eligible_for_analysis": true,
+      "errors": [],
+      "original_valid": true
+    }
+  ],
+  "completed_cells_audited": 9,
+  "eligible_for_analysis": 9,
+  "flags": {},
+  "schema_version": 1,
+  "stage_manifest_source": {
+    "kind": "embedded",
+    "path": "results/gb200/20260913-proxy-gpuack/manifest.json",
+    "sha256": "8554ac10afe163b931665ad39a42c27c42f71a399e0c3db082352aa02f9de5f6"
+  }
+}

@@ -1,0 +1,5 @@
+srun: forcing job termination
+srun: got SIGCONT
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1554337.9657 ON kolyoz58 CANCELLED AT 2026-09-11T17:28:31 ***
+srun: error: Timed out waiting for job step to complete

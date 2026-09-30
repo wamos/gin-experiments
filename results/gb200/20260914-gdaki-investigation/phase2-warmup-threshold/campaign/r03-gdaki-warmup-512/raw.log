@@ -1,0 +1,123 @@
+[1,1]<stderr>:[gb200-rank] {"binary": "/tmp/dissecting-gin-gb200/bin/gin_bench", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_RAS_ENABLE": "0", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"}, "host": "cmp-gpu-001b", "rank": "1", "sha256": "4cd8245b82c83893437a422fd23409a43dddf8c199ed7bad3fe2c1a60a5420f3"}
+[1,0]<stderr>:[gb200-rank] {"binary": "/tmp/dissecting-gin-gb200/bin/gin_bench", "cpu_mask": "0-31", "env": {"CUDA_HOME": "/usr/local/cuda-13.0", "CUDA_VISIBLE_DEVICES": "0", "LD_LIBRARY_PATH": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib:/tmp/dissecting-gin-gb200/deps/nccl/lib:/usr/local/cuda-13.0/lib64:/usr/lib/aarch64-linux-gnu/openmpi/lib", "NCCL_DEBUG": "INFO", "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV,GIN", "NCCL_GIN_ENABLE": "1", "NCCL_GIN_PROXY_NTHREADS": "1", "NCCL_GIN_TYPE": "3", "NCCL_IB_HCA": "=ibp3s0:1", "NCCL_MNNVL_ENABLE": "0", "NCCL_NET": "IB", "NCCL_P2P_DISABLE": "1", "NCCL_RAS_ENABLE": "0", "NCCL_SHM_DISABLE": "1", "NCCL_SOCKET_IFNAME": "bond1", "NVSHMEM_BOOTSTRAP": "MPI", "NVSHMEM_BOOTSTRAP_MPI_PLUGIN": "/tmp/dissecting-gin-gb200/deps/nvshmem/lib/nvshmem_bootstrap_mpi.so.3", "NVSHMEM_DEBUG": "INFO", "NVSHMEM_DISABLE_DATA_DIRECT": "1", "NVSHMEM_DISABLE_MNNVL": "1", "NVSHMEM_DISABLE_NVLS": "1", "NVSHMEM_DISABLE_P2P": "1", "NVSHMEM_HCA_LIST": "ibp3s0:1", "NVSHMEM_HOME": "/tmp/dissecting-gin-gb200/deps/nvshmem", "NVSHMEM_IBGDA_NIC_HANDLER": "gpu", "NVSHMEM_IBGDA_NUM_DCI": "1", "NVSHMEM_IBGDA_NUM_RC_PER_PE": "2", "NVSHMEM_IBGDA_NUM_SHARED_DCI": "1", "NVSHMEM_IB_ENABLE_IBGDA": "1", "NVSHMEM_IB_ENABLE_RELAXED_ORDERING": "1", "NVSHMEM_REMOTE_TRANSPORT": "ibgda", "NVSHMEM_SYMMETRIC_SIZE": "1g", "PATH": "/usr/local/cuda-13.0/bin:/usr/bin:/bin"}, "host": "cmp-gpu-001a", "rank": "0", "sha256": "4cd8245b82c83893437a422fd23409a43dddf8c199ed7bad3fe2c1a60a5420f3"}
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Bootstrap: Using bond1:192.0.2.1<0>
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277116 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO cudaDriverVersion 13000
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL version 2.31.2+cuda13.3
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL git version unknown unknown
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO cudaDriverVersion 13000
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Bootstrap: Using bond1:192.0.2.2<0>
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL version 2.31.2+cuda13.3
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL git version unknown unknown
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_IB_HCA set to =ibp3s0:1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to bond1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_IB_HCA set to =ibp3s0:1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NET/IB : Using [0]ibp3s0:1/IB [RO]; OOB bond1:192.0.2.1<0>
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Initialized NET plugin IB
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Assigned NET plugin IB to comm
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 3.
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO GIN/Plugin: Skipping plugin RMA_IB_PROXY index 2 type 2: NCCL_GIN_TYPE=3 requested
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Using network IB
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NET/IB : Using [0]ibp3s0:1/IB [RO]; OOB bond1:192.0.2.2<0>
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Initialized NET plugin IB
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Assigned NET plugin IB to comm
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO RMA/Plugin: Assigned plugin RMA_IB_PROXY to comm
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 3.
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO GIN/Plugin: Skipping plugin RMA_IB_PROXY index 2 type 2: NCCL_GIN_TYPE=3 requested
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Using network IB
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO DMA-BUF is available on GPU device 0
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO [Rank 0] ncclCommInitRank comm 0xba1c9172ecd0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0xe4a8c898da5b84f7 - Init START
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO DMA-BUF is available on GPU device 0
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO [Rank 1] ncclCommInitRank comm 0xc1b0e14b6300 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0xe4a8c898da5b84f7 - Init START
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Socket handshake magic 0x564ab9f2fc4b9d6c (built-in default)
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_RAS_ENABLE set by environment to 0.
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_RAS_ENABLE set by environment to 0.
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Bootstrap timings total 0.019546 (create 0.000046, send 0.000146, recv 0.018896, ring 0.000041, delay 0.000001)
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Bootstrap timings total 0.000877 (create 0.000055, send 0.000167, recv 0.000388, ring 0.000057, delay 0.000002)
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO MNNVL busId 0x801000 fabric UUID 9c45bafadd48f4a3.eddeebc3d0065d9a cliqueId 0x7ffe state 3 healthMask 0xaa
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO MNNVL busId 0x801000 fabric UUID 9c45bafadd48f4a3.eddeebc3d0065d9a cliqueId 0x7ffe state 3 healthMask 0xaa
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_MNNVL_ENABLE set by environment to 0.
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_MNNVL_ENABLE set by environment to 0.
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-31. (GPU affinity = 0-71 ; CPU affinity = 0-31).
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Rank 0: 1 Net devices
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Rank 0: 0 CollNet devices
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-31. (GPU affinity = 0-71 ; CPU affinity = 0-31).
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Rank 1: 1 Net devices
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Rank 1: 0 CollNet devices
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO comm 0xba1c9172ecd0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Channel 00/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Channel 01/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Channel 02/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Channel 03/04 : 0 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] -1/-1/-1->0->1 [3] -1/-1/-1->0->1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO P2P Chunksize set to 262144
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO comm 0xc1b0e14b6300 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] -1/-1/-1->1->0 [2] 0/-1/-1->1->-1 [3] 0/-1/-1->1->-1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO P2P Chunksize set to 262144
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277119 [0] NCCL INFO [Proxy Service] Device 0 CPU core 12
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277119 [0] NCCL INFO proxy listening socket at 192.0.2.1<56769>
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277120 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 13
+[1,1]<stdout>:cmp-gpu-001b:461930:461937 [0] NCCL INFO [Proxy Service] Device 0 CPU core 3
+[1,1]<stdout>:cmp-gpu-001b:461930:461938 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 4
+[1,1]<stdout>:cmp-gpu-001b:461930:461937 [0] NCCL INFO proxy listening socket at 192.0.2.2<41521>
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 4 p2p channels per peer
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 4 p2p channels per peer
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO CC Off, workFifoBytes 1048576
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO ncclCommInitRank comm 0xba1c9172ecd0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0xe4a8c898da5b84f7 - Init COMPLETE
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.31 (kernels 0.18, alloc 0.09, bootstrap 0.02, allgathers 0.00, topo 0.02, graphs 0.00, connections 0.00, rest 0.00)
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Symmetric VA size=188GB
+[1,0]<stderr>:[gin_bench] rank 0 ginType=3 (want 3) deviceApi=1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO ncclCommInitRank comm 0xc1b0e14b6300 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 801000 commId 0xe4a8c898da5b84f7 - Init COMPLETE
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Init timings - ncclCommInitRank: rank 1 nranks 2 total 0.31 (kernels 0.19, alloc 0.10, bootstrap 0.00, allgathers 0.00, topo 0.02, graphs 0.00, connections 0.00, rest 0.00)
+[1,1]<stderr>:[gin_bench] rank 1 ginType=3 (want 3) deviceApi=1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Symmetric VA size=188GB
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_GIN_ENABLE set by environment to 1.
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO NCCL_GIN_PROXY_NTHREADS set by environment to 1.
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_GIN_ENABLE set by environment to 1.
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO NCCL_GIN_PROXY_NTHREADS set by environment to 1.
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO devCommCreate: creating 4 contexts: 1 GIN connections with 4 contexts each (4 contexts total requested)
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Rank 0 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Rank 1 ncclRmaProxyConnectOnce: rmaCommCount 1 rmaProxyCtxCount:1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO Rank 0: finished init RMA CE contexts, numRmaCeCtxs 1
+[1,0]<stdout>:cmp-gpu-001a:1277111:1277111 [0] NCCL INFO devCommCreate: creating 16 contexts: 1 GIN connections with 16 contexts each (16 contexts total requested)
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO Rank 1: finished init RMA CE contexts, numRmaCeCtxs 1
+[1,1]<stdout>:cmp-gpu-001b:461930:461930 [0] NCCL INFO devCommCreate: creating 16 contexts: 1 GIN connections with 16 contexts each (16 contexts total requested)
+[1,0]<stderr>:[gin_bench] rank 0 ginContextCount=16 ginConnectionCount=1
+[1,1]<stderr>:[gin_bench] rank 1 ginContextCount=16 ginConnectionCount=1
+[1,0]<stderr>:[bench] GEOM producers_per_queue=32 queues=16 queue_slots=8192 probe_queue=-1 bg_map=per-cta allow_oversub=0
+[1,0]<stderr>:[gin_bench] SIGSTATE pe=0 iters=10000 warmup=512 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0[1,0]<stderr>: ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0 ctx12.sig=0 ctx12.ctr=0[1,0]<stderr>: ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[1,1]<stderr>:[gin_bench] SIGSTATE pe=1 iters=10000 warmup=512 ctx0.sig=0 ctx0.ctr=0 ctx1.sig=0 ctx1.ctr=0 ctx2.sig=0 ctx2.ctr=0 ctx3.sig=0 ctx3.ctr=0 ctx4.sig=0 ctx4.ctr=0 ctx5.sig=0 ctx5.ctr=0 ctx6.sig=0 ctx6.ctr=0 ctx7.sig=0 ctx7.ctr=0 ctx8.sig=0 ctx8.ctr=0 ctx9.sig=0 ctx9.ctr=0 ctx10.sig=0 ctx10.ctr=0 ctx11.sig=0 ctx11.ctr=0[1,1]<stderr>: ctx12.sig=0 ctx12.ctr=0 ctx13.sig=0 ctx13.ctr=0 ctx14.sig=0 ctx14.ctr=0 ctx15.sig=0 ctx15.ctr=0
+[1,1]<stderr>:[gin_bench] VALIDATE mode=msgrate pe=1 checked=4096 mismatched=0
+[1,0]<stdout>:mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,bg_win_mmps,bg_peer_win_mmps,producers_per_queue,queues,queue_slots
+[1,0]<stdout>:gin_msgrate,cmp-gpu-001a,gin_gdaki,8,16,32,10000,5120000,308.5118,16.5958,0.1328,0,0,0,2062.0,0,0,0,0,0,0.0,0,0,0.0000,0.0000,0.0000,32,16,8192
+[1,0]<stderr>:[gin_bench] probe_scope=thread
+[1,0]<stderr>:[gin_bench] contexts=16 probe_ctx=15 nctx_bg=15

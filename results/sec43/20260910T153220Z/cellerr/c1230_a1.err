@@ -1,0 +1,11 @@
+[bench] GEOM producers_per_queue=2560 queues=7 queue_slots=1024 probe_queue=7 bg_map=per-cta bg_pace_ns=4000000 worker=normal
+[bench] GEOM OVERSUBSCRIBED producers_per_queue=2560 > queue_slots=1024 (--allow-oversub: continuing)
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=136.160 pe=1
+[bench] BGREADY ctas=64 settle_ms=50 t_ready_ms=144.581 pe=0
+[mproxy] WIN posted=14.0639 cqe=14.0637 offered=14.5204 win_ms=114.610 bg_ctas=64 pe=0
+[mproxy] WIN posted=15.1035 cqe=15.1033 offered=12.4296 win_ms=114.432 bg_ctas=64 pe=1
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz41 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=latload pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=0 inline=0 checked=1 mismatched=0

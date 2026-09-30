@@ -1,0 +1,5 @@
+phase,cell,repeat,measured_iters,warmup,discipline,ras,queue_state,attempts,actual,mmio_writes,mmsg_s,source
+phase6-doorbells,gdaki-d2-w100,1,10000,100,2,0,0,320000,300361,600722,65.9187,phase6-doorbells/campaign/r01-gdaki-d2-w100
+phase6-doorbells,gdaki-d2-w1000,1,10000,1000,2,0,0,320000,313385,626770,16.4941,phase6-doorbells/campaign/r01-gdaki-d2-w1000
+phase7-stages,gdaki-d2-w100,1,10000,100,2,0,0,320000,300380,600760,63.862,phase7-stages/campaign/r01-gdaki-d2-w100
+phase7-stages,gdaki-d2-w1000,1,10000,1000,2,0,0,320000,313392,626784,15.9491,phase7-stages/campaign/r01-gdaki-d2-w1000

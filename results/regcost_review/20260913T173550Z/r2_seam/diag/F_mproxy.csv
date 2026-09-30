@@ -1,0 +1,4 @@
+seamcfg,impl=mproxy,build=T4_R32_B16_pl_cc_cg,host=kolyoz59,sms=132,grid=528,tpb=256,iters=3,warmup=3,work_rounds=20000,pre_rounds=8,notes=ring_per_cta_mod_R;atomic_head;cpu_base=8;sig_every=64;buf=gpu;worker_cpu0=-1;numa0=-1
+seam,impl,build,host,nlive,tpb,grid,regs,lmem_bytes,blocks_theor,peak_blocks,bytes,nev,stagger,variant,iters,ms_per_launch,ms_med,post_ns_p50,post_ns_p90,post_ns_max,spins_p50,spins_max,work_hash,valid,launchable
+seam,mproxy,T4_R32_B16_pl_cc_cg,kolyoz59,8,256,528,40,0,6,4,8,4,0,active,3,0.8124;0.8066;0.8068,0.8068,1152,1536,1760,0,0,5d9506b627e8f9db,1,1
+seam,mproxy,T4_R32_B16_pl_cc_cg,kolyoz59,8,256,528,40,0,6,4,8,4,1,active,3,0.8151;0.8070;0.8069,0.8070,1120,1536,1760,0,0,5d9506b627e8f9db,1,1

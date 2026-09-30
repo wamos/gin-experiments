@@ -1,0 +1,25 @@
+sec62b -- the CPU hop, decomposed on the host (rdtsc, ns p50)
+
+seen   = the proxy thread accepted the descriptor (it had to arrive over
+         PCIe from the GPU first: that transit is NOT in these columns)
+post   = ibv_post_send returned
+cqe    = the CQE for that WR came out of ibv_poll_cq
+pub    = the completion counter was published back to the GPU
+
+Only putc rows have a meaningful post->cqe / cqe->pub: rtt pushes are
+unsignalled, so their CQE arrives with the every-64th signalled WR.
+
+mode   variant    pe    seen->post    post->cqe     cqe->pub       n
+putc   floor      0            222         2697           68   15000
+putc   pl_id      0            219         2659           57   15000
+putc   shipped    0            209         3280           56   15000
+rtt    floor      0            217           --           --   15000
+rtt    floor      1            219           --           --   15000
+rtt    pl_id      0            209           --           --   15000
+rtt    pl_id      1            203           --           --   15000
+rtt    shipped    0            172           --           --   15000
+rtt    shipped    1            172           --           --   15000
+
+The GPU-visible put+completion of the same variant, for reference:
+  shipped          put+completion 8.26 us (spread 0.74, n=3)
+  pl_id_cc_cg_sp   put+completion 4.67 us (spread 0.03, n=3)

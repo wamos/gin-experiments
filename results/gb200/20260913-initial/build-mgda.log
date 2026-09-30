@@ -1,0 +1,10 @@
+Experiments/mgda_device.cuh(683): warning #550-D: variable "v" was set but never used
+          uint64_t v; asm volatile("ld.global.u64 %0, [%1];" : "=l"(v) : "l"((const char*)p + k) : "memory");
+                   ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Experiments/mgda_device.cuh(1033): warning #177-D: variable "S" was declared but never referenced
+      const int S = blockDim.x;
+                ^
+

@@ -1,0 +1,24 @@
+[fabriclib r1] START mode=latload pid=3434995
+[fabriclib r0] START mode=latload pid=2836098
+[fabriclib r1] SYNC tcp kolyoz59:47311 ok
+[fabriclib r0] SYNC tcp kolyoz59:47311 ok
+[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r1] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
+[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r1] AFFINITY main_cpu=2 (requested 2) ndom=1
+[fabriclib r0] CUDA buf=0x152234000000 size=67108864
+[fabriclib r1] CUDA buf=0x150978000000 size=67108864
+[fabriclib r0] MR registered; exchanging descriptor
+[fabriclib r1] MR registered; exchanging descriptor
+[fabriclib r1] MR local_ptr=0x150978000000 peer_ptr=0x152234000000 peer_domains=1
+[fabriclib r1] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r0] MR local_ptr=0x152234000000 peer_ptr=0x150978000000 peer_domains=1
+[fabriclib r0] PROTO compl=atomic notify=counter rtt=write_imm/imm-counter-spin
+[fabriclib r1] BGREADY ctas=1 settle_ms=50 t_ready_ms=17.82 bg_pages=512 bg_outstanding=2 bg_pace_us=100
+[fabriclib r0] BGREADY ctas=1 settle_ms=50 t_ready_ms=17.75 bg_pages=512 bg_outstanding=2 bg_pace_us=100
+[fabriclib r1] WIN bg_win_mmps=5.0548 peer=3.7521 bg_total_mmps=3.1937 bg_ms=118.8 probe_ms=50.5
+[fabriclib r1] IMMCOUNT req=1100 resp=0
+[fabriclib r0] WIN bg_win_mmps=3.7521 peer=5.0548 bg_total_mmps=2.6514 bg_ms=118.8 probe_ms=50.3
+[fabriclib r0] IMMCOUNT req=0 resp=1100
+[fabriclib r0] VALIDATE mode=latload pe=0 checked=4104 mismatched=0
+[fabriclib r1] VALIDATE mode=latload pe=1 checked=4104 mismatched=0

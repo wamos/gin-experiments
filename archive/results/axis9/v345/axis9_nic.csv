@@ -1,0 +1,8 @@
+mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,n_hcas,hcas
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,80.8313,50.6734,0.4054,0,0,0,1,mlx5_0
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,79.5503,51.4894,0.4119,0,0,0,2,mlx5_0,mlx5_1
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,78.8915,51.9194,0.4154,0,0,2,2,mlx5_0,mlx5_1
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,80.2232,51.0576,0.4085,0,0,0,4,mlx5_0,mlx5_1,mlx5_4,mlx5_5
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,79.5537,51.4872,0.4119,0,0,2,4,mlx5_0,mlx5_1,mlx5_4,mlx5_5
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,80.2347,51.0502,0.4084,0,0,4,4,mlx5_0,mlx5_1,mlx5_4,mlx5_5
+msgrate,kolyoz59,ibgda,8,16,256,1000,4096000,79.7947,51.3317,0.4107,0,0,6,4,mlx5_0,mlx5_1,mlx5_4,mlx5_5

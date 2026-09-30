@@ -1,0 +1,16 @@
+[bench] GEOM producers_per_queue=256 queues=31 queue_slots=1024 probe_queue=31 bg_map=per-cta bg_pace_ns=0 worker=normal
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=0
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=0
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=0
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=0
+[mproxy] AFFINITY t=2 cpu=10 numa=0 ok=1 req=10 pe=1
+[mproxy] AFFINITY t=0 cpu=8 numa=0 ok=1 req=8 pe=1
+[mproxy] AFFINITY t=3 cpu=11 numa=0 ok=1 req=11 pe=1
+[mproxy] AFFINITY t=1 cpu=9 numa=0 ok=1 req=9 pe=1
+[bench] BGREADY ctas=1 settle_ms=50 t_ready_ms=2.674 pe=0
+[bench] BGREADY ctas=1 settle_ms=50 t_ready_ms=6.837 pe=1
+[mproxy] WIN posted=3.4068 cqe=3.4075 offered=3.5115 win_ms=26.664 bg_ctas=1 pe=1
+[mproxy] WIN posted=8.9091 cqe=8.9085 offered=8.9295 win_ms=26.676 bg_ctas=1 pe=0
+[mproxy] OPTS push=fenced inline=off consumed-cache=off producer=atomic compl=host resp_delay_ns=0 host=kolyoz59 cpu=8 numa=0 dev=mlx5_0 tsc_ghz=2.4999 worker=normal
+[mproxy] VALIDATE mode=latload pe=1 inline=0 checked=1 mismatched=0
+[mproxy] VALIDATE mode=latload pe=0 inline=0 checked=1 mismatched=0

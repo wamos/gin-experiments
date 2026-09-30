@@ -1,0 +1,9 @@
+== Sun Sep 13 13:36:38 UTC 2026 STAMP=k2a2a_45819747 JOB=45819747 NODES=as01r1b[17-20,22-24,26]
+== dev=mlx5_0 numa=0 cpu_base=2 T=8 reps=2 cells=[1024:1 512:2 256:4 1024:2 512:4 512:7 1024:4 1024:7]
+-rwxr-xr-x 1 user group 32600 Sep 13 15:13 /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/hostknee_a2a_mn5
+-rwxr-xr-x 1 user group 32704 Sep  3 15:52 /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/hostknee_bench_mn5
+5038b6e35b1adefc04297639c53a14ab  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/hostknee_a2a_mn5
+6526788f7fbce3529092e2edac26de30  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/hostknee_a2a.c
+	fw_ver:				28.39.2048
+	board_id:			MT_0000000891
+Model name:                              Intel(R) Xeon(R) Platinum 8460Y+

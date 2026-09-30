@@ -1,0 +1,105 @@
+
+#### rcsweep_45383707: 89 engaged rate cells, 0 non-engaged
+
+== arm base: burst=0 depth=1024 npes=32  ctrl[rc=16]=539.2  ctrl[rc=32]=574.8  ctrl[rc=48]=578.4  ctrl[rc=64]=574.5  ctrl[rc=96]=578.5  ctrl[rc=128]=579.7 M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  16    2    32     539.2    0.0%    1   1.00   1.00      5
+  16   31   496     539.6    0.0%    1   1.00   1.00      6
+  32    2    64     574.8    0.0%    1   1.00   1.00      6
+  32   31   992     540.2    0.0%    1   0.94   1.00      6
+  48    2    96     578.4    0.0%    1   1.00   1.00      7
+  48   31  1488     547.9    0.0%    1   0.95   1.00      7
+  64    2   128     574.5    0.0%    1   1.00   1.00      8
+  64   31  1984     470.7    0.0%    1   0.82   1.00      8
+  96    2   192     578.5    0.0%    1   1.00   1.00      9
+  96   31  2976     238.5    0.0%    1   0.41   1.00     11
+ 128    2   256     579.7    0.0%    1   1.00   1.00     12
+ 128   31  3968     182.5    0.0%    1   0.31   1.00     12
+   fit (normalized to own control): break 1736, flat 0.96, slope -1.41; pinned@1344 rss x4.77
+
+== arm base_b1: burst=1 depth=1024 npes=32  ctrl[rc=16]=559.7  ctrl[rc=32]=580.4  ctrl[rc=48]=578.0  ctrl[rc=64]=573.1  ctrl[rc=96]=574.6  ctrl[rc=128]=575.8 M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  16    2    32     559.7    0.1%    2   1.00   1.04      6
+  16   31   496     548.1    0.1%    2   0.98   1.02      7
+  32    2    64     580.4    0.2%    2   1.00   1.01      7
+  32   31   992     539.1    0.1%    2   0.93   1.00      6
+  48    2    96     578.0    0.2%    2   1.00   1.00      8
+  48   31  1488     542.8    0.1%    2   0.94   0.99      7
+  64    2   128     573.1    0.1%    2   1.00   1.00      8
+  64   31  1984     505.0    0.2%    2   0.88   1.07      8
+  96    2   192     574.6    0.1%    2   1.00   0.99     10
+  96   31  2976     322.1    9.4%    2   0.56   1.35     10
+ 128    2   256     575.8    0.0%    2   1.00   0.99     12
+ 128   31  3968     203.7    1.0%    2   0.35   1.12     12
+   fit (normalized to own control): break 1984, flat 0.95, slope -1.39, 95% CI [1984, 1984]; pinned@1344 rss x9.55
+
+== arm hostmem: burst=0 depth=1024 npes=32  ctrl[rc=16]=192.2  ctrl[rc=32]=207.8  ctrl[rc=48]=233.7  ctrl[rc=64]=224.8  ctrl[rc=96]=190.5  ctrl[rc=128]=160.7 M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  16    2    32     192.2    0.3%    2   1.00   0.36      5
+  16   31   496     156.6    7.5%    2   0.81   0.29      6
+  32    2    64     207.8    0.6%    2   1.00   0.36      7
+  32   31   992     177.2   12.8%    2   0.85   0.33      7
+  48    2    96     233.7    0.0%    2   1.00   0.40      8
+  48   31  1488     156.4   17.3%    2   0.67   0.29      8
+  64    2   128     224.8    0.2%    2   1.00   0.39      9
+  64   31  1984     112.2    5.4%    2   0.50   0.24     10
+  96    2   192     190.5    5.7%    2   1.00   0.33     12
+  96   31  2976      55.0    5.0%    2   0.29   0.23     14
+ 128    2   256     160.7    5.9%    2   1.00   0.28     14
+ 128   31  3968      44.9    0.5%    2   0.28   0.25     18
+   fit (normalized to own control): break 1240, flat 0.83, slope -1.05, 95% CI [1240, 1240]; pinned@1344 rss x1.56
+
+== arm dc: burst=0 depth=1024 npes=32   M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  64   31     0      35.6    0.0%    1    nan   0.08      9
+
+== arm dc_b1: burst=1 depth=1024 npes=32  ctrl[rc=16]=387.3  ctrl[rc=32]=451.9  ctrl[rc=48]=505.3  ctrl[rc=64]=530.2  ctrl[rc=96]=523.7  ctrl[rc=128]=523.4 M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  16    2     0     387.3    0.3%    2   1.00   0.72      5
+  16   31     0     421.0    0.2%    2   1.09   0.78      5
+  32    2     0     451.9    0.4%    2   1.00   0.79      5
+  32   31     0     449.1    0.1%    2   0.99   0.83      5
+  48    2     0     505.3    0.2%    2   1.00   0.87      5
+  48   31     0     485.8    0.1%    2   0.96   0.89      6
+  64    2     0     530.2    0.3%    2   1.00   0.92      6
+  64   31     0     502.9    0.6%    2   0.95   1.07      5
+  96    2     0     523.7    0.3%    2   1.00   0.91      6
+  96   31     0     121.0    2.2%    2   0.23   0.51      7
+ 128    2     0     523.4    0.0%    2   1.00   0.90      6
+ 128   31     0     109.8    0.2%    2   0.21   0.60      8
+   fit (normalized to own control): break 1736, flat 1.01, slope -2.12, 95% CI [1736, 1736]; pinned@1344 rss x1.75
+
+== arm depth512: burst=0 depth=512 npes=32   M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  64   31  1984     477.2    0.0%    1    nan   1.01      9
+  96   31  2976     259.3    0.0%    1    nan   1.09     10
+
+== arm depth2048: burst=0 depth=2048 npes=32   M msg/s per node
+  rc    K   ctx  per-node  spread reps  /ctrl  /base cell_s
+  64   31  1984     463.3    0.0%    1    nan   0.98      8
+  96   31  2976     234.3    0.0%    1    nan   0.98     10
+
+== latency arm (6 cells, 0 non-engaged): probe p50/p99 us, bg per-node M msg/s
+  base        K= 31 ctx=  496  p50=    43.3  p99=   1867.9  bg=  377.6
+  base        K= 31 ctx= 1984  p50=    83.9  p99=   9587.0  bg=  315.4
+  base        K= 31 ctx= 3968  p50=   147.0  p99=  61000.1  bg=  145.8
+  hostmem     K= 31 ctx=  496  p50=   349.4  p99=   7818.5  bg=   45.6
+  hostmem     K= 31 ctx= 1984  p50=   712.0  p99=  60802.0  bg=   25.6
+  hostmem     K= 31 ctx= 3968  p50=   910.1  p99= 224671.6  bg=   15.5
+
+#### k2_45374218 K2 host-verbs control: 140 rows (M msg/s, mean over reps)
+leg    cq               T  pl  if     256     512    1024    1344    2048    4096    8192
+deep   cq_per_qp        8  16   8   141.4   165.1   162.9   167.0   163.0   162.5   145.6
+deep   cq_per_thread    8  16   8   166.9   171.4   165.7   164.4   165.2   154.5   148.7
+fine   cq_per_qp        8   1   1    17.1    16.7    16.5    15.8    18.0    17.6    16.8
+fine   cq_per_qp       16   1   1    24.0    20.7    20.5    22.6    22.8    22.5    19.5
+fine   cq_per_thread    8   1   1    18.3    15.9    16.9    16.1    15.2    15.1    14.7
+fine   cq_per_thread   16   1   1    20.9    21.2    20.0    19.4    19.2    20.9    18.4
+mid    cq_per_qp        8   1   8    21.8    22.4    24.8    25.3    24.3    21.4    20.8
+mid    cq_per_thread    8   1   8    18.2    14.9    16.5    17.7    15.2    16.6    16.5
+serial cq_per_qp        1   1   1     0.3     0.3     0.3     0.3     0.3     0.3     0.3
+serial cq_per_thread    1   1   1     0.3     0.3     0.3     0.3     0.3     0.3     0.3
+
+serial probe (one WR outstanding, round-robin over q QPs): p50 / p99 us, mean over reps
+  cq_per_qp       256:3.17/3.58 512:3.00/3.60 1024:3.15/3.74 1344:3.20/3.79 2048:3.24/3.82 4096:3.33/4.15 8192:3.68/5.22
+  cq_per_thread   256:2.95/3.49 512:2.97/3.56 1024:3.04/3.61 1344:3.22/3.67 2048:3.11/3.70 4096:3.13/3.74 8192:3.45/4.48

@@ -1,0 +1,4 @@
+[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
+[mgda] sm_mhz=1979.7
+[mgda] VALIDATE mode=issue stamp=1 slots=4096 bytes=8 mismatched=0 first-qword=0x5a5a000000004000
