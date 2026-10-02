@@ -25,7 +25,10 @@ preferred-citation:
     - family-names: Unat
       given-names: Didem
   year: 2026
-  # TODO: add the arXiv identifier once assigned, e.g.
-  # identifiers:
-  #   - type: other
-  #     value: "arXiv:XXXX.XXXXX"
+  month: 10
+  journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2610.01380"
+  url: "https://arxiv.org/abs/2610.01380"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.01380"

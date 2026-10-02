@@ -1,7 +1,8 @@
 # GPU-Initiated Communication Experiments
 
 Benchmarks, raw results and figure scripts for the paper *GPU-Initiated
-Communication: Dissecting Down to the Bone* (arXiv: TODO).
+Communication: Dissecting Down to the Bone*
+([arXiv:2610.01380](https://arxiv.org/abs/2610.01380)).
 
 The experiments measure what it costs a GPU kernel to drive an RDMA NIC: issue
 and completion cost, ordering, CPU-proxy designs, message rate, the cost to
@@ -76,4 +77,17 @@ licences, see [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff).
+Please cite our paper if you use the code and data in this repo:
+
+```bibtex
+@misc{baydamirli2026gpuinitiated,
+  title         = {{GPU}-Initiated Communication: Dissecting Down to the Bone},
+  author        = {Baydamirli, Javid and Ismayilov, Ismayil and Oktay, Kaan and Unat, Didem},
+  year          = {2026},
+  eprint        = {2610.01380},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DC},
+  doi           = {10.48550/arXiv.2610.01380},
+  url           = {https://arxiv.org/abs/2610.01380}
+}
+```
