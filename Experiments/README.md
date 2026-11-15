@@ -6,14 +6,14 @@ Binaries are not committed; build them as below.
 
 | Source | Binary | What it drives |
 |---|---|---|
-| `mgda_host.cpp`, `mgda_device.cuh`, `mlx5_defs.h` | `mgda_bench_*` | mini-gda: hand-written IBGDA over mlx5 DEVX |
+| [`../mini-gda/`](../mini-gda/README.md) (Bazel) | `mgda_bench_*` | mini-gda: hand-written IBGDA over mlx5 DEVX |
 | `mini_proxy/` | `mproxy_bench` | mini-proxy: GPU descriptors → host rings → verbs |
 | `ibgda_bench.cu` | `ibgda_bench_*` | NVSHMEM IBGDA / IBRC (public and internal API) |
 | `gin_bench.cu`, `gin_bench_sync.cu` | `gin_bench_*` | NCCL GIN device API (GDAKI and GIN Proxy backends) |
 | `ucclep_bench.cu` | `ucclep_bench_T*` | UCCL-EP proxy through its device API |
 | `mscclpp_bench.cu`, `mscclpp-constref.patch` | `mscclpp_bench*` | MSCCL++ ProxyService / PortChannel |
 | `fabriclib_native/` (Rust), `fabriclib_bench.py` | `fabriclib_native_bin` | fabric-lib (pplx-garden), host-initiated WRITE+IMM |
-| `regcost_bench.cu`, `regprim_bench.cu`, `regseam.cuh` | `regcost_*`, `regprim_*` | registers and occupancy the communication path costs a kernel |
+| `regcost_bench.cu`, `regprim_bench.cu`, `../lib/regseam.cuh` | `regcost_*`, `regprim_*` | registers and occupancy the communication path costs a kernel |
 | `hazard_bench.cu` | `hazard_bench_*` | consumer flag discipline vs stale payload reads |
 | `occ_bench.cu` | `occ_bench_*` | old register/occupancy test (superseded by regcost) |
 | `hostknee_bench.c`, `hostknee_a2a.c` | | host-verbs NIC context knee (no GPU) |
@@ -23,87 +23,7 @@ Binaries are not committed; build them as below.
 
 Subdirectories: `gb200/` (P-GB200 build, runner and audit, see its README),
 `deepep_runtime/` (DeepEP instrumentation and analysis), `sec432/` (kernel-cost
-validation campaign). Other campaign drivers are in `../scripts/`.
-
-## mini-gda
-
-About 1,000 lines of GPU-initiated RDMA with no library between the kernel and
-the NIC. The host creates an mlx5 RC (or DC) QP and CQ through DEVX with all
-rings in GPU memory and maps the NIC's UAR doorbell page into the GPU. A CUDA
-kernel then builds WQEs, rings the doorbell with one 8-byte MMIO store, and
-polls CQEs. It mirrors NVSHMEM's `ibgda_device.cuh` (segment layouts,
-dbrec/doorbell sequence) so differences are attributable to what a library
-adds.
-
-Scope: RDMA WRITE only (plus ≤12 B inline), IB LID routing only (the RoCE
-address path is a stub), no error recovery. `--submitters N` adds the
-multi-submitter reserve/publish/doorbell-lock protocol.
-
-**Ordering matrix.** Two compile-time knobs, one binary per cell
-(`mgda_bench_o<D>p<P>`; table in `mgda_device.cuh`):
-
-| `MGDA_DB_ORDER` | dbrec + doorbell stores |
-|---|---|
-| 0 | plain stores (unsafe, hazard demonstration) |
-| 1 | `__threadfence_system()` before each store |
-| 2 | `st.release.sys` for both |
-| 3 | `__threadfence()` + plain store (NVSHMEM default build) |
-| 4 | `st.release.gpu` (NVSHMEM GPUMEM_ONLY build, DeepEP) |
-| 5 | `fence.release.gpu` + `st.mmio.relaxed.sys` (DOCA GPUNetIO / GDAKI) |
-| 7 | `fence.acq_rel.gpu` + plain stores |
-| 8 | `__threadfence_system()` + `st.mmio.relaxed.sys` |
-
-| `MGDA_POLL_ORDER` | CQE read |
-|---|---|
-| 0 | plain volatile load |
-| 1 | `ld.acquire.sys` |
-| 2 | `ld.relaxed.gpu` + `fence.acquire.gpu` (DOCA GPUNetIO) |
-| 3 | volatile load + `fence.acq_rel.cta` (NVSHMEM) |
-
-The paper's mini-gda floor is **o5p2d**: `o5p2` plus `-DMGDA_DBREC_PLAIN`
-(plain doorbell-record store). No build writes the CQ consumer record unless
-`-DMGDA_CQ_DBREC_STORE` is set. `o0p0` is an unsafe diagnostic.
-
-**Build.**
-
-```bash
-module load lib/cuda/13.0 comp/gcc/12.3.0 lib/openmpi/5.0.10-cuda-13.0   # P-IB
-cd Experiments
-make NVSHMEM_SRC=/path/to/nvshmem_src ARCH=sm_90a MPI_HOME=$MPI matrix   # mgda_bench_o*p*
-make mgda_bench_o5p2d                                                     # paper floor
-make mproxy_bench                                                        # MPROXY_GDR=0 drops GDRCopy
-```
-
-`make vendor` copies `mlx5_ifc.h` and `mlx5_prm.h` out of the NVSHMEM source
-tree (nothing is linked). Prerequisites: DEVX-capable rdma-core, GPU memory
-registration through dma-buf, and permission to map the UAR into the GPU
-(`PeerMappingOverride=1` or root, see `PLATFORMS.md`).
-
-**Usage.**
-
-```bash
-srun --mpi=pmix -N2 --ntasks-per-node=1 ./mgda_bench_o5p2d \
-     --dev mlx5_0 --uar bf --mode lat --bytes 8 --inline on --iters 20000
-```
-
-| Flag | Values | Meaning |
-|---|---|---|
-| `--mode` | `lat` / `issue` / `msgrate` / `seam` | put+CQE latency / WQE+doorbell only / rate / kernel-cost seam |
-| `--uar` | `bf` / `nc` | write-combining vs non-cached UAR |
-| `--sq-loc` | `gpu` / `host` | placement of SQ, CQ and dbrecs |
-| `--bytes`, `--iters`, `--posts` | int | payload, latency iterations, posts per QP |
-| `--batch` | ≥1 | WQEs per doorbell |
-| `--qps` | 1..64 | QPs (one CTA each in msgrate) |
-| `--inline` | `on` / `off` | inline payload (≤12 B) |
-| `--stages` | `on` / `off` | per-stage timestamps (WQE / doorbell / CQE) |
-| `--transport`, `--dcts` | `rc` / `dc`, K | DC: DCIs on the initiator, K DCTs on the target |
-| `--submitters` | 1..1024 | threads per CTA sharing one QP |
-| `--rr` | `on` / `off` | one thread round-robins over `--qps` QPs |
-
-Output is CSV on stdout; `sm_mhz` is the SM clock the timed region ran at.
-A hung QP is recovered by killing the job; check `ibv_devinfo` and the
-`req_cqe_error` counter afterwards. Never run `o0p0` next to other jobs on the
-same HCA.
+validation campaign). Shared kernel-cost headers are in `../lib/`.
 
 ## mini-proxy
 
@@ -178,8 +98,6 @@ nvcc -O3 -std=c++17 -arch=sm_90 -ccbin g++ --expt-relaxed-constexpr \
 | `ladder_smid_probe`, `gpu_burn_pib` | `nvcc -O3 -arch=sm_90 <file>.cu -o <name>` |
 | `hostknee_bench`, `hostknee_a2a`, `uar_map_test` | the build line in each file's header comment |
 
-`make` without a target also builds three legacy mini-gda variants
-(`mgda_bench_f0`/`f1`/`f2`); the paper uses the `matrix` binaries.
 
 ## Loaded-probe protocol (`latload`)
 
