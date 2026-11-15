@@ -1,8 +1,0 @@
-== h3 pair=kolyoz41,kolyoz59 reps=1 legs=h3pilot -> results/validation/pib/20260915T203000Z-pibB/H3-load
-===== REP 1/1 23:02:22 =====
-== c80 r1 h3pilot mproxy T4_R32_B16_bg31_other_p200000 latload b=8 bg=64 23:02:22
-== c81 r1 h3pilot mproxy T4_R32_B16_bg31_other_p400000 latload b=8 bg=64 23:02:29
-== c82 r1 h3pilot mproxy T4_R32_B16_bg31_other_p600000 latload b=8 bg=64 23:02:37
-== c83 r1 h3pilot mproxy T4_R32_B16_bg31_other_p800000 latload b=8 bg=64 23:02:44
-===== h3 done 23:02:52 -> results/validation/pib/20260915T203000Z-pibB/H3-load
--- cells: 83 total, 0 invalid/empty

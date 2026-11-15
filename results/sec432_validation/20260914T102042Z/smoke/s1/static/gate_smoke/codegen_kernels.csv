@@ -1,8 +1,0 @@
-binary,md5,kernel,nlive,work,present,regs,stack,lmem,smem,instructions,loops,work_loops,comm_loops,mixed_loops,fma,calls,calls_in_work_loops,mmio,strong,atomics,bar,timer_reads,spill_ops,spill_in_work_loops,spill_in_mixed_loops,spill_in_comm_loops,spill_straight_near_comm,spill_straight,spill_other_loops
-seam2_mgda_inst_O3,306578cd03b1,k_pc<8>,8,-1,-1,48,104,0,0,744,8,5,0,1,152,1,0,1,7,0,0,0,16,0,1,0,0,15,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<8,0,0>",8,0,0,31,0,0,0,416,7,6,0,0,144,1,0,0,4,1,2,0,0,0,0,0,0,0,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<8,0,1>",8,0,1,32,0,0,0,716,8,5,0,1,144,1,0,1,9,3,2,2,0,0,0,0,0,0,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<16,0,0>",16,0,0,28,0,0,0,628,7,6,0,0,288,1,0,0,4,1,2,0,0,0,0,0,0,0,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<16,0,1>",16,0,1,40,0,0,0,908,8,5,0,1,288,1,0,1,9,3,2,2,0,0,0,0,0,0,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<16,1,0>",16,1,0,32,0,0,0,660,8,7,0,0,177,2,0,0,4,1,2,0,0,0,0,0,0,0,0
-seam2_mgda_inst_O3,306578cd03b1,"k_seam2<16,1,1>",16,1,1,48,0,0,0,920,9,6,0,1,177,2,1,1,9,3,2,2,0,0,0,0,0,0,0

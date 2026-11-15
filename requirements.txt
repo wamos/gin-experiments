@@ -1,6 +1,0 @@
-# Figure and analysis scripts (tested with Python 3.14).
-# The figure scripts also need pdflatex with the libertine and mathastext
-# packages, and dvipng for the PNG copies.
-matplotlib>=3.11
-numpy>=2.5
-pandas>=3.0

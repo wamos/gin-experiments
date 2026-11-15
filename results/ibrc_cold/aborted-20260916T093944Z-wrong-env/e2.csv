@@ -1,6 +1,0 @@
-mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,bg_win_mmps,bg_peer_win_mmps,producers_per_queue,queues,queue_slots,rep,pair,stack,cfg,leg,cell
-msgrate,kolyoz59,ibrc,8,16,256,1000,4096000,2127.6597,1.9251,0.0154,0,0,0,1979.6,0,0,0,0,0,0.0,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz58-kolyoz59,ibrc,numa0_c16,ibrc,1
-put_lat,kolyoz59,ibrc,8,1,1,2000,2000,14.1419,0.1414,0.0011,6880,9376,0,1979.9,6816,6848,6944,15392,18080,7013.1,6880,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz58-kolyoz59,ibrc,numa0,ibrc,2
-msgrate,kolyoz59,ibrc,64,16,256,1000,4096000,2129.3613,1.9236,0.1231,0,0,0,1979.6,0,0,0,0,0,0.0,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz58-kolyoz59,ibrc,numa0_c16,ibrc,3
-put_lat,kolyoz59,ibrc,64,1,1,2000,2000,13.8028,0.1449,0.0093,6688,9024,0,1979.9,6624,6656,7072,13568,14784,6843.1,6816,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz58-kolyoz59,ibrc,numa0,ibrc,4
-msgrate,kolyoz59,ibrc,512,16,256,1000,4096000,2119.5110,1.9325,0.9895,0,0,0,1979.7,0,0,0,0,0,0.0,0,0,0.0000,0.0000,0.0000,0,0,0,1,kolyoz58-kolyoz59,ibrc,numa0_c16,ibrc,5

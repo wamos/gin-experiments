@@ -1,5 +1,0 @@
-[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
-[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
-[mgda] RTT host=kolyoz58 rank=1 flag=2200 expect=2200 err=0 resp_delay_ns=0
-[mgda] RTT host=kolyoz59 rank=0 flag=2200 expect=2200 err=0 resp_delay_ns=0
-[mgda] sm_mhz=1980.0

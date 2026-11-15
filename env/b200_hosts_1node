@@ -1,5 +1,0 @@
-# Single-node hostfile. Axis B9 compares NVLink P2P against a forced NIC path
-# for the SAME logical operation, which requires both PEs on one machine and on
-# different GPUs -- every other axis uses the two-host b200_hosts with
-# --map-by node precisely to prevent that.
-198.51.100.1 slots=8

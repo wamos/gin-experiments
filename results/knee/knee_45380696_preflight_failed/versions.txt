@@ -1,7 +1,0 @@
-== Thu Sep  3 15:56:47 UTC 2026 STAMP=knee_45380696 JOB=45380696 NODES=as07r3b[01,06-07,09-16],as07r4b[02,05-06,12,14-16],as07r5b[17-21,23,25-32]
-== npes=128 sched=full iters=2000 A_KS=[40 48 56 64 72 80 88 96 112 127] LAT_KS=[40 56 64 72 80 88 96 112 127] KS32=[64 96 112 127] FEW_KS=[64 96 127] num_dct=2
-== bin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b nvenv=env/nvshmem345_mn5.sh
-NVIDIA H100, 595.71.05
-	fw_ver:				28.39.2048
-	board_id:			MT_0000000891
--rwxr-xr-x 1 user group 4314064 Sep  3 16:39 /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5b

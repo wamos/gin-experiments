@@ -1,2 +1,0 @@
-mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,rep,stack,cfg
-gin_msgrate,kolyoz59,gin_gdaki,8,256,8,2000,4096000,17.9336,228.3985,1.8272,0,0,0,1979.8,0,0,0,0,0,0.0,0,0,0.0000,1,gdaki,dbagg_ctx256_t8_PAIR5960

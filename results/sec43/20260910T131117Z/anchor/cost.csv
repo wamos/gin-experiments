@@ -1,7 +1,0 @@
-pair,stack,row,metric,rep,p50_us,p10_us,p90_us
-kolyoz41-kolyoz59,o5p2,"mini-gda, DOCA idiom (o5p2), inline",issue,1,1.0560,1.0240,1.0560
-kolyoz41-kolyoz59,o5p2,"mini-gda, DOCA idiom (o5p2), inline",put_completion,1,6.5600,6.3680,6.7200
-kolyoz41-kolyoz59,o5p2,"mini-gda, DOCA idiom (o5p2), inline",rtt,1,8.1280,7.9680,8.1920
-kolyoz41-kolyoz59,o2p1,"mini-gda, v2 anchor (o2p1), inline",issue,1,1.6640,1.6640,1.6960
-kolyoz41-kolyoz59,o2p1,"mini-gda, v2 anchor (o2p1), inline",put_completion,1,8.2560,8.0640,8.4160
-kolyoz41-kolyoz59,o2p1,"mini-gda, v2 anchor (o2p1), inline",rtt,1,9.4080,9.3440,9.4720

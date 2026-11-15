@@ -1,7 +1,0 @@
-nvcc: Cuda compilation tools, release 13.0, V13.0.88
-deepep: v1.2.1-36-gdd758ca dd758caf451848bd150e1046af3d0a73e5fff38d
-nvidia_nccl_cu13-2.30.7.dist-info
-nvidia_nvshmem_cu13-3.4.5.dist-info
-torch-2.13.0+cu130.dist-info
-flags: -std=c++20 --diag-suppress=39,161,174,177,186,940,3012 --ptxas-options=--register-usage-level=10  -I /home/user/Code/deepep-venv/lib/python3.12/site-packages/nvidia/nccl/include --gpu-architecture=sm_90a  --compiler-options=-fPIC,-O3,-fconcepts,-Wno-deprecated-declarations,-Wno-abi  -O3 --expt-relaxed-constexpr --expt-extended-lambda -I<include> -cubin
-host: kolyoz41 nproc=128 P=8

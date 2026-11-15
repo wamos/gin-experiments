@@ -1,5 +1,0 @@
-CONTROL semantics=back_to_back_globaltimer_reads_lower_bound samples=10000 warmup=1000 blocks=1 threads=1 raw_csv=/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/results/gb200/20260913-timer/r02/samples.csv
-DEVICE logical=0 name="NVIDIA GB200" pci_bus_id=0008:01:00.0 cc=10.0 uuid=9eb90b781c47f099113e580103c423b4 driver_version=13000 runtime_version=13000
-CALIBRATION method=clock64_over_globaltimer_measured_loop cycles=320437 elapsed_ns=155360 effective_sm_mhz=2062.545057
-DELTA_NS quantile=nearest_rank samples=10000 zeros=9699 backwards=0 min=0 p10=0 p50=0 p90=0 p99=32 p999=32 max=32 mean=0.963200
-COMPLETE samples_written=10000

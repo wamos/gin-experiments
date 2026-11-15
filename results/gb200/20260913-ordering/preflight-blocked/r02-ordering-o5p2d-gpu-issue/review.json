@@ -1,9 +1,0 @@
-{
-  "time_ns": 1789341482552543488,
-  "original_path": "r02-ordering-o5p2d-gpu-issue",
-  "preserved_path": "preflight-blocked/r02-ordering-o5p2d-gpu-issue",
-  "before_sha256": "4cecc9ad7ba810ca0fc9232ca18c4e000d77baac0ba8491dfa2c595d54d0ba6d",
-  "runner_sha256": "74933e6b8dc1141cf139418e72791265553d65015218955c993d3ebfb4808709",
-  "finding": "Only before.json exists. run_cell checks occupancy before command creation and process launch. No benchmark was launched for this attempt. Peer GPU0 became occupied by another user. Original preflight evidence preserved verbatim; this cell may be launched after devices become free.",
-  "other_processes_modified": false
-}

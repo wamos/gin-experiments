@@ -1,7 +1,0 @@
-conn,qps,post_list,bytes,rep,mmps,gbps,client,server
-RC,64,16,8,1,15.268676,0.98,kolyoz23,kolyoz58
-RC,64,16,8,2,13.815773,0.88,kolyoz23,kolyoz58
-RC,128,16,8,1,18.579192,1.19,kolyoz23,kolyoz58
-RC,128,16,8,2,18.044639,1.15,kolyoz23,kolyoz58
-RC,256,16,8,1,22.319175,1.43,kolyoz23,kolyoz58
-RC,256,16,8,2,23.463749,1.50,kolyoz23,kolyoz58

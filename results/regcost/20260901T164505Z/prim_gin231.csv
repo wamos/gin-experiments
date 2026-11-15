@@ -1,7 +1,0 @@
-prim,impl,build,host,primitive,regs,lmem_bytes,smem_bytes,blocks_theor_256
-prim,gin,gin231,kolyoz41,base,10,0,0,8
-prim,gin,gin231,kolyoz41,put,53,72,0,4
-prim,gin,gin231,kolyoz41,put_signal,40,72,0,6
-prim,gin,gin231,kolyoz41,signal_wait,14,0,0,8
-prim,gin,gin231,kolyoz41,flush,30,0,0,8
-prim,gin,gin231,kolyoz41,put_counter,56,72,0,4

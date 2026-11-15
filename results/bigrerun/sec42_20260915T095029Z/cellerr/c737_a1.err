@@ -1,4 +1,0 @@
-[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
-[boost] BENCH_BOOST_MS=20000 argv_ms=200 effective_ms=20000
-[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=0 allow_oversub=0
-[bench] VALIDATE mode=msgrate payload bytes checked=2097152 mismatched=0

@@ -1,2 +1,0 @@
-seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
-TOTAL: 7 kernels, 7 gate rows, 0 FAIL

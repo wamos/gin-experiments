@@ -1,6 +1,0 @@
-[fabriclib r0] START mode=putc pid=1274622
-[fabriclib r0] TOPO gpu=0 numa=0 dev=mlx5_0 link_gbps=200 cpus=0..15 n=16 worker_cpu=0 uvm_cpu=1 main_cpu=2 bg_cpu=3
-[fabriclib r0] AFFINITY main_cpu=2 (requested 2) ndom=1
-[fabriclib r0] CUDA buf=0x147fcc000000 size=67108864
-[fabriclib r0] MR registered; exchanging descriptor
-slurmstepd: error: *** STEP 1553727.77 ON kolyoz41 CANCELLED AT 2026-09-10T16:41:35 ***

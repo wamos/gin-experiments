@@ -1,6 +1,0 @@
-[mproxy] FAIL mini_proxy/mproxy_host.cpp:178: c.threads >= 1 && c.rings >= c.threads && c.chain >= 1 && c.chain <= 64 (errno=0 Success)
-[mproxy] FAIL mini_proxy/mproxy_host.cpp:178: c.threads >= 1 && c.rings >= c.threads && c.chain >= 1 && c.chain <= 64 (errno=0 Success)
-srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
-slurmstepd: error: *** STEP 1554337.9156 ON kolyoz58 CANCELLED AT 2026-09-11T16:37:12 ***
-srun: error: kolyoz58: task 1: Exited with exit code 1
-srun: error: kolyoz59: task 0: Exited with exit code 1

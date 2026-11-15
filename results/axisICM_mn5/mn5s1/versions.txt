@@ -1,6 +1,0 @@
-== Thu Aug  6 15:13:40 UTC 2026 STAMP=mn5s1 NODES=as02r3b[27-28] JOB=44358975
-NVIDIA H100, 595.71.05
-Cuda compilation tools, release 12.6, V12.6.77
-	fw_ver:				28.39.2048
-	board_id:			MT_0000000891
-NVSHMEM: 

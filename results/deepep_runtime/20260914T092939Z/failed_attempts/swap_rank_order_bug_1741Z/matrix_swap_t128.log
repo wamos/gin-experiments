@@ -1,3 +1,0 @@
-matrix start 2026-09-14T17:41:12Z nodes kolyoz59,kolyoz58 tokens '128' repeats 1..5 cells 'A:nvl I:nvl A:rdma I:rdma' imodes B,C,D8,D32,DE8,CD8,F
-   17:59:57 I_nvl_t128 r1 rc=143 0/8 valid, 1123 s
-   !! I nvl t128 r1 failed

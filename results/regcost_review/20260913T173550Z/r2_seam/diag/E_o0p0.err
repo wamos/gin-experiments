@@ -1,9 +1,0 @@
-[mgda] host=kolyoz58 rank=1 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
-[mgda] host=kolyoz59 rank=0 gpu=0000:42:00.0 nic=mlx5_0 0000:3f:00.0 common=/sys/devices/pci0000:3c/0000:3c:01.0/0000:3d:00.0
-srun: forcing job termination
-srun: got SIGCONT
-srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
-slurmstepd: error: *** STEP 1559536.89 ON kolyoz58 CANCELLED AT 2026-09-13T21:11:29 ***
-slurmstepd: error:  mpi/pmix_v3: _errhandler: kolyoz59 [1]: pmixp_client_v2.c:211: Error handler invoked: status = -25, source = [slurm.pmix.1559536.89:0]
-srun: error: kolyoz59: task 0: Killed
-srun: error: kolyoz58: task 1: Killed

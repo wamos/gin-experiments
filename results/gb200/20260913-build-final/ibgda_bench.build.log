@@ -1,7 +1,0 @@
-/home/user/dissecting_gin_dev/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench.cu(1018): warning #177-D: variable "AQ_MAXN" was declared but never referenced
-      const int AQ_MAXN = 131072;
-                ^
-
-Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-
-/tmp/gb200-libraries-final/ibgda_bench: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (GNU/Linux), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=31721021ab2588b00bbb254a47e40c4e35bb022a, for GNU/Linux 3.7.0, not stripped

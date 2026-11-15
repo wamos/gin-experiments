@@ -1,4 +1,0 @@
-kind,host,mode,words,iters,bg_ctas,quiet_every,stale,seen,ms
-hazard,fal-b200-b,acquire,512,20000,0,1,0,10240000,1235.3889
-hazard,fal-b200-b,relaxed,512,20000,0,1,0,10240000,1226.4659
-hazard,fal-b200-b,signal_wait,512,20000,0,1,0,10240000,734.8959

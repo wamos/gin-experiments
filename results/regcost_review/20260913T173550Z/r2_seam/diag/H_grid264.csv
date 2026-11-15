@@ -1,3 +1,0 @@
-seamcfg,impl=minigda,build=o5p2d,host=kolyoz59,sms=132,grid=264,tpb=256,iters=3,warmup=3,work_rounds=20000,pre_rounds=8,notes=qp_per_cta;signaled_every_wqe;uar=bf;sqloc=gpu;nic=mlx5_0;gpu=0000:42:00.0
-seam,impl,build,host,nlive,tpb,grid,regs,lmem_bytes,blocks_theor,peak_blocks,bytes,nev,stagger,variant,iters,ms_per_launch,ms_med,post_ns_p50,post_ns_p90,post_ns_max,spins_p50,spins_max,work_hash,valid,launchable
-seam,minigda,o5p2d,kolyoz59,8,256,264,40,0,6,2,8,4,0,active,3,0.3907;0.3806;0.3809,0.3809,21632,54432,79008,0,0,76e21cb57350b3df,1,1

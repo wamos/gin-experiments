@@ -1,1 +1,0 @@
-### NVSHMEM_DUMMY=1 | /home/user/Code/Dissecting-IBGDA/Experiments/occ_bench_345 --n 16777216 --iters 20 | timeout=900s

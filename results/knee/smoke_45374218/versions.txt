@@ -1,7 +1,0 @@
-== Thu Sep  3 13:58:08 UTC 2026 STAMP=smoke_45374218 JOB=45374218 NODES=as02r1b[01,04]
-== npes=8 reps=1 arms=[base hostmem dc depth] lat_arms=[hostmem dc] A_KS=[7] LAT_KS=[7] depth_ks=[2 7] depths=[512 2048]
-== bin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5 nvenv=env/nvshmem345_mn5.sh
-NVIDIA H100, 595.71.05
-	fw_ver:				28.39.2048
-	board_id:			MT_0000000891
--rwxr-xr-x 1 user group 4281040 Aug  6 17:10 /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5

@@ -1,8 +1,0 @@
-0 as01r3b01
-1 as01r3b02
-2 as01r3b03
-3 as01r3b04
-4 as01r3b10
-5 as01r3b11
-6 as01r3b12
-7 as01r3b13

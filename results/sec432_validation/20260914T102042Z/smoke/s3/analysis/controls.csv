@@ -1,5 +1,0 @@
-tag,sub,impl,flavor,opt,caller,bytes,nev0_controls,nev0_max_abs_dev,bound,dormant_pass_spread_max
-smoke,,gin,inst,O3,c8,8,3,0.0003,0.0020,
-smoke,,mproxy,inst,O3,c8,8,4,0.0000,0.0020,
-smoke,,nvshmem,inst,O3,c8,8,3,0.0001,0.0020,
-smoke,,nvshmem,lean,O3,c8,8,3,0.0013,0.0020,

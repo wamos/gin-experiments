@@ -1,2 +1,0 @@
-seam2_mgda_inst_O3 md5 306578cd03b1: 7 kernels parsed, 7 expected, 6 FAIL
-TOTAL: 7 kernels, 10 gate rows, 6 FAIL

@@ -1,3 +1,0 @@
-seam2_mgda_lean_O3 md5 a64be12bbaf3: 7 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
-seam2_372r_lean_O3 md5 4b796350d261: 91 kernels parsed, 7 expected, 0 FAIL, 0 PASS-DIFF
-TOTAL: 14 kernels, 14 gate rows, 0 FAIL

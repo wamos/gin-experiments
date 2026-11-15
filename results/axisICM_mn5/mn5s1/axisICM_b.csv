@@ -1,6 +1,0 @@
-mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,pe,sm_mhz,min_ns,p10_ns,p90_ns,p999_ns,max_ns,mean_ns,p50_first_ns,bg_ctas,bg_mmps,tag,rc_per_pe,map_by,handler,validate_bad,rcode
-msgrate,as02r3b27,default,8,16,256,4000,16384000,63.7410,257.0402,2.0563,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000,b_cpu_16,16,warp,CPU_with_gdrcopy,0,0
-msgrate,as02r3b27,default,8,16,256,4000,16384000,64.0980,255.6087,2.0449,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000,b_cpu_32,32,warp,CPU_with_gdrcopy,0,0
-msgrate,as02r3b27,default,8,16,256,4000,16384000,63.9989,256.0045,2.0480,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000,b_cpu_64,64,warp,CPU_with_gdrcopy,0,0
-msgrate,as02r3b27,default,8,16,256,4000,16384000,66.1855,247.5465,1.9804,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000,b_cpu_128,128,warp,CPU_with_gdrcopy,0,0
-msgrate,as02r3b27,default,8,16,256,4000,16384000,66.3069,247.0933,1.9767,0,0,0,1980.0,0,0,0,0,0,0.0,0,0,0.0000,b_cpu_256,256,warp,CPU_with_gdrcopy,0,0

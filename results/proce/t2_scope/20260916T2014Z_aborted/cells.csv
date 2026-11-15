@@ -1,8 +1,0 @@
-cellno,rep,cell,version,rc,attempt,rc_exit,rows,valid,reason,start_utc,secs
-1,1,v372_rc4_internal_lat,372,4,1,0,1,1,ok,2026-09-16T20:11:31Z,9
-2,1,v372_rc4_put_lat,372,4,1,0,1,1,ok,2026-09-16T20:11:40Z,10
-3,1,v372_rc2_internal_lat,372,2,1,0,1,1,ok,2026-09-16T20:11:50Z,10
-4,1,v372_rc2_rtt,372,2,1,0,1,1,ok,2026-09-16T20:12:00Z,10
-5,1,v372_rc2_internal_uvlat,372,2,1,0,1,0,engagement,2026-09-16T20:12:10Z,9
-6,1,v372_rc8_internal_uvlat,372,8,1,0,1,0,engagement,2026-09-16T20:12:20Z,10
-7,1,v372_rc2_put_lat,372,2,1,0,1,1,ok,2026-09-16T20:12:30Z,9

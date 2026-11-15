@@ -1,4 +1,0 @@
-unknown arg --threads
-unknown arg --threads
-srun: error: kolyoz59: task 0: Exited with exit code 2
-srun: error: kolyoz58: task 1: Exited with exit code 2

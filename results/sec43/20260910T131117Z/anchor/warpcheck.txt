@@ -1,8 +1,0 @@
-warpcheck -- 32 / issue vs E9's measured one-warp rate
-
-E9 reference (msgrate_packed, 1 CTA, 32 QPs, 8 B, kolyoz41->58):
-    batch 1  : 10.69 M msg/s
-    batch 16 : 30.00 M msg/s
-
-kolyoz41-kolyoz59 o5p2: issue p50 1.06 us -> 32/issue = 30.3 M msg/s; vs batch-16 30.00 M (+1%)
-kolyoz41-kolyoz59 o2p1: issue p50 1.66 us -> 32/issue = 19.2 M msg/s; vs batch-16 30.00 M (-36%)

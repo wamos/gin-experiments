@@ -1,1 +1,0 @@
-tag,qps,bidir,client,server,bytes,iters,bw_avg_gbps,mpps,rc,c_xmit_bytes,c_rcv_bytes,c_xmit_pkts,c_rcv_pkts,c_xmit_wait,c_rx_write_req,s_xmit_bytes,s_rcv_bytes,s_xmit_pkts,s_rcv_pkts,s_xmit_wait,s_rx_write_req,err_delta

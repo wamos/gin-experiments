@@ -1,3 +1,0 @@
-[uvlat] QPUSE rcs=16 ready_head_sum=1015 min=62 max=65 iters=1000
-[uvlat] QPUSE rcs=16 ready_head_sum=6021 min=375 max=378 iters=5000
-internal_uvlat,fal-b200-b,ibgda,8,1,1,5000,5000,86.1900,0.0580,0.0005,17088,20416,0,1965.0,13888,15008,19136,20928,21248,17164.5,17984,0,0.0000,0.0000,0.0000,0,16,0

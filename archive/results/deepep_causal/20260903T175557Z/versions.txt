@@ -1,7 +1,0 @@
-stamp 20260903T175557Z nodes kolyoz41,kolyoz58 jobid 1542587
-deepep v1.2.1-36-gdd758ca dd758caf451848bd150e1046af3d0a73e5fff38d
-_C.so 85347aa11011f6115cb93217a0fcf2c1  /home/user/Code/DeepEP/deep_ep/_C.cpython-312-x86_64-linux-gnu.so
-nvidia_nccl_cu13-2.30.7.dist-info
-nvidia_nvshmem_cu13-3.4.5.dist-info
-torch-2.13.0+cu130.dist-info
-nvidia driver 580.95.05

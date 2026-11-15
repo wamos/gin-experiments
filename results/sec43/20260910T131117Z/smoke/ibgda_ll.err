@@ -1,7 +1,0 @@
-[bench] GEOM producers_per_queue=0 queues=16 queue_slots=0 probe_queue=-1 bg_map=rr-per-op bg_both=1 allow_oversub=0
-[bench] BGREADY ctas=4 settle_ms=50 t_ready_ms=1.009
-[bench] BGREADY ctas=4 settle_ms=50 t_ready_ms=0.844
-[bench] WIN pe=0 bg_win_mmps=105.3170 posts_win=1320960 win_ms=12.543 bg_mmps=105.7402 posts_total=6793216 bg_ms=64.244 pace_ns=0
-[bench] WIN pe=1 bg_win_mmps=111.3791 posts_win=1396736 win_ms=12.540 bg_mmps=109.3260 posts_total=7016448 bg_ms=64.179 pace_ns=0
-[bench] VALIDATE mode=latload payload bytes checked=8192 mismatched=0
-[bench] VALIDATE mode=latload payload bytes checked=8192 mismatched=0

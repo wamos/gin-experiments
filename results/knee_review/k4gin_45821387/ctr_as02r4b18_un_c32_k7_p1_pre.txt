@@ -1,1 +1,0 @@
-out_of_buffer=0 local_ack_timeout_err=12 packet_seq_err=0 req_cqe_error=3 duplicate_request=7797 rnr_nak_retry_err=0 port_xmit_data=726866608472686

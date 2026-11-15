@@ -1,5 +1,0 @@
-CONTROL semantics=back_to_back_globaltimer_reads_lower_bound samples=10000 warmup=1000 blocks=1 threads=1 raw_csv=/home/user/Code/Dissecting-IBGDA/Dissecting-IBGDA-Experiments/results/bigrerun/sec41_20260915T005320Z/timer/timer_kolyoz59_r2.csv
-DEVICE logical=0 name="NVIDIA H200" pci_bus_id=0000:42:00.0 cc=9.0 uuid=f9dad3ba6310bc7b5fedd075d5437882 driver_version=13000 runtime_version=13000
-CALIBRATION method=clock64_over_globaltimer_measured_loop cycles=360246 elapsed_ns=181952 effective_sm_mhz=1979.895797
-DELTA_NS quantile=nearest_rank samples=10000 zeros=9679 backwards=0 min=0 p10=0 p50=0 p90=0 p99=32 p999=32 max=32 mean=1.027200
-COMPLETE samples_written=10000

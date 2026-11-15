@@ -1,7 +1,0 @@
-mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,map_by,pattern
-msgrate,kolyoz41,ibgda,8,64,128,1000,8192000,52.0958,157.2486,1.2580,0,0,cta,A
-msgrate,kolyoz41,ibgda,8,4,1024,1000,4096000,26.4978,154.5789,1.2366,0,0,cta,B
-msgrate,kolyoz41,ibgda,8,64,128,1000,8192000,55.5864,147.3743,1.1790,0,0,sm,A
-msgrate,kolyoz41,ibgda,8,4,1024,1000,4096000,26.5721,154.1465,1.2332,0,0,sm,B
-msgrate,kolyoz41,ibgda,8,64,128,1000,8192000,54.3452,150.7401,1.2059,0,0,warp,A
-msgrate,kolyoz41,ibgda,8,4,1024,1000,4096000,29.2912,139.8371,1.1187,0,0,warp,B

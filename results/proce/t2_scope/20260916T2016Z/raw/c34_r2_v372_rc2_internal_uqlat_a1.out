@@ -1,3 +1,0 @@
-[uqlat] QPUSE rcs=2 ready_head_sum=1015 min=506 max=509 iters=1000
-[uqlat] QPUSE rcs=2 ready_head_sum=6021 min=3009 max=3012 iters=5000
-internal_uqlat,fal-b200-b,ibgda,8,1,1,5000,5000,89.1572,0.0561,0.0004,18208,20896,0,1965.0,14240,15168,19648,21184,21504,17758.3,17536,0,0.0000,0.0000,0.0000,0,2,0

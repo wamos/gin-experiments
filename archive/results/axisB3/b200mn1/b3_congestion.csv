@@ -1,4 +1,0 @@
-phase,n1_np_cnp_sent,n2_np_cnp_sent,n1_rp_cnp_handled,n2_rp_cnp_handled,n1_np_ecn_marked_roce_packets,n2_np_ecn_marked_roce_packets,n1_out_of_sequence,n2_out_of_sequence,n1_packet_seq_err,n2_packet_seq_err,n1_local_ack_timeout_err,n2_local_ack_timeout_err,n1_implied_nak_seq_err,n2_implied_nak_seq_err
-before,0,0,0,0,0,0,0,1026,68,27,0,192,640,0
-after_msgrate,0,0,0,0,0,0,0,1026,68,27,0,192,640,0
-after_bandwidth,0,0,0,0,0,0,0,1026,68,27,0,192,640,0

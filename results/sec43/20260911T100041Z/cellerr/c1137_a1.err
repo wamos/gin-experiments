@@ -1,5 +1,0 @@
-srun: forcing job termination
-srun: got SIGCONT
-srun: StepId=1554337.9793 aborted before step completely launched.
-srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
-srun: error: Timed out waiting for job step to complete

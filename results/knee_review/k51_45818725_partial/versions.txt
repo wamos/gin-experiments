@@ -1,7 +1,0 @@
-== Sun Sep 13 13:14:44 UTC 2026 STAMP=k51_45818725 JOB=45818725 NODES=as01r5b[18,28,31-32]
-== sched=[preflight sw one nic] reps=3 dcts=[1 2 4 8] bin=/home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5c nvenv=env/nvshmem345_mn5.sh
-23eefd5fe5b6a10c88cfdf8fbaa0ae12  /home/user/Code/Dissecting-IBGDA-Experiments/Experiments/ibgda_bench_mn5c
-NVSHMEM: 
-NVIDIA H100, 595.71.05
-	fw_ver:				28.39.2048
-	board_id:			MT_0000000891

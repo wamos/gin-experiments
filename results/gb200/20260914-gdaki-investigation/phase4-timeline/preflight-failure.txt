@@ -1,3 +1,0 @@
-No benchmark launched: SSH control-socket path exceeded the Unix-domain socket length limit.
-Observed error: unix_listener: path /tmp/dissecting-gin-gb200-gdaki-timeline/ssh-control/<40-character-host-hash>.<temporary-suffix> too long for Unix domain socket.
-The identical diagnostic artifacts were staged at /tmp/gb200-gdaki-timeline; results are in ../phase4-timeline-retry.

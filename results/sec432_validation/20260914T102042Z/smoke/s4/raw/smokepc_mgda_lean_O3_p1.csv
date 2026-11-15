@@ -1,5 +1,0 @@
-pc,impl,build,flavor,host,pass,nev,dep,rank,iters,ms_per_launch,ms_med,hash,loop_hash,hash_match,exp_msgs,nic0_xpk,nic0_rpk,utc
-pc,minigda,o5p2d-O3,lean,kolyoz59,1,4,1,0,3,3.3045;2.2094;2.2109,2.2109,2ef83e24063dea33,2ef83e24063dea33,1,6336,12674,12674,2026-09-14T11:00:13Z
-pc,minigda,o5p2d-O3,lean,kolyoz59,1,4,1,1,3,2.2286;2.2121;2.2089,2.2121,1e55a2ede8fb9dab,1e55a2ede8fb9dab,1,6336,12674,12674,2026-09-14T11:00:13Z
-pc,minigda,o5p2d-O3,lean,kolyoz59,1,4,0,0,3,2.4267;2.2043;2.2046,2.2046,2f9e689c8b766f2b,2f9e689c8b766f2b,1,6336,12674,12674,2026-09-14T11:00:13Z
-pc,minigda,o5p2d-O3,lean,kolyoz59,1,4,0,1,3,2.2304;2.2038;2.2041,2.2041,66d097abd5ecf01b,66d097abd5ecf01b,1,6336,12674,12674,2026-09-14T11:00:13Z

@@ -1,2 +1,0 @@
-mode,host,transport,bytes,ctas,threads,iters,msgs,ms,mmps,gbps,p50_ns,p99_ns,n_hcas,hcas
-msgrate,kolyoz41,ibgda,8,16,256,1000,4096000,102.0537,40.1357,0.3211,0,0,1,mlx5_0

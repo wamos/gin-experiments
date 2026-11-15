@@ -1,8 +1,0 @@
-# One slot per GPU. Was slots=4 during bring-up, when the suite only ever used
-# the GPU4-7 quad; axis B7c drives all 8 GPUs per node (np=16) and PRRTE
-# rejected it outright with "not enough slots" -- and because that failure is
-# written to the driver's raw log rather than stdout, the axis recorded zero
-# rows without stopping the sweep. slots is a cap, not a placement directive:
-# --map-by node still round-robins, so runs with fewer PEs are unaffected.
-198.51.100.1 slots=8
-198.51.100.2 slots=8
