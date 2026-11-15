@@ -1,0 +1,19 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+package(default_visibility = ["//visibility:public"])
+
+# Two-rank MPI subset over TCP, so pods need no MPI launcher.
+cc_library(
+    name = "tcpmpi",
+    srcs = ["tcpmpi.cc"],
+    hdrs = ["mpi.h"],
+    includes = ["."],
+)
+
+cc_test(
+    name = "tcpmpi_test",
+    srcs = ["tcpmpi_test.cc"],
+    tags = ["manual"],
+    deps = [":tcpmpi"],
+)

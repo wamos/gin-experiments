@@ -1,0 +1,16 @@
+"""mlx5 PRM headers from NVSHMEM, as mini-gda's `make vendor` used to copy them."""
+
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+package(default_visibility = ["//visibility:public"])
+
+# Included as "vendor/mlx5_ifc.h" and "vendor/mlx5_prm.h".
+cc_library(
+    name = "mlx5_prm",
+    hdrs = [
+        "src/modules/transport/common/mlx5_ifc.h",
+        "src/modules/transport/common/mlx5_prm.h",
+    ],
+    include_prefix = "vendor",
+    strip_include_prefix = "src/modules/transport/common",
+)

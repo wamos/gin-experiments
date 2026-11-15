@@ -1,0 +1,18 @@
+--- a/foreign_cc/private/cmake_script.bzl	2025-03-15 05:55:55.877416593 +0000
++++ b/foreign_cc/private/cmake_script.bzl	2025-03-15 05:57:06.265347954 +0000
+@@ -143,8 +143,14 @@
+         for key in params.cache
+     ])
+ 
++    # Update paths for EXT_BUILD_DEPS & EXT_BUILD_ROOT.
++    script = [
++        "##define_absolute_paths## $$EXT_BUILD_DEPS$$ $$EXT_BUILD_DEPS$$",
++        "##define_sandbox_paths## $$EXT_BUILD_DEPS$$ $$EXT_BUILD_ROOT$$",
++    ]
++
+     # Add definitions for all environment variables
+-    script = set_env_vars
++    script += set_env_vars
+ 
+     directory = "$$EXT_BUILD_ROOT$$/" + root
+ 

@@ -1,0 +1,86 @@
+"""rdma-core: libibverbs and libmlx5. Adapted from ticktock's third_party/rdma-core."""
+
+load("@rules_cc//cc:cc_import.bzl", "cc_import")
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_foreign_cc//foreign_cc:cmake.bzl", "cmake")
+
+package(default_visibility = ["//visibility:public"])
+
+filegroup(
+    name = "all_srcs",
+    srcs = glob(["**"]),
+)
+
+cmake(
+    name = "rdma_core",
+    cache_entries = {
+        "IN_PLACE": "1",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "0",
+        "CMAKE_BUILD_TYPE": "Release",
+        "ENABLE_VALGRIND": "0",
+        "NO_PYVERBS": "1",
+        "NO_MAN_PAGES": "1",
+        "ENABLE_IBDIAGS_COMPAT": "0",
+    },
+    copts = [
+        "-fno-sanitize=address",
+        "-fno-sanitize=thread",
+    ],
+    install = False,
+    lib_source = ":all_srcs",
+    out_shared_libs = [
+        "libibverbs.so",
+        "libmlx5.so",
+    ],
+    postfix_script = """
+    cp -L $BUILD_TMPDIR/lib/libibverbs.so $BUILD_TMPDIR/lib/libmlx5.so $INSTALLDIR/lib/
+    cp -Lr $BUILD_TMPDIR/include $INSTALLDIR/
+    """,
+    targets = [
+        "ibverbs",
+        "mlx5",
+    ],
+    deps = ["@libnl//:libnl_shared"],
+)
+
+filegroup(
+    name = "libibverbs_so",
+    srcs = [":rdma_core"],
+    output_group = "libibverbs.so",
+)
+
+filegroup(
+    name = "libmlx5_so",
+    srcs = [":rdma_core"],
+    output_group = "libmlx5.so",
+)
+
+# Link-time interfaces only: binaries load the host's rdma-core at run time,
+# so the userspace provider matches the host's kernel driver.
+cc_import(
+    name = "ibverbs_link",
+    interface_library = ":libibverbs_so",
+    system_provided = 1,
+)
+
+cc_import(
+    name = "mlx5_link",
+    interface_library = ":libmlx5_so",
+    system_provided = 1,
+)
+
+cc_library(
+    name = "headers",
+    hdrs = [":rdma_core"],
+    includes = ["rdma_core/include"],
+)
+
+# verbs.h, mlx5dv.h, -libverbs -lmlx5.
+cc_library(
+    name = "mlx5dv",
+    deps = [
+        ":headers",
+        ":ibverbs_link",
+        ":mlx5_link",
+    ],
+)

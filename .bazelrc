@@ -1,0 +1,9 @@
+common --enable_bzlmod
+
+build --cxxopt=-std=c++17
+# H200/H100 by default; sm_80 for A100, sm_100 for B200.
+build --@rules_cuda//cuda:archs=sm_90a
+build --@rules_cuda//cuda:copts=-std=c++17
+build --@rules_cuda//cuda:copts=--expt-relaxed-constexpr
+# Static CUDA runtime: images then need only the driver's libcuda from the host.
+build --@rules_cuda//cuda:runtime=@cuda//:cuda_runtime_static

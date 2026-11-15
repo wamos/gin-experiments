@@ -1,0 +1,117 @@
+"""gin-experiments: GPU-initiated networking experiments (mini-gda, mini-proxy)."""
+
+module(name = "gin_experiments")
+
+bazel_dep(name = "bazel_skylib", version = "1.9.0")
+bazel_dep(name = "platforms", version = "1.1.0")
+bazel_dep(name = "rules_cc", version = "0.2.27")
+bazel_dep(name = "rules_cuda", version = "0.3.0")
+bazel_dep(name = "rules_distroless", version = "0.9.4")
+bazel_dep(name = "rules_foreign_cc", version = "0.14.0")
+bazel_dep(name = "rules_oci", version = "2.3.0")
+bazel_dep(name = "rules_pkg", version = "1.2.0")
+
+# Same rules_cuda commit as ticktock, so CUDA rules match if code moves there.
+archive_override(
+    module_name = "rules_cuda",
+    sha256 = "056f44415230fb063a090a9d0607d4346167d7c68d6bff4709520b132a8a8fe4",
+    strip_prefix = "rules_cuda-345dd02d2b64b8a6c138800da3180c9278417ec2",
+    url = "https://github.com/bazel-contrib/rules_cuda/archive/345dd02d2b64b8a6c138800da3180c9278417ec2.tar.gz",
+)
+
+# Same patch as ticktock: lets CMake deps find each other's pkg-config files.
+single_version_override(
+    module_name = "rules_foreign_cc",
+    patch_strip = 1,
+    patches = ["//third_party/rules_foreign_cc:cmake_script.bzl.patch"],
+    version = "0.14.0",
+)
+
+# Same backport as ticktock (mergedusr support in apt.install).
+single_version_override(
+    module_name = "rules_distroless",
+    patch_strip = 1,
+    patches = ["//third_party/rules_distroless:mergedusr.patch"],
+    version = "0.9.4",
+)
+
+##### CUDA: NVIDIA's public redist, so the build needs no private bucket. #####
+cuda = use_extension("@rules_cuda//cuda:extensions.bzl", "toolchain")
+cuda.redist_json(
+    name = "cuda_12_8_1",
+    platforms = ["linux-x86_64"],
+    version = "12.8.1",
+)
+cuda.toolkit(name = "cuda")
+use_repo(cuda, "cuda")
+
+##### Native dependencies. #####
+http_archive = use_repo_rule("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
+
+http_archive(
+    name = "libnl",
+    build_file = "//third_party/libnl:libnl.BUILD.bazel",
+    sha256 = "2a56e1edefa3e68a7c00879496736fdbf62fc94ed3232c0baba127ecfa76874d",
+    strip_prefix = "libnl-3.11.0",
+    url = "https://github.com/thom311/libnl/releases/download/libnl3_11_0/libnl-3.11.0.tar.gz",
+)
+
+# Same rdma-core release as ticktock.
+http_archive(
+    name = "rdma_core",
+    build_file = "//third_party/rdma-core:rdma-core.BUILD.bazel",
+    sha256 = "e5e389632e84760edc3ff68fe8fa83ec07605585198c7ddce7a70cf8caae675b",
+    strip_prefix = "rdma-core-53.1",
+    url = "https://github.com/linux-rdma/rdma-core/archive/refs/tags/v53.1.tar.gz",
+)
+
+# NVSHMEM 3.7.2, the release the paper ran; only its mlx5 PRM headers are used.
+http_archive(
+    name = "nvshmem",
+    build_file = "//third_party/nvshmem:nvshmem.BUILD.bazel",
+    sha256 = "214d46e94232729c8acd11d11ad2050ee86011e7757c40c680ca3ddc2f9e88d8",
+    strip_prefix = "nvshmem-3.7.2-0",
+    url = "https://github.com/NVIDIA/nvshmem/archive/refs/tags/v3.7.2-0.tar.gz",
+)
+
+# OpenMPI 5.0.11, built from source; mini-gda only uses it to swap QP info at startup.
+http_archive(
+    name = "openmpi",
+    build_file = "//third_party/openmpi:openmpi.BUILD.bazel",
+    sha256 = "e668a3c4acd50c41dc204c8a6dd98a611e0f26af89cf677577fa9be8a2698003",
+    strip_prefix = "openmpi-5.0.11",
+    url = "https://download.open-mpi.org/release/open-mpi/v5.0/openmpi-5.0.11.tar.bz2",
+)
+
+##### Container image: same pinned base and Debian snapshot as ticktock. #####
+oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
+oci.pull(
+    name = "debian_bookworm_slim",
+    digest = "sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3",
+    image = "index.docker.io/library/debian:bookworm-slim",
+    platforms = ["linux/amd64"],
+)
+use_repo(oci, "debian_bookworm_slim", "debian_bookworm_slim_linux_amd64")
+
+apt = use_extension("@rules_distroless//apt:extensions.bzl", "apt")
+apt.sources_list(
+    architectures = ["amd64"],
+    components = ["main"],
+    suites = ["bookworm"],
+    types = ["deb"],
+    uris = ["https://snapshot.debian.org/archive/debian/20260623T203631Z"],
+)
+
+# Userspace verbs for the image; the GPU driver's libcuda comes from the host.
+apt.install(
+    dependency_set = "bookworm",
+    mergedusr = True,
+    packages = [
+        "ibverbs-providers",
+        "libibverbs1",
+        "libnl-3-200",
+        "libnl-route-3-200",
+    ],
+    suites = ["bookworm"],
+)
+use_repo(apt, "bookworm")

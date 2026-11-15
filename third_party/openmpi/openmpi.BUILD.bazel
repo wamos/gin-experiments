@@ -1,0 +1,63 @@
+"""OpenMPI 5 with its bundled PMIx, PRRTE, hwloc and libevent; C only, no network offload libraries."""
+
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_foreign_cc//foreign_cc:configure.bzl", "configure_make")
+
+package(default_visibility = ["//visibility:public"])
+
+filegroup(
+    name = "all_srcs",
+    srcs = glob(["**"]),
+)
+
+# --disable-dlopen links every MCA component into the libraries, so the install
+# tree has no plugin directories and can be copied to another host as is.
+configure_make(
+    name = "openmpi",
+    configure_options = [
+        "--disable-dlopen",
+        "--disable-mpi-fortran",
+        "--disable-oshmem",
+        "--disable-io-romio",
+        "--with-hwloc=internal",
+        "--with-libevent=internal",
+        "--with-pmix=internal",
+        "--with-prrte=internal",
+        "--without-cuda",
+        "--without-ucx",
+        "--without-ofi",
+        "--without-psm2",
+        "--without-verbs",
+    ],
+    copts = [
+        "-fno-sanitize=address",
+        "-fno-sanitize=thread",
+    ],
+    lib_source = ":all_srcs",
+    out_binaries = [
+        "mpirun",
+        "prterun",
+        "prted",
+    ],
+    out_data_dirs = ["share"],
+    out_shared_libs = [
+        "libevent_core-2.1.so.7",
+        "libevent_pthreads-2.1.so.7",
+        "libhwloc.so.15",
+        "libmpi.so.40",
+        "libopen-pal.so.80",
+        "libpmix.so.2",
+        "libprrte.so.3",
+    ],
+)
+
+filegroup(
+    name = "install",
+    srcs = [":openmpi"],
+    output_group = "gen_dir",
+)
+
+cc_library(
+    name = "mpi",
+    deps = [":openmpi"],
+)

@@ -1,0 +1,13 @@
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+
+package(default_visibility = ["//visibility:public"])
+
+# Kernel-cost instrumentation shared by mini-gda, mini-proxy and regcost_bench.
+cuda_library(
+    name = "kernel_cost",
+    hdrs = [
+        "regseam.cuh",
+        "sec432/seamv2.cuh",
+    ],
+    includes = ["."],
+)

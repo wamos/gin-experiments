@@ -1,0 +1,33 @@
+load("@rules_oci//oci:defs.bzl", "oci_image", "oci_load")
+load("@rules_pkg//pkg:tar.bzl", "pkg_tar")
+
+pkg_tar(
+    name = "mgda_bin",
+    srcs = [
+        "//mini-gda:mgda",
+        "//mini-gda:mgda_bench_o5p2d",
+    ],
+    mode = "0755",
+    package_dir = "/opt/gin/bin",
+)
+
+oci_image(
+    name = "image",
+    base = "@debian_bookworm_slim",
+    env = {
+        "NVIDIA_DRIVER_CAPABILITIES": "compute,utility",
+        "PATH": "/opt/gin/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+    },
+    tars = [
+        "@bookworm//:flat",
+        ":mgda_bin",
+    ],
+    workdir = "/opt/gin",
+)
+
+# bazel build //mini-gda/image:load --output_groups=+tarball gives a tarball for `ctr images import`.
+oci_load(
+    name = "load",
+    image = ":image",
+    repo_tags = ["gin-experiments/mini-gda:dev"],
+)

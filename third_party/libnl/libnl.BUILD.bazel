@@ -1,0 +1,20 @@
+"""libnl, needed to configure rdma-core. Adapted from ticktock's third_party/libnl."""
+
+load("@rules_foreign_cc//foreign_cc:configure.bzl", "configure_make")
+
+filegroup(
+    name = "libnl_src",
+    srcs = glob(["**"]),
+)
+
+configure_make(
+    name = "libnl_shared",
+    configure_options = ["--disable-static"],
+    includes = ["libnl3"],
+    lib_source = ":libnl_src",
+    out_shared_libs = [
+        "libnl-3.so",
+        "libnl-route-3.so",
+    ],
+    visibility = ["//visibility:public"],
+)

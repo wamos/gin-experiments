@@ -1,0 +1,91 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+load(":defs.bzl", "mgda_bench", "mgda_ordering_cell")
+
+package(default_visibility = ["//visibility:public"])
+
+# PRM layouts (NVSHMEM headers), DEVX accessors and mlx5 constants, shared by core and reference.
+cc_library(
+    name = "mlx5_defs",
+    hdrs = ["mlx5_defs.h"],
+    includes = ["."],
+    deps = [
+        "@nvshmem//:mlx5_prm",
+        "@rdma_core//:mlx5dv",
+    ],
+)
+
+##### Core: one RC QP at the floor ordering. #####
+
+cc_library(
+    name = "mgda_devx",
+    srcs = ["mgda_devx.cpp"],
+    hdrs = ["mgda_devx.h"],
+    deps = [
+        ":mlx5_defs",
+        "@cuda//:cuda",
+    ],
+)
+
+cuda_library(
+    name = "mgda_main_lib",
+    srcs = ["mgda_main.cpp"],
+    hdrs = [
+        "mgda_kernels.cuh",
+        "mgda_qp.cuh",
+    ],
+    deps = [
+        ":mgda_devx",
+        ":mlx5_defs",
+        "@cuda//:cuda",
+        "@cuda//:cuda_runtime_static",
+        "//lib/tcpmpi",
+    ],
+    alwayslink = True,
+)
+
+cc_binary(
+    name = "mgda",
+    deps = [":mgda_main_lib"],
+)
+
+##### Reference: the paper's unchanged mini-gda (reference/). #####
+
+# The paper's floor: o5p2 with a plain doorbell-record store.
+mgda_bench(
+    name = "mgda_bench_o5p2d",
+    defines = mgda_ordering_cell(5, 2, ["MGDA_DBREC_PLAIN"]),
+)
+
+# Default ordering matrix: every doorbell ordering at poll 1, plus the library cells.
+MATRIX = [(d, 1) for d in [0, 1, 2, 3, 4, 5, 7, 8]] + [
+    (3, 3),
+    (4, 3),
+    (5, 2),
+    (4, 2),
+    (2, 0),
+    (0, 0),
+]
+
+[
+    mgda_bench(
+        name = "mgda_bench_o%dp%d" % (d, p),
+        defines = mgda_ordering_cell(d, p),
+    )
+    for d, p in MATRIX
+]
+
+# Legacy fence variants (MGDA_FENCE 0..2).
+[
+    mgda_bench(
+        name = "mgda_bench_f%d" % f,
+        defines = ["MGDA_FENCE=%d" % f],
+    )
+    for f in [0, 1, 2]
+]
+
+filegroup(
+    name = "matrix",
+    srcs = ["mgda_bench_o%dp%d" % (d, p) for d, p in MATRIX],
+)
