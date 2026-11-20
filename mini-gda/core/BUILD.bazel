@@ -1,0 +1,39 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+
+package(default_visibility = ["//visibility:public"])
+
+# The mini-gda core: one RC QP at the paper's floor ordering (o5p2d).
+
+cc_library(
+    name = "mgda_devx",
+    srcs = ["mgda_devx.cpp"],
+    hdrs = ["mgda_devx.h"],
+    deps = [
+        "//mini-gda:mlx5_defs",
+        "@cuda//:cuda",
+    ],
+)
+
+cuda_library(
+    name = "mgda_main_lib",
+    srcs = ["mgda_main.cpp"],
+    hdrs = [
+        "mgda_kernels.cuh",
+        "mgda_qp.cuh",
+    ],
+    deps = [
+        ":mgda_devx",
+        "//lib/tcpmpi",
+        "//mini-gda:mlx5_defs",
+        "@cuda//:cuda",
+        "@cuda//:cuda_runtime_static",
+    ],
+    alwayslink = True,
+)
+
+cc_binary(
+    name = "mgda",
+    deps = [":mgda_main_lib"],
+)

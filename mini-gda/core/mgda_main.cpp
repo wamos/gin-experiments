@@ -34,13 +34,14 @@ struct Cfg {
     std::string mode = "lat";     /* lat | issue */
     int bytes = 8, iters = 20000, warmup = 1000;
     bool inline_data = false;
+    bool stages = false;          /* --stages on: per-iteration stage CSV on stderr (lat only) */
 };
 
 void usage_and_exit(const char* bad)
 {
     fprintf(stderr, "unknown or bad arg %s\n"
                     "usage: mgda [--dev mlx5_N] [--port N] [--uar bf|nc] [--mode lat|issue]\n"
-                    "            [--bytes N] [--iters N] [--warmup N] [--inline on|off]\n", bad);
+                    "            [--bytes N] [--iters N] [--warmup N] [--inline on|off] [--stages on|off]\n", bad);
     exit(2);
 }
 
@@ -59,6 +60,7 @@ Cfg parse(int argc, char** argv)
         else if (a == "--iters")  c.iters = atoi(v.c_str());
         else if (a == "--warmup") c.warmup = atoi(v.c_str());
         else if (a == "--inline") c.inline_data = (v == "on");
+        else if (a == "--stages") c.stages = (v == "on");
         else usage_and_exit(a.c_str());
     }
     if (c.mode != "lat" && c.mode != "issue") usage_and_exit(c.mode.c_str());
@@ -125,13 +127,17 @@ int main(int argc, char** argv)
         CUDACHECK(cudaMalloc(&ds, sizeof(mgda_sample) * std::max(cfg.iters, cfg.warmup)));
         CUDACHECK(cudaMalloc(&derr, sizeof(int)));
         CUDACHECK(cudaMemset(derr, 0, sizeof(int)));
+        const bool stages = cfg.stages && cfg.mode == "lat";
+        uint64_t* dstage = nullptr;
+        if (stages) CUDACHECK(cudaMalloc(&dstage, sizeof(uint64_t) * 5 * std::max(cfg.iters, cfg.warmup)));
 
         const bool issue = (cfg.mode == "issue");
         for (int pass = 0; pass < 2; ++pass) {        /* warmup, then the timed run */
             const int n = pass ? cfg.iters : cfg.warmup;
             if (n == 0) continue;
             if (issue) k_mgda_issue<<<1, 1>>>(dqp, cfg.bytes, n, cfg.inline_data, kInlinePayload, ds, derr);
-            else       k_mgda_lat<<<1, 1>>>(dqp, cfg.bytes, n, cfg.inline_data, kInlinePayload, ds, derr);
+            else if (stages) k_mgda_lat<true><<<1, 1>>>(dqp, cfg.bytes, n, cfg.inline_data, kInlinePayload, ds, dstage, derr);
+            else       k_mgda_lat<false><<<1, 1>>>(dqp, cfg.bytes, n, cfg.inline_data, kInlinePayload, ds, nullptr, derr);
             CUDACHECK(cudaDeviceSynchronize());
         }
         int herr = 0;
@@ -148,6 +154,21 @@ int main(int argc, char** argv)
                    cfg.uar_bf ? "bf" : "nc", (int)cfg.inline_data, cfg.bytes, i,
                    (unsigned long long)(hs[i].t1 - hs[i].t0), hs[i].wqe_ctr, hs[i].spins,
                    cfg.dev.c_str());
+        if (stages) {
+            /* Same columns as reference --stages; retire is ~0 because the CQ record is never written. */
+            std::vector<uint64_t> st(5 * (size_t)cfg.iters);
+            CUDACHECK(cudaMemcpy(st.data(), dstage, sizeof(uint64_t) * st.size(), cudaMemcpyDeviceToHost));
+            fprintf(stderr, "impl,host,db_order,poll_order,inline,bytes,iter,"
+                            "stage_wqe_ns,stage_db_ns,stage_wait_ns,stage_seen_ns,stage_retire_ns\n");
+            for (int i = 0; i < cfg.iters; ++i) {
+                const uint64_t* t = &st[5 * (size_t)i];
+                fprintf(stderr, "minigda_core,%s,5,2,%d,%d,%d,%llu,%llu,%llu,%llu,%llu\n", host,
+                        (int)cfg.inline_data, cfg.bytes, i, (unsigned long long)(t[1] - t[0]),
+                        (unsigned long long)(t[2] - t[1]), (unsigned long long)(t[4] - t[2]),
+                        (unsigned long long)(t[3] - t[2]), (unsigned long long)(t[4] - t[3]));
+            }
+            CUDACHECK(cudaFree(dstage));
+        }
         CUDACHECK(cudaFree(dqp));
         CUDACHECK(cudaFree(ds));
         CUDACHECK(cudaFree(derr));

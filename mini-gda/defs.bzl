@@ -3,12 +3,12 @@
 load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
 load("@rules_cuda//cuda:defs.bzl", "cuda_library")
 
-def mgda_bench(name, defines):
-    """Builds `name` from reference/mgda_host.cpp with `defines` (MGDA_* knobs, see README)."""
+def mgda_bench(name, defines, host_src = "reference/mgda_host.cpp", device_hdr = "reference/mgda_device.cuh"):
+    """Builds `name` from the reference sources (or a variant of them) with `defines` (MGDA_* knobs)."""
     cuda_library(
         name = name + "_lib",
-        srcs = ["reference/mgda_host.cpp"],
-        hdrs = ["reference/mgda_device.cuh"],
+        srcs = [host_src],
+        hdrs = [device_hdr],
         local_defines = defines,
         deps = [
             ":mlx5_defs",

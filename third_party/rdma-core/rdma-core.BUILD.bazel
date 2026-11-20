@@ -75,6 +75,15 @@ cc_library(
     includes = ["rdma_core/include"],
 )
 
+# verbs.h, -libverbs (mini-proxy needs no mlx5 direct verbs).
+cc_library(
+    name = "verbs",
+    deps = [
+        ":headers",
+        ":ibverbs_link",
+    ],
+)
+
 # verbs.h, mlx5dv.h, -libverbs -lmlx5.
 cc_library(
     name = "mlx5dv",

@@ -4,29 +4,29 @@ Two builds of the same idea: a GPU thread drives an mlx5 RC QP directly.
 
 | Part | Files | Bazel target | Purpose |
 |---|---|---|---|
-| **Core** | `mgda_qp.cuh`, `mgda_kernels.cuh`, `mgda_devx.{h,cpp}`, `mgda_main.cpp` | `//mini-gda:mgda` | The code we change. One RC QP, the paper's floor ordering (o5p2d), `lat` and `issue` modes, inline payload up to 8 B. |
+| **Core** | `core/`: `mgda_qp.cuh`, `mgda_kernels.cuh`, `mgda_devx.{h,cpp}`, `mgda_main.cpp` | `//mini-gda/core:mgda` | The code we change. One RC QP, the paper's floor ordering (o5p2d), `lat` and `issue` modes, inline payload up to 8 B. |
 | **Reference** | `reference/mgda_device.cuh`, `reference/mgda_host.cpp` (unchanged from upstream `8d23a84f`) | `//mini-gda:mgda_bench_*` | The paper's full mini-gda: every ordering cell, DC, message-rate and RTT kernels. Used to check a platform reproduces the paper's floor. |
 
 `mlx5_defs.h` (DEVX accessors, mlx5 constants, PRM headers) is shared by both.
 
 Core layout, in the order a run uses it:
 
-1. `mgda_devx.cpp` (host): open the device with DEVX, allocate PD and UAR, map
+1. `core/mgda_devx.cpp` (host): open the device with DEVX, allocate PD and UAR, map
    the UAR doorbell page into the GPU, register GPU memory as umems through
    dma-buf, create the CQ and QP with PRM commands, move the QP to RTS.
-2. `mgda_main.cpp` (host): MPI bootstrap (swap QPN, LID, rkey, address),
+2. `core/mgda_main.cpp` (host): MPI bootstrap (swap QPN, LID, rkey, address),
    fill `mgda_qp_t`, launch the kernels, print CSV, check the target buffer.
-3. `mgda_qp.cuh` (device): `mgda_qp_t`, WQE builders, `mgda_ring` (doorbell
+3. `core/mgda_qp.cuh` (device): `mgda_qp_t`, WQE builders, `mgda_ring` (doorbell
    record, then 8-byte doorbell), CQE polling by owner bit.
-4. `mgda_kernels.cuh` (device): `k_mgda_lat` and `k_mgda_issue`, with the
+4. `core/mgda_kernels.cuh` (device): `k_mgda_lat` and `k_mgda_issue`, with the
    reference kernels' timing points.
 
 Acceptance for the core: on the same pair of nodes, its `lat` and `issue`
 numbers match `mgda_bench_o5p2d`'s.
 
 ```bash
-bazel build //mini-gda:mgda
-mpirun -np 2 -H nodeA,nodeB ./bazel-bin/mini-gda/mgda --dev mlx5_0 --mode lat --bytes 8 --inline on
+bazel build //mini-gda/core:mgda
+mpirun -np 2 -H nodeA,nodeB ./bazel-bin/mini-gda/core/mgda --dev mlx5_0 --mode lat --bytes 8 --inline on
 ```
 
 The paper's campaign scripts under `scripts/` and `results/` on `main` still
@@ -78,8 +78,8 @@ Bazel, from the repository root (CUDA 12.8 and `sm_90a` by default; see `../.baz
 ```bash
 bazel build //mini-gda:mgda_bench_o5p2d     # paper floor
 bazel build //mini-gda:matrix               # mgda_bench_o<D>p<P> default matrix
-bazel build //mini-gda:all                  # core, matrix, floor, f0/f1/f2
-bazel build //mini-gda:all --@rules_cuda//cuda:archs=sm_80   # A100
+bazel build //mini-gda/...                  # core, matrix, floor, f0/f1/f2
+bazel build //mini-gda/... --@rules_cuda//cuda:archs=sm_80   # A100
 ```
 
 Dependencies (all fetched and built by Bazel):

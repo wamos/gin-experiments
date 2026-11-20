@@ -16,12 +16,14 @@ study. The parts below come from other projects and keep their own licences.
 The `source.diff` records under `results/gb200/` contain the same
 `ibgda_bench.cu` code and carry the same licences.
 
-mini-gda (`mini-gda/mgda_*`) is written for this study. It follows the
+mini-gda (`mini-gda/reference/mgda_*`, and the slimmed copy in `mini-gda/core/`) is written for this study. It follows the
 queue and doorbell layouts of rdma-core, NVSHMEM and DOCA GPUNetIO and cites
 the source of each step in its comments.
 
 Not included:
 
+- GDRCopy's user-space library. Bazel fetches the v2.5.2 source release at build time
+  (`third_party/gdrcopy`, MIT) and links it into the mini-proxy binaries.
 - NVIDIA's mlx5 PRM headers (`mlx5_ifc.h`, `mlx5_prm.h`). Bazel fetches them
   from the NVSHMEM v3.7.2 source release at build time (`third_party/nvshmem`).
 - The source of NVSHMEM, NCCL, DeepEP, UCCL-EP, MSCCL++ and fabric-lib

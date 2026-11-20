@@ -1,0 +1,29 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+
+package(default_visibility = ["//visibility:public"])
+
+##### Reference: the paper's unchanged mini-proxy (reference/), every mode and knob. #####
+
+cuda_library(
+    name = "mproxy_bench_lib",
+    srcs = ["reference/mproxy_host.cpp"],
+    hdrs = ["reference/mproxy_device.cuh"],
+    includes = ["reference"],
+    local_defines = ["MPROXY_HAVE_GDR=1"],
+    deps = [
+        "//lib:kernel_cost",
+        "//lib/tcpmpi",
+        "@cuda//:cuda",
+        "@cuda//:cuda_runtime_static",
+        "@gdrcopy//:gdrapi",
+        "@rdma_core//:verbs",
+    ],
+    alwayslink = True,
+)
+
+cc_binary(
+    name = "mproxy_bench",
+    linkopts = ["-lpthread"],
+    deps = [":mproxy_bench_lib"],
+)

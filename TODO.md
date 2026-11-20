@@ -6,7 +6,7 @@ Put + signal in the core, in the variants the FT-GIN plan compares
 (`nccl-plugin-docs/gin/fault-tolerant-gin-findings.md`, section
 "Recording progress at the receiver: counter or log"). Start only when asked.
 
-- [ ] **FADD WQE.** `mgda_write_wqe_fadd()` in `mini-gda/mgda_qp.cuh`: one 64 B
+- [ ] **FADD WQE.** `mgda_write_wqe_fadd()` in `mini-gda/core/mgda_qp.cuh`: one 64 B
       WQE basic block, ds = 4. Segments: ctrl (opcode `ATOMIC_FA` 0x12), raddr
       (signal address and rkey), atomic (`swap_add` = delta, `compare` unused),
       data (local address, lkey and 8 B for the returned old value). Layout
@@ -29,9 +29,8 @@ Put + signal in the core, in the variants the FT-GIN plan compares
 - [ ] **Host setup.** Receiver data MR gains `IBV_ACCESS_REMOTE_ATOMIC`; signal
       words 8-byte aligned; a registered local buffer for the return ring. The QP
       already enables atomics in RST2INIT (`rae`, `atomic_mode`).
-- [ ] **Build check.** `bazel build //mini-gda:all`, and compare the new
+- [ ] **Build check.** `bazel build //mini-gda/...`, and compare the new
       kernels' ordering instructions with DOCA's put-with-signal.
 
-Before this change runs on bb2/bb3, the core's `lat`/`issue` must match the
-reference floor (`mgda_bench_o5p2d`) there. bb2/bb3 have ConnectX-8 NICs, and
-mini-gda was only tested on ConnectX-7, so the DEVX setup may need changes first.
+The core was checked against the reference floor on bb2/bb3 (ConnectX-8) on
+2026-11-15 and runs there as an image through `mini-gda/k8s/run_pair.sh`.

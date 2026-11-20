@@ -83,6 +83,15 @@ http_archive(
     url = "https://download.open-mpi.org/release/open-mpi/v5.0/openmpi-5.0.11.tar.bz2",
 )
 
+# GDRCopy 2.5.2: the user-space library, built here and linked statically; /dev/gdrdrv comes from the host.
+http_archive(
+    name = "gdrcopy",
+    build_file = "//third_party/gdrcopy:gdrcopy.BUILD.bazel",
+    sha256 = "32bc7b2c198dd97ec251de0ff4823252c95e31a4c79a5f843c82514c9af2052b",
+    strip_prefix = "gdrcopy-2.5.2",
+    url = "https://github.com/NVIDIA/gdrcopy/archive/refs/tags/v2.5.2.tar.gz",
+)
+
 ##### Container image: same pinned base and Debian snapshot as ticktock. #####
 oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 oci.pull(

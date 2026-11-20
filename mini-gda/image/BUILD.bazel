@@ -4,8 +4,13 @@ load("@rules_pkg//pkg:tar.bzl", "pkg_tar")
 pkg_tar(
     name = "mgda_bin",
     srcs = [
-        "//mini-gda:mgda",
+        "//mini-gda/core:mgda",
         "//mini-gda:mgda_bench_o5p2d",
+        "//mini-gda:mgda_bench_o5p2d_lean",
+        "//mini-gda:mgda_bench_o5p2d_lean_byval",
+        "//mini-gda:mgda_bench_o5p2d_lean_nodc",
+        "//mini-proxy/core:mproxy",
+        "//mini-proxy:mproxy_bench",
     ],
     mode = "0755",
     package_dir = "/opt/gin/bin",

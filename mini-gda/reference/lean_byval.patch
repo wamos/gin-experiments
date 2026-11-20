@@ -1,0 +1,60 @@
+--- a/mgda_device.cuh	2026-11-15 04:24:47.151105863 +0000
++++ b/mgda_device.cuh	2026-11-15 04:24:47.152105860 +0000
+@@ -367,6 +367,25 @@
+     inl[1] = w[0]; inl[2] = w[1]; inl[3] = w[2];              /* raw, not swapped */
+ }
+ 
++/* variant byval: the 8 B RC fast path of mgda_write_wqe_inl with the payload passed by value. */
++__device__ __forceinline__ void
++mgda_write_wqe_inl_val(mgda_qp_t* qp, uint32_t idx, uint64_t pl, uint32_t bytes,
++                       uint64_t roff, bool signaled, int dct = 0)
++{
++    uint8_t* slot = qp->sq_ring + (size_t)(idx & (MGDA_SQ_SLOTS - 1)) * MGDA_WQEBB;
++    if (bytes != 8 || qp->is_dc) __trap();
++    uint4* v = (uint4*)slot; uint4 c4, r4, d4;
++    c4.x = HtoBE32(((idx & 0xffff) << 8) | MLX5_OPCODE_RDMA_WRITE);
++    c4.y = HtoBE32((qp->qpn << 8) | 3u);
++    c4.z = signaled ? ((uint32_t)MLX5_WQE_CTRL_CQ_UPDATE << 24) : 0u;
++    c4.w = 0;
++    const uint64_t ra = HtoBE64(qp->raddr + roff);
++    r4.x = (uint32_t)ra; r4.y = (uint32_t)(ra >> 32); r4.z = HtoBE32(qp->rkey); r4.w = 0;
++    d4.x = HtoBE32(MLX5_INLINE_SEG | 8u); d4.y = (uint32_t)pl; d4.z = (uint32_t)(pl >> 32); d4.w = 0;
++    v[0] = c4; v[1] = r4; v[2] = d4;
++    (void)dct;
++}
++
+ /* v3 E8: RDMA WRITE, inline payload up to MGDA_MAX_INLINE bytes, spanning
+  * multiple WQEBBs. WQE = ctrl(16) + [av] + raddr(16) + inl hdr(4) + data,
+  * padded to a 16 B multiple; ds = total/16. The producer index advances by
+@@ -724,10 +743,10 @@
+     if (threadIdx.x || blockIdx.x) return;
+     mgda_qp_t* qp = &qps[0];
+     uint64_t payload = 0x1122334455667788ull;
+-    const int inl_big = use_inline && bytes > 12 && bytes <= MGDA_MAX_INLINE;
++    const int inl_big = 0;                   /* lean: no big-inline path */
+     const uint32_t nbb = inl_big ? mgda_inl_adv(qp, bytes) : mgda_nbb(qp);
+     const uint32_t ds_big = inl_big ? mgda_inl_ds(qp, bytes) : 0;
+-    const int ndct = qp->is_dc ? qp->ndct : 1;
++    const int ndct = 1;                      /* lean: RC only */
+     uint32_t pi = qp->sq_pi, ci = qp->cq_ci;
+     uint32_t dep_acc = 0;                    /* MGDA_STAGE_DEP sink; 0 otherwise */
+     mgda_clk_begin();
+@@ -736,14 +755,11 @@
+         int dct = (ndct == 1) ? 0 : i % ndct;   /* no runtime division on RC */
+         /* --stamp on: slot i % 4096, payload identifies i (inline) or the slot
+          * (pointer; the local buffer is pre-filled per slot on the host).   */
+-        uint64_t roff = stamp ? (uint64_t)((uint32_t)i % MGDA_STAMP_SLOTS) * (uint64_t)bytes : 0ull;
+-        if (stamp) payload = mgda_stamp_val((uint64_t)i);
+-        if (inl_big) mgda_touch((const uint8_t*)(uintptr_t)qp->laddr + roff, bytes);
++        const uint64_t roff = 0;             /* lean: no stamps */
++        (void)stamp;
+         uint64_t t0 = mgda_gtime_ns();
+-        if (use_inline && bytes <= 12) mgda_write_wqe_inl(qp, idx, &payload, bytes, roff, true, dct);
+-        else if (use_inline && bytes <= MGDA_MAX_INLINE)
+-            mgda_write_wqe_inl_big(qp, idx, (const uint8_t*)(uintptr_t)qp->laddr + roff, bytes, roff, true, dct);
+-        else                           mgda_write_wqe(qp, idx, bytes, roff, roff, true, dct);
++        if (use_inline) mgda_write_wqe_inl_val(qp, idx, payload, bytes, roff, true, dct);
++        else            mgda_write_wqe(qp, idx, bytes, roff, roff, true, dct);
+         uint64_t t_wqe = stage_out ? mgda_gtime_ns() : 0;
+         mgda_ring(qp, pi, idx, ds_big);
+         if (stage_out) dep_acc += mgda_stage_dep(qp);   /* MGDA_STAGE_DEP only */

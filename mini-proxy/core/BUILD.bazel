@@ -1,0 +1,43 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+
+package(default_visibility = ["//visibility:public"])
+
+# The mini-proxy core: one ring, one proxy thread, one RC QP on plain verbs.
+
+cc_library(
+    name = "mproxy_host",
+    srcs = ["mproxy_host.cpp"],
+    hdrs = [
+        "mproxy_host.h",
+        "mproxy_ring.h",
+    ],
+    linkopts = ["-lpthread"],
+    deps = [
+        "@cuda//:cuda",
+        "@gdrcopy//:gdrapi",
+        "@rdma_core//:verbs",
+    ],
+)
+
+cuda_library(
+    name = "mproxy_main_lib",
+    srcs = ["mproxy_main.cpp"],
+    hdrs = [
+        "mproxy_kernels.cuh",
+        "mproxy_push.cuh",
+    ],
+    deps = [
+        ":mproxy_host",
+        "//lib/tcpmpi",
+        "@cuda//:cuda",
+        "@cuda//:cuda_runtime_static",
+    ],
+    alwayslink = True,
+)
+
+cc_binary(
+    name = "mproxy",
+    deps = [":mproxy_main_lib"],
+)

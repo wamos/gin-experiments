@@ -7,7 +7,7 @@ Binaries are not committed; build them as below.
 | Source | Binary | What it drives |
 |---|---|---|
 | [`../mini-gda/`](../mini-gda/README.md) (Bazel) | `mgda_bench_*` | mini-gda: hand-written IBGDA over mlx5 DEVX |
-| `mini_proxy/` | `mproxy_bench` | mini-proxy: GPU descriptors → host rings → verbs |
+| [`../mini-proxy/`](../mini-proxy/README.md) (Bazel) | `mproxy_bench`, `mproxy` | mini-proxy: GPU descriptors → host rings → verbs |
 | `ibgda_bench.cu` | `ibgda_bench_*` | NVSHMEM IBGDA / IBRC (public and internal API) |
 | `gin_bench.cu`, `gin_bench_sync.cu` | `gin_bench_*` | NCCL GIN device API (GDAKI and GIN Proxy backends) |
 | `ucclep_bench.cu` | `ucclep_bench_T*` | UCCL-EP proxy through its device API |
@@ -27,14 +27,7 @@ validation campaign). Shared kernel-cost headers are in `../lib/`.
 
 ## mini-proxy
 
-GPU threads push 16 B descriptors into R host-pinned rings; T host threads
-(thread t owns rings t, t+T, …) post them as RDMA WRITEs on one RC QP per
-thread, chained up to B per `ibv_post_send`, and publish per-ring completion
-counters the GPU polls. `--compl gpu` publishes completion into GPU memory
-through GDRCopy. Flags: `--threads T --rings R --chain B
---mode issue|putc|rtt|msgrate|latload --ctas --cta-threads --bg-ctas
---probe-ring same|other --cpu-base`. `--local --worker fifo-only` measures the
-host handoff alone, without MPI or a NIC.
+Moved to [`../mini-proxy/`](../mini-proxy/README.md) and built with Bazel.
 
 ## NVSHMEM: `ibgda_bench.cu`
 

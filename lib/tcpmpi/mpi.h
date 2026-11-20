@@ -22,6 +22,8 @@ typedef struct {
 #define MPI_BYTE 1
 #define MPI_INT 2
 #define MPI_UINT64_T 3
+#define MPI_LONG 4
+#define MPI_DOUBLE 5
 
 #define MPI_MIN 1
 #define MPI_MAX 2

@@ -41,6 +41,8 @@ size_t type_size(MPI_Datatype t)
         case MPI_BYTE: return 1;
         case MPI_INT: return sizeof(int);
         case MPI_UINT64_T: return sizeof(uint64_t);
+        case MPI_LONG: return sizeof(long);
+        case MPI_DOUBLE: return sizeof(double);
     }
     die("unsupported MPI datatype");
 }
@@ -241,6 +243,8 @@ int MPI_Allreduce(const void* sendbuf, void* recvbuf, int count, MPI_Datatype ty
     if (recvbuf != sendbuf) memcpy(recvbuf, sendbuf, bytes);
     if (type == MPI_INT) reduce((int*)recvbuf, (const int*)other.data(), count, op);
     else if (type == MPI_UINT64_T) reduce((uint64_t*)recvbuf, (const uint64_t*)other.data(), count, op);
+    else if (type == MPI_LONG) reduce((long*)recvbuf, (const long*)other.data(), count, op);
+    else if (type == MPI_DOUBLE) reduce((double*)recvbuf, (const double*)other.data(), count, op);
     else die("unsupported MPI_Allreduce datatype");
     return MPI_SUCCESS;
 }

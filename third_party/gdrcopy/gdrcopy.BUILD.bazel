@@ -1,0 +1,46 @@
+# libgdrapi from the GDRCopy source release, x86-64 only (the image is linux/amd64).
+# The kernel module (gdrdrv) is not built here; it must be loaded on the host.
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+package(default_visibility = ["//visibility:public"])
+
+# The upstream Makefile compiles each memcpy variant with its own ISA flag.
+[
+    cc_library(
+        name = "memcpy_" + v,
+        srcs = ["src/memcpy_%s.c" % v],
+        copts = ["-O2", flag],
+    )
+    for v, flag in [("avx", "-mavx"), ("sse", "-msse"), ("sse41", "-msse4.1")]
+]
+
+cc_library(
+    name = "gdrapi",
+    srcs = [
+        "src/gdrapi.c",
+        "src/gdrapi_internal.h",
+        "src/gdrdrv/gdrdrv.h",
+    ],
+    hdrs = [
+        "include/gdrapi.h",
+        "include/gdrconfig.h",
+    ],
+    copts = [
+        "-O2",
+        "-DGDRAPI_ARCH=X86",
+    ],
+    includes = [
+        "include",
+        "src",
+        "src/gdrdrv",
+    ],
+    linkopts = [
+        "-lpthread",
+        "-ldl",
+    ],
+    deps = [
+        ":memcpy_avx",
+        ":memcpy_sse",
+        ":memcpy_sse41",
+    ],
+)

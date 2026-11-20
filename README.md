@@ -22,18 +22,18 @@ bring them back from there when needed.
 | Path | Contents |
 |---|---|
 | `MODULE.bazel`, `.bazelrc` | Bazel module: CUDA 12.8 (`rules_cuda`), `sm_90a` by default |
-| `third_party/` | external dependencies: rdma-core, libnl, NVSHMEM headers, OpenMPI 5.0.11 |
+| `third_party/` | external dependencies: rdma-core, libnl, NVSHMEM headers, OpenMPI 5.0.11, GDRCopy 2.5.2 |
 | `lib/` | headers shared by several benchmarks (kernel-cost instrumentation) |
-| `mini-gda/` | mini-gda, built with Bazel ([README](mini-gda/README.md)) |
-| `Experiments/` | benchmarks not yet moved to Bazel, mini-proxy included ([README](Experiments/README.md)) |
+| `mini-gda/` | mini-gda, built with Bazel: `core/` (the code we change), `reference/` (the paper's, unchanged) ([README](mini-gda/README.md)) |
+| `mini-proxy/` | mini-proxy, built with Bazel, same split ([README](mini-proxy/README.md)) |
+| `Experiments/` | benchmarks not yet moved to Bazel ([README](Experiments/README.md)) |
 | `docs/PLATFORMS.md` | the four platforms, their setup and traps |
 | `docs/NOTES.md` | data caveats: invalid cells, mode limits, host effects |
 
 ## Building
 
 ```bash
-bazel build //mini-gda:all      # Bazel 8.8.0 through bazelisk (.bazeliskrc)
-cd Experiments && make          # mini-proxy, until it moves to Bazel
+bazel build //mini-gda/... //mini-proxy/...   # Bazel 8.8.0 through bazelisk (.bazeliskrc)
 ```
 
 Read [`docs/PLATFORMS.md`](docs/PLATFORMS.md) before running anything:

@@ -1,0 +1,43 @@
+--- a/mgda_device.cuh	2026-11-15 04:24:47.151105863 +0000
++++ b/mgda_device.cuh	2026-11-15 04:24:47.155105851 +0000
+@@ -333,7 +333,7 @@
+      * byte-wise through a stack array, which costs ~0.3 us per WQE (STL/LDL
+      * round trip) and hid the doorbell saving of batching (2x instead of
+      * 3.4x). Default; -DMGDA_SLOW_INL8 restores the byte-copy path.                  */
+-    if (bytes == 8 && !qp->is_dc) {
++    if (bytes == 8) {                        /* variant nodc: no is_dc check */
+         uint4* v = (uint4*)slot; uint4 c4, r4, d4;
+         const uint64_t pl = *(const uint64_t*)src;
+         c4.x = HtoBE32(((idx & 0xffff) << 8) | MLX5_OPCODE_RDMA_WRITE);
+@@ -724,10 +724,10 @@
+     if (threadIdx.x || blockIdx.x) return;
+     mgda_qp_t* qp = &qps[0];
+     uint64_t payload = 0x1122334455667788ull;
+-    const int inl_big = use_inline && bytes > 12 && bytes <= MGDA_MAX_INLINE;
++    const int inl_big = 0;                   /* lean: no big-inline path */
+     const uint32_t nbb = inl_big ? mgda_inl_adv(qp, bytes) : mgda_nbb(qp);
+     const uint32_t ds_big = inl_big ? mgda_inl_ds(qp, bytes) : 0;
+-    const int ndct = qp->is_dc ? qp->ndct : 1;
++    const int ndct = 1;                      /* lean: RC only */
+     uint32_t pi = qp->sq_pi, ci = qp->cq_ci;
+     uint32_t dep_acc = 0;                    /* MGDA_STAGE_DEP sink; 0 otherwise */
+     mgda_clk_begin();
+@@ -736,14 +736,11 @@
+         int dct = (ndct == 1) ? 0 : i % ndct;   /* no runtime division on RC */
+         /* --stamp on: slot i % 4096, payload identifies i (inline) or the slot
+          * (pointer; the local buffer is pre-filled per slot on the host).   */
+-        uint64_t roff = stamp ? (uint64_t)((uint32_t)i % MGDA_STAMP_SLOTS) * (uint64_t)bytes : 0ull;
+-        if (stamp) payload = mgda_stamp_val((uint64_t)i);
+-        if (inl_big) mgda_touch((const uint8_t*)(uintptr_t)qp->laddr + roff, bytes);
++        const uint64_t roff = 0;             /* lean: no stamps */
++        (void)stamp;
+         uint64_t t0 = mgda_gtime_ns();
+-        if (use_inline && bytes <= 12) mgda_write_wqe_inl(qp, idx, &payload, bytes, roff, true, dct);
+-        else if (use_inline && bytes <= MGDA_MAX_INLINE)
+-            mgda_write_wqe_inl_big(qp, idx, (const uint8_t*)(uintptr_t)qp->laddr + roff, bytes, roff, true, dct);
+-        else                           mgda_write_wqe(qp, idx, bytes, roff, roff, true, dct);
++        if (use_inline) mgda_write_wqe_inl(qp, idx, &payload, bytes, roff, true, dct);
++        else            mgda_write_wqe(qp, idx, bytes, roff, roff, true, dct);
+         uint64_t t_wqe = stage_out ? mgda_gtime_ns() : 0;
+         mgda_ring(qp, pi, idx, ds_big);
+         if (stage_out) dep_acc += mgda_stage_dep(qp);   /* MGDA_STAGE_DEP only */
