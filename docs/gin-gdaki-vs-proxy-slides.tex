@@ -49,7 +49,7 @@
   \leavevmode%
   \hbox{%
     \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1.2em]{author in head/foot}%
-      \color{Muted}\scriptsize gin-experiments \enspace/\enspace GDAKI vs proxy \enspace/\enspace Nov 20, 2026
+      \color{Muted}\scriptsize gin-experiments \enspace/\enspace GIN introduction \enspace/\enspace Nov 20, 2026
     \end{beamercolorbox}%
     \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=1.2em plus1fil]{author in head/foot}%
       \color{Muted}\scriptsize\hfill\insertframenumber
@@ -65,6 +65,7 @@
 \newcommand{\code}[1]{{\color{Navy}\texttt{#1}}}
 \newcommand{\us}{\,\textmu s}
 \newcommand{\hl}{\cellcolor{Gold!35}}
+\newcommand{\hlg}{\cellcolor{Cyan!30}}  % stronger tint of the SM-box blue
 \newcommand{\group}[1]{{\color{Navy}\small\bfseries #1}\par\vspace{0.1em}}
 
 \tikzset{
@@ -77,8 +78,8 @@
   num/.style={circle,fill=Navy,text=white,font=\scriptsize\bfseries,inner sep=1.2pt,minimum size=4mm},
 }
 
-\title{GDAKI vs proxy: who should drive the NIC?}
-\author{Kevin}
+\title{GIN introduction}
+\author{Kevin Wang}
 % Check the date every time you recompile it
 \date{November 20, 2026}
 
@@ -91,7 +92,7 @@
   {\color{Cyan}\rule{1.4cm}{3pt}}\par\vspace{0.65cm}
   {\usebeamerfont{title}\color{white}\LARGE\bfseries\inserttitle\par}
   \vspace{0.4cm}
-  {\color{Ice}\normalsize GPU-Initiated Networking in NCCL, its two backends, and one identical 8 B put measured both ways\par}
+  {\color{Ice}\normalsize Where should we put the control plane? CPU vs GPU\par}
   \vfill
   {\color{Ice}\small\insertauthor\par}
   \vspace{0.18cm}
@@ -109,7 +110,6 @@
         \item A kernel thread issues one-sided \textbf{put} and \textbf{signal}, mid-kernel, no host call (NCCL device API, 2.28+)
         \item The kernel picks each message's size and destination \emph{at run time}
         \item Built on it: MoE frameworks (DeepEP V2, NCCL EP), M2N, TIDE
-        \item NIIN is a shim: the NVSHMEM API over GIN
       \end{itemize}
     \end{column}
     \begin{column}{0.42\textwidth}
@@ -132,7 +132,7 @@
     & \textbf{NCCL host API} & \textbf{GIN proxy} & \textbf{GIN GDAKI} \\
     \midrule
     Who picks each message & \hl Host, at enqueue; fixed schedule & \hl GPU kernel, at run time & GPU kernel, at run time \\
-    Who builds the WQE & CPU & \hl CPU, from a GPU descriptor & \hl GPU thread \\
+    Who builds the WQE & CPU & \hlg CPU, from a GPU descriptor & \hlg GPU thread \\
     Who rings the doorbell & CPU & CPU & GPU \\
     Verb & Two-sided send/recv & One-sided put + signal & One-sided put + signal \\
     Queues live in & Host memory & Host memory & GPU memory \\
@@ -140,6 +140,50 @@
   \end{tabular}
   \par\vspace{0.6em}\small
   In all three, payload bytes move NIC $\leftrightarrow$ GPU memory directly (GDR).
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{How a NIC takes work: five terms}
+  \centering
+  \begin{tikzpicture}[scale=0.76,transform shape,
+      cell/.style={draw=Blue,fill=white,minimum width=0.8cm,minimum height=0.55cm,inner sep=0pt,font=\scriptsize},
+      hot/.style={cell,fill=Cyan!30},
+      dcell/.style={cell,draw=Muted},
+      dhot/.style={dcell,fill=GrayBox}]
+    % Proxy mode only: GPU thread -> descriptor ring -> CPU (the requester)
+    \node[box,minimum width=1.8cm,minimum height=0.9cm] (gpu) at (-7.6,1.6) {GPU thread};
+    \foreach \k in {0,...,3} { \node[dcell] (d\k) at (-5.4+0.8*\k,1.6) {}; }
+    \node[dhot] at (d1) {desc}; \node[dhot] at (d2) {desc};
+    \node[lbl,anchor=south] at ($(d1)!0.5!(d2)+(0,0.3)$) {\textbf{descriptor ring}};
+    \node[lbl,anchor=north] at ($(d1)!0.5!(d2)+(0,-0.35)$) {proxy mode only};
+    \draw[flow] (gpu.east) -- (d0.west);
+    % Requester, SQ, NIC, CQ
+    \node[box,minimum width=2.4cm,minimum height=1.6cm] (req) at (0,1.6) {requester\\{\scriptsize GPU thread (GDAKI)}\\{\scriptsize or CPU (proxy)}};
+    \draw[flow,dashed] (d3.east) -- node[lbl,above]{CPU reads} (req.west);
+    \foreach \k in {0,...,4} { \node[cell] (sq\k) at (2.6+0.8*\k,2.7) {}; }
+    \node[hot] at (sq1) {WQE}; \node[hot] at (sq2) {WQE};
+    \node[lbl,anchor=south] at ($(sq2)+(0,0.3)$) {\textbf{SQ}: ring of WQEs};
+    \foreach \k in {0,...,4} { \node[cell] (cq\k) at (2.6+0.8*\k,0.5) {}; }
+    \node[hot] at (cq1) {CQE};
+    \node[lbl,anchor=north] at ($(cq2)+(0,-0.3)$) {\textbf{CQ}: ring of CQEs};
+    \node[nic,minimum width=1.6cm,minimum height=1.6cm] (nic) at (8.9,1.6) {NIC};
+    \draw[flow] (req.north east) |- node[lbl,above,pos=0.75]{write} (sq0.west);
+    \draw[flow,color=Gold] (sq4.east) -| node[lbl,above,pos=0.25]{reads in order} (nic.north);
+    \draw[flow,color=Gold] (nic.south) |- node[lbl,below,pos=0.75]{writes when done} (cq4.east);
+    \draw[flow] (cq0.west) -| node[lbl,below,pos=0.25]{polls} (req.south east);
+  \end{tikzpicture}
+  \par\vspace{0.7em}\raggedright\small
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \textbf{WQE} (work queue element): one request in the NIC's format, e.g.\ ``write 8 B to that address''\par\vspace{0.3em}
+      \textbf{SQ} (send queue): a ring of WQEs; the NIC reads it in order\par\vspace{0.3em}
+      \textbf{Descriptor} (proxy only): the GPU's short request to the CPU; the CPU turns it into a WQE
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \textbf{CQE} (completion queue element): the NIC's note that a WQE finished\par\vspace{0.3em}
+      \textbf{CQ} (completion queue): a ring the NIC writes CQEs into; the requester polls it
+    \end{column}
+  \end{columns}
 \end{frame}
 
 % ---------------------------------------------------------------------------
@@ -223,8 +267,6 @@
     p99 & 6.34 & \textbf{4.96} & & 4.51 & \textbf{4.00} & & 5.66 & \textbf{4.00} \\
     p99.9 & \textbf{6.37} & 10.91 & & \textbf{4.58} & 5.63 & & \textbf{5.70} & 5.86 \\
     max & \textbf{6.40} & 11.94 & & \textbf{4.64} & 10.98 & & \textbf{5.76} & 6.69 \\
-    \midrule
-    issue only, p50 & 0.58 & \textbf{0.06} & & & & & 0.58 & \textbf{0.06} \\
     \bottomrule
   \end{tabular}
   \par\vspace{0.7em}{\color{Navy}Every setup: proxy wins the median, GDAKI wins the tail.}
