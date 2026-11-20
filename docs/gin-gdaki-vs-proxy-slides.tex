@@ -49,7 +49,7 @@
   \leavevmode%
   \hbox{%
     \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1.2em]{author in head/foot}%
-      \color{Muted}\scriptsize gin-experiments \enspace/\enspace GIN introduction \enspace/\enspace Nov 20, 2026
+      \color{Muted}\scriptsize gin-experiments \enspace/\enspace GIN: put / signal \enspace/\enspace Nov 20, 2026
     \end{beamercolorbox}%
     \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=1.2em plus1fil]{author in head/foot}%
       \color{Muted}\scriptsize\hfill\insertframenumber
@@ -78,7 +78,7 @@
   num/.style={circle,fill=Navy,text=white,font=\scriptsize\bfseries,inner sep=1.2pt,minimum size=4mm},
 }
 
-\title{GIN introduction}
+\title{GIN: the one you don't drink, but put/signal it}
 \author{Kevin Wang}
 % Check the date every time you recompile it
 \date{November 20, 2026}
@@ -109,7 +109,12 @@
       \begin{itemize}\setlength{\itemsep}{0.5em}
         \item A kernel thread issues one-sided \textbf{put} and \textbf{signal}, mid-kernel, no host call (NCCL device API, 2.28+)
         \item The kernel picks each message's size and destination \emph{at run time}
-        \item Built on it: MoE frameworks (DeepEP V2, NCCL EP), M2N, TIDE
+        \item Built on it:
+        \begin{itemize}\setlength{\itemsep}{0.15em}
+          \item NCCL EP / DeepEP V2 (MoE frameworks)
+          \item M2N (RL weight reshard, trainers to inference)
+          \item TIDE (FSDP all-gather and reduce-scatter)
+        \end{itemize}
       \end{itemize}
     \end{column}
     \begin{column}{0.42\textwidth}
@@ -249,11 +254,11 @@
       \end{itemize}
     \end{column}
   \end{columns}
+  \par\vspace{0.8em}{\color{Red}\small\textbf{Limitation:} puts only. Put + signal (the signal update a receiver waits on) is not measured yet.}
 \end{frame}
 
 % ---------------------------------------------------------------------------
-\begin{frame}{Results: GDAKI vs proxy, 8 B put}
-  \pill{Cyan}{10,000 PUTS PER RUN, \textmu s}\par\vspace{0.5em}
+\begin{frame}{Latency in $\mu$s}
   \centering\small
   \renewcommand{\arraystretch}{1.2}
   \setlength{\tabcolsep}{5pt}
@@ -282,32 +287,31 @@
 \end{frame}
 
 % ---------------------------------------------------------------------------
-\begin{frame}{Where the time goes}
-  \pill{Cyan}{STAGE MEDIANS, ns PER PUT}\par\vspace{0.3em}
+\begin{frame}{Latency breakdown in $\mu$s}
   \begin{columns}[T,onlytextwidth]
     \begin{column}{0.64\textwidth}
       \centering
       \begin{tikzpicture}
         \begin{axis}[
             xbar stacked, width=7.6cm, height=5.6cm, bar width=0.38cm,
-            xmin=0, xmax=7000, enlarge y limits=0.1, clip=false,
+            xmin=0, xmax=7, enlarge y limits=0.1, clip=false,
             symbolic y coords={bbonp,bbong,bboffp,bboffg,mlfp,mlfg},
             ytick={bbonp,bbong,bboffp,bboffg,mlfp,mlfg},
             yticklabels={{bb ACS on, Proxy},{bb ACS on, GDAKI},{bb ACS off, Proxy},{bb ACS off, GDAKI},{MLF, Proxy},{MLF, GDAKI}},
-            xlabel={ns per put}, xlabel style={font=\scriptsize},
+            xlabel={$\mu$s per put}, xlabel style={font=\scriptsize},
             tick label style={font=\scriptsize}, axis line style={GrayBox},
             legend style={font=\tiny,at={(0.5,-0.2)},anchor=north,legend columns=4,draw=none,fill=none}]
-          \addplot[fill=Blue,draw=Blue] coordinates {(576,mlfg) (64,mlfp) (544,bboffg) (64,bboffp) (544,bbong) (64,bbonp)};
-          \addplot[fill=Cyan,draw=Cyan] coordinates {(0,mlfg) (94,mlfp) (0,bboffg) (73,bboffp) (0,bbong) (75,bbonp)};
-          \addplot[fill=Red,draw=Red] coordinates {(0,mlfg) (1639,mlfp) (0,bboffg) (1428,bboffp) (0,bbong) (1428,bbonp)};
-          \addplot[fill=GrayBox,draw=GrayBox] coordinates {(5536,mlfg) (3003,mlfp) (3744,bboffg) (2243,bboffp) (4896,bbong) (2241,bbonp)};
+          \addplot[fill=Blue,draw=Blue] coordinates {(0.576,mlfg) (0.064,mlfp) (0.544,bboffg) (0.064,bboffp) (0.544,bbong) (0.064,bbonp)};
+          \addplot[fill=Cyan,draw=Cyan] coordinates {(0,mlfg) (0.094,mlfp) (0,bboffg) (0.073,bboffp) (0,bbong) (0.075,bbonp)};
+          \addplot[fill=Red,draw=Red] coordinates {(0,mlfg) (1.639,mlfp) (0,bboffg) (1.428,bboffp) (0,bbong) (1.428,bbonp)};
+          \addplot[fill=GrayBox,draw=GrayBox] coordinates {(5.536,mlfg) (3.003,mlfp) (3.744,bboffg) (2.243,bboffp) (4.896,bbong) (2.241,bbonp)};
           \legend{GPU work, CPU work, GPU-CPU handoff, NIC round trip}
-          \node[font=\tiny,anchor=west] at (axis cs:6112,mlfg) {6,112};
-          \node[font=\tiny,anchor=west] at (axis cs:4800,mlfp) {4,800};
-          \node[font=\tiny,anchor=west] at (axis cs:4288,bboffg) {4,288};
-          \node[font=\tiny,anchor=west] at (axis cs:3808,bboffp) {3,808};
-          \node[font=\tiny,anchor=west] at (axis cs:5440,bbong) {5,440};
-          \node[font=\tiny,anchor=west] at (axis cs:3808,bbonp) {3,808};
+          \node[font=\tiny,anchor=west] at (axis cs:6.112,mlfg) {6.11};
+          \node[font=\tiny,anchor=west] at (axis cs:4.8,mlfp) {4.80};
+          \node[font=\tiny,anchor=west] at (axis cs:4.288,bboffg) {4.29};
+          \node[font=\tiny,anchor=west] at (axis cs:3.808,bboffp) {3.81};
+          \node[font=\tiny,anchor=west] at (axis cs:5.44,bbong) {5.44};
+          \node[font=\tiny,anchor=west] at (axis cs:3.808,bbonp) {3.81};
         \end{axis}
       \end{tikzpicture}
     \end{column}
@@ -397,8 +401,9 @@
       \small
       \begin{itemize}\setlength{\itemsep}{0.4em}
         \item One core per NIC per traffic class
-        \item \code{isolcpus}, \code{nohz\_full}, IRQs elsewhere
-        \item Keep the core warm; never share it
+        \item \code{isolcpus}, IRQs elsewhere
+        \item Disable SMT on x86 cores (no sibling hyperthread on the proxy core)
+        \item Frequency governor set to \code{performance} (no DVFS); never share the core
       \end{itemize}
     \end{column}
   \end{columns}
@@ -409,10 +414,9 @@
 \begin{frame}{Takeaways}
   \small
   \begin{itemize}\setlength{\itemsep}{0.6em}
-    \item At low rate, a proxy on an isolated core beats GDAKI's median on both clusters: 4.80 vs 6.11\us{} (MLF), 3.81 vs 4.32\us{} (bb2/bb3)
-    \item The PCIe path sets the margin: GDAKI pays for every NIC access to GPU memory, the CPU's own work is under 0.1\us
+    \item Below 10 M msg/s per NIC, one dedicated proxy core keeps up
     \item GDAKI keeps the tighter tail and scales to many queues
-    \item Below about 10 M msg/s per NIC, one dedicated proxy core keeps up
+    \item The PCIe path inflates the latency for GDAKI if set up incorrectly
   \end{itemize}
 \end{frame}
 
