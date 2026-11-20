@@ -1,0 +1,505 @@
+\documentclass[10pt,aspectratio=169,t]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+
+\definecolor{Navy}{HTML}{102A43}
+\definecolor{Blue}{HTML}{147D92}
+\definecolor{Cyan}{HTML}{26A6B5}
+\definecolor{Ice}{HTML}{E8F4F6}
+\definecolor{Gold}{HTML}{E5A50A}
+\definecolor{Red}{HTML}{C0392B}
+\definecolor{Ink}{HTML}{243B53}
+\definecolor{Muted}{HTML}{627D98}
+\definecolor{Paper}{HTML}{F8FAFC}
+\definecolor{GrayBox}{HTML}{CBD5E1}
+
+\setbeamercolor{normal text}{fg=Ink,bg=Paper}
+\setbeamercolor{structure}{fg=Blue}
+\setbeamercolor{frametitle}{fg=Navy,bg=Paper}
+\setbeamercolor{title}{fg=white}
+\setbeamercolor{subtitle}{fg=Ice}
+\setbeamercolor{author}{fg=Ice}
+\setbeamercolor{date}{fg=Ice}
+\setbeamercolor{block title}{fg=white,bg=Blue}
+\setbeamercolor{block body}{fg=Ink,bg=Ice}
+\setbeamercolor{alerted text}{fg=Red}
+\setbeamercolor{itemize item}{fg=Cyan}
+\setbeamercolor{itemize subitem}{fg=Cyan}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\raise0.2ex\hbox{\scriptsize$\blacktriangleright$}}
+\setbeamertemplate{itemize subitem}{\raise0.15ex\hbox{\tiny$\bullet$}}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.45em}\hspace{0.25em}\insertframetitle\par
+  \vspace{-0.35em}\hspace{0.25em}{\color{Cyan}\rule{1.15cm}{1.5pt}}\vspace{0.65em}
+}
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1.2em]{author in head/foot}%
+      \color{Muted}\scriptsize gin-experiments \enspace/\enspace mini-gda core \enspace/\enspace Nov 15, 2026
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=1.2em plus1fil]{author in head/foot}%
+      \color{Muted}\scriptsize\hfill\insertframenumber
+    \end{beamercolorbox}%
+  }
+}
+
+\newcommand{\pill}[2]{%
+  \begingroup\setlength{\fboxsep}{4pt}%
+  \colorbox{#1}{\color{white}\scriptsize\bfseries #2}%
+  \endgroup
+}
+% Step number badge for the walkthrough slides.
+\newcommand{\step}[1]{\pill{Blue}{STEP #1}}
+% Where a step runs: host CPU, GPU or NIC.
+\newcommand{\where}[1]{\hspace{0.4em}\begingroup\setlength{\fboxsep}{1.5pt}\colorbox{Ice}{\color{Blue}\scriptsize\mdseries #1}\endgroup}
+\newcommand{\group}[1]{{\color{Navy}\small\bfseries #1}\par\vspace{0.1em}}
+\newcommand{\code}[1]{{\color{Navy}\texttt{#1}}}
+
+\tikzset{
+  box/.style={draw=Blue,fill=Ice,rounded corners=3pt,align=center,inner sep=4pt},
+  mem/.style={draw=Blue,fill=white,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  nic/.style={draw=Gold,fill=Gold!12,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  host/.style={draw=GrayBox,fill=white,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  flow/.style={-{Stealth[length=2mm]},thick,color=Ink},
+  ctl/.style={-{Stealth[length=2mm]},thick,dashed,color=Muted},
+  lbl/.style={font=\scriptsize,color=Muted,align=center},
+  num/.style={circle,fill=Navy,text=white,font=\scriptsize\bfseries,inner sep=1.2pt,minimum size=4mm},
+}
+
+\title{mini-gda core: GPU-initiated RDMA, end to end}
+\author{Kevin}
+% Check the date every time you recompile it
+\date{November 15, 2026}
+
+\begin{document}
+
+{%
+\setbeamercolor{background canvas}{bg=Navy}
+\begin{frame}[plain]
+  \vspace{1.0cm}
+  {\color{Cyan}\rule{1.4cm}{3pt}}\par\vspace{0.65cm}
+  {\usebeamerfont{title}\color{white}\LARGE\bfseries\inserttitle\par}
+  \vspace{0.4cm}
+  {\color{Ice}\normalsize One GPU thread drives one RC QP on a ConnectX-8, with no CPU on the data path\par}
+  \vfill
+  {\color{Ice}\small\insertauthor\par}
+  \vspace{0.18cm}
+  {\color{Muted}\small\insertdate\par}
+  \vspace{0.55cm}
+\end{frame}
+}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Which component lives on which hardware}
+  \centering
+  \begin{tikzpicture}[scale=0.86,transform shape]
+    % GPU: the SM thread and the queues in GPU memory (paper Figure 1 layout).
+    \node[box,minimum width=2.9cm,minimum height=1.0cm] (sm) at (0,1.9) {\textbf{SM thread}\\\code{k\_mgda\_lat}};
+    \node[mem,minimum width=2.6cm] (sq)  at (3.6,2.55) {\textbf{SQ} (send ring)\\1,024 $\times$ 64 B WQEs};
+    \node[mem,minimum width=2.6cm] (dbr) at (3.6,1.55) {\textbf{doorbell record}\\QP $pi$ at +0};
+    \node[mem,minimum width=2.6cm] (cq)  at (3.6,0.55) {\textbf{CQ} (completion ring)\\4,096 $\times$ 64 B CQEs};
+    \node[mem,minimum width=2.6cm] (dat) at (3.6,-0.45) {\textbf{data buffer} (MR)\\+ \code{mgda\_qp\_t}};
+    \begin{scope}[on background layer]
+      \node[draw=Blue,rounded corners=4pt,fit=(sq)(dat),inner sep=5pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]below:GPU memory (HBM)}] (hbm) {};
+      \node[draw=Blue,dashed,rounded corners=5pt,fit=(sm)(hbm),inner sep=7pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]below left:GPU0: H200}] (gpu) {};
+    \end{scope}
+    % NIC.
+    \node[nic,minimum width=2.6cm] (uar) at (8.6,2.35) {\textbf{doorbell register}\\UAR page (MMIO)};
+    \node[nic,minimum width=2.6cm] (dma) at (8.6,0.95) {\textbf{DMA engine}\\+ QP / CQ contexts};
+    \begin{scope}[on background layer]
+      \node[draw=Gold,rounded corners=4pt,fit=(uar)(dma),inner sep=6pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]above:NIC: ConnectX-8 \code{cx8\_0}}] (nicb) {};
+    \end{scope}
+    % Host CPU and the remote side.
+    \node[host,minimum width=2.6cm] (cpu) at (8.6,-0.45) {\textbf{host CPU}\\setup only (DEVX)};
+    \node[mem,minimum width=2.0cm] (rem) at (11.9,1.65) {\textbf{bb3}\\NIC + GPU buffer};
+    % Data path, numbered as in the paper's Figure 1.
+    \draw[flow] (sm.east) ++(0,0.3) -- node[num,pos=0.55]{1} (sq.west);
+    \draw[flow] (sm.east) -- node[num,pos=0.55]{2} (dbr.west);
+    \draw[flow,color=Gold] (sm.north) |- ($(uar.north)+(0,0.85)$) node[num,pos=0.6]{3} -- (uar.north);
+    \draw[flow,color=Gold] (dma.west) to[out=150,in=0] node[num,pos=0.5]{4} (sq.east);
+    \draw[flow,color=Gold] (dma.west) to[out=210,in=0] node[num,pos=0.5]{5} (cq.east);
+    \draw[flow] (cq.west) to[out=180,in=-60] node[num,pos=0.45]{6} (sm.south);
+    \draw[flow] (nicb.east) -- node[lbl,above]{IB} (rem.west);
+    \draw[ctl] (cpu.north) -- (nicb.south);
+  \end{tikzpicture}
+  \par\vspace{0.2em}\raggedright\scriptsize
+  \textbf{1} WQE \quad \textbf{2} index into the doorbell record \quad fence: 1, 2 visible before 3 \quad \textbf{3} 8 B store to the UAR \quad \textbf{4} NIC fetches the WQE \quad \textbf{5} NIC posts the CQE \quad \textbf{6} thread polls.\par
+  {\color{Muted}Layout and numbering follow Figure 1 of Baydamirli et al., arXiv 2610.01380, whose mini-gda this core is slimmed from.}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The core, file by file: \code{mini-gda/core/}}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}m{2.4cm}>{\raggedright\arraybackslash}m{0.9cm}>{\raggedright\arraybackslash}m{5.3cm}>{\raggedright\arraybackslash\scriptsize}m{4.4cm}@{}}
+    \toprule
+    \textbf{File} & \textbf{Runs on} & \textbf{What it does} & \textbf{Key pieces} \\
+    \midrule
+    \code{mgda\_qp.cuh} & GPU & The device side of one RC QP: build WQEs, ring the doorbell, poll CQEs, at the paper's floor ordering (o5p2d) & \code{mgda\_qp\_t}, \code{mgda\_write\_wqe\_inl}, \code{mgda\_ring}, \code{mgda\_poll\_cq\_once}, \code{mgda\_wait\_cqe} \\
+    \code{mgda\_kernels.cuh} & GPU & The two benchmark kernels; one thread, every WQE signaled & \code{k\_mgda\_lat}\textless kStages\textgreater, \code{k\_mgda\_issue} \\
+    \code{mgda\_devx.h} & CPU & Host-side state and the setup API & \code{MgdaDev}, \code{MgdaQp}, \code{MgdaWire} \\
+    \code{mgda\_devx.cpp} & CPU & Open the device with DEVX, map the UAR into the GPU, register GPU memory, create CQ and QP with PRM commands, move the QP to RTS & \code{mgda\_open}, \code{gpu\_umem}, \code{mgda\_create\_qp}, \code{mgda\_qp\_to\_rts} \\
+    \code{mgda\_main.cpp} & CPU & Bootstrap the two ranks, hand the QP to the GPU, launch, print CSV, check the target buffer & flags, \code{MPI\_Sendrecv}, warmup + timed launch \\
+    \code{BUILD.bazel} & build & \code{//mini-gda/core:mgda} & \code{cuda\_library} + \code{cc\_binary} \\
+    \midrule
+    \multicolumn{4}{@{}l}{\color{Muted}Shared: \code{mini-gda/mlx5\_defs.h} (PRM accessors, mlx5 constants), \code{lib/tcpmpi} (two-rank MPI over TCP).} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The workflow: set up once on the host, then a loop on the GPU}
+  \centering
+  \begin{tikzpicture}[scale=0.92,transform shape,
+      st/.style={draw=Blue,fill=Ice,rounded corners=3pt,align=center,inner sep=4pt,font=\scriptsize,minimum width=2.35cm,minimum height=1.05cm},
+      gp/.style={draw=Gold,fill=Gold!12,rounded corners=3pt,align=center,inner sep=4pt,font=\scriptsize,minimum width=2.35cm,minimum height=1.05cm}]
+    \node[st] (s1) {\textbf{1} Open device\\PD, UAR $\to$ GPU};
+    \node[st,right=0.35cm of s1] (s2) {\textbf{2} Register memory\\data MR, ring umems};
+    \node[st,right=0.35cm of s2] (s3) {\textbf{3} Create CQ, QP\\PRM commands};
+    \node[st,right=0.35cm of s3] (s4) {\textbf{4} Connect\\swap info, to RTS};
+    \node[st,right=0.35cm of s4] (s5) {\textbf{5} Hand off\\copy \code{mgda\_qp\_t}, launch};
+    \foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5} \draw[flow] (\a) -- (\b);
+    \node[lbl,above=0.05cm of s3] {\textbf{Host CPU, once per run}};
+
+    \node[gp,below=1.3cm of s2] (s6) {\textbf{6} Write WQE\\paper step 1};
+    \node[gp,right=0.35cm of s6] (s7) {\textbf{7} Ring doorbell\\paper steps 2, 3};
+    \node[gp,right=0.35cm of s7] (s8) {\textbf{8} NIC sends\\paper steps 4, 5};
+    \node[gp,right=0.35cm of s8] (s9) {\textbf{9} Poll the CQE\\paper step 6};
+    \foreach \a/\b in {s6/s7,s7/s8,s8/s9} \draw[flow] (\a) -- (\b);
+    \draw[flow] (s9.south) -- ++(0,-0.35) -| node[lbl,pos=0.25,below]{next put} (s6.south);
+    \node[lbl,anchor=north] at ($(s7.south)!0.5!(s8.south)+(0,-0.75)$) {\textbf{GPU thread, every put} \hspace{0.3em}(steps 6, 7, 9 on the GPU; 8 on the NICs)};
+    \draw[ctl] (s5.south) |- node[lbl,pos=0.75,above]{\code{k\_mgda\_lat}\textless\textless\textless1,1\textgreater\textgreater\textgreater} ($(s6.north)+(0,0.6)$) -- (s6.north);
+  \end{tikzpicture}
+  \par\vspace{0.6em}\raggedright\footnotesize
+  Steps 1--5 are in \code{mgda\_devx.cpp} and \code{mgda\_main.cpp}. Steps 6--9 are one iteration of \code{k\_mgda\_lat} in \code{mgda\_kernels.cuh}, using \code{mgda\_qp.cuh}.
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Open the device and put the doorbell in reach of the GPU}
+  \step{1}\where{host CPU}\where{\code{mgda\_open()}}\par\vspace{0.6em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.52\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.35em}
+        \item \code{mlx5dv\_open\_device} with the \textbf{DEVX} flag: lets us send raw firmware commands later
+        \item Protection domain, and its number (\code{pdn}) for the QP context
+        \item Port LID, and the event-queue number the CQ needs
+        \item \code{mlx5dv\_devx\_alloc\_uar}: a \textbf{UAR}, one 4\,KiB page of NIC registers, as an object with a \textbf{page ID} and a \textbf{page address}
+        \item \code{cuMemHostRegister(IOMEMORY)} on that page: the GPU gets a pointer whose stores go over PCIe to the NIC
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.9,transform shape]
+        \node[nic,minimum width=3.2cm] (u) {\textbf{UAR page} on the NIC\\page ID $\to$ QP context\\doorbell register};
+        \node[host,below=0.9cm of u,minimum width=3.2cm] (c) {CPU mapping\\\code{uar->reg\_addr}};
+        \node[mem,below=0.9cm of c,minimum width=3.2cm] (g) {GPU pointer\\\code{qp->db\_reg}};
+        \draw[ctl] (u) -- node[lbl,right]{mmap} (c);
+        \draw[flow] (c) -- node[lbl,right]{\code{cuMemHostRegister}\\IOMEMORY} (g);
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Register GPU memory: one data MR, three ring umems}
+  \step{2}\where{host CPU}\where{\code{mgda\_alloc\_data()}, \code{gpu\_umem()}}\par\vspace{0.6em}
+  \small
+  Both use \textbf{dma-buf}: the GPU range is exported as a file descriptor the NIC driver can map over PCIe.\par\vspace{0.5em}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}m{2.6cm}>{\raggedright\arraybackslash}m{1.3cm}>{\raggedright\arraybackslash}m{1.4cm}>{\raggedright\arraybackslash}m{3.4cm}>{\raggedright\arraybackslash}m{4.0cm}@{}}
+    \toprule
+    \textbf{Memory} & \textbf{Size} & \textbf{Fill} & \textbf{Registered as} & \textbf{Used for} \\
+    \midrule
+    Data buffer & 1 MiB & \code{0xA5} / 0 & \textbf{MR}: lkey, rkey & payload that RDMA moves \\
+    Send ring & 64 KiB & 0 & \textbf{umem}: \code{wq\_umem\_id} & WQEs the GPU writes, the NIC fetches \\
+    Completion ring & 256 KiB & \code{0xff} & \textbf{umem}: \code{cq\_umem\_id} & CQEs the NIC writes, the GPU polls \\
+    Doorbell records & 4 KiB & 0 & \textbf{umem}: \code{dbr\_umem\_id} & QP producer index (+0), CQ record (+64) \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{0.5em}\raggedright
+  \begin{block}{Why umems}
+    \footnotesize With plain verbs, libmlx5 allocates the rings in host memory. A umem ID lets our own CREATE\_QP and CREATE\_CQ point the rings at GPU memory instead.
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Create the CQ and QP with our own firmware commands}
+  \step{3}\where{host CPU}\where{\code{mgda\_create\_qp()}}\par\vspace{0.6em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \group{CREATE\_CQ}
+      \footnotesize
+      \begin{itemize}\setlength{\itemsep}{0.15em}
+        \item ring: \code{cq\_umem\_id}, \code{log\_cq\_size} = 12
+        \item 64 B CQEs, \code{uar\_page}, event queue \code{c\_eqn}
+        \item \code{oi} = 1: overrun ignore, polled and never armed
+        \item record at doorbell page + 64
+      \end{itemize}
+      \vspace{0.5em}
+      \group{CREATE\_QP}
+      \footnotesize
+      \begin{itemize}\setlength{\itemsep}{0.15em}
+        \item ring: \code{wq\_umem\_id}, \code{log\_sq\_size} = 10
+        \item \code{st} = RC, \code{pd}, \code{uar\_page}, send and receive CQ
+        \item zero-size RQ, so the SQ starts at umem offset 0
+        \item record at doorbell page + 0
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.9,transform shape]
+        \node[host,minimum width=3.6cm] (cmd) {\code{DEVX\_SET(create\_qp\_in, \ldots)}\\fields laid out by the PRM\\(\code{mlx5\_ifc.h}, \code{mlx5\_prm.h})};
+        \node[nic,below=0.8cm of cmd,minimum width=3.6cm] (fw) {NIC firmware\\\code{mlx5dv\_devx\_obj\_create}};
+        \node[nic,below=0.8cm of fw,minimum width=3.6cm] (obj) {QP and CQ objects\\returns QPN, CQN};
+        \draw[flow] (cmd) -- node[lbl,right]{mailbox} (fw);
+        \draw[flow] (fw) -- (obj);
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \par\vspace{0.4em}\raggedright\footnotesize
+  The same commands normal verbs send through the kernel driver; DEVX lets us fill them ourselves and point them at GPU memory.
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Connect the two QPs and hand the QP to the GPU}
+  \step{4}\step{5}\where{host CPU}\where{\code{mgda\_qp\_to\_rts()}, \code{mgda\_main.cpp}}\par\vspace{0.6em}
+  \centering
+  \begin{tikzpicture}[scale=0.9,transform shape,
+      state/.style={draw=Blue,fill=Ice,rounded corners=3pt,font=\scriptsize\bfseries,minimum width=1.4cm,minimum height=0.6cm}]
+    \node[state] (rst) {RST};
+    \node[state,right=2.0cm of rst] (init) {INIT};
+    \node[state,right=2.0cm of init] (rtr) {RTR};
+    \node[state,right=2.0cm of rtr] (rts) {RTS};
+    \draw[flow] (rst) -- node[lbl,above=3pt]{allow write, read, atomic} (init);
+    \draw[flow] (init) -- node[lbl,above=3pt]{peer QPN, LID, PSN} (rtr);
+    \draw[flow] (rtr) -- node[lbl,above=3pt]{retries, own PSN} (rts);
+    \node[host,above=0.7cm of rtr,minimum width=6.2cm] (wire) {\textbf{Swap over TCP} (\code{lib/tcpmpi}): QPN, PSN, rkey, LID, buffer address};
+    \draw[ctl] (wire.south) -- (rtr.north);
+    \node[mem,below=0.55cm of rts,minimum width=4.6cm,align=left,xshift=-1.2cm] (hqp) {\textbf{\code{mgda\_qp\_t}} on the GPU: sq\_ring, dbrec, db\_reg, cq\_ring,\\qpn, lkey, rkey, laddr, raddr, and $pi$ = 0, $ci$ = 0};
+    \draw[flow] (rts.south) -- node[lbl,right]{\code{cudaMemcpy}} (rts.south |- hqp.north);
+  \end{tikzpicture}
+  \par\vspace{0.9em}\raggedright\small
+  \begin{itemize}\setlength{\itemsep}{0.3em}
+    \item Rank 0 (bb2) launches \code{k\_mgda\_lat}\textless\textless\textless1,1\textgreater\textgreater\textgreater{} twice: 1,000 warmup puts, then 20,000 timed ones
+    \item $pi$ and $ci$ start at 0, matching the zeroed send ring and the \code{0xff}-filled CQ, and carry over between launches
+    \item Rank 1 (bb3) stays passive; at the end it checks that \code{0x1122334455667788} landed in its buffer
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Write the WQE: three 16-byte stores into GPU memory}
+  \step{6}\where{GPU}\where{paper step 1}\where{\code{mgda\_write\_wqe\_inl()}}\par\vspace{0.7em}
+  \centering
+  \begin{tikzpicture}[scale=0.95,transform shape,
+      seg/.style={draw=Blue,fill=Ice,minimum height=1.1cm,align=center,font=\scriptsize,inner sep=2pt},
+      pad/.style={draw=GrayBox,fill=white,minimum height=1.1cm,align=center,font=\scriptsize,inner sep=2pt}]
+    \node[seg,minimum width=3.5cm] (c) {\textbf{control} (16 B)\\opcode RDMA\_WRITE, WQE index\\QPN, ds = 3, request a CQE};
+    \node[seg,minimum width=3.5cm,right=0pt of c] (r) {\textbf{remote address} (16 B)\\raddr, rkey};
+    \node[seg,minimum width=3.5cm,right=0pt of r] (d) {\textbf{inline data} (16 B)\\INLINE \textbar{} 8, payload};
+    \node[pad,minimum width=2.2cm,right=0pt of d] (p) {unused\\(16 B)};
+    \draw[decorate,decoration={brace,amplitude=4pt,mirror},color=Muted] (c.south west) -- node[lbl,below=4pt]{one 64 B basic block in slot \code{idx \& 1023} of the send ring} (p.south east);
+  \end{tikzpicture}
+  \par\vspace{1.0em}\raggedright\small
+  \begin{itemize}\setlength{\itemsep}{0.35em}
+    \item Fields are byte-swapped to big-endian on the GPU, as the NIC expects
+    \item The payload rides \textbf{inside} the WQE, so the NIC never reads the data buffer for an 8 B put
+    \item The thread reads the QP fields it needs (QPN, raddr, rkey, ring pointer) from \code{mgda\_qp\_t} in GPU memory
+  \end{itemize}
+  \vspace{0.3em}
+  \begin{block}{Measured}
+    WQE build: \textbf{224 ns} (p50) in the core, 352 ns in the reference; the gap is one extra dependent load (slide 13)
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Ring the doorbell: record, fence, one MMIO store}
+  \step{7}\where{GPU}\where{paper steps 2, 3}\where{\code{mgda\_ring()}}\par\vspace{0.7em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.9,transform shape,
+          op/.style={draw=Blue,fill=Ice,rounded corners=3pt,align=center,font=\scriptsize,minimum width=4.6cm,inner sep=4pt}]
+        \node[op] (a) {\textbf{1.} doorbell record $\leftarrow$ $pi$\\plain store to GPU memory};
+        \node[op,below=0.45cm of a] (b) {\textbf{2.} \code{fence.release.gpu}\\WQE and record visible before the doorbell};
+        \node[op,fill=Gold!12,draw=Gold,below=0.45cm of b] (c) {\textbf{3.} \code{st.mmio.relaxed.sys} 8 B\\first 8 B of the control segment $\to$ UAR};
+        \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \footnotesize
+      \begin{itemize}\setlength{\itemsep}{0.25em}
+        \item The store in step 3 crosses PCIe to the NIC's UAR page and tells it ``WQEs up to $pi$ are ready''
+        \item The fence is why the NIC never fetches a half-written WQE
+        \item This is the paper's floor ordering (o5p2d), the same one DOCA GPUNetIO uses for NCCL's GDAKI
+        \item BlueFlame and non-cached UAR pages measured identical: only the 8 B doorbell is stored
+      \end{itemize}
+      \vspace{0.3em}
+      \begin{block}{Measured}
+        Doorbell: \textbf{352 ns} (p50), core and lean reference alike
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The NICs take over: fetch, send, write, ACK, CQE}
+  \step{8}\where{NICs and network}\where{paper steps 4, 5}\par\vspace{0.6em}
+  \centering
+  \begin{tikzpicture}[scale=0.8,transform shape]
+    \node[mem,minimum width=2.4cm] (gsq) {bb2 GPU\\send ring};
+    \node[nic,right=2.0cm of gsq,minimum width=2.2cm,minimum height=0.9cm] (n2) {bb2 NIC};
+    \node[nic,right=2.8cm of n2,minimum width=2.2cm,minimum height=0.9cm] (n3) {bb3 NIC};
+    \node[mem,right=1.8cm of n3,minimum width=2.4cm] (gbuf) {bb3 GPU\\data buffer};
+    \node[mem,below=1.3cm of gsq,minimum width=2.4cm] (gcq) {bb2 GPU\\completion ring};
+    \draw[flow] (n2.west) -- node[num,above=2pt]{a} node[lbl,below=2pt]{DMA read WQE} (gsq.east);
+    \draw[flow] ([yshift=6pt]n2.east) -- node[num,above=2pt]{b} ([yshift=6pt]n3.west);
+    \node[lbl] at ($(n2.east)!0.5!(n3.west)+(0,0.62)$) {};
+    \draw[flow,color=Muted] ([yshift=-6pt]n3.west) -- node[num,below=2pt]{d} ([yshift=-6pt]n2.east);
+    \node[lbl,anchor=south] at ($([yshift=6pt]n2.east)!0.5!([yshift=6pt]n3.west)+(0,0.35)$) {RDMA WRITE packet};
+    \node[lbl,anchor=north] at ($([yshift=-6pt]n2.east)!0.5!([yshift=-6pt]n3.west)+(0,-0.35)$) {ACK};
+    \draw[flow] (n3.east) -- node[num,above=2pt]{c} node[lbl,below=2pt]{write 8 B} (gbuf.west);
+    \draw[flow] (n2.south) |- node[num,pos=0.3,right=2pt]{e} node[lbl,pos=0.75,below=2pt]{write CQE} (gcq.east);
+  \end{tikzpicture}
+  \par\vspace{0.5em}\raggedright\footnotesize
+  \begin{itemize}\setlength{\itemsep}{0.3em}
+    \item (a) and (e) are PCIe peer-to-peer between the NIC and GPU memory; no host memory is involved
+    \item The CQE is written only after the ACK, so a CQE means the bytes reached bb3's NIC
+  \end{itemize}
+  \vspace{0.3em}
+  \begin{block}{Measured}
+    \footnotesize Doorbell to CQE seen: \textbf{about 3.74\,\textmu s} (p50), the same for core and reference (paper, ConnectX-7: 3.30\,\textmu s)
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Poll the completion, then go again}
+  \step{9}\where{GPU}\where{paper step 6}\where{\code{mgda\_wait\_cqe()}, \code{mgda\_poll\_cq\_once()}}\par\vspace{0.6em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item Read byte 63 of CQE $ci$ (\code{ld.relaxed.gpu}), then \code{fence.acquire.gpu}
+        \item Valid when the opcode is not INVALID and the owner bit equals the ring-pass parity $(ci \gg 12)\,\&\,1$
+        \item The \code{0xff} fill makes every slot invalid on the first pass
+        \item Error opcode or 2 billion polls: stop and report
+        \item Record $t_0$, $t_1$, the WQE index the CQE reports, the poll count; $ci$++; next put
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.9,transform shape,
+          cqe/.style={draw=Blue,minimum width=0.55cm,minimum height=0.55cm,font=\tiny}]
+        \foreach \i/\f in {0/Ice,1/Ice,2/Ice,3/white,4/white,5/white} {
+          \node[cqe,fill=\f] (q\i) at (\i*0.6,0) {\i};
+        }
+        \node[lbl,above=0.15cm of q1] {owner 0: done};
+        \node[lbl,below=0.15cm of q5,xshift=0.2cm] {\code{0xff}: not yet};
+        \draw[flow] ($(q3.north)+(0,0.6)$) -- node[lbl,above,pos=0]{$ci$ = 3} (q3.north);
+      \end{tikzpicture}
+      \par\vspace{0.6em}
+      \begin{block}{Note}
+        The CQ is never armed, so its consumer record is never written: one store saved per completion.
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Latency breakdown: core vs reference}
+  \pill{Cyan}{BB2 / BB3, CONNECTX-8, 8 B INLINE, 20,000 PUTS, MEANS}\par\vspace{0.4em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \centering
+      \begin{tikzpicture}
+        \begin{axis}[
+            xbar stacked, width=7.4cm, height=3.6cm, bar width=0.55cm,
+            xmin=0, xmax=5200, enlarge y limits=0.45, clip=false,
+            symbolic y coords={core,reference}, ytick=data,
+            xlabel={ns per put}, xlabel style={font=\scriptsize},
+            tick label style={font=\scriptsize}, axis line style={GrayBox},
+            legend style={font=\tiny,at={(0.5,-0.42)},anchor=north,legend columns=3,draw=none,fill=none},
+            title={\scriptsize\bfseries Whole put (lat)}]
+          \addplot[fill=Blue,draw=Blue] coordinates {(347,reference) (231,core)};
+          \addplot[fill=Gold,draw=Gold] coordinates {(376,reference) (338,core)};
+          \addplot[fill=GrayBox,draw=GrayBox] coordinates {(3754,reference) (3724,core)};
+          \legend{WQE build, doorbell, NIC + network + CQE}
+          \node[font=\tiny,anchor=west] at (axis cs:4477,reference) {4,477};
+          \node[font=\tiny,anchor=west] at (axis cs:4294,core) {4,294};
+        \end{axis}
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \centering
+      \begin{tikzpicture}
+        \begin{axis}[
+            xbar stacked, width=7.4cm, height=4.6cm, bar width=0.38cm,
+            xmin=0, xmax=900, enlarge y limits=0.13, clip=false,
+            symbolic y coords={core,nodc,byval,lean,reference}, ytick={core,nodc,byval,lean,reference}, yticklabels={core,{lean, no \code{is\_dc}},{lean, payload by value},{lean loop},reference},
+            xlabel={ns per put (GPU side only)}, xlabel style={font=\scriptsize},
+            tick label style={font=\scriptsize}, axis line style={GrayBox},
+            title={\scriptsize\bfseries GPU side, with the variants}]
+          \addplot[fill=Blue,draw=Blue] coordinates {(347,reference) (344,lean) (383,byval) (217,nodc) (231,core)};
+          \addplot[fill=Gold,draw=Gold] coordinates {(376,reference) (360,lean) (338,byval) (361,nodc) (338,core)};
+          \node[font=\tiny,anchor=west] at (axis cs:723,reference) {723};
+          \node[font=\tiny,anchor=west] at (axis cs:704,lean) {704};
+          \node[font=\tiny,anchor=west] at (axis cs:721,byval) {721};
+          \node[font=\tiny,anchor=west,color=Red] at (axis cs:578,nodc) {578};
+          \node[font=\tiny,anchor=west] at (axis cs:569,core) {569};
+        \end{axis}
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \par\vspace{0.2em}\raggedright\footnotesize
+  The NIC and network part is the same for both. The core's lead (about 183 ns) is on the GPU: about 116 ns in WQE build and 38 ns in the doorbell; the rest is within one 32 ns timer tick.\par\vspace{0.15em}{\color{Muted}For scale, the paper's mini-gda on ConnectX-7 (Table 3, P-IB): issue 0.70\,\textmu s, put+completion 4.03\,\textmu s. Our reference on ConnectX-8 (p50): 0.70\,\textmu s and 4.48\,\textmu s.}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Where the 120 ns comes from: one check on \code{qp->is\_dc}}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.56\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.9,transform shape,
+          ld/.style={draw=Blue,fill=Ice,rounded corners=2pt,font=\scriptsize,align=center,minimum height=0.55cm,inner sep=2pt},
+          st/.style={draw=Gold,fill=Gold!12,rounded corners=2pt,font=\scriptsize,align=center,minimum height=0.55cm,inner sep=2pt}]
+        \node[lbl,anchor=west] at (0,1.2) {\textbf{Reference}: \code{if (bytes == 8 \&\& !qp->is\_dc)}};
+        \node[ld,anchor=west,minimum width=2.4cm] (r1) at (0,0.5) {load \code{is\_dc}, L2};
+        \node[ld,anchor=west,minimum width=2.4cm,right=0.35cm of r1] (r2) {load qpn, raddr, rkey};
+        \node[st,anchor=west,minimum width=1.2cm,right=0.35cm of r2] (r3) {stores};
+        \draw[flow] (r1) -- (r2); \draw[flow] (r2) -- (r3);
+        \node[lbl,anchor=west,right=0.15cm of r3] {$\approx$\,350 ns};
+        \node[lbl,anchor=west] at (0,-0.55) {\textbf{Core}: no check, all loads issued together};
+        \node[ld,anchor=west,minimum width=2.4cm] (c2) at (0,-1.25) {load qpn, raddr, rkey};
+        \node[st,anchor=west,minimum width=1.2cm,right=0.35cm of c2] (c3) {stores};
+        \draw[flow] (c2) -- (c3);
+        \node[lbl,anchor=west,right=0.15cm of c3] {$\approx$\,220 ns};
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item The previous CQE poll's acquire fence (\code{CCTL.IVALL}) invalidates L1, so each put's first QP-field load goes to L2: about 250 cycles, about 128 ns at 1.98 GHz
+        \item The reference must read \code{is\_dc} before it knows which path to take, so its other loads wait: two L2 trips in series
+        \item The core has no DC support and no check: one L2 trip
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \par\vspace{0.6em}\raggedright
+  \begin{block}{Evidence}
+    \footnotesize Removing only the \code{is\_dc} check from the reference (\code{lean\_nodc.patch}) cuts WQE build from 344 to 217 ns. Passing the payload by value changes nothing. The L2 mechanism is inferred, not profiled.
+  \end{block}
+\end{frame}
+
+\end{document}

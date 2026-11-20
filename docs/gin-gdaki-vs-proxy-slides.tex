@@ -1,0 +1,377 @@
+\documentclass[10pt,aspectratio=169,t]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{ragged2e}
+\usepackage{textcomp}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+
+\definecolor{Navy}{HTML}{102A43}
+\definecolor{Blue}{HTML}{147D92}
+\definecolor{Cyan}{HTML}{26A6B5}
+\definecolor{Ice}{HTML}{E8F4F6}
+\definecolor{Gold}{HTML}{E5A50A}
+\definecolor{Red}{HTML}{C0392B}
+\definecolor{Ink}{HTML}{243B53}
+\definecolor{Muted}{HTML}{627D98}
+\definecolor{Paper}{HTML}{F8FAFC}
+\definecolor{GrayBox}{HTML}{CBD5E1}
+
+\setbeamercolor{normal text}{fg=Ink,bg=Paper}
+\setbeamercolor{structure}{fg=Blue}
+\setbeamercolor{frametitle}{fg=Navy,bg=Paper}
+\setbeamercolor{title}{fg=white}
+\setbeamercolor{subtitle}{fg=Ice}
+\setbeamercolor{author}{fg=Ice}
+\setbeamercolor{date}{fg=Ice}
+\setbeamercolor{block title}{fg=white,bg=Blue}
+\setbeamercolor{block body}{fg=Ink,bg=Ice}
+\setbeamercolor{alerted text}{fg=Red}
+\setbeamercolor{itemize item}{fg=Cyan}
+\setbeamercolor{itemize subitem}{fg=Cyan}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\raise0.2ex\hbox{\scriptsize$\blacktriangleright$}}
+\setbeamertemplate{itemize subitem}{\raise0.15ex\hbox{\tiny$\bullet$}}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.45em}\hspace{0.25em}\insertframetitle\par
+  \vspace{-0.35em}\hspace{0.25em}{\color{Cyan}\rule{1.15cm}{1.5pt}}\vspace{0.65em}
+}
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1.2em]{author in head/foot}%
+      \color{Muted}\scriptsize gin-experiments \enspace/\enspace GDAKI vs proxy \enspace/\enspace Nov 20, 2026
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=1.2em plus1fil]{author in head/foot}%
+      \color{Muted}\scriptsize\hfill\insertframenumber
+    \end{beamercolorbox}%
+  }
+}
+
+\newcommand{\pill}[2]{%
+  \begingroup\setlength{\fboxsep}{4pt}%
+  \colorbox{#1}{\color{white}\scriptsize\bfseries #2}%
+  \endgroup
+}
+\newcommand{\code}[1]{{\color{Navy}\texttt{#1}}}
+\newcommand{\us}{\,\textmu s}
+\newcommand{\hl}{\cellcolor{Gold!35}}
+\newcommand{\group}[1]{{\color{Navy}\small\bfseries #1}\par\vspace{0.1em}}
+
+\tikzset{
+  box/.style={draw=Blue,fill=Ice,rounded corners=3pt,align=center,inner sep=4pt},
+  mem/.style={draw=Blue,fill=white,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  nic/.style={draw=Gold,fill=Gold!12,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  host/.style={draw=GrayBox,fill=white,rounded corners=2pt,align=center,inner sep=3pt,font=\scriptsize},
+  flow/.style={-{Stealth[length=2mm]},thick,color=Ink},
+  lbl/.style={font=\scriptsize,color=Muted,align=center},
+  num/.style={circle,fill=Navy,text=white,font=\scriptsize\bfseries,inner sep=1.2pt,minimum size=4mm},
+}
+
+\title{GDAKI vs proxy: who should drive the NIC?}
+\author{Kevin}
+% Check the date every time you recompile it
+\date{November 20, 2026}
+
+\begin{document}
+
+{%
+\setbeamercolor{background canvas}{bg=Navy}
+\begin{frame}[plain]
+  \vspace{1.0cm}
+  {\color{Cyan}\rule{1.4cm}{3pt}}\par\vspace{0.65cm}
+  {\usebeamerfont{title}\color{white}\LARGE\bfseries\inserttitle\par}
+  \vspace{0.4cm}
+  {\color{Ice}\normalsize GPU-Initiated Networking in NCCL, its two backends, and one identical 8 B put measured both ways\par}
+  \vfill
+  {\color{Ice}\small\insertauthor\par}
+  \vspace{0.18cm}
+  {\color{Muted}\small\insertdate\par}
+  \vspace{0.55cm}
+\end{frame}
+}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{GIN: network operations from inside a CUDA kernel}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.55\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.5em}
+        \item A kernel thread issues one-sided \textbf{put} and \textbf{signal}, mid-kernel, no host call (NCCL device API, 2.28+)
+        \item The kernel picks each message's size and destination \emph{at run time}
+        \item Built on it: MoE frameworks (DeepEP V2, NCCL EP), M2N, TIDE
+        \item NIIN is a shim: the NVSHMEM API over GIN
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \begin{block}{Two backends}
+        \footnotesize
+        \textbf{GDAKI}: the GPU builds the WQE and rings the NIC doorbell\par\vspace{0.3em}
+        \textbf{Proxy}: the GPU queues a descriptor; a CPU thread posts it
+      \end{block}
+    \end{column}
+  \end{columns}
+  \par\vspace{0.6em}{\color{Muted}\scriptsize GIN: arXiv 2511.15076. Both backends measured: arXiv 2610.01380.}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Three ways a GPU job reaches the NIC}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash\bfseries}m{2.6cm}>{\raggedright\arraybackslash}m{3.6cm}>{\raggedright\arraybackslash}m{3.4cm}>{\raggedright\arraybackslash}m{3.4cm}@{}}
+    \toprule
+    & \textbf{NCCL host API} & \textbf{GIN proxy} & \textbf{GIN GDAKI} \\
+    \midrule
+    Who picks each message & \hl Host, at enqueue; fixed schedule & \hl GPU kernel, at run time & GPU kernel, at run time \\
+    Who builds the WQE & CPU & \hl CPU, from a GPU descriptor & \hl GPU thread \\
+    Who rings the doorbell & CPU & CPU & GPU \\
+    Verb & Two-sided send/recv & One-sided put + signal & One-sided put + signal \\
+    Queues live in & Host memory & Host memory & GPU memory \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{0.6em}\small
+  In all three, payload bytes move NIC $\leftrightarrow$ GPU memory directly (GDR).
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The two GIN modes}
+  \centering
+  \begin{tikzpicture}[scale=0.9,transform shape]
+    % GDAKI panel
+    \node[lbl,font=\small\bfseries,color=Navy] at (2.2,3.6) {GDAKI (mini-gda)};
+    \node[box,minimum width=2.3cm] (g_sm) at (0.5,2.3) {SM thread};
+    \node[mem,minimum width=2.3cm] (g_q) at (0.5,0.6) {SQ + CQ};
+    \begin{scope}[on background layer]
+      \node[draw=Blue,dashed,rounded corners=5pt,fit=(g_sm)(g_q),inner sep=8pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]below:GPU}] {};
+    \end{scope}
+    \node[nic,minimum width=1.8cm,minimum height=1.0cm] (g_nic) at (4.5,1.45) {NIC};
+    \draw[flow] (g_sm) -- node[num,left]{1} (g_q);
+    \draw[flow,color=Gold] (g_sm.east) to[out=0,in=135] node[num,above]{2} (g_nic.north west);
+    \draw[flow,color=Gold] (g_nic.west) to[out=180,in=20] node[num,above]{3} (g_q.north east);
+    \draw[flow,color=Gold] (g_nic.south west) to[out=225,in=0] node[num,below]{4} (g_q.east);
+    \node[lbl,anchor=north west,text width=5.8cm,align=left] at (-0.9,-0.75) {\textbf{1} write WQE \quad \textbf{2} doorbell\\ \textbf{3} NIC reads WQE \quad \textbf{4} NIC writes CQE; GPU polls};
+    % Proxy panel
+    \node[lbl,font=\small\bfseries,color=Navy] at (10.4,3.6) {Proxy (mini-proxy)};
+    \node[box,minimum width=2.3cm] (p_sm) at (7.6,2.3) {SM thread};
+    \node[mem,minimum width=2.3cm] (p_c) at (7.6,0.6) {completion word};
+    \begin{scope}[on background layer]
+      \node[draw=Blue,dashed,rounded corners=5pt,fit=(p_sm)(p_c),inner sep=8pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]below:GPU}] {};
+    \end{scope}
+    \node[host,minimum width=2.3cm] (p_ring) at (10.8,2.3) {descriptor ring};
+    \node[host,minimum width=2.3cm] (p_cpu) at (10.8,0.6) {proxy thread\\SQ + CQ};
+    \begin{scope}[on background layer]
+      \node[draw=Muted,dashed,rounded corners=5pt,fit=(p_ring)(p_cpu),inner sep=8pt,label={[lbl,font=\scriptsize\bfseries,color=Navy]below:CPU + host memory}] {};
+    \end{scope}
+    \node[nic,minimum width=1.4cm,minimum height=1.0cm] (p_nic) at (13.7,1.45) {NIC};
+    \draw[flow] (p_sm) -- node[num,above]{1} (p_ring);
+    \draw[flow] (p_ring) -- node[num,right]{2} (p_cpu);
+    \draw[flow,color=Gold] (p_cpu.north east) to[out=30,in=180] node[num,above]{3} (p_nic.west);
+    \draw[flow,color=Gold] (p_nic.south) to[out=270,in=0] node[num,below]{4} (p_cpu.east);
+    \draw[flow] (p_cpu) -- node[num,above]{5} (p_c);
+    \draw[flow] (p_c) -- node[num,left]{6} (p_sm);
+    \node[lbl,anchor=north west,text width=7.0cm,align=left] at (6.5,-0.75) {\textbf{1} write descriptor \quad \textbf{2} CPU picks it up \quad \textbf{3} post\\ \textbf{4} CQE to host \quad \textbf{5} publish to GPU \quad \textbf{6} GPU polls};
+  \end{tikzpicture}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The study: one identical operation, two control paths}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \group{Held identical}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.35em}
+        \item One 8 B RDMA WRITE, one in flight
+        \item Same GPU, NIC and target buffer
+        \item 10,000 puts, timed on the GPU
+        \item Proxy thread pinned near the GPU
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \group{Two clusters}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.35em}
+        \item \textbf{MLF}: H200, ConnectX-7; GPU and NIC meet at the host bridge
+        \item \textbf{bb2/bb3}: H200, ConnectX-8; GPU and NIC share a PCIe switch
+        \item MLF: GPU0 $\rightarrow$ GPU1 on one node; bb: bb2 $\rightarrow$ bb3
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Results: GDAKI vs proxy, 8 B put}
+  \pill{Cyan}{10,000 PUTS PER RUN, \textmu s}\par\vspace{0.5em}
+  \centering\small
+  \renewcommand{\arraystretch}{1.2}
+  \setlength{\tabcolsep}{5pt}
+  \begin{tabular}{@{}l r r c r r c r r@{}}
+    \toprule
+    & \multicolumn{2}{c}{\textbf{MLF}} & & \multicolumn{2}{c}{\textbf{bb2/bb3, ACS off}} & & \multicolumn{2}{c}{\textbf{bb2/bb3, ACS on}} \\
+    \cmidrule{2-3}\cmidrule{5-6}\cmidrule{8-9}
+    & \textbf{GDAKI} & \textbf{Proxy} & & \textbf{GDAKI} & \textbf{Proxy} & & \textbf{GDAKI} & \textbf{Proxy} \\
+    \midrule
+    put + completion, p50 & 6.11 & \textbf{4.80} & & 4.32 & \textbf{3.81} & & 5.44 & \textbf{3.81} \\
+    p99 & 6.34 & \textbf{4.96} & & 4.51 & \textbf{4.00} & & 5.66 & \textbf{4.00} \\
+    p99.9 & \textbf{6.37} & 10.91 & & \textbf{4.58} & 5.63 & & \textbf{5.70} & 5.86 \\
+    max & \textbf{6.40} & 11.94 & & \textbf{4.64} & 10.98 & & \textbf{5.76} & 6.69 \\
+    \midrule
+    issue only, p50 & 0.58 & \textbf{0.06} & & & & & 0.58 & \textbf{0.06} \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{0.7em}{\color{Navy}Every setup: proxy wins the median, GDAKI wins the tail.}
+  \par\vspace{0.2em}\raggedright{\color{Muted}\scriptsize ACS on routes GPU-NIC P2P through the root complex (bb2/bb3 as found after a reboot); ACS off is direct through the PCIe switch.}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{The distributions: put + completion}
+  \pill{Cyan}{MLF H200 NODE -1, 10,000 PUTS EACH}\par\vspace{0.4em}
+  \centering
+  \includegraphics[width=\textwidth]{figures/mlf-gdaki-vs-proxy-cdf.png}
+  \par\vspace{0.2em}\raggedright\footnotesize About 0.6\% of proxy puts take 6 to 12\us; GDAKI never exceeds 6.40\us.
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Where the time goes}
+  \pill{Cyan}{STAGE MEDIANS, ns PER PUT}\par\vspace{0.3em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.64\textwidth}
+      \centering
+      \begin{tikzpicture}
+        \begin{axis}[
+            xbar stacked, width=7.6cm, height=5.6cm, bar width=0.38cm,
+            xmin=0, xmax=7000, enlarge y limits=0.1, clip=false,
+            symbolic y coords={bbonp,bbong,bboffp,bboffg,mlfp,mlfg},
+            ytick={bbonp,bbong,bboffp,bboffg,mlfp,mlfg},
+            yticklabels={{bb ACS on, Proxy},{bb ACS on, GDAKI},{bb ACS off, Proxy},{bb ACS off, GDAKI},{MLF, Proxy},{MLF, GDAKI}},
+            xlabel={ns per put}, xlabel style={font=\scriptsize},
+            tick label style={font=\scriptsize}, axis line style={GrayBox},
+            legend style={font=\tiny,at={(0.5,-0.2)},anchor=north,legend columns=4,draw=none,fill=none}]
+          \addplot[fill=Blue,draw=Blue] coordinates {(576,mlfg) (64,mlfp) (544,bboffg) (64,bboffp) (544,bbong) (64,bbonp)};
+          \addplot[fill=Cyan,draw=Cyan] coordinates {(0,mlfg) (94,mlfp) (0,bboffg) (73,bboffp) (0,bbong) (75,bbonp)};
+          \addplot[fill=Red,draw=Red] coordinates {(0,mlfg) (1639,mlfp) (0,bboffg) (1428,bboffp) (0,bbong) (1428,bbonp)};
+          \addplot[fill=GrayBox,draw=GrayBox] coordinates {(5536,mlfg) (3003,mlfp) (3744,bboffg) (2243,bboffp) (4896,bbong) (2241,bbonp)};
+          \legend{GPU work, CPU work, GPU-CPU handoff, NIC round trip}
+          \node[font=\tiny,anchor=west] at (axis cs:6112,mlfg) {6,112};
+          \node[font=\tiny,anchor=west] at (axis cs:4800,mlfp) {4,800};
+          \node[font=\tiny,anchor=west] at (axis cs:4288,bboffg) {4,288};
+          \node[font=\tiny,anchor=west] at (axis cs:3808,bboffp) {3,808};
+          \node[font=\tiny,anchor=west] at (axis cs:5440,bbong) {5,440};
+          \node[font=\tiny,anchor=west] at (axis cs:3808,bbonp) {3,808};
+        \end{axis}
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.34\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item Proxy pays 1.4 to 1.6\us{} in handoffs
+        \item GDAKI pays more on the NIC: it fetches the WQE and writes the CQE in GPU memory
+        \item CPU work is under 0.1\us
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Why the NIC round trip differs: the PCIe path}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.54\textwidth}
+      \footnotesize
+      \renewcommand{\arraystretch}{1.3}
+      \begin{tabular}{@{}>{\raggedright\arraybackslash}m{4.9cm} r@{}}
+        \toprule
+        \textbf{Doorbell $\rightarrow$ completion} & \textbf{\textmu s} \\
+        \midrule
+        GDAKI, MLF, via the host bridge & 5.54 \\
+        GDAKI, bb2/bb3, switch with ACS redirect on & 4.90 \\
+        GDAKI, bb2/bb3, switch with ACS off & 3.74 \\
+        \midrule
+        Proxy, MLF, queues in host memory & 3.00 \\
+        Proxy, bb2/bb3, ACS on & 2.24 \\
+        Proxy, bb2/bb3, ACS off & 2.24 \\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.43\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item GDAKI's NIC reads the WQE and writes the CQE in GPU memory
+        \item Forcing that through the root complex (ACS on) adds 1.2\us{} to GDAKI, nothing to the proxy
+        \item Same nodes, same day: GDAKI p50 5.44 $\rightarrow$ 4.32\us{} with ACS off
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{When a proxy is enough: below about 10 M msg/s per NIC}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.52\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.5em}
+        \item 94 ns of CPU per put: one thread handles up to $\approx$\,10 M msg/s
+        \item MoE tokens ($\approx$\,7 KB) fill a 400G NIC at $\approx$\,7 M msg/s
+        \item One dedicated proxy thread keeps up at $\approx$\,66\% load
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \footnotesize
+      \renewcommand{\arraystretch}{1.2}
+      \begin{tabular}{@{}l r r@{}}
+        \toprule
+        \textbf{Message} & \textbf{400G cap} & \textbf{1 thread} \\
+        \midrule
+        8 B signal & $\approx$\,250 M/s & $>$\,100\% \\
+        2 KB token & 24 M/s & $>$\,100\% \\
+        7.2 KB token & 7 M/s & 66\% \\
+        14 KB token (BF16) & 3.5 M/s & 33\% \\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Isolate the proxy core}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \group{Pinning alone is not enough}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item 0.6\% of proxy puts took 6 to 12\us
+        \item GDAKI's worst: 6.40\us
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \group{Isolation}
+      \small
+      \begin{itemize}\setlength{\itemsep}{0.4em}
+        \item One core per NIC per traffic class
+        \item \code{isolcpus}, \code{nohz\_full}, IRQs elsewhere
+        \item Keep the core warm; never share it
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \par\vspace{0.8em}{\color{Navy}\small Cost: whole cores per class. GDAKI scales with the GPU instead.}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+\begin{frame}{Takeaways}
+  \small
+  \begin{itemize}\setlength{\itemsep}{0.6em}
+    \item At low rate, a proxy on an isolated core beats GDAKI's median on both clusters: 4.80 vs 6.11\us{} (MLF), 3.81 vs 4.32\us{} (bb2/bb3)
+    \item The PCIe path sets the margin: GDAKI pays for every NIC access to GPU memory, the CPU's own work is under 0.1\us
+    \item GDAKI keeps the tighter tail and scales to many queues
+    \item Below about 10 M msg/s per NIC, one dedicated proxy core keeps up
+  \end{itemize}
+\end{frame}
+
+\end{document}
