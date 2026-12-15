@@ -2,6 +2,8 @@
 // Run once without the interceptor, then with LD_PRELOAD of each head's build.
 
 #include <dlfcn.h>
+#include <pthread.h>
+#include <sched.h>
 #include <sys/wait.h>
 #include <unistd.h>
 
@@ -206,6 +208,26 @@ void Report(const char* phase, const std::string& name, int threads, const Stats
 
 using Clock = std::chrono::steady_clock;
 
+// BENCH_CPUS (e.g. "10,12,14"): CPUs on the GPU's NUMA node, one timing thread each.
+std::vector<int> g_cpus;
+
+void PinTo(int index) {
+    if (g_cpus.empty()) return;
+    cpu_set_t set;
+    CPU_ZERO(&set);
+    CPU_SET(g_cpus[index % g_cpus.size()], &set);
+    if (::pthread_setaffinity_np(::pthread_self(), sizeof(set), &set) != 0) Die("pin");
+}
+
+void ParseCpus() {
+    const char* v = std::getenv("BENCH_CPUS");
+    for (const char* p = v; p != nullptr && *p != '\0';) {
+        g_cpus.push_back(std::atoi(p));
+        p = std::strchr(p, ',');
+        if (p != nullptr) ++p;
+    }
+}
+
 double ElapsedNs(Clock::time_point t0, Clock::time_point t1) {
     return std::chrono::duration<double, std::nano>(t1 - t0).count();
 }
@@ -240,6 +262,7 @@ void RunLaunch(const Driver& d, CUcontext ctx, const char* phase, const char* na
     std::vector<std::thread> pool;
     for (int t = 0; t < threads; ++t) {
         pool.emplace_back([&, t] {
+            PinTo(t);
             Check(d.set_current(ctx), "cuCtxSetCurrent");
             CUstream stream = nullptr;
             Check(d.stream_create(&stream, 1), "cuStreamCreate"); // non-blocking
@@ -396,6 +419,10 @@ int main() {
         peers.push_back(pid);
     }
 
+    // Pinned after the peers start, so they do not inherit it; copies time on the first CPU.
+    ParseCpus();
+    PinTo(0);
+    std::printf("BENCH cpus=%s\n", std::getenv("BENCH_CPUS") ? std::getenv("BENCH_CPUS") : "any");
     Driver d = LoadDriver();
     CUcontext ctx = InitDevice(d, 0);
     CUmodule mod = nullptr;

@@ -8,6 +8,9 @@ OUT=${1:-/out}
 REPS=${2:-3}
 : "${SESSION_IP:?SESSION_IP is required}"
 export NCCL_NVLS_ENABLE=0 NCCL_DEBUG=${NCCL_DEBUG:-WARN} NCCL_SOCKET_IFNAME
+# As the DevComm migration harness runs it: enforce records the LSA reservations that arm the hooks.
+export NCCL_CUMEM_ENABLE=1 NCCL_SYM_NOWIN_ENABLE=0 TORCHPASS_NCCL_SHADOW_REPLAY=enforce \
+    TORCHPASS_NCCL_SHADOW_REPLAY_SELF_TEST=0
 mkdir -p "$OUT" /tmp/state
 # What launchpad gives the interceptor: identity, pod IPs, its proxy and the proxy's CA.
 echo "$SESSION_IP $SESSION_IP" > /tmp/pod_ips.txt
