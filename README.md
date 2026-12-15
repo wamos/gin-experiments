@@ -26,6 +26,7 @@ bring them back from there when needed.
 | `lib/` | headers shared by several benchmarks (kernel-cost instrumentation) |
 | `mini-gda/` | mini-gda, built with Bazel: `core/` (the code we change), `reference/` (the paper's, unchanged) ([README](mini-gda/README.md)) |
 | `mini-proxy/` | mini-proxy, built with Bazel, same split ([README](mini-proxy/README.md)) |
+| `devcomm-launch-overhead/` | host cost of the TorchPass DevComm launch and copy hooks, per stage head ([README](devcomm-launch-overhead/README.md)) |
 | `Experiments/` | benchmarks not yet moved to Bazel ([README](Experiments/README.md)) |
 | `docs/PLATFORMS.md` | the four platforms, their setup and traps |
 | `docs/NOTES.md` | data caveats: invalid cells, mode limits, host effects |
