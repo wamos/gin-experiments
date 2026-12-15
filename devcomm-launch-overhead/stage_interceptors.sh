@@ -1,16 +1,25 @@
 #!/usr/bin/env bash
-# Builds the TorchPass interceptor in each given ticktock worktree and stages it for the image.
+# Builds the TorchPass interceptor and its http_proxy in each given ticktock worktree and stages
+# them for the image (git-ignored). The proxy also needs a CA in ca/ (ca.crt, ca.key); see README.
 # Usage: stage_interceptors.sh HEAD=WORKTREE [HEAD=WORKTREE ...]
 #   e.g. stage_interceptors.sh base=~/codex_repo/tp-base 3a=~/codex_repo/tp-3a 3b=~/codex_repo/tp-3b
 set -euo pipefail
 OUT="$(cd "$(dirname "$0")" && pwd)/interceptors"
+LIB=//criu/network_interceptor:libnetwork_interceptor.so
+PROXY=//criu/http_proxy/server:http_proxy
 for pair in "$@"; do
     head=${pair%%=*}
     tree=${pair#*=}
-    (cd "$tree/torchpass" && bazel build //criu/network_interceptor:libnetwork_interceptor.so)
     mkdir -p "$OUT/$head"
-    cp -fL "$tree/torchpass/bazel-bin/criu/network_interceptor/libnetwork_interceptor.so" "$OUT/$head/"
-    chmod 0644 "$OUT/$head/libnetwork_interceptor.so"
+    (
+        cd "$tree/torchpass"
+        bazel build "$LIB" "$PROXY"
+        for t in "$LIB" "$PROXY"; do
+            f=$(bazel cquery "$t" --output=files 2>/dev/null | head -1)
+            cp -fL "$f" "$OUT/$head/"
+        done
+    )
+    chmod 0755 "$OUT/$head/libnetwork_interceptor.so" "$OUT/$head/http_proxy"
     git -C "$tree" log -1 --format='%H %s' > "$OUT/$head/REVISION"
     echo "staged $head: $(cat "$OUT/$head/REVISION")"
 done

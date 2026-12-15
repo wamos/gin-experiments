@@ -334,6 +334,24 @@ CUcontext InitDevice(const Driver& d, int ordinal) {
     return ctx;
 }
 
+// Starts peer rank r as a fresh process with its own LOCAL_RANK, so its interceptor gets its
+// own identity and proxy; an inherited owner pid would make it a passive subprocess.
+pid_t SpawnPeer(int r, int id_fd, int done_fd, int ready_fd) {
+    pid_t pid = ::fork();
+    if (pid != 0) return pid;
+    const std::string rank = std::to_string(r);
+    const std::string fds = std::to_string(id_fd) + "," + std::to_string(done_fd) + "," +
+                            std::to_string(ready_fd);
+    ::unsetenv("TORCHPASS_INTERCEPTOR_OWNER_PID");
+    ::setenv("LOCAL_RANK", rank.c_str(), 1);
+    ::setenv("RANK", rank.c_str(), 1);
+    ::setenv("BENCH_PEER_RANK", rank.c_str(), 1);
+    ::setenv("BENCH_PEER_FDS", fds.c_str(), 1);
+    char* argv[] = {const_cast<char*>("launch_overhead_bench"), nullptr};
+    ::execv("/proc/self/exe", argv);
+    Die("execv /proc/self/exe");
+}
+
 [[noreturn]] void PeerMain(int rank, int ranks, int id_fd, int done_fd, int ready_fd) {
     Driver d = LoadDriver();
     InitDevice(d, rank);
@@ -350,12 +368,20 @@ CUcontext InitDevice(const Driver& d, int ordinal) {
 
 int main() {
     const int ranks = std::min(EnvInt("BENCH_RANKS", 2), kMaxRanks);
+    if (const char* peer = std::getenv("BENCH_PEER_RANK")) {
+        int id_fd = -1, done_fd = -1, ready_fd = -1;
+        const char* fds = std::getenv("BENCH_PEER_FDS");
+        if (fds == nullptr || std::sscanf(fds, "%d,%d,%d", &id_fd, &done_fd, &ready_fd) != 3) {
+            Die("BENCH_PEER_FDS");
+        }
+        PeerMain(std::atoi(peer), ranks, id_fd, done_fd, ready_fd);
+    }
     Config c;
     c.batches = EnvInt("BENCH_BATCHES", c.batches);
     c.per_batch = EnvInt("BENCH_PER_BATCH", c.per_batch);
     c.copy_iters = EnvInt("BENCH_COPY_ITERS", c.copy_iters);
 
-    // Fork the peer ranks before any CUDA call in this process.
+    // Start the peer ranks before any CUDA call in this process.
     std::vector<int> id_w, done_w;
     int ready[2];
     if (::pipe(ready) != 0) Die("pipe");
@@ -363,9 +389,8 @@ int main() {
     for (int r = 1; r < ranks; ++r) {
         int id_p[2], done_p[2];
         if (::pipe(id_p) != 0 || ::pipe(done_p) != 0) Die("pipe");
-        pid_t pid = ::fork();
+        pid_t pid = SpawnPeer(r, id_p[0], done_p[0], ready[1]);
         if (pid < 0) Die("fork");
-        if (pid == 0) PeerMain(r, ranks, id_p[0], done_p[0], ready[1]);
         id_w.push_back(id_p[1]);
         done_w.push_back(done_p[1]);
         peers.push_back(pid);

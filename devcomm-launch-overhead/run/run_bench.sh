@@ -1,11 +1,21 @@
 #!/usr/bin/env bash
 # In the image: runs the bench without the interceptor, then with each staged head's build.
-# Usage: run_bench.sh OUT_DIR [REPS]; CUTOFF_HEADS lists heads also run with the launch cut off.
+# Usage: run_bench.sh OUT_DIR [REPS]
+#   env: SESSION_IP and NCCL_SOCKET_IFNAME (the node's address and interface, as the pod's),
+#        CUTOFF_HEADS (heads also run with the launch cut off).
 set -u
 OUT=${1:-/out}
 REPS=${2:-3}
-export NCCL_NVLS_ENABLE=0 NCCL_DEBUG=${NCCL_DEBUG:-WARN}
-mkdir -p "$OUT"
+: "${SESSION_IP:?SESSION_IP is required}"
+export NCCL_NVLS_ENABLE=0 NCCL_DEBUG=${NCCL_DEBUG:-WARN} NCCL_SOCKET_IFNAME
+mkdir -p "$OUT" /tmp/state
+# What launchpad gives the interceptor: identity, pod IPs, its proxy and the proxy's CA.
+echo "$SESSION_IP $SESSION_IP" > /tmp/pod_ips.txt
+export TORCHPASS_JOB_UUID=6f1d2c3b-4a5e-4f60-8a7b-9c0d1e2f3a4b TORCHPASS_JOB_ID=launch-bench \
+    TORCHPASS_POD_ID=launch-bench-pod GROUP_RANK=0 RANK=0 LOCAL_RANK=0 \
+    TORCHPASS_POD_IPS_FILE=/tmp/pod_ips.txt TORCHPASS_MY_POD_SESSION_IP="$SESSION_IP" \
+    TORCHPASS_STATE_DIR=/tmp/state TORCHPASS_HTTP_PROXY_CA_CERT=/opt/gin/ca/ca.crt \
+    TORCHPASS_HTTP_PROXY_CA_KEY=/opt/gin/ca/ca.key
 run() {  # name rep [env...]
     local name=$1 rep=$2
     shift 2
@@ -16,15 +26,20 @@ run() {  # name rep [env...]
     echo "rc=$?"
     sed "s/^BENCH /BENCH head=$name rep=$rep /" "$OUT/$name-$rep.txt" >> "$OUT/all.txt"
 }
+with_head() {  # head: the env that preloads that head's interceptor and points at its proxy
+    echo "LD_PRELOAD=/opt/gin/interceptors/$1/libnetwork_interceptor.so" \
+        "TORCHPASS_HTTP_PROXY_BIN=/opt/gin/interceptors/$1/http_proxy"
+}
 heads=$(ls /opt/gin/interceptors 2>/dev/null)
 for rep in $(seq 1 "$REPS"); do
     run none "$rep"
     for h in $heads; do
-        run "$h" "$rep" LD_PRELOAD=/opt/gin/interceptors/$h/libnetwork_interceptor.so
+        # shellcheck disable=SC2046
+        run "$h" "$rep" $(with_head "$h")
     done
     for h in ${CUTOFF_HEADS:-}; do
-        run "$h-cutoff" "$rep" LD_PRELOAD=/opt/gin/interceptors/$h/libnetwork_interceptor.so \
-            TORCHPASS_DEVCOMM_LAUNCH_CUT=0
+        # shellcheck disable=SC2046
+        run "$h-cutoff" "$rep" $(with_head "$h") TORCHPASS_DEVCOMM_LAUNCH_CUT=0
     done
 done
 echo "=== done $(date -u +%FT%TZ)"

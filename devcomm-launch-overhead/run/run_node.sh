@@ -21,10 +21,15 @@ done > "$LOCAL/heads.txt"
 "${SSH[@]}" "$NODE" "sudo -n mkdir -p $HOST_DIR && sudo -n chown \$(id -u):\$(id -g) $HOST_DIR && mkdir -p $REMOTE"
 "${SSH[@]}" "$NODE" "cat > $HOST_DIR/image.tar" < "$TAR"
 "${SSH[@]}" "$NODE" "sudo -n ctr -n k8s.io images import $HOST_DIR/image.tar >/dev/null"
+# The node's default-route address and interface stand in for the pod's (host network).
+read -r IFACE SESSION_IP < <("${SSH[@]}" "$NODE" "ip -o -4 route get 1.1.1.1" |
+    sed -n 's/.* dev \([^ ]*\) .* src \([^ ]*\).*/\1 \2/p')
+echo "session ip $SESSION_IP on $IFACE" | tee "$LOCAL/session.txt"
 # --privileged exposes every GPU, so CUDA_VISIBLE_DEVICES picks them.
 "${SSH[@]}" "$NODE" "sudo -n ctr -n k8s.io run --rm --privileged --net-host --gpus ${GPUS%%,*} \
     --env CUDA_VISIBLE_DEVICES=$GPUS --env CUDA_DEVICE_ORDER=PCI_BUS_ID \
-    --env CUTOFF_HEADS='${CUTOFF_HEADS:-}' \
+    --env CUTOFF_HEADS='${CUTOFF_HEADS:-}' --env SESSION_IP=$SESSION_IP \
+    --env NCCL_SOCKET_IFNAME=$IFACE \
     --mount type=bind,src=$REMOTE,dst=/out,options=rbind:rw \
     $IMAGE dlo-$RUN_ID /opt/gin/bin/run_bench.sh /out $REPS" | tee "$LOCAL/console.log"
 "${SSH[@]}" "$NODE" "tar -C $REMOTE -cf - ." | tar -C "$LOCAL" -xf -

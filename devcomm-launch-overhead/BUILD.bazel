@@ -29,11 +29,26 @@ pkg_tar(
     package_dir = "/opt/gin/lib",
 )
 
-# interceptors/<head>/libnetwork_interceptor.so, staged by stage_interceptors.sh (git-ignored).
+# interceptors/<head>/{libnetwork_interceptor.so,http_proxy}, staged by stage_interceptors.sh.
 pkg_tar(
     name = "interceptors",
     srcs = glob(
-        ["interceptors/**/*.so"],
+        [
+            "interceptors/*/http_proxy",
+            "interceptors/*/libnetwork_interceptor.so",
+        ],
+        allow_empty = True,
+    ),
+    mode = "0755",
+    package_dir = "/opt/gin",
+    strip_prefix = ".",
+)
+
+# Throwaway CA the proxy requires at start (ca/ca.crt, ca/ca.key; git-ignored, see README).
+pkg_tar(
+    name = "ca",
+    srcs = glob(
+        ["ca/ca.*"],
         allow_empty = True,
     ),
     mode = "0644",
@@ -51,6 +66,7 @@ oci_image(
     },
     tars = [
         ":bench_bin",
+        ":ca",
         ":interceptors",
         ":nccl_lib",
     ],
