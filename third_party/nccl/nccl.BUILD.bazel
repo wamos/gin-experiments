@@ -1,0 +1,6 @@
+# NCCL from NVIDIA's nvidia-nccl-cu12 wheel; only the shared library is used.
+filegroup(
+    name = "libnccl",
+    srcs = ["lib/libnccl.so.2"],
+    visibility = ["//visibility:public"],
+)

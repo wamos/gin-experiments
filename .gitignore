@@ -21,3 +21,6 @@ __pycache__/
 
 # Bazel
 /bazel-*
+
+# Interceptor builds staged for the launch bench image (stage_interceptors.sh)
+devcomm-launch-overhead/interceptors/

@@ -92,6 +92,16 @@ http_archive(
     url = "https://github.com/NVIDIA/gdrcopy/archive/refs/tags/v2.5.2.tar.gz",
 )
 
+# NCCL 2.30.7, the release the DevComm stages target; loaded at run time by the launch bench.
+http_archive(
+    name = "nccl_2_30_7",
+    build_file = "//third_party/nccl:nccl.BUILD.bazel",
+    sha256 = "8ce1b8213f61f2bfac132e6df890af6450b77cbd140c6ce4e98cb0c2d8e678c9",
+    strip_prefix = "nvidia/nccl",
+    type = "zip",
+    url = "https://files.pythonhosted.org/packages/50/32/e7ffa9c324ae260e5dbb4af2cd557bf7a8d155c8ac7b79a785fe1796fb92/nvidia_nccl_cu12-2.30.7-py3-none-manylinux_2_18_x86_64.whl",
+)
+
 ##### Container image: same pinned base and Debian snapshot as ticktock. #####
 oci = use_extension("@rules_oci//oci:extensions.bzl", "oci")
 oci.pull(
