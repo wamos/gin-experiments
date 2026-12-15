@@ -34,6 +34,13 @@ with_head() {  # head: the env that preloads that head's interceptor and points 
         "TORCHPASS_HTTP_PROXY_BIN=/opt/gin/interceptors/$1/http_proxy"
 }
 heads=$(ls /opt/gin/interceptors 2>/dev/null)
+if [[ -n "${ONLY_HEAD:-}" ]]; then  # one run of one head (none for no interceptor), for profiling
+    if [[ "$ONLY_HEAD" == none ]]; then run none 1; else
+        # shellcheck disable=SC2046
+        run "$ONLY_HEAD" 1 $(with_head "$ONLY_HEAD")
+    fi
+    exit 0
+fi
 for rep in $(seq 1 "$REPS"); do
     run none "$rep"
     for h in $heads; do

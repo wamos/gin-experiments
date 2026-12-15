@@ -93,6 +93,30 @@ const char kPtx[] = R"(
 .visible .entry k_plain(.param .u64 a, .param .u64 b) { ret; }
 .visible .entry k_ptr(.param .u64 p) { ret; }
 .visible .entry k_dc(.param .align 8 .b8 dc[240]) { ret; }
+.visible .entry k_spin(.param .u64 ns, .param .u64 p) {
+    .reg .u64 %t0, %t1, %d, %n;
+    .reg .pred %q;
+    ld.param.u64 %n, [ns];
+    mov.u64 %t0, %globaltimer;
+SPIN:
+    mov.u64 %t1, %globaltimer;
+    sub.u64 %d, %t1, %t0;
+    setp.lt.u64 %q, %d, %n;
+    @%q bra SPIN;
+    ret;
+}
+.visible .entry k_spin_dc(.param .align 8 .b8 dc[240], .param .u64 ns) {
+    .reg .u64 %t0, %t1, %d, %n;
+    .reg .pred %q;
+    ld.param.u64 %n, [ns];
+    mov.u64 %t0, %globaltimer;
+SPIN:
+    mov.u64 %t1, %globaltimer;
+    sub.u64 %d, %t1, %t0;
+    setp.lt.u64 %q, %d, %n;
+    @%q bra SPIN;
+    ret;
+}
 )";
 
 struct Driver {
@@ -278,6 +302,27 @@ void RunLaunch(const Driver& d, CUcontext ctx, const char* phase, const char* na
     Report(phase, name, threads, Summarize(all));
 }
 
+// Overlap: kernels that run for a set time, timed end to end (launches plus the final sync).
+// Once a kernel outlasts the host cost of a launch, the GPU hides that cost.
+void RunOverlap(const Driver& d, const char* name, CUfunction f, void** args,
+                unsigned long long* spin_ns, CUstream stream) {
+    constexpr int kLaunches = 2000;
+    for (unsigned long long us : {2ULL, 5ULL, 10ULL, 20ULL, 50ULL}) {
+        *spin_ns = us * 1000;
+        std::vector<double> per_launch;
+        for (int rep = 0; rep < 6; ++rep) {
+            auto t0 = Clock::now();
+            for (int i = 0; i < kLaunches; ++i) {
+                Check(d.launch(f, 1, 1, 1, 1, 1, 1, 0, stream, args, nullptr), "cuLaunchKernel");
+            }
+            Check(d.stream_sync(stream), "cuStreamSynchronize");
+            if (rep > 0) per_launch.push_back(ElapsedNs(t0, Clock::now()) / kLaunches);
+        }
+        Report("overlap", std::string(name) + "_" + std::to_string(us) + "us", 1,
+               Summarize(per_launch));
+    }
+}
+
 template <typename CopyFn>
 void RunCopy(const char* phase, const std::string& name, int iters, CopyFn copy) {
     std::vector<double> ns;
@@ -427,10 +472,13 @@ int main() {
     CUcontext ctx = InitDevice(d, 0);
     CUmodule mod = nullptr;
     Check(d.module_load(&mod, kPtx), "cuModuleLoadData");
-    CUfunction k_plain = nullptr, k_ptr = nullptr, k_dc = nullptr;
+    CUfunction k_plain = nullptr, k_ptr = nullptr, k_dc = nullptr, k_spin = nullptr,
+               k_spin_dc = nullptr;
     Check(d.get_function(&k_plain, mod, "k_plain"), "k_plain");
     Check(d.get_function(&k_ptr, mod, "k_ptr"), "k_ptr");
     Check(d.get_function(&k_dc, mod, "k_dc"), "k_dc");
+    Check(d.get_function(&k_spin, mod, "k_spin"), "k_spin");
+    Check(d.get_function(&k_spin_dc, mod, "k_spin_dc"), "k_spin_dc");
     CUdeviceptr dst = 0, src = 0, table = 0, devcomm_copy = 0;
     Check(d.mem_alloc(&dst, size_t{256} << 10), "cuMemAlloc");
     Check(d.mem_alloc(&src, size_t{4} << 10), "cuMemAlloc");
@@ -457,12 +505,72 @@ int main() {
     // Stage 3b Part A: by-value DevComm and LSA pointer parameters.
     void* lsa_args[] = {&armed.lsa[0]};
     void* dc_args[] = {armed.devcomm};
+
+    // BENCH_PROFILE_CASE: repeat one armed case for BENCH_PROFILE_SECONDS while perf samples.
+    if (const char* pc = std::getenv("BENCH_PROFILE_CASE")) {
+        const std::string name = pc;
+        const auto window = reinterpret_cast<CUdeviceptr>(armed.lsa[0]);
+        std::vector<unsigned char> host(size_t{4} << 10, 0xa5);
+        Check(d.memcpy_htod(table, armed.lsa, ranks * sizeof(void*)), "cuMemcpyHtoD");
+        Check(d.memcpy_htod(devcomm_copy, armed.devcomm, kDevCommSize), "cuMemcpyHtoD");
+        void* table_args[] = {&table};
+        void* dc_ptr_args[] = {&devcomm_copy};
+        Config p{200, 128, 200};
+        const auto deadline =
+            Clock::now() + std::chrono::seconds(EnvInt("BENCH_PROFILE_SECONDS", 20));
+        std::printf("BENCH profile case=%s ready\n", name.c_str());
+        std::fflush(stdout);
+        while (Clock::now() < deadline) {
+            if (name == "plain") RunLaunch(d, ctx, "profile", "plain", k_plain, plain_args, 1, p);
+            else if (name == "plain8") RunLaunch(d, ctx, "profile", "plain", k_plain, plain_args, 8, p);
+            else if (name == "lsa") RunLaunch(d, ctx, "profile", "lsa", k_ptr, lsa_args, 1, p);
+            else if (name == "devcomm") RunLaunch(d, ctx, "profile", "devcomm", k_dc, dc_args, 1, p);
+            else if (name == "devcomm8") RunLaunch(d, ctx, "profile", "devcomm", k_dc, dc_args, 8, p);
+            else if (name == "via_table") RunLaunch(d, ctx, "profile", "via_table", k_ptr, table_args, 1, p);
+            else if (name == "via_devcomm_copy") {
+                RunLaunch(d, ctx, "profile", "via_devcomm_copy", k_ptr, dc_ptr_args, 1, p);
+            } else if (name == "htod4k") {
+                RunCopy("profile", "htod_4k", p.copy_iters, [&] {
+                    Check(d.memcpy_htod(dst, host.data(), host.size()), "cuMemcpyHtoD");
+                });
+            } else if (name == "table_copy") {
+                RunCopy("profile", "table_copy", p.copy_iters, [&] {
+                    Check(d.memcpy_htod(table, armed.lsa, ranks * sizeof(void*)), "cuMemcpyHtoD");
+                });
+            } else if (name == "dtod_window") {
+                RunCopy("profile", "dtod_window_4k", p.copy_iters, [&] {
+                    Check(d.memcpy_dtod(window, src, size_t{4} << 10), "cuMemcpyDtoD");
+                });
+            } else {
+                Die("unknown BENCH_PROFILE_CASE " + name);
+            }
+        }
+        char ch = 1;
+        for (int fd : done_w) WriteAll(fd, &ch, 1);
+        for (pid_t pid : peers) ::waitpid(pid, nullptr, 0);
+        _exit(0);
+    }
+
     for (int threads : {1, 4, 8}) {
         RunLaunch(d, ctx, "armed", "plain", k_plain, plain_args, threads, c);
         RunLaunch(d, ctx, "armed", "lsa", k_ptr, lsa_args, threads, c);
         RunLaunch(d, ctx, "armed", "devcomm", k_dc, dc_args, threads, c);
     }
     RunHostCopies(d, "armed", dst, c);
+
+    // Overlap: the same three launch kinds with kernels that take 2 to 50 us.
+    {
+        CUstream stream = nullptr;
+        Check(d.stream_create(&stream, 1), "cuStreamCreate");
+        PinTo(0);
+        unsigned long long spin_ns = 0, none_ptr = 0;
+        void* spin_plain[] = {&spin_ns, &none_ptr};
+        void* spin_lsa[] = {&spin_ns, &armed.lsa[0]};
+        void* spin_dc[] = {armed.devcomm, &spin_ns};
+        RunOverlap(d, "plain", k_spin, spin_plain, &spin_ns, stream);
+        RunOverlap(d, "lsa", k_spin, spin_lsa, &spin_ns, stream);
+        RunOverlap(d, "devcomm", k_spin_dc, spin_dc, &spin_ns, stream);
+    }
 
     // Stage 3a Part C: a table of peer LSA addresses, then a kernel given the table.
     RunCopy("armed", "table_copy", c.copy_iters, [&] {

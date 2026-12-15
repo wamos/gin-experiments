@@ -25,3 +25,4 @@ __pycache__/
 # Interceptor builds staged for the launch bench image (stage_interceptors.sh)
 devcomm-launch-overhead/interceptors/
 devcomm-launch-overhead/ca/
+devcomm-launch-overhead/interceptors-parked/
